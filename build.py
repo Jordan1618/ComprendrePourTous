@@ -46,7 +46,7 @@ BLOB = REPO + "/blob/main"
 TREE = REPO + "/tree/main"
 
 DOMAIN = "www.comprendrepourtous.fr"
-SITE_TITLE = "Comprendre Pour Tous"
+SITE_TITLE = "Comprendre pour tous"
 TAGLINE = ("Comprendre pour tous explique le corps, la sexualité, le couple et "
            "les émotions avec de vraies sources, sans jargon. Pour ne plus "
            "deviner seul des sujets qu'on nous explique rarement bien.")
@@ -137,30 +137,21 @@ SECTION_HUE = {
     "transversal": 292,
     "sources": 96,
 }
-GUIDE_HUE = {
-    # 15 teintes sans violet ni rose vif, reparties en 3 familles de 5 sur la
-    # roue chromatique (rouges/ambres, verts/sarcelle, bleus/indigo). La
-    # mosaïque de l'accueil affiche les guides par rangees de 3 (GUIDE_ORDER,
-    # dans l'ordre) : chaque rangee prend une teinte de chaque famille, et
-    # les familles tournent d'une rangee a l'autre, pour qu'aucune carte
-    # voisine (a cote ou au-dessus/en dessous) ne partage une famille de
-    # couleur proche.
-    "pour-elle": 8,
-    "pour-lui": 112,
-    "ist-depistage-et-prevention": 220,
-    "massage-professionnel": 130,
-    "questions-et-communication": 245,
-    "les-emotions": 18,
-    "la-rencontre": 262,
-    "l-amour": 45,
-    "pour-nous": 155,
-    "les-nouvelles-compositions-familiales": 70,
-    "reseaux-sociaux": 178,
-    "alimentation": 300,
-    "le-sommeil": 200,
-    "maladie-grave-et-handicap": 350,
-    "psychologie-de-la-personnalite": 95,
-}
+# Familles thematiques : une seule teinte par famille (pas de variation), tuiles
+# sourdes. Ajouter un guide = l'ajouter a la liste de sa famille.
+FAMILIES = [
+    ("couple", "Couple et rencontre", 14,
+     ["pour-elle", "pour-lui", "pour-nous", "l-amour", "la-rencontre"]),
+    ("esprit", "Paroles, émotions et esprit", 238,
+     ["questions-et-communication", "les-emotions", "psychologie-de-la-personnalite"]),
+    ("corps", "Corps et santé", 188,
+     ["ist-depistage-et-prevention", "massage-professionnel", "alimentation",
+      "le-sommeil", "maladie-grave-et-handicap"]),
+    ("famille", "Famille et société", 95,
+     ["les-nouvelles-compositions-familiales", "reseaux-sociaux"]),
+    ("argent", "Argent et travail", 40, []),
+]
+GUIDE_HUE = {slug: hue for _k, _t, hue, slugs in FAMILIES for slug in slugs}
 
 # Illustrations : SVG en ligne, decoratifs, qui prennent la teinte de la
 # page via currentColor. Aucun fichier image, aucune requete reseau.
@@ -306,6 +297,7 @@ def esc(text):
 LIST_RE = re.compile(r"^(\s*)([-*+]|(\d+)\.)\s+(.*)$")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 HR_RE = re.compile(r"^\s*([-*_])(\s*\1){2,}\s*$")
+IMG_RE = re.compile(r'^!\[([^\]]*)\]\(<?([^)>\s]+)>?(?:\s+"([^"]*)")?\)\s*$')
 FENCE_RE = re.compile(r"^\s*```+\s*(\S*)\s*$")
 TABLE_SEP_RE = re.compile(r"^\s*\|?[\s:|-]+\|[\s:|-]*$")
 URL_RE = re.compile(r"(?<![\"\w])(https?://[^\s<>\"'\)]+[^\s<>\"'\).,;:])")
@@ -407,6 +399,21 @@ class Markdown(object):
                     i += 1
                 i += 1
                 out.append("<pre><code>%s</code></pre>" % esc("\n".join(buf)))
+                continue
+
+            # Schema ou image seule sur sa ligne :
+            # ![texte alternatif](<../../assets/schemas/x.svg> "legende")
+            m = IMG_RE.match(line)
+            if m:
+                alt, src, cap = m.group(1), m.group(2), m.group(3)
+                if "assets/" in src:
+                    src = "/assets/" + src.split("assets/", 1)[1]
+                fig = ('<figure class="schema"><img src="%s" alt="%s" '
+                       'loading="lazy" decoding="async">' % (esc(src), esc(alt)))
+                if cap:
+                    fig += "<figcaption>%s</figcaption>" % self.inline(cap)
+                out.append(fig + "</figure>")
+                i += 1
                 continue
 
             if HR_RE.match(line):
@@ -1087,19 +1094,36 @@ def render_home(home, pages, by_url, nav):
                esc(sec.description), count, label))
 
     guide_pages = sorted([p for p in pages if p.kind == "guide"], key=lambda p: p.weight)
-    guide_cards = []
-    for g in guide_pages:
+    by_slug = {g.url.rstrip("/").rsplit("/", 1)[-1]: g for g in guide_pages}
+
+    def guide_card(g):
         n_chap = len(g.children)
         n_words = sum(len(c.body.split()) for c in g.children)
         m = re.search(r"^\*\*(.+)\*\*\s*$", g.body or "", flags=re.MULTILINE)
         desc = m.group(1).strip() if m else excerpt(g.html, 92)
-        guide_cards.append(
-            '<a class="guide-tile" href="%s" style="--hue: %d">'
-            '<span class="guide-tile-top"><strong>%s</strong>'
-            '<span class="guide-tile-meta">%d ch. · %s mots</span></span>'
-            '<span class="guide-tile-desc">%s</span></a>'
-            % (g.url, g.hue, esc(g.title), n_chap,
-               "{:,}".format(n_words).replace(",", " "), esc(desc)))
+        return ('<a class="guide-tile" href="%s" style="--hue: %d">'
+                '<span class="guide-tile-top"><strong>%s</strong>'
+                '<span class="guide-tile-meta">%d ch. · %s mots</span></span>'
+                '<span class="guide-tile-desc">%s</span></a>'
+                % (g.url, g.hue, esc(g.title), n_chap,
+                   "{:,}".format(n_words).replace(",", " "), esc(desc)))
+
+    guide_sections = []
+    placed = set()
+    for _key, label, hue, slugs in FAMILIES:
+        cards_f = [guide_card(by_slug[s]) for s in slugs if s in by_slug]
+        placed.update(s for s in slugs if s in by_slug)
+        if cards_f:
+            guide_sections.append(
+                '<section class="family" style="--hue: %d">'
+                '<h3 class="family-title"><i aria-hidden="true"></i>%s</h3>'
+                '<div class="guide-mosaic">%s</div></section>'
+                % (hue, esc(label), "".join(cards_f)))
+    rest = [guide_card(g) for s, g in by_slug.items() if s not in placed]
+    if rest:
+        guide_sections.append('<section class="family"><h3 class="family-title">'
+                              'Autres guides</h3><div class="guide-mosaic">%s</div></section>'
+                              % "".join(rest))
 
     body = ['<div class="hero">']
     body.append("<h1>%s</h1>" % esc(SITE_TITLE))
@@ -1111,7 +1135,7 @@ def render_home(home, pages, by_url, nav):
                 % (guides, chapters, "{:,}".format(words).replace(",", " ")))
     body.append("</div>")
     body.append('<h2 class="home-subhead">Les guides, en un coup d\'œil</h2>')
-    body.append('<div class="guide-mosaic">%s</div>' % "".join(guide_cards))
+    body.append("".join(guide_sections))
     body.append('<h2 class="home-subhead">Explorer autrement</h2>')
     body.append('<div class="cards">%s%s</div>' % ("".join(cards), top_pages_card()))
     body.append('<div class="prose home-prose">%s</div>' % home.html)
@@ -1751,9 +1775,11 @@ def main():
     # Ressources statiques
     dest = OUT / "assets"
     dest.mkdir(parents=True, exist_ok=True)
-    for f in ASSETS.iterdir():
+    for f in ASSETS.rglob("*"):
         if f.is_file():
-            shutil.copy2(f, dest / f.name)
+            target = dest / f.relative_to(ASSETS)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, target)
 
     # Redirections des anciennes URL vers les guides renommes.
     n_redir = 0

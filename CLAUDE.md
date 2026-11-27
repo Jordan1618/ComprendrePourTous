@@ -61,3 +61,11 @@ Pour toute tâche volumineuse en plusieurs étapes (un chantier multi-guides, un
 ## Travail en parallèle
 
 Pour une tâche volumineuse et indépendante (nouveau guide, passe de nuance sur des guides différents de ceux déjà en cours), il est possible de paralléliser via plusieurs agents en arrière-plan. Toujours vérifier `git status` avant de committer pour ne pas écraser ou dupliquer le travail d'un autre agent en cours, et se limiter aux fichiers réellement concernés par sa propre tâche plutôt que de tout stager en aveugle.
+
+## Collaboration avec l'utilisateur (règles du 27/11/2026)
+
+- **L'utilisateur n'a pas facilement accès aux fichiers `.md`.** À la fin de chaque génération ou de chaque discussion de travail, **recopier dans la conversation** ce qui a été consigné dans les `.md` : état d'avancement, ce qui reste à faire, décisions prises. Ne jamais renvoyer simplement vers un fichier.
+- **Points d'étape réguliers pendant un chantier long** (écriture d'un guide) : un court message dans la conversation environ toutes les 5 à 10 minutes de travail, ou à chaque étape franchie (chapitre terminé, build, commit). Dire où on en est, ce qui reste, et où on peut s'arrêter. Raison : l'utilisateur n'a pas des tokens illimités et veut décider où s'arrêter.
+- **Guide par guide**, jamais plusieurs en même temps, dans l'ordre de `Ce qu'il faut faire.md` section 7.
+- **Visuels** : chaque guide prévoit des schémas stylisés (SVG, teintes douces, jamais flashy), avec texte alternatif. Détail dans `Redaction2Chapitre`.
+- **Détails fournis en conversation** : les consigner immédiatement dans le fichier `Chantier - ...` du chantier concerné, pour qu'ils survivent à la compaction de la conversation.

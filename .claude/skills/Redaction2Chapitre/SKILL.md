@@ -102,3 +102,16 @@ Le seul vrai test reste le fil : est-ce que ça se lit du haut vers le bas en re
 ## Rappels de forme
 
 Pas d'italique, pas de tiret cadratin : virgule, point-virgule ou deux-points. Guillemets français pour les titres d'ouvrages et les noms propres, gras pour l'emphase. Ton confiant et direct, jamais professoral. Nuance obligatoire sur le couple, la famille et le genre : « dans la plupart des cas », jamais une règle universelle. Chapitre terminé par sa propre section `## Sources vérifiables`, jamais de chapitre final agrégeant tout le guide.
+
+## Visuels : un schéma illustré par chapitre (règle du 27/11/2026)
+
+L'utilisateur juge les guides « trop textuels » : chaque chapitre porte, dès que le sujet s'y prête, **un schéma illustré** qui montre le mécanisme ou l'analogie filée du chapitre.
+
+- **Format** : SVG fait main, rangé dans `assets/schemas/<guide>-<numero>-<sujet>.svg`, jamais une photo inventée ni une image sans licence. Pour une photo ou une image externe : licence libre vérifiée, crédit dans la légende.
+- **Style** (révisé le 27/11/2026 après deux refus) : **mature, sombre, informatif**. Le site est utilisé en thème sombre : le schéma est un panneau sombre arrondi (`#1A1D23`, bordure `#2B3038`), jamais un fond blanc ou pastel, jamais enfantin ni trop simple. Texte `#E9E7E3` et `#A3A2A0`, accents profonds et lumineux : turquoise `#5EC7B7`, ambre `#F5A04B`, bleu `#6E8BFF`. Il doit **faire visualiser** quelque chose de précis : courbe de données réelles, structure anatomique ou chronologie annotée, avec légende et source. Un schéma qui ne fait pas comprendre ne sert à rien : mieux vaut aucun schéma.
+- **Variété des styles** (choix validé le 27/11/2026) : varier les styles d'un chapitre à l'autre, en choisissant celui qui sert le propos. Styles retenus : **courbe annotée** (évolution dans le temps, hormones, données), **néon** (cartes à deux axes, courbes en cloche), **isométrique** (couches, empilements, progression), **cercles et zones concentriques** (ce qui dépend de soi, appartenances), **frise chronologique** (étapes, chronologies), **trait anatomique** (situer des sensations ou des organes dans le corps), **radial** (profils, rythmes sur 24 h), **flux** (répartitions : budget, nuit), **constellation** (interdépendances, réseaux, longues chaînes de causalité).
+- **Écartés** : la **scène atmosphérique** (paysage, crépuscule) est refusée, ne jamais l'utiliser ; les **matrices 2×2** déplaisent, préférer les cercles ou les zones.
+- **Silhouettes** : un corps de corpulence moyenne et neutre, jamais caricatural ni obèse, sauf si le sujet du schéma est précisément la corpulence.
+- **Texte** : au plus 3 à 6 étiquettes courtes, police 12 à 13 px, contraste suffisant. Pas de chiffre dans un schéma s'il n'est pas sourcé dans le chapitre.
+- **Insertion** : une ligne seule dans le chapitre, juste après la définition de l'objet ou à la fin de l'analogie : `![texte alternatif décrivant le schéma](<../../../assets/schemas/fichier.svg> "Légende en une phrase.")`. Le texte alternatif est obligatoire (accessibilité).
+- **Vérification** : après le build, ouvrir la page et vérifier que le schéma s'affiche. Montrer le schéma à l'utilisateur dans la conversation avant de l'intégrer à un guide.

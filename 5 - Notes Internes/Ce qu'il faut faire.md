@@ -72,3 +72,36 @@ Repéré en discutant du biais culturel des sources (majoritairement anglophones
 ## 6. Refonte de « Pour Nous »
 
 Fait le 18/09/2026 : guide passé de 11 à 25 chapitres (12 296 → 31 686 mots), élicitation complète appliquée, sources et notions à jour.
+
+## 7. Dix nouveaux guides validés (27/11/2026)
+
+Issus de `Liste2Guides` puis du brief de l'utilisateur ; le détail complet (exemples, nuances, contraintes) est dans `Chantier - Nouveaux guides (brief du 27-11-2026).md`. Chaque guide passe par l'élicitation de `Faiseur2Guide`, un guide à la fois, avec un point d'étape régulier. Plan validé par l'utilisateur le 27/11/2026.
+
+| # | Guide | Statut | Famille | Renvois à poser | Sources |
+|---|---|---|---|---|---|
+| 1 | Finances personnelles et rapport à l'argent (fil : construire) | sous-développé | Argent et travail | Pour Nous (argent du couple), Questions et communication | moyenne |
+| 2 | Carrière, reconversion, chômage et entrepreneuriat (partie étudiants) | sous-développé | Argent et travail | Les émotions, Le sommeil, Pour Lui | moyenne |
+| 3 | Comprendre ses traumatismes, résilience et effort | sous-développé | Santé mentale | Pour Nous (ch. 1), Les émotions, Psychologie de la personnalité, Maladie grave et handicap | élevée |
+| 4 | Devenir parent (grossesse, naissance, premières années, fausse couche, deuil périnatal, parentalité solo) | trou réel | Parentalité | Pour Elle (grossesse), Pour Nous, Les nouvelles compositions familiales | élevée |
+| 5 | La vie en famille côté enfant (fratrie, adolescence, jeune adulte, corps) | sous-développé | Parentalité et étapes de vie | Psychologie de la personnalité (ch. 23), Réseaux sociaux, Pour Elle, Pour Lui | élevée |
+| 6 | Se construire (auto-éducation, sagesse, robustesse, limites) | trou réel | Esprit et croissance | Psychologie de la personnalité, Questions et communication (ch. 23) | moyenne |
+| 7 | L'amitié, de l'enfance à l'âge adulte | trou réel | Relations hors couple | Pour Lui (désert relationnel), Pour Elle (ch. 35), La rencontre | moyenne |
+| 8 | Identités, neurodiversité et discriminations | sous-développé | Corps, identité et minorités | La rencontre (ch. 16), Maladie grave et handicap, Pour Elle, Pour Lui | moyenne, sujet sensible |
+| 9 | Les addictions | sous-développé | Corps et santé | Réseaux sociaux, Alimentation, Maladie grave et handicap | élevée |
+| 10 | Le deuil, au sens large | sous-développé | Santé mentale | Pour Nous (ch. 10), L'amour (ch. 10), guide 4 (deuil périnatal) | élevée |
+
+Ajouts transversaux validés : images sous forme de schémas stylisés (SVG, teintes douces), titre du site « Comprendre pour tous », palette d'accueil adoucie, point d'étape régulier pendant la rédaction, résumé en conversation à chaque fin de génération. Le vieillissement des minorités reste une option du guide 8.
+
+## 8. Schémas illustrés pour tous les guides (demandé le 27/11/2026)
+
+Les 15 guides existants et les 10 guides de la section 7 doivent recevoir des schémas illustrés, générés par Claude en SVG et rangés dans `assets/schemas/`.
+
+- **Style validé comme direction** (à affiner, l'utilisateur veut « encore mieux ») : panneau sombre arrondi (`#1A1D23`, bordure `#2B3038`), texte clair, accents turquoise / ambre / bleu, contenu informatif (courbe de données réelles ou sourcées, chronologie, structure annotée). Refusés : fond blanc ou pastel, style enfantin, boîtes et flèches classiques, schémas qui ne font pas visualiser. Détail dans `Redaction2Chapitre`, section « Visuels ».
+- **Support technique fait** : syntaxe `![texte alternatif](<../../../assets/schemas/x.svg> "légende")` gérée par `build.py`.
+- **Méthode proposée** : commencer par un schéma « phare » par guide existant (15), puis un schéma par chapitre au fil des reprises. Chaque schéma est montré à l'utilisateur dans la conversation avant intégration. Les données chiffrées d'un schéma sont sourcées dans le chapitre (jamais de chiffre inventé).
+- **Limite** : pas de photoréalisme en SVG. Photos libres de droits (crédit) ou images fournies par l'utilisateur possibles en complément.
+- **Commit en attente** : l'utilisateur a demandé de ne pas commiter pour l'instant. Pendant en local : `llms.txt`, titre « Comprendre pour tous », support des images, règles CLAUDE.md / AGENTS.md, skills, notes.
+
+## 9. Palette d'accueil adoucie (FAIT le 28/11/2026, accueil regroupé par familles)
+
+Les 15 teintes de `GUIDE_HUE` vont du rouge au rose, jugées trop flashy. Proposition en attente de validation : peu de familles de teintes (turquoise, bleu, sauge, sable, ardoise), saturation réduite, adaptée au thème sombre. Aperçu montré à l'utilisateur dans la conversation avant tout changement de `build.py` et de `assets/style.css`.

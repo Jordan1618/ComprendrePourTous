@@ -237,24 +237,24 @@ main { flex: 1; min-width: 0; padding: 2.4rem 2.5rem 5rem; }
   padding: 1.1rem 1.25rem;
   border-radius: var(--radius);
   text-decoration: none; color: var(--text);
-  background: hsl(var(--hue) 48% 94%);
-  border: 1px solid hsl(var(--hue) 38% 84%);
+  background: hsl(var(--hue) 26% 94%);
+  border: 1px solid hsl(var(--hue) 20% 84%);
   transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
 }
-.guide-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: var(--text); border-color: hsl(var(--hue) 55% 62%); }
+.guide-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: var(--text); border-color: hsl(var(--hue) 34% 56%); }
 .guide-tile-top { display: flex; flex-direction: column; gap: .2rem; }
 .guide-tile-top strong { font-family: var(--serif); font-size: 1.1rem; letter-spacing: -.01em; color: var(--accent-ink); }
 .guide-tile-meta { font-size: .74rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .guide-tile-desc { font-size: .87rem; color: var(--text); opacity: .82; line-height: 1.42; }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .guide-tile { background: hsl(var(--hue) 42% 19%); border-color: hsl(var(--hue) 32% 30%); }
-  :root:not([data-theme="light"]) .guide-tile:hover { border-color: hsl(var(--hue) 45% 46%); }
-  :root:not([data-theme="light"]) .guide-tile-top strong { color: hsl(var(--hue) 60% 74%); }
+  :root:not([data-theme="light"]) .guide-tile { background: hsl(var(--hue) 24% 17%); border-color: hsl(var(--hue) 20% 28%); }
+  :root:not([data-theme="light"]) .guide-tile:hover { border-color: hsl(var(--hue) 30% 44%); }
+  :root:not([data-theme="light"]) .guide-tile-top strong { color: hsl(var(--hue) 40% 76%); }
 }
-:root[data-theme="dark"] .guide-tile { background: hsl(var(--hue) 42% 19%); border-color: hsl(var(--hue) 32% 30%); }
-:root[data-theme="dark"] .guide-tile:hover { border-color: hsl(var(--hue) 45% 46%); }
-:root[data-theme="dark"] .guide-tile-top strong { color: hsl(var(--hue) 60% 74%); }
+:root[data-theme="dark"] .guide-tile { background: hsl(var(--hue) 24% 17%); border-color: hsl(var(--hue) 20% 28%); }
+:root[data-theme="dark"] .guide-tile:hover { border-color: hsl(var(--hue) 30% 44%); }
+:root[data-theme="dark"] .guide-tile-top strong { color: hsl(var(--hue) 40% 76%); }
 
 /* ---------------------------------------------------------------- cards */
 
@@ -682,3 +682,13 @@ main::before {
 .guide-h-sub { margin: 0 0 1rem; color: var(--faint); font-size: .95rem; }
 .guide-seealso { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .92rem; color: var(--muted); }
 .guide-seealso p { margin: 0 0 .6rem; }
+
+/* Schemas illustres dans les chapitres */
+.prose figure.schema { margin: 1.6rem auto; max-width: 560px; text-align: center; }
+.prose figure.schema img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.prose figure.schema figcaption { margin-top: .5rem; font-size: .9rem; color: var(--muted, inherit); opacity: .85; }
+
+/* Accueil : guides regroupes par famille thematique */
+.family { margin: 0 0 1.6rem; }
+.family-title { display: flex; align-items: center; gap: .55rem; font-size: 1rem; font-weight: 600; margin: 0 0 .7rem; }
+.family-title i { width: .7rem; height: .7rem; border-radius: 50%; background: hsl(var(--hue) 40% 58%); display: inline-block; }
