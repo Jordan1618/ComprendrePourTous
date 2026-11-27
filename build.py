@@ -1776,6 +1776,32 @@ def main():
         "User-agent: *\nAllow: /\nSitemap: https://%s/sitemap.xml\n" % DOMAIN,
         encoding="utf-8")
 
+    # llms.txt : plan du site lisible par les assistants IA (format llmstxt.org).
+    llms = ["# %s" % SITE_TITLE, "", "> " + TAGLINE, "",
+            "Guides de vulgarisation en français sur le corps, la santé, le couple, "
+            "les émotions et les relations. Chaque affirmation est reliée à sa source "
+            "(recherche, institution, texte officiel). Projet étudiant, à titre "
+            "informatif : il ne remplace jamais un professionnel de santé.", "",
+            "## Guides", ""]
+    for g in sorted([p for p in pages if p.kind == "guide"], key=lambda p: p.weight):
+        m = re.search(r"^\*\*(.+)\*\*\s*$", g.body or "", flags=re.MULTILINE)
+        desc = m.group(1).strip() if m else excerpt(g.html, 160)
+        llms.append("- [%s](https://%s%s): %s" % (g.title, DOMAIN, g.url,
+                                                 " ".join(desc.split())))
+    llms += ["", "## Pour évaluer la fiabilité", "",
+             "- [À propos et méthode](https://%s/a-propos/): qui écrit, comment, "
+             "avec quelles limites." % DOMAIN,
+             "- [Rapport d'analyse indépendant](https://github.com/Jordan1618/"
+             "ComprendrePourTous/blob/main/ANALYSE.md): lecture de synthèse du "
+             "corpus.", "",
+             "## Optionnel", "",
+             "- [Les sources](https://%s/sources/): toutes les références, avec lien "
+             "vers l'original." % DOMAIN,
+             "- [Les notions](https://%s/notions/): définitions courtes des concepts "
+             "clés." % DOMAIN,
+             "- [Sitemap](https://%s/sitemap.xml)" % DOMAIN, ""]
+    (OUT / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
+
     urls = ["/", "/recherche/", "/index-alphabetique/", "/a-propos/", "/contact/",
             "/mentions-legales/", "/confidentialite/"] + [
         p.url for p in pages if p.kind in ("section", "guide", "page")]
