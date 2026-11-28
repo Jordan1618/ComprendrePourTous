@@ -20,6 +20,8 @@ Cette influence ne s'arrête pas aux politiques publiques : elle s'infiltre dire
 
 L'influence sur l'élaboration même des politiques publiques passe par des canaux institutionnels directs, pas seulement informels. [Les associations de l'industrie alimentaire peuvent obtenir un statut d'observateur aux discussions du Codex Alimentarius, et des représentants du secteur privé sont régulièrement invités à rejoindre les délégations des pays membres en tant que conseillers techniques](https://pmc.ncbi.nlm.nih.gov/articles/PMC8487514/) — le renard siège littéralement au conseil d'administration du poulailler.
 
+![Constellation : l'industrie agroalimentaire influence par le lobbying, la recherche financée, les conflits d'intérêts et sa présence au Codex Alimentarius.](<../../assets/schemas/alimentation-18-influence.svg> "L'influence passe aussi bien par les politiques que par la science.")
+
 ### 18.2 La publicité aux enfants : un effet causal documenté, pas une simple influence de préférence
 
 La publicité alimentaire destinée aux enfants ne se contente pas d'influencer des préférences superficielles : elle façonne directement leur comportement, avec un effet désormais qualifié de causal par la recherche. [Près de trois aliments sur quatre annoncés aux enfants appartiennent à des catégories peu saines qui contribuent à l'épidémie d'obésité ; l'exposition affecte négativement les comportements alimentaires des enfants, et la relation avec l'obésité remplit les critères établis de causalité](https://www.apa.org/topics/obesity/food-advertising-children). L'effet immédiat, mesuré après une seule exposition, est concret. [Les enfants en surpoids ou obèses consomment en moyenne 45,6 kcal de plus que les enfants de poids normal après une exposition à des publicités pour des aliments peu sains](https://www.apa.org/topics/obesity/food-advertising-children).
@@ -35,6 +37,8 @@ Ce chapitre documente un biais statistique à grande échelle, pas une règle ab
 - Méfiez-vous des campagnes de responsabilité sociale et de philanthropie affichées par de grandes marques agroalimentaires : elles servent aussi, documentation à l'appui, à sécuriser une opinion publique favorable et des relations privilégiées avec les décideurs.
 - Ne comptez pas sur l'autorégulation annoncée par l'industrie concernant le marketing destiné aux enfants : les données montrent qu'elle n'a pas modifié la réalité de ce qui leur est effectivement présenté.
 - Limitez concrètement l'exposition des enfants à la publicité alimentaire (choix des programmes, plateformes) plutôt que de compter uniquement sur leur discernement : l'effet mesuré se joue à un niveau largement automatique, pas rationnel.
+
+![Schéma en fourche : près de 3 aliments sur 4 annoncés aux enfants sont peu sains, 45,6 kcal de plus après exposition, l'autorégulation sans effet et les politiques restrictives efficaces.](<../../assets/schemas/alimentation-18-pub-enfants.svg> "Seules les règles contraignantes ont montré des résultats mesurables.")
 
 ## Sources vérifiables
 

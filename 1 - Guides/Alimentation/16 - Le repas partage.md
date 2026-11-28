@@ -20,6 +20,8 @@ Le mortier qui tient des briques ensemble ne se voit pas une fois le mur monté,
 
 Au-delà du cercle proche, la fonction du repas partagé a une portée sociale plus large, documentée par l'anthropologie depuis longtemps. [La commensalité renforce la cohésion de groupe, favorise la coopération et établit des hiérarchies sociales, servant à signaler la confiance, construire des alliances et résoudre des conflits](https://www.numberanalytics.com/blog/the-ultimate-guide-to-commensality-in-cultural-anthropology).
 
+![Schéma en quatre étapes : le repas partagé déclenche le système d'endorphines, qui renforce le lien social puis la cohésion de groupe.](<../../assets/schemas/alimentation-16-commensalite.svg> "Le repas partagé agit comme un mortier biologique entre les personnes.")
+
 ### 16.2 La sociologie de la table : ce que l'on mange révèle une position sociale
 
 Le choix alimentaire, loin d'être purement individuel, reste fortement structuré par la position sociale de chacun, un constat posé par la sociologie française il y a plusieurs décennies et toujours mobilisé aujourd'hui. [L'étude de Bourdieu sur les habitudes alimentaires françaises dans les années 1960-1970, bien que condensée en moins de 20 pages, a inspiré plus de 40 ans de travaux sur la relation entre alimentation et position sociale](https://www.sciencedirect.com/science/article/abs/pii/S0195666315300210). Le concept central de cette analyse reste pertinent aujourd'hui. [L'opposition entre le « goût de nécessité » de la classe populaire, révélé par la préférence pour des repas abondants ou nourrissants, et le « goût de liberté » de la classe supérieure, qui privilégie le style et l'apparence, a été réadaptée pour étudier comment les distinctions de classe se construisent dans les pratiques alimentaires](https://www.sciencedirect.com/science/article/pii/S0195666315300210). Ce cadre théorique repose sur trois notions centrales. [Bourdieu propose l'habitus, le capital et le champ pour comprendre l'alimentation et les codes symboliques et matériels qui lui sont liés](https://www.sciencedirect.com/science/article/pii/S0195666315300210).
@@ -35,6 +37,8 @@ Un repas peut réussir à tenir le mortier social (une famille réunie, une conv
 - Considérez le repas partagé régulier comme un investissement relationnel à part entière, pas seulement comme une contrainte logistique : son effet sur la cohésion est mesuré, pas seulement supposé.
 - Gardez à l'esprit qu'un discours de santé publique sur « bien manger » (chapitres 9 et 14) ne s'adresse pas à un individu neutre : les contraintes de budget et les habitudes culturelles liées à la position sociale pèsent réellement sur ce qui est perçu comme un choix accessible ou désirable.
 - Retenez que la fonction sociale du repas (lien, statut, appartenance) coexiste toujours avec sa fonction nutritionnelle : les deux se jouent simultanément à chaque repas partagé, ce qu'aucun calcul calorique ne capture.
+
+![Diagramme de Venn : le goût de nécessité de la classe populaire et le goût de liberté de la classe supérieure, analysés avec les mêmes notions d'habitus, de capital et de champ.](<../../assets/schemas/alimentation-16-bourdieu.svg> "Ce que l'on mange reste structuré par la position sociale.")
 
 ## Sources vérifiables
 

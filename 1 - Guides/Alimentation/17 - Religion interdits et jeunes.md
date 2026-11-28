@@ -18,6 +18,8 @@ Les lois alimentaires juives (kasherout) et musulmanes (halal) répondent à des
 
 Malgré ces sources séparées, le contenu concret se recoupe largement une fois qu'on arrive en aval. [La loi juive comme la loi islamique interdisent toutes deux la consommation de charognes, de porc, d'insectes, de rongeurs et de sang ; les produits laitiers et la viande sont chacun halal et casher lorsqu'ils sont consommés conformément aux règles, mais leur mélange n'est pas autorisé par la loi casher](https://hmacanada.org/halal-vs-kosher-comparison-of-islamic-and-jewish-dietary-laws/). Les deux systèmes partagent aussi une dimension procédurale, pas seulement une liste d'aliments permis. [Les modes de vie casher et halal s'enracinent dans des traditions vieilles de plusieurs millénaires, et réglementent à la fois quels aliments manger et la façon dont la viande doit être abattue et préparée](https://hmacanada.org/halal-vs-kosher-comparison-of-islamic-and-jewish-dietary-laws/).
 
+![Diagramme de Venn : la kasherout vient de la Torah, le halal du Coran ; les deux interdisent porc, sang, charognes, insectes et rongeurs.](<../../assets/schemas/alimentation-17-kasherout-halal.svg> "Deux sources religieuses distinctes aboutissent à des règles très proches.")
+
 ### 17.2 Le jeûne religieux : des durées très différentes, des effets mesurés mais mitigés
 
 Les grandes traditions religieuses pratiquent le jeûne selon des modalités très variables, de quelques heures à plusieurs mois cumulés dans l'année. [Le ramadan islamique est un jeûne de 28 à 30 jours sans nourriture ni boisson durant les heures de jour ; les chrétiens orthodoxes grecs jeûnent au total 180 à 200 jours par an, dont le Carême (48 jours avant Pâques) ; le jeûne juif de Yom Kippour impose une abstinence totale pendant 25 heures](https://clinicaltrials.gov/study/NCT00263094).
@@ -39,6 +41,8 @@ Le chiffre de 44 % de végétariens hindous en moyenne masque un écart de 71 % 
 - Face à une personne pratiquant un jeûne religieux prolongé (ramadan notamment), anticipez le risque de maux de tête comme un effet attendu plutôt qu'anormal, et ne confondez pas perte de poids transitoire pendant le jeûne et changement durable des habitudes.
 - Retenez que le jeûne religieux et le jeûne intermittent du chapitre 6 partagent en partie les mêmes mécanismes physiologiques, même si leurs motivations et leur cadre sont entièrement différents.
 - Avant de généraliser une pratique alimentaire à toute une confession, rappelez-vous l'écart régional documenté ici (71 % contre 18 % chez les hindous selon la région) : la religion oriente, elle ne détermine jamais seule.
+
+![Diagramme en barres : part de végétariens de 92 % chez les jaïns à 8 % chez les musulmans, en passant par les sikhs, hindous, bouddhistes et chrétiens.](<../../assets/schemas/alimentation-17-vegetarisme-pew.svg> "Même au sein d'une confession, la pratique varie, par exemple 71 % des hindous du nord de l'Inde contre 18 % de l'est.")
 
 ## Sources vérifiables
 

@@ -20,6 +20,8 @@ L'étude la plus large et la plus citée sur ce sujet reste celle dirigée par J
 
 Ce résultat a suscité un débat méthodologique important dans les années qui ont suivi, notamment sur le financement partiel de l'étude par une plateforme de rencontre et sur les biais de sélection possibles (les personnes qui se rencontrent en ligne ne sont pas nécessairement représentatives de la population générale). Malgré ces réserves légitimes, la direction générale du résultat, l'absence de désavantage marqué pour les couples formés en ligne, a été largement confirmée par des travaux indépendants ultérieurs.
 
+![Graphique en barres : taux de rupture d'environ 6 % pour les couples formés en ligne contre 7,6 % hors ligne, dans une étude de plus de 19 000 personnes.](<../../assets/schemas/rencontre-22-ruptures-cacioppo.svg> "Un écart modeste, avec des réserves méthodologiques.")
+
 ### 22.3 Ce que les cohortes plus récentes nuancent
 
 Des travaux menés sur le panel familial allemand Pairfam, indépendant du financement commercial pointé plus haut, ont examiné la question sous un angle plus large que la seule satisfaction déclarée, en suivant plus de 8 000 personnes réparties sur trois cohortes de naissance entre 2009 et 2016. [Cette recherche apporte une nuance importante par rapport à l'étude de Cacioppo : la rencontre en ligne est associée à une probabilité de séparation plus élevée dans la cohorte la plus jeune, et à une transition plus rapide vers la parentalité dans la cohorte la plus âgée, ce qui suggère que l'effet du canal de rencontre varie selon l'âge et la génération plutôt que de produire un résultat uniforme](https://www.tandfonline.com/doi/full/10.1080/13229400.2020.1835694) (« Meeting online and family-related outcomes: evidence from three German cohorts », *Journal of Family Studies*, 2020 ; vérification du 18 septembre 2026).
@@ -39,6 +41,8 @@ Trois mécanismes, chacun déjà développé dans ce guide, contribuent probable
 👁️ **Vu de l'autre côté**
 
 Une partie des personnes formées en couple hors ligne, par des amis ou par hasard, continue de percevoir les couples formés en ligne comme moins « authentiques » ou moins susceptibles de durer, une perception qui a longtemps été partagée à parts égales par les deux camps au tout début de la rencontre numérique. Les données de ce chapitre ne soutiennent plus ce jugement de valeur. Ce qui reste vrai, en revanche, c'est que les deux parcours de rencontre restent vécus différemment : celui qui a rencontré en ligne a souvent dû filtrer, comparer et essuyer plus de refus ou de silences avant d'arriver à une relation stable, une expérience que celui qui a rencontré par hasard ou par des amis n'a généralement pas eu à traverser de la même façon.
+
+![Schéma en étoile : l'écart favorable au centre, relié à trois explications, similarité renforcée, bassin élargi, attentes explicites.](<../../assets/schemas/rencontre-22-trois-explications.svg> "Trois mécanismes probables, développés ailleurs dans le guide.")
 
 ### 22.5 Ce que ces données ne disent pas
 

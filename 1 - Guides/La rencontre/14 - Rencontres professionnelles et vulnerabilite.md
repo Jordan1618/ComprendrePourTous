@@ -27,6 +27,8 @@ Ce dernier chiffre est révélateur : la dissimulation n'est pas systématiqueme
 - Entre collègues de statut hiérarchique équivalent, la question du consentement libre se pose normalement, comme dans n'importe quelle autre rencontre : le facteur de risque spécifique au travail est ailleurs, dans la gestion du quotidien partagé en cas de rupture, pas dans le consentement initial.
 - Renseignez-vous sur la politique de l'entreprise avant de vous engager dans une relation avec un collègue : de nombreuses organisations demandent une déclaration, surtout en cas de lien hiérarchique, précisément pour protéger les deux personnes en cas de conflit ultérieur.
 
+![Graphique en barres : parmi les personnes ayant vécu une romance au travail, 57 % citent l'amour comme motivation et 56 % ont caché une relation à leur équipe.](<../../assets/schemas/rencontre-14-romance-travail.svg> "La dissimulation traduit une conscience du risque spécifique du lieu de travail.")
+
 ### 14.3 Le déséquilibre hiérarchique : où le consentement devient structurellement fragile
 
 Le cas change de nature dès qu'un lien de subordination existe entre les deux personnes : manageur et subordonné, professeur et étudiant, soignant et patient. Dans ces configurations, le consentement, même exprimé librement et sincèrement dans l'instant, s'inscrit dans un rapport de pouvoir qui peut en altérer la liberté réelle, sans que la personne en position basse en ait toujours pleinement conscience sur le moment.
@@ -36,6 +38,8 @@ Ce n'est pas une question théorique : de nombreux cadres professionnels et déo
 👁️ **Vu de l'autre côté**
 
 La personne en position de pouvoir minimise souvent, sincèrement, l'effet de sa propre position : « je ne l'ai jamais mise sous pression, c'est elle qui est venue vers moi ». C'est souvent vrai dans l'instant, et ça ne change rien au fait que la dépendance structurelle reste là en arrière-plan, invisible pour celui qui la détient, omniprésente pour celui qui la subit. Reconnaître cet aveuglement de position, plutôt que le nier, est le premier geste de prudence réelle.
+
+![Schéma en arbre : une même invitation à prendre un café, sur un terrain plat entre personnes de statut égal elle se refuse librement, sur une pente de dépendance elle pèse davantage.](<../../assets/schemas/rencontre-14-pente-terrain-plat.svg> "Le poids du geste dépend du rapport de pouvoir.")
 
 ### 14.4 Rencontrer en contexte de vulnérabilité : isolement, sortie de rupture, fragilité
 

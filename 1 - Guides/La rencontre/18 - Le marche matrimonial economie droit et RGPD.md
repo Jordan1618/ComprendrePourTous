@@ -22,6 +22,8 @@ Un marché matrimonial fonctionne, au sens strictement économique du terme, com
 
 [Les données de l'Insee sur la nuptialité montrent qu'en France, environ 247 000 mariages ont été célébrés en 2024, un chiffre en légère hausse par rapport à 2023 (242 000), tandis que le nombre de Pacs conclus reste élevé, autour de 204 000 en 2023, signe d'une diversification durable des formes d'union plutôt que d'un recul du désir de vie à deux](https://www.insee.fr/fr/statistiques/8327319) (Insee, *Bilan démographique 2024*, 2025 ; vérification du 18 septembre 2026). Le nombre de mariages a été divisé par plus de deux depuis le pic des années 1970, une évolution qui reflète moins un recul du couple lui-même qu'un déplacement vers des formes d'union non maritales, le Pacs en tête, et un allongement de l'âge moyen au premier mariage.
 
+![Graphique en barres : 242 000 mariages en 2023, 247 000 en 2024, et environ 204 000 Pacs conclus en 2023 en France.](<../../assets/schemas/rencontre-18-unions-france.svg> "Le Pacs complète le mariage plus qu'il ne signale un recul de la vie à deux.")
+
 ### 18.4 L'industrie du mariage international et ses dérives
 
 Le marché matrimonial international, qui met en relation des personnes de pays différents à travers des agences spécialisées, concentre des risques documentés spécifiques, en particulier quand un déséquilibre économique important existe entre les deux pays d'origine. Ce type d'intermédiation professionnelle peut recouvrir des situations très différentes : des rencontres sincères facilitées par un intermédiaire légitime, jusqu'à des situations de traite ou d'exploitation où la promesse de mariage sert de façade à un projet d'exploitation économique ou sexuelle. Les autorités françaises et européennes de lutte contre la traite des êtres humains identifient ce type de mise en relation internationale comme un facteur de vulnérabilité accru, notamment quand elle s'accompagne d'un isolement rapide de la personne arrivée dans le nouveau pays, un mécanisme proche du contrôle coercitif documenté au chapitre 7 de ce guide.
@@ -47,6 +49,8 @@ Le cadre juridique de l'union varie fortement d'un pays à l'autre, un point par
 
 - Ne présumez jamais qu'une longue vie commune sans mariage ni Pacs ouvre automatiquement des droits comparables à ceux du mariage : ce n'est pas le cas en droit français, contrairement à une idée reçue répandue.
 - En cas de relation impliquant deux nationalités différentes, renseignez-vous tôt sur le droit applicable en matière de mariage, de garde d'enfants et de succession : les règles varient énormément et un défaut d'anticipation peut avoir des conséquences lourdes en cas de séparation.
+
+![Trois niveaux superposés, du plus protecteur au moins protecteur : mariage, Pacs, union libre.](<../../assets/schemas/rencontre-18-trois-statuts.svg> "Les droits varient fortement selon le statut choisi.")
 
 ### 18.7 Droit à l'image et RGPD sur les applications
 

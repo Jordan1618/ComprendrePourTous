@@ -40,6 +40,8 @@ Cette checklist n'a pas le même poids ni la même urgence selon qui la déroule
 
 **Gardez vos moyens de rentrer.** Téléphone chargé, de quoi payer un trajet. Un moyen de partir seul est ce qui transforme une situation inconfortable en simple mauvaise soirée. [La soumission chimique ne se détecte ni au goût ni à l'odeur, ce que documente la littérature de médecine légale sur les agressions facilitées par des substances](https://pubmed.ncbi.nlm.nih.gov/19255075/) (Hall & Moore, « Drug facilitated sexual assault — a review », *Journal of Forensic and Legal Medicine*, 2008 ; vérification du 7 août 2026).
 
+![Frise de six jalons : trois vérifications avant le rendez-vous, existence, recherche inversée d'image, appel, puis trois règles pendant, lieu public, proche prévenu, verre et retour maîtrisés.](<../../assets/schemas/rencontre-08-checklist.svg> "Des gestes de quelques minutes qui éliminent les risques évitables.")
+
 ### 8.4 Le cadre légal, en clair
 
 Trois notions utiles, sans jargon. Les références sont données pour que vous puissiez les vérifier vous-même.
@@ -51,6 +53,8 @@ Trois notions utiles, sans jargon. Les références sont données pour que vous 
 **Le harcèlement, y compris numérique, est réprimé.** Appels et messages répétés, surveillance, création de faux comptes : ce sont des infractions, pas des désagréments à supporter.
 
 **Trois ressources concrètes.** La plateforme *Pharos* pour signaler un contenu illicite en ligne. Le *3018*, numéro national contre les violences numériques, notamment pour les cas de chantage à l'image. Le *17* et le *114 par SMS* en cas de danger immédiat. [Le cadre légal du consentement a été précisé récemment en droit français](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533258) (loi n° 2025-1057 du 6 novembre 2025 modifiant la définition pénale du viol et des agressions sexuelles ; vérification du 7 août 2026).
+
+![Schéma en arbre : le droit français repose ici sur trois notions, le consentement libre et révocable, la diffusion d'images intimes sans accord, et le harcèlement numérique.](<../../assets/schemas/rencontre-08-cadre-legal.svg> "Trois notions, avec des ressources : Pharos, 3018, 17 et 114 par SMS.")
 
 ### 8.5 Les arnaques sentimentales
 

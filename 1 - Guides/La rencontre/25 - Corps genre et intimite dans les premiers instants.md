@@ -31,6 +31,8 @@ Ce décalage documenté entre l'intensité perçue d'un signal et l'intention r�
 - Ne jamais s'appuyer uniquement sur l'interprétation d'un signal corporel pour une question de consentement : le langage du corps oriente, il ne remplace jamais une parole claire, en particulier sur tout ce qui touche à l'intimité physique.
 - Nommer un intérêt explicitement plutôt que de multiplier des signaux qu'on espère lisibles : le levier du menu fermé fonctionne bien ici, « ça te dirait qu'on se revoie ? » informe plus sûrement qu'un regard prolongé.
 
+![Quatre étapes de gauche à droite : un signal corporel, lu avec le référentiel de chacun, décalage de perception, la parole explicite tranche.](<../../assets/schemas/rencontre-25-signal-corporel.svg> "Un langage sans grammaire fixe, qui ne remplace jamais une parole claire.")
+
 ### 25.3 La voix : un canal d'attraction sous-estimé
 
 La voix reste l'un des supports d'attraction les moins discutés dans les conseils courants sur la rencontre, alors que la recherche s'y intéresse depuis longtemps.
@@ -66,6 +68,8 @@ Le rôle de la nutrition, du sommeil et de l'hygiène de vie générale sur la l
 💑 **Dans le couple**
 
 Cette distinction entre désir spontané et désir réactif reste utile bien après la phase de rencontre, notamment quand l'un des deux partenaires constate, dans la plupart des relations installées, un rythme de désir différent de celui de son partenaire. Ce sujet, central dans la vie sexuelle à deux, est développé plus en détail dans le guide [L'amour](<../L amour/README.md>).
+
+![Schéma en arbre : le désir dans les premiers échanges peut être spontané, ressenti avant tout contact, ou réactif, déclenché par un contexte déjà engagé.](<../../assets/schemas/rencontre-25-desir-spontane-reactif.svg> "Deux personnes intéressées peuvent ressentir le désir à des moments différents.")
 
 ### 25.6 Neutralité de genre et diversité des rythmes
 

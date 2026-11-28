@@ -22,6 +22,8 @@ Ce guide et le guide [La rencontre](<../La rencontre/README.md>) ont déjà expl
 
 Cette donnée a une conséquence directe sur la diversité réelle des couples formés aujourd'hui : moins de rencontres passent par des cercles homogènes (études, milieu professionnel fermé, réseau familial), plus les couples ont statistiquement des chances de croiser des profils sociaux différents des leurs, même si d'autres mécanismes de tri (algorithmes, photos, présentation de soi) peuvent recréer une homogamie sous une autre forme.
 
+![Trois barres sur la part de couples où les deux partenaires ont le même diplôme : 50 % pour les couples formés pendant les études, 35 % pour l'ensemble, 26 % pour ceux formés sur Internet.](<../../assets/schemas/amour-24-homogamie-cadre.svg> "Le cadre de rencontre trie les profils, indépendamment des préférences.")
+
 ### 24.3 L'anthropologie comparée : l'amour romantique n'est pas une invention occidentale
 
 Le chapitre 6 de ce guide a montré que l'amour romantique, comme idéal social dominant du mariage, est une invention historiquement récente en Occident. Cela ne veut pas dire que le sentiment amoureux lui-même y est né.
@@ -37,6 +39,8 @@ Voici un domaine où la loi tranche nettement, à rebours de l'idée que « l'ad
 À l'impôt sur le revenu, [le mariage et le Pacs créent un foyer fiscal commun avec deux parts, tandis que les concubins restent en principe imposés séparément et ne peuvent pas se déclarer à charge l'un de l'autre](https://www.impots.gouv.fr/particulier/mariage-et-impots-en-commun) (impots.gouv.fr ; vérification du 21 septembre 2026). L'écart devient spectaculaire en matière de succession : [la succession entre époux ou partenaires de Pacs est totalement exonérée de droits, tandis qu'un concubin sans lien de Pacs qui hérite par testament est taxé à 60 % au-delà d'un abattement de 1 594 euros](https://www.gestion-patrimoine.finance/gestion-privee/actualite/statut-couple-succession-mariage-pacs-concubinage/) (synthèse notariale citant le code général des impôts ; vérification du 21 septembre 2026). Concrètement, un concubin qui hérite d'un bien estimé à 300 000 euros peut devoir s'acquitter de près de 180 000 euros de droits, quand le même héritage entre époux ne coûterait rien fiscalement.
 
 Le Pacs se situe entre les deux, mais avec un piège fréquent : il n'accorde **aucune vocation successorale automatique**, contrairement au mariage. Sans testament rédigé, un partenaire pacsé peut se retrouver dans la même situation qu'un concubin au décès de l'autre, malgré des années d'imposition commune. Ce point recoupe ce que le chapitre 9 de ce guide détaille déjà sur les statuts du couple.
+
+![Schéma en fourche : succession exonérée entre époux ou partenaires de Pacs, taxée à 60 % pour un concubin, soit près de 180 000 euros sur 300 000 euros.](<../../assets/schemas/amour-24-succession-statuts.svg> "L'écart fiscal entre statuts devient spectaculaire au moment du décès.")
 
 ### 24.5 L'amour comme marché : rencontre, thérapie, cadeaux
 

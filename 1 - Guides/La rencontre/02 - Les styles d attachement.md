@@ -40,6 +40,8 @@ Va bien tant que la relation reste légère, se raidit quand elle se définit. T
 **Désorganisé / craintif** (les deux axes élevés).
 Veut la proximité et la craint en même temps. Alterne rapprochement intense et retrait brutal, ce qui est très déroutant pour l'autre — et pour la personne elle-même. Cette configuration est plus fréquente chez les personnes ayant vécu un trauma relationnel précoce, sujet traité dans le guide [Pour Nous](<../Pour Nous/README.md>). [Ces configurations reprennent la classification établie par Mary Ainsworth à partir de l'observation expérimentale du comportement d'enfants séparés puis réunis à leur parent](https://search.worldcat.org/title/4194069) (Ainsworth et coll., *Patterns of Attachment*, Erlbaum, 1978 ; vérification du 7 août 2026).
 
+![Schéma en arbre : à partir des premières semaines d'une rencontre, quatre branches, sécure, anxieux, évitant et désorganisé, avec leur comportement typique.](<../../assets/schemas/rencontre-02-quatre-configurations.svg> "Ce que chaque configuration fait concrètement, plutôt que des étiquettes.")
+
 ### 2.4 Le piège anxieux-évitant : pourquoi cette combinaison accroche autant
 
 C'est le mécanisme le plus utile à comprendre de tout ce chapitre.
@@ -59,6 +61,8 @@ Aucun témoignage réel, nommé et vérifiable, décrivant ce cycle depuis l'int
 Ce schéma ne condamne pas une relation. Deux personnes qui identifient le cycle et le nomment ensemble peuvent en sortir — c'est même un des motifs de consultation les plus fréquents en thérapie de couple, et un des mieux traités. Ce qui le rend destructeur, c'est de l'interpréter en termes de personnes (« il est froid », « elle est étouffante ») plutôt qu'en termes de **boucle** : deux réglages qui s'activent mutuellement.
 
 La formulation qui change le plus de choses : **« quand tu prends de la distance, je panique, et plus je panique plus tu t'éloignes. On est tous les deux dans la boucle. »** Cela déplace le problème du camp de l'autre vers l'espace entre les deux.
+
+![Cycle de six étapes : l'évitant s'éloigne, l'anxieux réclame, l'évitant s'éloigne davantage, l'anxieux intensifie, l'évitant revient, soulagement, puis la boucle recommence.](<../../assets/schemas/rencontre-02-boucle-anxieux-evitant.svg> "Un système d'alarme qui s'allume et s'éteint en boucle.")
 
 ### 2.5 Ce que ça change au moment de choisir
 

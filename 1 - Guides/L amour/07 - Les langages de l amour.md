@@ -24,6 +24,8 @@ Les travaux qui l'ont testé aboutissent à des résultats mitigés. Les analyse
 
 Cela ne veut pas dire que le modèle est nuisible. Cela veut dire qu'il faut lui donner son vrai statut : **un outil de conversation utile, pas une description validée du fonctionnement humain**.
 
+![Schéma en fourche : le modèle des cinq langages de l'amour est utile comme grille de conversation, mais ses cinq catégories et son hypothèse centrale ne sont pas validées.](<../../assets/schemas/amour-07-statut-des-langages.svg> "Un outil de conversation, pas une description validée du fonctionnement humain.")
+
 ### 7.3 Ce qui, en revanche, est solidement établi
 
 La recherche empirique sur ce qui prédit la satisfaction et la durée d'un couple existe, et elle est robuste. Elle pointe vers d'autres choses.
@@ -39,6 +41,8 @@ La recherche empirique sur ce qui prédit la satisfaction et la durée d'un coup
 👁️ **Vu de l'autre côté**
 
 Le retrait, quatrième comportement destructeur de la liste de Gottman, n'est presque jamais perçu de la même façon des deux côtés. Celui qui se retire vit souvent ce geste comme une protection, une façon d'éviter que la dispute ne dégénère. Celui qui reçoit ce silence le vit comme un abandon en plein milieu d'un désaccord qui comptait. Vécu à la première personne : *je me taisais pour ne pas dire quelque chose que j'aurais regretté, et je pensais que c'était responsable ; elle, de son côté, avait l'impression de parler dans le vide, et c'est ce silence, pas mes mots, qui la blessait le plus.*
+
+![Constellation autour de la satisfaction du couple : réponse aux sollicitations, ratio positif sur négatif, capitalisation des bonnes nouvelles et absence de mépris.](<../../assets/schemas/amour-07-ce-qui-est-etabli.svg> "Ces leviers sont mieux étayés que les cinq catégories de Chapman.")
 
 ### 7.4 Comment utiliser l'idée sans se tromper
 

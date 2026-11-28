@@ -52,6 +52,8 @@ Ces deux résultats mathématiques restent des jeux d'esprit stimulants, pas des
 - Retenir l'intuition générale plutôt que le chiffre précis : passer du temps à observer et comparer avant de s'engager pleinement n'est pas de l'indécision, c'est une stratégie mathématiquement défendable, dans une certaine mesure.
 - Ne jamais utiliser ce type de modèle pour justifier de traiter une personne réelle comme un simple candidat numéroté dans une liste : le modèle est un outil de réflexion, pas une méthode à annoncer ou à appliquer littéralement à quelqu'un.
 
+![Trois étapes de gauche à droite : observer sans choisir les premiers 37 % des candidats, choisir le premier qui surpasse les précédents, environ 37 % de chances de choisir le meilleur.](<../../assets/schemas/rencontre-28-regle-37.svg> "Le problème de la secrétaire, formalisé comme problème d'arrêt optimal.")
+
 ### 28.5 Humour et autodérision dans le dating
 
 L'humour occupe une place particulière dans la culture de la rencontre contemporaine, des profils d'applications aux comédies romantiques, et la recherche a exploré spécifiquement l'effet de l'autodérision, forme d'humour particulièrement fréquente dans les échanges de rencontre.
@@ -64,6 +66,8 @@ Une seconde étude nuance ce résultat de façon utile : [les hommes physiquemen
 
 - Utiliser l'autodérision avec parcimonie sur des points réellement mineurs, jamais sur ce qui touche à des insécurités profondes : l'effet documenté repose sur une perception de confiance, pas sur une vraie dévalorisation de soi qui produirait l'effet inverse.
 - Ne pas confondre l'humour qui se moque de soi avec l'humour qui rabaisse l'autre : les mêmes recherches distinguent nettement ces deux registres, et seul le premier est associé à un effet positif documenté sur l'attractivité à long terme.
+
+![Schéma en arbre : l'humour autodérisoire augmente l'attractivité à long terme quand le statut perçu est élevé, et n'a pas cet effet quand il est bas.](<../../assets/schemas/rencontre-28-autoderision.svg> "L'autodérision amplifie une confiance déjà perçue.")
 
 ### 28.6 Vêtements, gastronomie et petits rituels culturels du rendez-vous
 

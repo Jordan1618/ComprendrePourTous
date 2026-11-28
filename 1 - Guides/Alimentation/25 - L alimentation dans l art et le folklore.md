@@ -18,6 +18,8 @@ Depuis l'Antiquité, la représentation picturale de la nourriture porte des sig
 
 Le sommet de cette tradition se situe dans la peinture baroque hollandaise du XVIIe siècle, avec un usage social très concret. [Les natures mortes étaient utilisées un peu comme les rappeurs utilisent aujourd'hui les chansons de vantardise, pour démontrer la richesse ; un citron pouvait suggérer à la fois le luxe et le passage du temps, le raisin renvoyait à l'abondance ou au sacrifice, et le pain symbolisait à la fois la nourriture et le rituel sacré](https://nommemag.com/more-than-a-meal-the-symbolism-of-food-in-art-history/). Ce même dictionnaire pouvait aussi porter un avertissement moral plutôt qu'une simple célébration. [La nature morte peut être une célébration des plaisirs matériels, ou un avertissement sur le caractère éphémère de ces plaisirs et la brièveté de la vie humaine](https://nommemag.com/more-than-a-meal-the-symbolism-of-food-in-art-history/).
 
+![Constellation : le citron évoque le luxe, le raisin l'abondance, le pain la subsistance et le sel renversé le malheur.](<../../assets/schemas/alimentation-25-dictionnaire.svg> "Chaque aliment représenté peut porter un sens précis.")
+
 ### 25.2 Le cinéma : le même dictionnaire, un nouveau support
 
 Au cinéma, la nourriture dépasse largement son rôle de simple accessoire de décor pour devenir un véritable outil de narration. [Les enjeux culinaires dans les films portent souvent un potentiel métaphorique, devenant un vecteur d'information sur le contexte culturel et sociopolitique du film ; la nourriture constitue un élément de la narration en définissant le monde présenté, en caractérisant les protagonistes, en créant des ambiances et en suscitant des émotions](https://mancunion.com/2019/02/12/food-and-film-a-banquet-of-symbolism/).
@@ -39,6 +41,8 @@ Ce dictionnaire est réel et documenté, mais il ne s'applique pas à chaque ass
 - Retenez que la charge symbolique universelle du pain (subsistance, confiance, partage) illustre le fil directeur de ce guide entier : aucun aliment n'est jamais réductible à sa seule valeur nutritionnelle.
 - Voyez dans cette omniprésence artistique de la nourriture, du tombeau égyptien au film contemporain, la confirmation d'un constat déjà posé au chapitre 15 : l'alimentation humaine n'a jamais été qu'un acte biologique, elle a toujours porté du sens.
 - Ne cherchez pas systématiquement une signification cachée à chaque aliment représenté : le dictionnaire existe, mais tous les plats à l'écran n'y figurent pas.
+
+![Frise : natures mortes des tombes égyptiennes, La Cène à la Renaissance, peinture baroque hollandaise du XVIIe siècle, cinéma et pain et sel à bord de Mir.](<../../assets/schemas/alimentation-25-frise.svg> "Le même vocabulaire d'aliments traverse la peinture, le cinéma et le folklore.")
 
 ## Sources vérifiables
 

@@ -18,6 +18,8 @@ L'écart entre les allégations affichées en vitrine et la qualité nutritionne
 
 L'effet psychologique de cette vitrine a été mesuré directement sur la compréhension du consommateur, avec un résultat contre-intuitif. [Les étiquettes en façade peuvent créer un « effet de halo » qui conduit à percevoir même des produits peu sains comme plus sains ; la présence d'allégations nutritionnelles diminuait de 32 % la probabilité de bien comprendre la composition réelle de l'aliment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9539030/) — la vitrine ne se contente pas d'être décorative, elle empêche activement de voir ce qu'il y a réellement à l'intérieur.
 
+![Constellation : cinq mentions de façade, riche en fibres, bon pour le cœur, pauvre en graisses, sans gras trans et tout naturel, qui créent un effet de halo.](<../../assets/schemas/alimentation-13-vitrine.svg> "Les allégations de façade ne décrivent pas la qualité réelle du produit.")
+
 ### 13.2 Le Nutri-Score : une carte du magasin, encore trop peu consultée
 
 Face à cette vitrine trompeuse, des systèmes de labellisation ont été développés pour donner une lecture rapide et objective de ce qu'il y a réellement dans le paquet. Le Nutri-Score se distingue des autres systèmes testés par sa clarté. [Il était l'étiquette la plus efficace en façade pour aider les consommateurs à identifier la qualité nutritionnelle des aliments, conduisant plus systématiquement à des réponses correctes dans des tâches de classement de produits](https://www.sciencedirect.com/science/article/pii/S0899900725001984).
@@ -33,6 +35,8 @@ Ce chapitre montre un écart qui dépasse la seule alimentation : savoir qu'un o
 - Méfiez-vous particulièrement d'un produit qui affiche plusieurs allégations de santé à la fois : l'accumulation de mentions marketing est elle-même un signal d'alerte plutôt qu'une garantie de qualité.
 - Utilisez le Nutri-Score comme point de comparaison rapide entre produits similaires (deux céréales du petit-déjeuner, par exemple), pas comme un jugement moral absolu sur un aliment isolé.
 - Ne vous reposez pas uniquement sur un outil de labellisation si le prix ou l'habitude restent en pratique vos critères d'achat dominants : la connaissance seule ne suffit pas à changer un comportement d'achat.
+
+![Schéma en quatre étapes : les allégations réduisent la compréhension de 32 %, le Nutri-Score est l'étiquette la plus efficace, mais il est utilisé en second après le prix et les habitudes, et plus de 6 consommateurs sur 10 ne l'ont jamais utilisé.](<../../assets/schemas/alimentation-13-du-rayon-au-panier.svg> "Un outil fiable existe, mais la plupart des clients restent à la vitrine.")
 
 ## Sources vérifiables
 

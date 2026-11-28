@@ -18,6 +18,8 @@ Cela crée un problème d'ingénierie : il faut que les adultes restent ensemble
 
 Cette explication est plausible et cohérente avec plusieurs faits, mais elle demande d'être maniée avec précaution — c'est l'objet de la fin de ce chapitre. [L'hypothèse d'un attachement de couple comme solution à la dépendance prolongée du petit humain s'appuie sur le même cadre que celui utilisé pour expliquer les trois systèmes cérébraux de l'amour](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, *Journal of Comparative Neurology*, 2005 ; vérification du 7 août 2026).
 
+![Schéma en quatre étapes : un cerveau volumineux, un petit dépendant des années, la nécessité que les adultes restent ensemble, l'attachement amoureux comme colle.](<../../assets/schemas/amour-04-chaine-colle.svg> "C'est une hypothèse plausible, pas une preuve.")
+
 ### 4.2 Ce qui rend l'hypothèse crédible
 
 Plusieurs éléments convergent.
@@ -45,6 +47,8 @@ Trois précautions, sans lesquelles ce type de raisonnement devient de la mauvai
 Cette confusion entre moyenne de groupe et destin individuel ne se vit pas de façon neutre selon qui l'entend. Une femme à qui l'on répète qu'elle « recherche naturellement » la sécurité matérielle avant tout se voit réduite à une moyenne statistique qui ne dit rien de ses propres priorités. Un homme à qui l'on répète qu'il serait « naturellement » porté vers la multiplication des partenaires se voit prêter un déterminisme qui excuse d'avance des comportements qu'il n'a jamais choisis. Dans les deux cas, l'argument évolutionniste sert moins à décrire qu'à fermer une conversation qui mériterait d'être ouverte.
 
 ⚖️ **Nuance.** [Confondre une explication d'origine et une justification morale correspond à ce que la philosophie appelle le sophisme naturaliste](https://www.gutenberg.org/ebooks/53430) (Moore, *Principia Ethica*, Cambridge University Press, 1903 ; vérification du 7 août 2026) : « c'est naturel » n'est ni un synonyme de « c'est bon » ni de « c'est obligatoire ». Ce sophisme n'est pas une subtilité académique réservée aux philosophes : c'est l'argument le plus fréquemment mobilisé, en ligne comme en conversation, pour justifier l'infidélité, la jalousie possessive ou des rôles de genre rigides au nom d'une « nature humaine » présentée comme indiscutable. Repérer ce glissement, de la description à la prescription, désarme l'essentiel de ce type d'argumentation sans même avoir besoin de contester les faits évolutionnistes sur lesquels elle prétend s'appuyer.
+
+![Schéma en fourche : un mécanisme sélectionné par l'évolution n'est ni une preuve, ni une justification, ni un destin individuel.](<../../assets/schemas/amour-04-trois-limites.svg> "Cet angle explique des tendances de population, pas une personne précise.")
 
 ### 4.4 Ce que ça change concrètement
 

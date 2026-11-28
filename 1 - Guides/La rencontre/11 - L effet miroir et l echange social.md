@@ -40,6 +40,8 @@ L'humour figure systématiquement en tête des qualités recherchées chez un pa
 
 Un décalage revient souvent dans les études sur ce sujet : la recherche suggère qu'hommes et femmes, en moyenne, n'attendent pas exactement la même chose derrière « avoir le sens de l'humour ». Une partie de la recherche indique une tendance statistique où l'un valorise davantage la capacité à apprécier l'humour de l'autre, quand l'autre valorise davantage la capacité à en produire soi-même. Ce n'est ni universel ni figé, mais ça change concrètement ce qu'on essaie de faire au premier rendez-vous : « faire rire » et « rire aux blagues de l'autre » ne sont pas le même pas de danse, et le partenaire en face joue peut-être une chorégraphie différente de la vôtre sans que ni l'un ni l'autre ne le sache.
 
+![Frise de quatre jalons : synchronie du corps, évaluation de la sécurité par l'attachement, calcul d'échange social, humour comme signal de créativité.](<../../assets/schemas/rencontre-11-quatre-pas.svg> "Ce qui se joue en silence avant que la conversation ne dise grand-chose.")
+
 ### 11.5 Le rythme qui compte : similarité, pas complémentarité
 
 Une idée reçue tenace veut que « les opposés s'attirent », comme si deux danseurs à des tempos opposés faisaient la meilleure paire. La recherche en psychologie sociale a largement tranché ce débat en faveur du camp inverse. La similarité perçue, sur les valeurs, les attitudes et le mode de vie, prédit beaucoup mieux l'attirance et la satisfaction à long terme que la complémentarité des traits de personnalité. [Les données révélées de préférences en ligne confirment que les utilisateurs recherchent activement des partenaires similaires à eux sur de nombreux attributs, plutôt que des profils complémentaires ou opposés](https://link.springer.com/article/10.1007/s11129-010-9088-6) (Hitsch, Hortaçsu & Ariely, *Quantitative Marketing and Economics*, 2010 ; vérification du 25 septembre 2026).
@@ -56,6 +58,8 @@ Un même mot recouvre deux réalités très différentes. Partager les mêmes go
 
 - Utilisez les goûts culturels comme point d'entrée de conversation plutôt que comme test de compatibilité définitif : ce qu'une personne écoute dit quelque chose d'elle, ce n'est pas tout ce qu'elle est.
 - Cherchez la similarité sur les valeurs de fond (rapport à l'argent, à la famille, au temps libre) plutôt que sur les goûts de surface : c'est la première qui prédit la durée, pas la seconde.
+
+![Diagramme de Venn à deux ensembles : similarité de surface, goûts culturels, et similarité de fond, valeurs, qui partagent le seul mot similarité.](<../../assets/schemas/rencontre-11-similarite.svg> "Un raccourci utile n'est pas un test de compatibilité.")
 
 ### 11.6 La piste de danse elle-même : ce que le lieu du premier rendez-vous change
 

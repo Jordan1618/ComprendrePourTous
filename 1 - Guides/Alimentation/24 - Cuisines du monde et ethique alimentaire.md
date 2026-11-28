@@ -18,6 +18,8 @@ L'exemple le plus documenté d'un régime traditionnel associé à une longévit
 
 Malgré ce feuillage opposé, un système racinaire commun relie ce régime à d'autres traditions associées à la santé à travers le monde. [De nombreuses caractéristiques du régime okinawaïen traditionnel sont partagées avec d'autres modèles reconnus comme sains, dont le régime méditerranéen, le régime DASH et le régime Portfolio ; tous sont associés à un risque réduit de maladie cardiovasculaire, parmi d'autres maladies liées à l'âge](https://www.sciencedirect.com/science/article/abs/pii/S0047637414000037) — les racines communes : forte présence de végétaux, faible transformation, densité nutritionnelle élevée, peu importe le ratio exact de macronutriments qui les recouvre en surface.
 
+![Diagramme en barres : le régime okinawaïen traditionnel apportait environ 85 % de glucides, 9 % de protéines et 6 % de lipides.](<../../assets/schemas/alimentation-24-okinawa.svg> "Un feuillage très différent du régime méditerranéen, avec des racines communes.")
+
 ### 24.2 L'éthique alimentaire : un feuillage commun, des racines qui divergent
 
 Au-delà des bénéfices pour la santé déjà traités au chapitre 6, le choix de consommer ou non des produits animaux engage une question éthique distincte, structurée par plusieurs courants philosophiques qui se ressemblent en surface mais divergent en profondeur. [L'argument standard en faveur du véganisme éthique pointe la souffrance animale dans les élevages industriels et affirme qu'elle l'emporte largement sur des bénéfices compensatoires comme le plaisir de manger de la viande ; devenir végan constitue un moyen efficace et relativement peu coûteux de réduire cette demande et cette souffrance](https://www.wellbeingintlstudiesrepository.org/cgi/viewcontent.cgi?article=1005&context=acwp_aafhh). Un principe philosophique plus général est souvent mobilisé pour formaliser cet argument. [Certains philosophes font appel au principe du préjudice inutile, selon lequel il est moralement condamnable de causer ou de soutenir des pratiques qui infligent un préjudice extensif et inutile aux animaux](https://www.wellbeingintlstudiesrepository.org/cgi/viewcontent.cgi?article=1005&context=acwp_aafhh).
@@ -35,6 +37,8 @@ Ce chapitre présente plusieurs cadres (bien-être animal, droits des animaux, l
 - Ne transposez jamais telle quelle une tradition culinaire hors de son contexte culturel complet (mode de vie, activité physique, structure sociale) : ces régimes s'inscrivent dans des modes de vie globaux, pas seulement dans une liste d'aliments à reproduire isolément.
 - Distinguez, dans toute discussion sur l'éthique alimentaire, la question du bien-être animal de celle des droits des animaux : ce sont deux positions différentes, souvent confondues, qui appellent des réponses pratiques différentes.
 - Ne présentez jamais le régime végétalien comme automatiquement exempt de tout préjudice animal : la critique de l'agriculture végétale industrielle montre que la question ne se réduit pas à une opposition binaire simple.
+
+![Schéma en fourche : quatre positions éthiques, le bien-être animal, les droits des animaux, la libération animale et la critique de l'agriculture végétale industrielle.](<../../assets/schemas/alimentation-24-positions-ethiques.svg> "Ces positions se recoupent partiellement sans jamais se confondre.")
 
 ## Sources vérifiables
 

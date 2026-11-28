@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Alimentation"
 sujet: "commun"
 chapitres: 26
-mots: 26404
+mots: 28337
 verifie_le: 2026-09-24
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Alimentation"
@@ -65,11 +65,15 @@ Les trois macronutriments ne sont pas interchangeables malgré leur point commun
 
 Leur densité énergétique diffère également, ce qui explique une grande partie des débats sur les régimes du chapitre 6. [La valeur énergétique des lipides est de 9 kcal par gramme, contre 4 kcal par gramme pour les protéines et les glucides](https://pnoe.com/blog/nutrition/the-role-of-macronutrients-in-human-health/) : un gramme de réserve stockée apporte plus du double de l'énergie d'un gramme de matériau ou de carburant, ce qui en fait la forme la plus compacte pour accumuler de l'énergie sur la durée.
 
+![Schéma en fourche : les macronutriments se divisent en protéines (matériaux), glucides (carburant) et lipides (réserves).](<../assets/schemas/alimentation-01-trois-roles.svg> "Chaque macronutriment tient un rôle distinct sur le chantier du corps.")
+
 ### 1.2 Les protéines : combien de matériaux, et pour qui
 
 La recommandation officielle minimale ne correspond pas à la quantité optimale pour qui cherche à préserver ou développer sa masse musculaire, une distinction rarement expliquée clairement. [L'apport nutritionnel recommandé standard se situe autour de 0,8 g par kg de poids corporel, un seuil basé sur la quantité nécessaire pour maintenir l'équilibre azoté et prévenir la perte musculaire](https://www.medicalnewstoday.com/articles/how-much-protein-do-you-need-to-build-muscle) — c'est le strict minimum de matériaux pour ne pas voir le chantier se dégrader, pas la quantité pour l'agrandir. [Pour les personnes actives cherchant à développer leur masse musculaire, la recherche soutient un apport quotidien de 1,6 à 2,2 grammes par kilogramme](https://www.medicalnewstoday.com/articles/how-much-protein-do-you-need-to-build-muscle).
 
 Au-delà d'un certain seuil, l'effet supplémentaire devient marginal plutôt que proportionnel. [Une méta-analyse de 2020 a montré que des apports allant de 0,5 à 3,5 g par kg peuvent soutenir une augmentation de la masse maigre, mais le taux d'augmentation ralentit rapidement au-delà de 1,3 g par kg](https://www.medicalnewstoday.com/articles/how-much-protein-do-you-need-to-build-muscle). La répartition dans la journée compte aussi, pas seulement le total. [Consommer une quantité modérée de protéines à chaque repas produit un taux de synthèse protéique musculaire sur 24 heures supérieur de 25 % par rapport à un apport concentré sur un seul repas](https://www.medicalnewstoday.com/articles/how-much-protein-do-you-need-to-build-muscle) : livrer les matériaux au fur et à mesure de la journée sert mieux le chantier que de tout décharger en une fois le soir. Chez les personnes âgées, le besoin est réévalué à la hausse. [Les adultes de 65 ans et plus obtiennent des résultats optimaux avec 1,2 à 1,59 gramme par kilogramme, combiné à un exercice de résistance](https://www.medicalnewstoday.com/articles/how-much-protein-do-you-need-to-build-muscle).
+
+![Diagramme en barres : apport en protéines de 0,8 g/kg au minimum officiel, 1,2 à 1,59 g/kg après 65 ans, 1,6 à 2,2 g/kg pour les personnes actives.](<../assets/schemas/alimentation-01-proteines-gkg.svg> "Les apports utiles dépassent nettement le seuil minimal selon l'âge et l'activité.")
 
 ### 1.3 Les lipides : toutes les réserves ne se valent pas
 
@@ -111,9 +115,13 @@ Le déficit en micronutriments touche une fraction de la population bien plus la
 
 👁️ **Vu de l'autre côté.** Un écart de genre traverse plusieurs de ces carences, rarement mis en avant dans les messages de prévention générale. [Les femmes présentent une prévalence plus élevée d'apport insuffisant que les hommes pour l'iode, la vitamine B12, le fer, le sélénium, le calcium, la riboflavine et le folate](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(22)00367-9/fulltext). Concrètement, une fatigue persistante ou des vertiges chez une femme sont plus souvent mis sur le compte du stress ou d'un simple coup de fatigue que ceux d'un homme, alors que le premier réflexe médical à envisager, statistiquement, devrait souvent être une carence en fer ou en B12 avant toute autre explication.
 
+![Diagramme en barres : 56 % des enfants d'âge préscolaire et 69 % des femmes non enceintes en âge de procréer souffrent d'au moins une carence en micronutriments.](<../assets/schemas/alimentation-02-carences-enfants-femmes.svg> "Environ 2 milliards de personnes souffrent d'une carence en micronutriments dans le monde.")
+
 ### 2.2 La vitamine D : un déficit massif jusque dans les pays riches
 
 Contrairement à une intuition répandue, le déficit en vitamine D n'épargne pas les pays à haut niveau de vie, y compris en Europe de l'Ouest. [La carence touche moins de 20 % de la population d'Europe du Nord, mais 30 à 60 % en Europe de l'Ouest, du Sud et de l'Est, avec une carence sévère chez plus de 10 % des Européens](https://academic.oup.com/ejendo/article-abstract/180/4/P23/6653670). Les données françaises confirment cette ampleur à l'échelle nationale. [Dans l'étude VARIETE menée sur des adultes français en bonne santé, des concentrations inférieures à 20 ng/mL ont été retrouvées chez 34,6 % des sujets](https://link.springer.com/article/10.1007/s12020-016-0960-3), avec des facteurs identifiés précisément. [La résidence dans le nord de la France, un prélèvement sanguin entre janvier et mars, un IMC plus élevé et un âge plus avancé étaient des déterminants significatifs de la carence](https://link.springer.com/article/10.1007/s12020-016-0960-3). Ce déficit ne survient pas isolément : [la vitamine D, le calcium et l'iode figurent parmi les nutriments à prévalence élevée d'apports insuffisants en Europe, aux côtés de la vitamine C, de l'acide folique et du sélénium](https://pubmed.ncbi.nlm.nih.gov/22142665/).
+
+![Constellation : cinq carences les plus répandues dans le monde, le fer, l'iode, le folate, la vitamine A et le zinc.](<../assets/schemas/alimentation-02-cinq-carences.svg> "Cinq pièces manquent le plus souvent à l'appel, surtout chez les enfants et les femmes.")
 
 ### 2.3 Fer, zinc, folate, B12 : les pièces qui manquent le plus chez les femmes et les enfants
 
@@ -150,6 +158,8 @@ Une prévision météo à cinq jours donne une estimation utile pour planifier s
 
 Plusieurs formules existent pour estimer ce métabolisme de base à partir de l'âge, du poids, de la taille et du sexe, avec des fiabilités différentes. [L'équation de Mifflin-St Jeor est plus susceptible que les autres d'estimer le métabolisme de base à moins de 10 % de la valeur mesurée par calorimétrie indirecte](https://www.inchcalculator.com/mifflin-st-jeor-calculator/), la méthode de référence en laboratoire. Une étude plus récente nuance cependant cette fiabilité. [Comparées à la calorimétrie indirecte, 36,8 % des mesures avec la méthode de Harris-Benedict et 50,4 % avec Mifflin-St Jeor se situaient dans une marge d'accord de ± 10 %](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11365691/) — même la meilleure formule ne tombe juste, à 10 % près, qu'une fois sur deux.
 
+![Schéma en trois étapes : le métabolisme de base est multiplié par un facteur d'activité de 1,2 à plus de 1,7 pour obtenir la dépense énergétique totale.](<../assets/schemas/alimentation-03-bmr-tdee.svg> "La dépense totale s'obtient en multipliant le métabolisme de base par un facteur d'activité.")
+
 ### 3.2 Pourquoi deux prévisions identiques sur le papier peuvent annoncer des journées très différentes
 
 C'est le point le plus important de ce chapitre, et le plus souvent ignoré par les applications qui affichent un chiffre unique sans marge d'erreur. [La précision des calculateurs de calories varie d'environ 325 calories en moyenne ; une marge d'erreur de ± 400 à 500 calories signifie que deux personnes du même âge, de la même taille et du même poids peuvent avoir un besoin réel différant de 800 à 1000 calories par jour](https://medium.com/@sezagouri/beyond-the-equation-why-caloric-calculators-miss-the-mark-and-how-to-fix-it-bf3bd0b521cf). Pour les bracelets connectés, l'écart est encore plus large. [Les marges d'erreur des trackers d'activité atteignent 27 % à 93 % dans les études de validation](https://medium.com/@sezagouri/beyond-the-equation-why-caloric-calculators-miss-the-mark-and-how-to-fix-it-bf3bd0b521cf).
@@ -167,6 +177,8 @@ Rejeter le calcul de TDEE comme totalement inutile serait aussi excessif que de 
 - Ajustez ce chiffre de départ en observant l'évolution réelle du poids sur deux à trois semaines plutôt qu'en faisant confiance uniquement au calcul théorique : c'est l'ajustement empirique, la fenêtre qu'on regarde, pas la prévision initiale, qui donne le chiffre vraiment utile.
 - Méfiez-vous particulièrement du calcul chez une personne très musclée (besoins probablement sous-estimés) ou en situation de surpoids important (besoins probablement surestimés) : ce sont les deux profils où l'erreur de méthode est la plus systématique et la plus prévisible.
 - Retenez la distinction entre métabolisme de base et dépense totale, base de tout calcul ultérieur d'objectif au chapitre 4.
+
+![Schéma en fourche : quatre sources d'imprécision du calcul des besoins, les calculateurs, les bracelets connectés, la biologie individuelle et les profils extrêmes.](<../assets/schemas/alimentation-03-marges-erreur.svg> "Le calcul donne une direction, jamais une mesure exacte.")
 
 ## Sources vérifiables
 
@@ -189,6 +201,8 @@ La vitesse de perte de poids recommandée par la recherche est nettement plus le
 
 La structuration dans le temps compte autant que l'intensité du déficit. [La plupart des données soutiennent des phases de déficit de 8 à 16 semaines, suivies d'une phase de maintien d'une durée égale ou supérieure avant de reprendre](https://www.katelymannutrition.com/blog/calorie-deficit-explained), un rythme de chantier par étapes plutôt qu'un arrêt de livraison ininterrompu. Le rythme de la coupe a aussi un effet direct sur ce qui est perdu : du gras, ou de la structure porteuse elle-même. [Une étude comparant une perte hebdomadaire de 0,7 % à 1,4 % montre que les rythmes plus lents préservent mieux la masse maigre chez les sujets déjà minces](https://pubmed.ncbi.nlm.nih.gov/21558571/). L'exercice de résistance change la donne de façon significative pendant cette phase. [Une méta-analyse de 25 essais randomisés portant sur 1 608 participants a montré que l'ajout d'un entraînement de résistance à un régime hypocalorique augmentait la perte de graisse tout en préservant la masse musculaire](https://examine.com/research-feed/study/dVVvzd/) — c'est l'équivalent d'une équipe qui continue de construire activement malgré la livraison réduite, plutôt que de laisser la structure déjà posée se dégrader faute d'entretien.
 
+![Cycle en trois nœuds : une phase de déficit de 8 à 16 semaines, une phase de maintien de durée égale ou supérieure, puis une reprise.](<../assets/schemas/alimentation-04-cycle-deficit.svg> "Alterner déficit et maintien protège contre l'adaptation métabolique.")
+
 ### 4.2 Trop livrer ne construit pas plus vite : le plafond du surplus
 
 À l'inverse de l'intuition selon laquelle « plus » de calories égalerait « plus » de muscle, la recherche montre un plafond assez bas au-delà duquel le surplus ne fait plus que grossir le tas de matériaux non posés, c'est-à-dire la masse grasse. [Un surplus modéré de 200 à 500 kcal par jour est la zone optimale pour maximiser la prise de muscle tout en limitant l'accumulation de graisse ; pour les personnes déjà entraînées, ce chiffre descend à 200-350 kcal](https://www.macronutrientcalculator.org/blog/bulking-diet-macros/). Ce seuil varie selon l'expérience, comme la capacité d'une équipe à absorber les livraisons varie selon son entraînement. [Les débutants peuvent prendre du muscle efficacement avec un surplus plus large, 300 à 500 calories par jour, tandis que les pratiquants avancés bénéficient d'une approche plus conservatrice, 200 à 300 calories, pour minimiser la prise de graisse](https://www.macronutrientcalculator.org/blog/bulking-diet-macros/).
@@ -204,6 +218,8 @@ L'intuition selon laquelle un déficit plus agressif ferait perdre du gras plus 
 - Prévoyez une phase de maintien après 8 à 16 semaines de déficit plutôt que de l'enchaîner indéfiniment : c'est ce cycle, pas la seule intensité du déficit, qui protège contre l'adaptation métabolique et l'épuisement psychologique.
 - Associez systématiquement le déficit calorique à un entraînement de résistance quand c'est possible : c'est ce qui fait la différence entre perdre du poids et perdre spécifiquement de la graisse en préservant le muscle.
 - En prise de masse, préférez un surplus modéré (200-350 kcal chez une personne entraînée, jusqu'à 500 kcal chez un débutant) et réévaluez l'objectif calorique tous les mois environ, à mesure que le poids change.
+
+![Diagramme en barres : 20 % du poids pris est de la graisse avec un surplus léger, contre 43 % avec un surplus agressif.](<../assets/schemas/alimentation-04-part-de-graisse.svg> "Plus le surplus est grand, plus la part de graisse dans le poids pris augmente.")
 
 ## Sources vérifiables
 
@@ -230,6 +246,8 @@ Pour une personne qui ne pratique pas d'exercice structuré, la variable qui pè
 
 L'ampleur de cet écart invisible entre deux personnes en apparence similaires dépasse largement ce qu'un programme de sport occasionnel peut compenser. [Un mode de vie sédentaire supprime la dépense énergétique de 600 à 800 kcal par jour comparé à un mode de vie agricole, presque entièrement via une réduction du NEAT ; il peut varier de 2000 kcal par jour entre deux personnes de taille similaire, selon leur occupation et leurs loisirs](https://journals.physiology.org/doi/full/10.1152/ajpendo.00562.2003). Sa part relative varie tout autant selon le mode de vie. [Le NEAT peut représenter moins de 15 % de la dépense totale chez des personnes extrêmement sédentaires, contre plus de 50 % chez des travailleurs manuels très actifs](https://journals.physiology.org/doi/full/10.1152/ajpendo.00562.2003) — pour certains, le gros appareil (le sport) domine la facture ; pour la majorité des gens, ce sont les dizaines de petits appareils en veille qui l'emportent.
 
+![Schéma en fourche : les besoins diffèrent entre le sportif, le sédentaire, et le levier de l'activité non sportive (NEAT).](<../assets/schemas/alimentation-05-deux-logiques.svg> "L'activité de tous les jours pèse souvent plus que le sport structuré.")
+
 ### 5.3 L'hydratation : des besoins qui divergent aussi fortement que ceux en protéines
 
 Appliquer les recommandations d'hydratation d'une personne sédentaire à un sportif, ou l'inverse, peut avoir des conséquences réelles. [Les besoins quotidiens en liquide vont de 2 à 4 litres par jour en climat tempéré, et de 4 à 10 litres en climat chaud ; les athlètes masculins devraient viser 5 à 6 litres, bien au-dessus des 3,7 litres de référence pour un homme sédentaire](https://www.gssiweb.org/sports-science-exchange/article/sse-92-dietary-water-and-sodium-requirements-for-active-adults). Pendant l'effort, la perte peut être rapide. [Les athlètes pratiquant un exercice de haute intensité dans la chaleur ont couramment des taux de transpiration de 1,0 à 2,5 litre par heure](https://pmc.ncbi.nlm.nih.gov/articles/PMC8001428/).
@@ -245,6 +263,8 @@ Rien n'oblige à choisir entre ces deux profils comme s'il s'agissait d'identit�
 - Si vous êtes sédentaire et cherchez à augmenter votre dépense énergétique, ne vous concentrez pas uniquement sur l'ajout de séances de sport structurées : augmenter le NEAT au quotidien peut représenter un levier plus important, en volume, que le sport lui-même.
 - Ne transposez pas non plus les besoins protéiques élevés recommandés pour les sportifs (chapitre 1) à une personne sédentaire sans ajustement : ce serait surestimer largement ses besoins réels.
 - Priorisez l'apport total quotidien en protéines plutôt que de stresser sur la fenêtre précise de consommation autour de l'entraînement : l'effet du timing est mineur comparé au total sur la journée.
+
+![Diagramme en barres : 3,7 litres par jour pour un homme sédentaire, 5 à 6 litres pour un athlète masculin.](<../assets/schemas/alimentation-05-liquides-par-jour.svg> "Les recommandations d'hydratation d'un sédentaire ne conviennent pas à un sportif.")
 
 ## Sources vérifiables
 
@@ -266,6 +286,8 @@ Les deux approches produisent des résultats mesurables à court terme, avec un 
 
 Comparés entre eux et face à des approches plus classiques, ces régimes ne se distinguent pas nettement à long terme. [Un régime kéto, un jeûne alterné modifié ou une alimentation tardive à horaires restreints peuvent conduire à une perte de poids plus importante comparée à un régime méditerranéen](https://apcz.umk.pl/JEHS/article/view/55560) à court terme, mais leur avantage réel reste flou une fois qu'on regarde plus loin. [La question de savoir s'ils sont supérieurs aux régimes classiques à restriction calorique, s'ils conduisent de façon sûre à une perte durable et à des bénéfices globaux pour la santé, n'est toujours pas prouvée de façon univoque](https://apcz.umk.pl/JEHS/article/view/55560).
 
+![Schéma en fourche : le jeûne intermittent agit surtout par la restriction calorique, le kéto par la restriction calorique, la gluconéogenèse et la perte d'eau.](<../assets/schemas/alimentation-06-keto-jeune.svg> "Le mécanisme de base reste un déficit calorique, sous des coupes différentes.")
+
 ### 6.2 Paléo et végan : des coupes opposées, une même faille commune
 
 Le régime paléo montre des pistes intéressantes en prévention, mais sur une base de preuve encore fragile. [La plupart des études suggèrent des bénéfices possibles dans la prévention du syndrome métabolique, du diabète de type 2, du surpoids et des maladies cardiovasculaires ; les conclusions restent incertaines en raison du nombre limité d'études menées sur un large échantillon et sur une longue période](https://www.sciencedirect.com/science/article/pii/S004896972101785X). Son revers documenté tempère largement cet optimisme. [Il peut offrir des bénéfices à court terme, mais comporte des risques substantiels de carences nutritionnelles et un risque accru de maladie cardiovasculaire ; une adhésion à long terme ne peut pas être recommandée](https://www.sciencedirect.com/science/article/pii/S004896972101785X).
@@ -281,6 +303,8 @@ Ces deux termes désignent, dans la bouche de la plupart des gens, une vague dir
 - Pour le paléo comme pour le végan, anticipez activement le risque de carence plutôt que de le découvrir après coup : ce sont les deux régimes de ce chapitre les plus susceptibles de créer des déséquilibres s'ils ne sont pas planifiés avec attention.
 - Jugez un régime sur sa tenabilité à long terme pour vous, pas seulement sur ses résultats à trois mois : c'est précisément sur ce point que la recherche manque encore de recul solide pour kéto, jeûne intermittent et paléo.
 - Avant de juger un régime « efficace » ou « dangereux » sur la base d'un article ou d'un témoignage, demandez de quelle version précise il s'agit : le mot recouvre souvent des pratiques très différentes du protocole réellement étudié.
+
+![Diagramme de Venn : le paléo et le végan partagent un risque de carences nutritionnelles si l'alimentation n'est pas planifiée.](<../assets/schemas/alimentation-06-paleo-vegan.svg> "Deux régimes opposés, taillés par exclusion, avec le même risque de carence.")
 
 ## Sources vérifiables
 
@@ -307,6 +331,8 @@ Contrairement à la réputation floue qui entoure la plupart des compléments, l
 
 Le complément le plus vendu au monde reste, paradoxalement, l'un des moins soutenus par la recherche chez une personne sans carence identifiée. [Les conclusions de 84 essais randomisés contrôlés et 6 études de cohorte suggèrent que la plupart des compléments vitaminiques et minéraux n'apportent pas d'effet protecteur cliniquement important contre les maladies cardiovasculaires, le cancer ou la mortalité toutes causes chez des adultes sans carence connue](https://www.uspreventiveservicestaskforce.org/uspstf/document/final-evidence-summary/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication). Une cohorte de très grande ampleur confirme cette absence de bénéfice sur la durée. [Dans une étude portant sur 390 124 adultes globalement en bonne santé, suivis sur plus de 20 ans, l'usage quotidien d'une multivitamine n'était pas associé à un bénéfice de mortalité](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11208972/). Ce constat ne s'applique cependant qu'à une population sans carence déjà identifiée : il ne contredit en rien l'intérêt d'une supplémentation ciblée face à une carence réelle, comme celles détaillées au chapitre 2.
 
+![Trois plaques du plus solide au plus fragile : la créatine très étudiée, les BCAA aux résultats mitigés, les multivitamines sans bénéfice chez les personnes sans carence.](<../assets/schemas/alimentation-07-niveaux-de-preuve.svg> "Le niveau de preuve varie fortement d'un complément à l'autre.")
+
 ### 7.4 Le reste de la ville : sans shérif, sans inspection
 
 Au-delà de la créatine et des protéines, le marché des compléments repose largement sur une absence de contrôle préalable. [Près de 30 % des compléments publicitaires font des allégations non prouvées sur leur efficacité, par exemple une perte de poids efficace](https://www.clinicaladvisor.com/features/dietary-supplements-fall-under-wild-west-of-unregulated-products/). Le cadre réglementaire américain explique en grande partie cette situation. [En vertu d'une loi de 1994, les compléments alimentaires sont classés comme des aliments, et non comme des médicaments ; ils n'ont normalement pas besoin d'une approbation de la FDA avant leur mise sur le marché](https://www.clinicaladvisor.com/features/dietary-supplements-fall-under-wild-west-of-unregulated-products/). Le shérif n'intervient qu'après coup. [Les régulateurs n'agissent sur un produit qu'une fois qu'il a été démontré qu'il cause un préjudice](https://www.clinicaladvisor.com/features/dietary-supplements-fall-under-wild-west-of-unregulated-products/). L'ampleur économique de cette ville sans loi donne la mesure de l'enjeu. [L'industrie a généré près de 39 milliards de dollars de revenus en 2022, et continue de croître avec très peu de régulation](https://www.clinicaladvisor.com/features/dietary-supplements-fall-under-wild-west-of-unregulated-products/).
@@ -320,6 +346,8 @@ Ce chapitre distingue les produits bien documentés des produits douteux, mais i
 - N'achetez pas de BCAA en complément séparé si votre apport quotidien en protéines complètes (chapitre 1) est déjà suffisant : leur intérêt disparaît largement dans ce cas.
 - Traitez toute allégation non accompagnée d'une source scientifique vérifiable avec scepticisme par défaut : l'absence de contrôle préalable signifie que le produit a pu être mis en vente sans jamais avoir prouvé son efficacité.
 - Concentrez votre budget compléments sur les rares produits au socle de preuve solide plutôt que de multiplier les produits à l'efficacité incertaine, sans pour autant condamner par principe tout produit encore peu étudié.
+
+![Schéma en quatre étapes : une loi de 1994 classe les compléments comme aliments, sans approbation préalable, le régulateur n'agit qu'après un préjudice, pour un marché de 39 milliards de dollars en 2022.](<../assets/schemas/alimentation-07-sans-sheriff.svg> "Le régulateur n'intervient qu'une fois le mal démontré.")
 
 ## Sources vérifiables
 
@@ -345,6 +373,8 @@ Une fois l'eau assurée, la question devient : à quelle vitesse ce qui circule 
 
 L'effet cumulé d'une consommation régulière d'aliments à IG élevé est documenté sur plusieurs marqueurs de santé. [Les régimes à index et charge glycémiques faibles peuvent améliorer le contrôle glycémique, les lipides sanguins, la pression artérielle et l'IMC chez les personnes en prédiabète et en diabète de type 2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10746079/) ; à l'inverse, [consommer de nombreux aliments à IG élevé peut accroître le risque de diabète de type 2, de maladie cardiaque et de surpoids](https://www.webmd.com/diabetes/glycemic-index-good-versus-bad-carbs). Un facteur explique en grande partie pourquoi les aliments transformés ont généralement un IG plus élevé que les aliments proches de leur état naturel, et fait le pont direct vers la section suivante. [Les aliments riches en fibres contiennent moins de glucides digestibles, ce qui ralentit la vitesse de digestion et provoque une hausse plus progressive de la glycémie](https://www.webmd.com/diabetes/glycemic-index-good-versus-bad-carbs) : la fibre, justement, fait office de régulateur de débit dans le tuyau.
 
+![Trois plaques : index glycémique élevé à 70 ou plus, moyen de 56 à 69, faible à 55 ou moins.](<../assets/schemas/alimentation-08-index-glycemique.svg> "L'index classe les aliments selon la vitesse à laquelle ils font monter la glycémie.")
+
 ### 8.3 Ce qui vit dans le tuyau : fibres et microbiote
 
 Les fibres ne sont pas digérées par l'intestin humain lui-même : elles nourrissent directement l'écosystème bactérien qui habite le tuyau. [Elles ne peuvent pas être digérées et absorbées par le tube digestif supérieur, et sont fermentées par le microbiote intestinal en acides gras à chaîne courte une fois qu'elles atteignent le côlon ; leur consommation stimule la croissance des bactéries bénéfiques et améliore la stabilité de la microécologie intestinale](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9787832/). Ces composés produits par les bactéries jouent un rôle qui dépasse largement la seule digestion. [Les acides gras à chaîne courte régulent les processus métaboliques, immunitaires et inflammatoires, avec des effets thérapeutiques sur les troubles gastro-intestinaux et neurologiques](https://onlinelibrary.wiley.com/doi/10.1111/jgh.16619).
@@ -360,6 +390,8 @@ L'index glycémique mesure une seule chose, la vitesse de montée du sucre dans 
 - N'oubliez pas que les aliments eux-mêmes, notamment les fruits et légumes, contribuent significativement à l'hydratation totale, indépendamment de l'eau bue directement.
 - Privilégiez les aliments riches en fibres (légumineuses, céréales complètes, légumes) plutôt que de viser un chiffre calorique seul : ils ralentissent la réponse glycémique et nourrissent directement un microbiote bénéfique.
 - Retenez l'écart massif entre l'apport en fibres recommandé (jusqu'à 50 g/jour selon certaines études) et l'apport réel occidental typique (environ 15 g/jour) : c'est l'un des déséquilibres les plus sous-estimés de ce chapitre.
+
+![Diagramme en barres : environ 15 grammes de fibres par jour dans un régime américain typique, contre au moins 50 grammes dans les régimes ancestraux.](<../assets/schemas/alimentation-08-fibres.svg> "L'écart entre apport réel et apport associé à un microbiote bénéfique est massif.")
 
 ## Sources vérifiables
 
@@ -380,6 +412,8 @@ Un thermostat ne se contente pas d'afficher une température : il agit activemen
 
 Parmi tous les régimes étudiés, un seul dispose d'un niveau de preuve suffisamment large pour être qualifié de référence. [Le régime méditerranéen a été établi comme le modèle le plus intensément étudié et le mieux prouvé pour la prévention des maladies cardiovasculaires, avec un effet synergique de ses composants en raison de son profil anti-inflammatoire et de ses effets sur le microbiote](https://academic.oup.com/cardiovasres/article/121/16/2465/8317729). Son effet sur la prévention du diabète de type 2 est mesuré à grande échelle. [Une méta-analyse portant sur huit études de cohorte et 122 810 personnes a montré qu'une adhésion plus élevée au régime méditerranéen était associée à un risque inférieur de 19 % de développer un diabète de type 2](https://www.sciencedirect.com/science/article/pii/S2161831323000406). Un essai clinique de longue durée confirme cet effet jusque dans la prise en charge de la maladie déjà déclarée. [Dans le plus long essai randomisé (8,1 ans) mené chez des patients nouvellement diagnostiqués, un régime méditerranéen à teneur réduite en glucides a permis une réduction plus importante du taux d'HbA1c et une diminution de 32 % du risque de nécessiter un traitement pharmacologique](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7468821/), comparé à un régime pauvre en graisses.
 
+![Diagramme en barres : un risque de diabète de type 2 inférieur de 19 % et un risque de nécessiter un traitement inférieur de 32 % avec le régime méditerranéen.](<../assets/schemas/alimentation-09-mediterraneen.svg> "Le régime méditerranéen dispose du niveau de preuve le plus large.")
+
 ### 9.2 L'obésité : le thermostat du poids, pas une simple question de volonté
 
 Réduire l'obésité à un manque de volonté ignore une part substantielle de ce que la recherche établit sur ses mécanismes réels. [Son développement implique des hormones et des neurotransmetteurs comme la leptine, le CART et la ghréline, qui régulent l'appétit et la dépense énergétique ; des mutations sur ces hormones ou leurs récepteurs peuvent conduire à l'obésité](https://academic.oup.com/edrv/article/38/4/267/3892397). **Le « point de consigne » du poids corporel désigne ce réglage interne que le corps défend activement, un peu comme un thermostat défend une température : quand le poids s'écarte de ce point, l'appétit et le métabolisme s'ajustent pour le ramener vers le réglage.** [La pathogenèse de l'obésité implique un bilan énergétique positif soutenu et un réajustement à la hausse de ce point de consigne, des changements structurels dans l'hypothalamus pouvant expliquer que l'appétit défend ensuite un poids corporel plus élevé](https://academic.oup.com/edrv/article/38/4/267/3892397).
@@ -395,6 +429,8 @@ Expliquer l'obésité par un thermostat biologique ne revient pas à dire que ri
 - Ne réduisez jamais l'obésité à un manque de discipline personnelle : les mécanismes hormonaux et le réajustement du point de consigne ont une base biologique documentée, indépendante de la seule volonté.
 - Anticipez qu'une reprise de poids après un amaigrissement important n'est pas un échec moral, mais un phénomène aux racines hormonales persistantes : cette compréhension oriente vers un accompagnement médical de long terme plutôt que vers la culpabilisation, thème repris au dernier chapitre de ce guide.
 - Retenez que la prévention par l'alimentation reste un levier réel même si elle ne suffit pas toujours seule face à des mécanismes biologiques puissants : les deux logiques se complètent plutôt qu'elles ne s'opposent.
+
+![Cycle en quatre nœuds : perte de poids, adaptations hormonales et métaboliques, ajustement de l'appétit et du métabolisme, retour vers le poids de départ.](<../assets/schemas/alimentation-09-point-de-consigne.svg> "Le corps défend un poids de consigne, ce qui explique la reprise de poids.")
 
 ## Sources vérifiables
 
@@ -419,6 +455,8 @@ Chez les jeunes adultes, l'ampleur cumulée de ces trois troubles devient consid
 👁️ **Vu de l'autre côté.** L'écart de prévalence chez les jeunes adultes (5,5-17,9 % de femmes contre 0,6-2,4 % d'hommes) ne veut pas dire que la partie immergée de l'iceberg masculin est petite : elle est surtout moins cherchée. Les critères diagnostiques et les représentations culturelles des troubles alimentaires ont longtemps été construits autour d'un profil féminin, ce qui laisse une zone d'ombre spécifique côté masculin. Concrètement, un homme qui contrôle excessivement son alimentation est plus souvent perçu, par lui-même comme par son entourage, comme quelqu'un de « discipliné » ou « qui prend soin de sa ligne » plutôt que comme quelqu'un en souffrance, ce qui retarde d'autant le repérage.
 
 🗣️ **Témoignage réel.** [« L'anorexie mentale est une tueuse silencieuse. On ne s'engage pas dans ces comportements dans le but de mourir, mais la réalité, c'est qu'ils sont mortels »](https://www.rethink.org/news-and-stories/blogs/2024/02/anorexia-nervosa-is-a-silent-killer-anjolas-story/) (Anjola, témoignage publié par Rethink Mental Illness).
+
+![Diagramme en barres : prévalence à vie de 0,80 % pour l'anorexie, 0,28 % pour la boulimie et 0,85 % pour l'hyperphagie boulimique.](<../assets/schemas/alimentation-10-prevalence-vie.svg> "L'hyperphagie boulimique est le trouble le plus répandu des trois.")
 
 ### 10.2 Un écart massif entre le besoin et le recours effectif aux soins
 
@@ -446,6 +484,8 @@ Un malentendu fréquent consiste à chercher les signes d'un trouble alimentaire
 - Rester lucide sur les limites de cette approche : un échec ou une persistance des symptômes malgré une thérapie familiale bien menée touche une famille sur trois environ, ce qui n'est ni un signe d'échec parental ni une raison d'abandonner l'accompagnement professionnel.
 - Retenir, comme le rappelle le témoignage cité, que la dangerosité de ces troubles ne se mesure pas à une intention consciente de se faire du mal : c'est ce décalage qui rend le repérage précoce si difficile, et si nécessaire.
 
+![Schéma en fourche : avec la thérapie familiale, plus de 50 % de rémission complète et 10 % de rechute ; avec la thérapie individuelle, 23 % de rémission et 40 % de rechute.](<../assets/schemas/alimentation-10-therapie-familiale.svg> "Avant 18 ans, l'implication des parents donne les meilleurs résultats mesurés.")
+
 ## Sources vérifiables
 
 - [Prevalence and Correlates of DSM-5 Eating Disorders in Nationally Representative Sample of United States Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC6097933/), *PMC* ; vérification du 22 septembre 2026.
@@ -468,6 +508,8 @@ La confusion entre allergie et intolérance est fréquente, alors que les deux r
 
 L'intolérance au lactose illustre bien cette distinction et son ampleur mondiale. [Causée par un déficit en lactase, l'enzyme qui décompose le lactose, elle est la réaction alimentaire indésirable la plus fréquente au monde, avec une prévalence mondiale estimée entre 57 et 65 %](https://pmc.ncbi.nlm.nih.gov/articles/PMC12029945/). Cette prévalence varie énormément selon l'origine géographique. [Elle touche plus de 90 % des adultes dans certaines communautés d'Asie de l'Est, contre seulement environ 5 % des personnes d'origine nord-européenne](https://www.uniteddigestive.com/food-intolerances-vs-food-allergies-understanding-the-difference/). Les allergies, elles, touchent une part plus restreinte mais en augmentation. [Elles touchent environ 6 à 8 % des enfants de moins de trois ans et jusqu'à 3 % des adultes ; leur prévalence chez les enfants a augmenté de 50 % entre 1997 et 2011](https://www.mayoclinic.org/diseases-conditions/food-allergy/expert-answers/food-allergy/faq-20058538).
 
+![Diagramme de Venn : l'allergie relève du système immunitaire, l'intolérance de la digestion ; toutes deux sont des réactions alimentaires indésirables.](<../assets/schemas/alimentation-11-allergie-intolerance.svg> "Deux mécanismes différents, avec une gravité très différente.")
+
 ### 11.2 Végétarisme et véganisme : des carences prévisibles, pas une fatalité
 
 Les régimes végétariens et surtout végans exposent à un risque de carence documenté sur plusieurs nutriments précis, déjà évoqué au chapitre 6, mais qui mérite d'être détaillé pour être réellement anticipé. [Les personnes suivant un régime végan ou végétarien présentent un risque accru de carences, en particulier en protéines, vitamine B12, fer, calcium, zinc, oméga-3 et vitamine D, largement attribuable à la densité plus faible de certains nutriments dans les aliments végétaux](https://pmc.ncbi.nlm.nih.gov/articles/PMC10180846/).
@@ -483,6 +525,8 @@ Contrairement à « actually » et « actuellement », dont la confusion n'a jam
 - Face à un doute sur une réaction alimentaire, orientez vers un diagnostic médical précis plutôt que vers une éviction alimentaire large et non ciblée : les deux mécanismes appellent des prises en charge différentes.
 - Si vous êtes végane, considérez la supplémentation en vitamine B12 comme non négociable plutôt que facultative : c'est le seul nutriment de cette liste pour lequel aucune source végétale fiable n'existe.
 - Associez systématiquement les sources de fer végétal à un aliment riche en vitamine C (agrumes, poivron, kiwi) pour en améliorer l'absorption, plus faible que celle du fer animal. Ces risques ne remettent pas en cause les bénéfices du régime végétalien vus au chapitre 6 : ils appellent une planification rigoureuse, pas un renoncement.
+
+![Diagramme en barres : environ 10 % d'absorption pour le fer végétal, 25 à 30 % pour le fer animal.](<../assets/schemas/alimentation-11-absorption-fer.svg> "Le fer végétal est moins bien absorbé, d'où l'intérêt de l'associer à la vitamine C.")
 
 ## Sources vérifiables
 
@@ -508,6 +552,8 @@ Les conséquences d'un déficit à cette période ne se limitent jamais à la cr
 
 Contrairement à une intuition répandue selon laquelle les besoins nutritionnels diminueraient avec l'âge, la recherche montre l'inverse pour les protéines, en particulier face à la sarcopénie, la fonte musculaire liée à l'âge. [Les besoins moyens estimés et l'apport recommandé pour les personnes âgées atteintes de sarcopénie étaient respectivement de 1,21 et 1,54 g/kg/jour](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1486482/full), des chiffres nettement supérieurs à l'ANR standard de 0,8 g/kg déjà mentionné au chapitre 1. Plus largement, [les chercheurs recommandent aux personnes âgées de consommer 1 à 1,2 gramme de protéines par kilogramme de poids corporel](https://acl.gov/sites/default/files/nutrition/Nutrition-Needs_Protein_FINAL-2.18.20_508.pdf). L'usine vieillissante perd de la structure en continu ; sans livraison accrue de matériaux de réparation, elle perd la course contre l'érosion. [Le déclin musculaire, ou sarcopénie, peut conduire à la fragilité, au handicap, à la perte d'autonomie et au décès ; une bonne nutrition, en particulier un apport adéquat en protéines associé à l'exercice, est considérée comme optimale pour maintenir la fonction musculaire](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1486482/full).
 
+![Diagramme en barres : 0,8 g/kg d'apport standard, 1 à 1,2 g/kg conseillés aux personnes âgées, 1,21 g/kg de besoin moyen et 1,54 g/kg d'apport conseillé en cas de sarcopénie.](<../assets/schemas/alimentation-12-proteines-age.svg> "Le besoin en protéines augmente avec l'âge, à l'inverse de l'intuition courante.")
+
 ### 12.3 La grossesse : la commande « approvisionner deux clients à la fois »
 
 Parmi tous les ajustements nutritionnels de la grossesse, l'acide folique occupe une place à part parce que son effet protecteur se joue dans les toutes premières semaines, souvent avant même que la grossesse soit confirmée. [Le folate est nécessaire à la fermeture du tube neural en tout début de grossesse, et la supplémentation périconceptionnelle a montré qu'elle réduisait de façon spectaculaire l'incidence des anomalies du tube neural, des malformations congénitales graves comme l'anencéphalie ou le spina bifida](https://pmc.ncbi.nlm.nih.gov/articles/PMC4933077/). [La recommandation est de 400 microgrammes par jour avant de devenir enceinte, puis de 600 à 1000 microgrammes tout au long de la grossesse](https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy-nutrition/art-20045082) — la commande double démarre avant même que le second client (le fœtus) ne soit officiellement enregistré.
@@ -523,6 +569,8 @@ La croissance, la sarcopénie et la grossesse semblent trois sujets sans rapport
 - Ne réduisez jamais l'apport protéique d'une personne âgée sous prétexte d'une activité physique réduite : le besoin réel augmente avec l'âge pour compenser la sarcopénie, à l'inverse de l'intuition courante.
 - Débutez la supplémentation en acide folique avant même la conception plutôt qu'après confirmation de la grossesse : la fermeture du tube neural se joue dans une fenêtre très précoce, souvent avant que la grossesse ne soit sue.
 - Anticipez systématiquement une supplémentation en fer pendant la grossesse plutôt que d'attendre un diagnostic d'anémie : c'est la carence la plus fréquente à cette période, avec une cause physiologique prévisible.
+
+![Schéma en trois étapes : 400 microgrammes par jour avant la grossesse, fermeture du tube neural en début de grossesse, puis 600 à 1000 microgrammes par jour.](<../assets/schemas/alimentation-12-acide-folique.svg> "La protection se joue dans les premières semaines, souvent avant la confirmation.")
 
 ## Sources vérifiables
 
@@ -547,6 +595,8 @@ L'écart entre les allégations affichées en vitrine et la qualité nutritionne
 
 L'effet psychologique de cette vitrine a été mesuré directement sur la compréhension du consommateur, avec un résultat contre-intuitif. [Les étiquettes en façade peuvent créer un « effet de halo » qui conduit à percevoir même des produits peu sains comme plus sains ; la présence d'allégations nutritionnelles diminuait de 32 % la probabilité de bien comprendre la composition réelle de l'aliment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9539030/) — la vitrine ne se contente pas d'être décorative, elle empêche activement de voir ce qu'il y a réellement à l'intérieur.
 
+![Constellation : cinq mentions de façade, riche en fibres, bon pour le cœur, pauvre en graisses, sans gras trans et tout naturel, qui créent un effet de halo.](<../assets/schemas/alimentation-13-vitrine.svg> "Les allégations de façade ne décrivent pas la qualité réelle du produit.")
+
 ### 13.2 Le Nutri-Score : une carte du magasin, encore trop peu consultée
 
 Face à cette vitrine trompeuse, des systèmes de labellisation ont été développés pour donner une lecture rapide et objective de ce qu'il y a réellement dans le paquet. Le Nutri-Score se distingue des autres systèmes testés par sa clarté. [Il était l'étiquette la plus efficace en façade pour aider les consommateurs à identifier la qualité nutritionnelle des aliments, conduisant plus systématiquement à des réponses correctes dans des tâches de classement de produits](https://www.sciencedirect.com/science/article/pii/S0899900725001984).
@@ -562,6 +612,8 @@ Ce chapitre montre un écart qui dépasse la seule alimentation : savoir qu'un o
 - Méfiez-vous particulièrement d'un produit qui affiche plusieurs allégations de santé à la fois : l'accumulation de mentions marketing est elle-même un signal d'alerte plutôt qu'une garantie de qualité.
 - Utilisez le Nutri-Score comme point de comparaison rapide entre produits similaires (deux céréales du petit-déjeuner, par exemple), pas comme un jugement moral absolu sur un aliment isolé.
 - Ne vous reposez pas uniquement sur un outil de labellisation si le prix ou l'habitude restent en pratique vos critères d'achat dominants : la connaissance seule ne suffit pas à changer un comportement d'achat.
+
+![Schéma en quatre étapes : les allégations réduisent la compréhension de 32 %, le Nutri-Score est l'étiquette la plus efficace, mais il est utilisé en second après le prix et les habitudes, et plus de 6 consommateurs sur 10 ne l'ont jamais utilisé.](<../assets/schemas/alimentation-13-du-rayon-au-panier.svg> "Un outil fiable existe, mais la plupart des clients restent à la vitrine.")
 
 ## Sources vérifiables
 
@@ -596,6 +648,8 @@ Deux sources de gaspillage financier, rarement identifiées comme telles, pèsen
 - Privilégier les aliments dans leur forme la moins transformée (bloc plutôt que râpé, légumineuses sèches ou en conserve nature plutôt que déjà préparées) : l'écart de prix avec leur version transformée dépasse souvent l'écart de commodité gagné.
 - Établir une liste de courses à partir du plan de repas de la semaine plutôt que d'improviser sur place, et éviter de faire ses courses le ventre vide : ce sont deux leviers directement documentés contre les achats impulsifs et le gaspillage.
 
+![Schéma en fourche : un surcoût moyen de 1,48 dollar par jour, les aliments moins transformés moins chers, 390 dollars de gaspillage par an, et 10 % de facture en plus pour les achats non planifiés.](<../assets/schemas/alimentation-14-budget.svg> "Le degré de transformation et le gaspillage pèsent plus que le choix des aliments.")
+
 ### 14.3 L'élastique trop tendu : pourquoi la rigidité totale échoue plus souvent que la souplesse
 
 Le principe le plus contre-intuitif de ce chapitre concerne la façon de réagir à un écart par rapport à un plan alimentaire. **L'effet de violation de l'abstinence désigne la croyance selon laquelle un seul écart rendrait tout l'effort vain**, la pensée « tout ou rien » en étant l'exemple typique. [Une analyse par apprentissage automatique portant sur plus de 1300 personnes a montré que la combinaison d'une faible alimentation intuitive et d'une pensée « tout ou rien » élevée prédisait l'hyperphagie dans 84 % des cas](https://www.craigleetherapy.co.uk/blog-1/how-the-abstinence-violation-effect-fuels-bing-eating-and-how-to-stop).
@@ -610,6 +664,8 @@ Rien dans la biologie ne transforme un repas isolé en catastrophe : c'est l'int
 - Traiter un écart alimentaire isolé comme un événement neutre et ponctuel, pas comme l'échec de tout un plan : c'est précisément cette interprétation « tout ou rien » qui est associée statistiquement à l'hyperphagie, pas l'écart lui-même.
 - Préférer une approche flexible (s'autoriser des exceptions planifiées) à une approche rigide (interdits stricts, comptage obsessionnel) : la recherche montre un effet inverse net entre les deux sur le risque de compulsions alimentaires.
 - Retenir le fil qui relie les trois sections de ce chapitre : la planification aide à tenir un cap, le budget bien géré rend ce cap accessible financièrement, et la souplesse face aux écarts est ce qui permet de le tenir dans la durée sans basculer dans un cycle de restriction et de compulsion.
+
+![Cycle en quatre nœuds : régime rigide, écart perçu, effet de violation de l'abstinence, suralimentation, puis retour à la restriction.](<../assets/schemas/alimentation-14-cercle-restriction.svg> "La pensée tout ou rien entretient des cycles de restriction et de suralimentation.")
 
 ## Sources vérifiables
 
@@ -632,6 +688,8 @@ Le régime agricole, qui structure aujourd'hui presque toute l'alimentation huma
 
 Contrairement à une image souvent centrée sur la viande, ce régime préagricole reposait en réalité largement sur les végétaux. [Il était très varié, saisonnier et localisé, composé de gibier sauvage, de poisson, de fruits, de légumes, de noix et de racines ; chez le peuple !Kung, les aliments végétaux fournissaient 60 à 80 % du régime annuel en poids, la viande étant un mets d'exception plutôt qu'un aliment de base](https://www.nationalgeographic.com/foodfeatures/evolution-of-diet/). Des recherches récentes confirment ce constat pour des populations spécifiques. [Des données isotopiques ont montré que des chasseurs-cueilleurs du Paléolithique supérieur en Afrique du Nord avaient un régime fortement végétal, plusieurs milliers d'années avant l'avènement de l'agriculture](https://theconversation.com/hunter-gatherer-diets-werent-always-heavy-on-meat-morocco-study-reveals-a-plant-based-diet-230950).
 
+![Schéma en fourche : le régime des chasseurs-cueilleurs mêlait gibier, poisson et végétaux, avec 60 à 80 % de végétaux chez les !Kung et un régime fortement végétal en Afrique du Nord.](<../assets/schemas/alimentation-15-regime-prehistorique.svg> "Il n'y a jamais eu un seul menu humain originel.")
+
 ### 15.2 22h48 : la révolution agricole change tout en une heure d'horloge
 
 Le basculement vers l'agriculture, bien qu'occupant une portion minuscule de la journée entière, a radicalement transformé les sociétés humaines en très peu de temps. [Cette transition, appelée néolithisation, est l'une des révolutions alimentaires les plus importantes de l'histoire humaine ; pratiquée de façon sporadique pendant les 13 000 dernières années et largement établie depuis seulement 7 000 ans, elle a alimenté une croissance démographique mondiale de 4 millions à 7 milliards d'habitants depuis 10 000 avant notre ère](https://foodsystemprimer.org/production/history-of-agriculture). Une heure d'horloge a suffi à faire passer l'espèce d'un mode de vie à un autre, de façon quasi irréversible.
@@ -650,6 +708,8 @@ L'horloge de 24 heures pourrait laisser croire qu'un seul régime « authentique
 - Relativisez l'idée d'un régime alimentaire humain « naturel » figé : l'alimentation humaine a radicalement changé au moins deux fois, et le régime préagricole lui-même variait fortement selon les régions et les époques.
 - Retenez que l'ultra-transformation, souvent présentée comme un simple prolongement de la conservation traditionnelle, correspond à une rupture technique récente et qualitativement différente, née d'une échelle industrielle et chimique inédite.
 - Gardez ce repère historique en tête pour la suite du guide : les prochains chapitres montreront comment cette histoire longue façonne encore aujourd'hui la façon de partager un repas, les interdits alimentaires et l'industrie agroalimentaire elle-même.
+
+![Frise : 200 000 ans de chasse et cueillette, révolution agricole il y a 10 000 à 12 000 ans, conserve d'Appert en 1810, aliments ultra-transformés à l'époque récente.](<../assets/schemas/alimentation-15-frise.svg> "Agriculture puis industrialisation ont transformé l'alimentation sur un temps très court.")
 
 ## Sources vérifiables
 
@@ -673,6 +733,8 @@ Le mortier qui tient des briques ensemble ne se voit pas une fois le mur monté,
 
 Au-delà du cercle proche, la fonction du repas partagé a une portée sociale plus large, documentée par l'anthropologie depuis longtemps. [La commensalité renforce la cohésion de groupe, favorise la coopération et établit des hiérarchies sociales, servant à signaler la confiance, construire des alliances et résoudre des conflits](https://www.numberanalytics.com/blog/the-ultimate-guide-to-commensality-in-cultural-anthropology).
 
+![Schéma en quatre étapes : le repas partagé déclenche le système d'endorphines, qui renforce le lien social puis la cohésion de groupe.](<../assets/schemas/alimentation-16-commensalite.svg> "Le repas partagé agit comme un mortier biologique entre les personnes.")
+
 ### 16.2 La sociologie de la table : ce que l'on mange révèle une position sociale
 
 Le choix alimentaire, loin d'être purement individuel, reste fortement structuré par la position sociale de chacun, un constat posé par la sociologie française il y a plusieurs décennies et toujours mobilisé aujourd'hui. [L'étude de Bourdieu sur les habitudes alimentaires françaises dans les années 1960-1970, bien que condensée en moins de 20 pages, a inspiré plus de 40 ans de travaux sur la relation entre alimentation et position sociale](https://www.sciencedirect.com/science/article/abs/pii/S0195666315300210). Le concept central de cette analyse reste pertinent aujourd'hui. [L'opposition entre le « goût de nécessité » de la classe populaire, révélé par la préférence pour des repas abondants ou nourrissants, et le « goût de liberté » de la classe supérieure, qui privilégie le style et l'apparence, a été réadaptée pour étudier comment les distinctions de classe se construisent dans les pratiques alimentaires](https://www.sciencedirect.com/science/article/pii/S0195666315300210). Ce cadre théorique repose sur trois notions centrales. [Bourdieu propose l'habitus, le capital et le champ pour comprendre l'alimentation et les codes symboliques et matériels qui lui sont liés](https://www.sciencedirect.com/science/article/pii/S0195666315300210).
@@ -688,6 +750,8 @@ Un repas peut réussir à tenir le mortier social (une famille réunie, une conv
 - Considérez le repas partagé régulier comme un investissement relationnel à part entière, pas seulement comme une contrainte logistique : son effet sur la cohésion est mesuré, pas seulement supposé.
 - Gardez à l'esprit qu'un discours de santé publique sur « bien manger » (chapitres 9 et 14) ne s'adresse pas à un individu neutre : les contraintes de budget et les habitudes culturelles liées à la position sociale pèsent réellement sur ce qui est perçu comme un choix accessible ou désirable.
 - Retenez que la fonction sociale du repas (lien, statut, appartenance) coexiste toujours avec sa fonction nutritionnelle : les deux se jouent simultanément à chaque repas partagé, ce qu'aucun calcul calorique ne capture.
+
+![Diagramme de Venn : le goût de nécessité de la classe populaire et le goût de liberté de la classe supérieure, analysés avec les mêmes notions d'habitus, de capital et de champ.](<../assets/schemas/alimentation-16-bourdieu.svg> "Ce que l'on mange reste structuré par la position sociale.")
 
 ## Sources vérifiables
 
@@ -707,6 +771,8 @@ Deux rivières peuvent naître de sources séparées, à des centaines de kilom�
 Les lois alimentaires juives (kasherout) et musulmanes (halal) répondent à des sources religieuses différentes tout en partageant une grande partie de leur contenu. [Les lois de la cacherout déterminent quels aliments sont « aptes ou propres » pour les Juifs et traitent principalement des animaux autorisés, de l'interdiction du sang, et de l'interdiction de mélanger lait et viande ; elles sont tirées de la Torah et de la loi orale reçue par Moïse au mont Sinaï](https://pubmed.ncbi.nlm.nih.gov/33451233/). [Les lois halal sont tirées du Coran et des hadiths, les traditions du prophète Mahomet ; halal signifie licite ou permis](https://pubmed.ncbi.nlm.nih.gov/33451233/) — une source entièrement distincte de la précédente, à des centaines de kilomètres en amont.
 
 Malgré ces sources séparées, le contenu concret se recoupe largement une fois qu'on arrive en aval. [La loi juive comme la loi islamique interdisent toutes deux la consommation de charognes, de porc, d'insectes, de rongeurs et de sang ; les produits laitiers et la viande sont chacun halal et casher lorsqu'ils sont consommés conformément aux règles, mais leur mélange n'est pas autorisé par la loi casher](https://hmacanada.org/halal-vs-kosher-comparison-of-islamic-and-jewish-dietary-laws/). Les deux systèmes partagent aussi une dimension procédurale, pas seulement une liste d'aliments permis. [Les modes de vie casher et halal s'enracinent dans des traditions vieilles de plusieurs millénaires, et réglementent à la fois quels aliments manger et la façon dont la viande doit être abattue et préparée](https://hmacanada.org/halal-vs-kosher-comparison-of-islamic-and-jewish-dietary-laws/).
+
+![Diagramme de Venn : la kasherout vient de la Torah, le halal du Coran ; les deux interdisent porc, sang, charognes, insectes et rongeurs.](<../assets/schemas/alimentation-17-kasherout-halal.svg> "Deux sources religieuses distinctes aboutissent à des règles très proches.")
 
 ### 17.2 Le jeûne religieux : des durées très différentes, des effets mesurés mais mitigés
 
@@ -729,6 +795,8 @@ Le chiffre de 44 % de végétariens hindous en moyenne masque un écart de 71 % 
 - Face à une personne pratiquant un jeûne religieux prolongé (ramadan notamment), anticipez le risque de maux de tête comme un effet attendu plutôt qu'anormal, et ne confondez pas perte de poids transitoire pendant le jeûne et changement durable des habitudes.
 - Retenez que le jeûne religieux et le jeûne intermittent du chapitre 6 partagent en partie les mêmes mécanismes physiologiques, même si leurs motivations et leur cadre sont entièrement différents.
 - Avant de généraliser une pratique alimentaire à toute une confession, rappelez-vous l'écart régional documenté ici (71 % contre 18 % chez les hindous selon la région) : la religion oriente, elle ne détermine jamais seule.
+
+![Diagramme en barres : part de végétariens de 92 % chez les jaïns à 8 % chez les musulmans, en passant par les sikhs, hindous, bouddhistes et chrétiens.](<../assets/schemas/alimentation-17-vegetarisme-pew.svg> "Même au sein d'une confession, la pratique varie, par exemple 71 % des hindous du nord de l'Inde contre 18 % de l'est.")
 
 ## Sources vérifiables
 
@@ -754,6 +822,8 @@ Cette influence ne s'arrête pas aux politiques publiques : elle s'infiltre dire
 
 L'influence sur l'élaboration même des politiques publiques passe par des canaux institutionnels directs, pas seulement informels. [Les associations de l'industrie alimentaire peuvent obtenir un statut d'observateur aux discussions du Codex Alimentarius, et des représentants du secteur privé sont régulièrement invités à rejoindre les délégations des pays membres en tant que conseillers techniques](https://pmc.ncbi.nlm.nih.gov/articles/PMC8487514/) — le renard siège littéralement au conseil d'administration du poulailler.
 
+![Constellation : l'industrie agroalimentaire influence par le lobbying, la recherche financée, les conflits d'intérêts et sa présence au Codex Alimentarius.](<../assets/schemas/alimentation-18-influence.svg> "L'influence passe aussi bien par les politiques que par la science.")
+
 ### 18.2 La publicité aux enfants : un effet causal documenté, pas une simple influence de préférence
 
 La publicité alimentaire destinée aux enfants ne se contente pas d'influencer des préférences superficielles : elle façonne directement leur comportement, avec un effet désormais qualifié de causal par la recherche. [Près de trois aliments sur quatre annoncés aux enfants appartiennent à des catégories peu saines qui contribuent à l'épidémie d'obésité ; l'exposition affecte négativement les comportements alimentaires des enfants, et la relation avec l'obésité remplit les critères établis de causalité](https://www.apa.org/topics/obesity/food-advertising-children). L'effet immédiat, mesuré après une seule exposition, est concret. [Les enfants en surpoids ou obèses consomment en moyenne 45,6 kcal de plus que les enfants de poids normal après une exposition à des publicités pour des aliments peu sains](https://www.apa.org/topics/obesity/food-advertising-children).
@@ -769,6 +839,8 @@ Ce chapitre documente un biais statistique à grande échelle, pas une règle ab
 - Méfiez-vous des campagnes de responsabilité sociale et de philanthropie affichées par de grandes marques agroalimentaires : elles servent aussi, documentation à l'appui, à sécuriser une opinion publique favorable et des relations privilégiées avec les décideurs.
 - Ne comptez pas sur l'autorégulation annoncée par l'industrie concernant le marketing destiné aux enfants : les données montrent qu'elle n'a pas modifié la réalité de ce qui leur est effectivement présenté.
 - Limitez concrètement l'exposition des enfants à la publicité alimentaire (choix des programmes, plateformes) plutôt que de compter uniquement sur leur discernement : l'effet mesuré se joue à un niveau largement automatique, pas rationnel.
+
+![Schéma en fourche : près de 3 aliments sur 4 annoncés aux enfants sont peu sains, 45,6 kcal de plus après exposition, l'autorégulation sans effet et les politiques restrictives efficaces.](<../assets/schemas/alimentation-18-pub-enfants.svg> "Seules les règles contraignantes ont montré des résultats mesurables.")
 
 ## Sources vérifiables
 
@@ -790,6 +862,8 @@ Un immeuble peut avoir un étage complètement inondé et un autre étage sans u
 
 Cette précarité ne se répartit pas uniformément selon l'origine ethnique, un écart documenté de façon constante : certains étages de l'immeuble national sont systématiquement moins bien alimentés que d'autres. [En 2016, les foyers noirs américains avaient deux fois plus de risques d'être en insécurité alimentaire ; alors qu'environ 10,5 % de la population américaine connaissait un certain niveau d'insécurité alimentaire en 2019, ce taux avoisinait 19 % chez les Américains noirs](https://mostpolicyinitiative.org/science-note/food-insecurity-and-deserts/) — presque le double, dans le même pays, au même moment. Les conséquences sur la santé se concentrent particulièrement sur ces zones. [Vivre dans un désert alimentaire est associé à une qualité alimentaire plus faible, une consommation réduite de fruits et légumes, une consommation plus élevée de collations à haute densité énergétique, et un risque accru d'obésité ; l'impact est le plus fort chez les personnes confrontées à des obstacles comme le revenu et le transport](https://www.healthline.com/nutrition/food-deserts).
 
+![Diagramme en barres : 10,5 % d'insécurité alimentaire dans la population américaine en 2019, contre environ 19 % chez les Américains noirs.](<../assets/schemas/alimentation-19-insecurite-noire.svg> "Presque le double, dans le même pays, au même moment.")
+
 ### 19.2 Le gaspillage alimentaire : l'étage inondé
 
 Alors qu'une partie du monde peine à accéder à une alimentation suffisante, une quantité massive de nourriture produite est jetée chaque année. [Environ 25 à 30 % de toute la nourriture produite dans le monde, soit environ 1,6 milliard de tonnes, est gaspillée chaque année ; en 2022, le monde a produit 1,05 milliard de tonnes de déchets alimentaires dans les secteurs de la vente au détail, de la restauration et des ménages, représentant plus de 1000 milliards de dollars de nourriture jetée](https://earth.org/facts-about-food-waste/). La répartition de ce gaspillage entre les maillons de la chaîne révèle où se concentre l'inondation. [Sur le total de 2022, les ménages étaient responsables de 631 millions de tonnes (60 %), le secteur de la restauration de 290 millions de tonnes, et le commerce de détail de 131 millions de tonnes](https://earth.org/facts-about-food-waste/) — le robinet qui coule en trop grand n'est pas celui de l'industrie, mais celui de la maison individuelle.
@@ -805,6 +879,8 @@ Le réflexe le plus courant face à la précarité alimentaire consiste à pense
 - Retenez que la question de l'accès précède logiquement celle du budget déjà traitée au chapitre 14 : sans magasin accessible proposant des aliments abordables, même la meilleure stratégie budgétaire reste inopérante.
 - Retenez que la majorité du gaspillage alimentaire mondial se produit au niveau des ménages, pas des professionnels : les gestes individuels (planification des repas du chapitre 14, conservation adaptée) ont un poids réel à l'échelle globale, pas seulement symbolique.
 - Ne pensez jamais précarité et gaspillage comme deux problèmes séparés : ils coexistent au même moment, dans les mêmes sociétés, ce qui souligne un problème de répartition bien plus qu'un problème de production insuffisante.
+
+![Schéma en fourche : en 2022, les ménages gaspillent 631 millions de tonnes (60 %), la restauration 290 millions et le commerce de détail 131 millions.](<../assets/schemas/alimentation-19-gaspillage-2022.svg> "Le plus gros robinet est celui de la maison individuelle.")
 
 ## Sources vérifiables
 
@@ -829,6 +905,8 @@ Le mécanisme précis de ces émissions dépasse la seule image du transport ou 
 
 Un levier d'action individuel a été mesuré et comparé directement à une alternative plus populaire mais moins efficace. [Déplacer moins d'un jour par semaine de calories provenant de la viande rouge et des produits laitiers vers du poulet, du poisson, des œufs ou une alimentation végétale réduit davantage les émissions que le fait d'acheter uniquement des aliments produits localement](https://www.wri.org/insights/6-pressing-questions-about-beef-and-climate-change-answered) — un résultat qui contredit une intuition répandue sur l'efficacité du « manger local ».
 
+![Constellation autour de l'élevage : 14,5 % des émissions mondiales, le bœuf à 3 milliards de tonnes équivalent CO2, le méthane, la fermentation entérique, la déforestation.](<../assets/schemas/alimentation-20-elevage-climat.svg> "La viande est le premier poste d'émissions de l'alimentation.")
+
 ### 20.2 La géopolitique alimentaire : quelques centrales pour tout le réseau mondial
 
 Au-delà de l'écologie, l'approvisionnement alimentaire mondial reste vulnérable à des tensions géopolitiques concentrées sur un nombre restreint de pays exportateurs. [Les conflits géopolitiques perturbent la circulation mondiale des denrées de base, entraînant des flambées de prix, une réduction des flux d'exportation et une volatilité accrue des chaînes d'approvisionnement](https://www.nature.com/nature-index/topics/l4/food-security-implications-of-geopolitical-conflicts). L'ampleur de la dépendance mondiale envers une poignée de pays exportateurs illustre concrètement ce risque. [36 des 55 pays déjà en crise alimentaire dépendent des exportations de l'Ukraine et de la Russie ; les perturbations affectant les exportations de céréales de la mer Noire ont démontré comment des chaînes d'approvisionnement concentrées peuvent amplifier un risque systémique](https://www.cfr.org/articles/hunger-warfare-and-a-fertilizer-crisis-are-straining-global-food-supplies) — deux centrales qui alimentent 36 foyers déjà fragiles, sans aucune source de secours.
@@ -844,6 +922,8 @@ Le réseau électrique le plus robuste n'est pas celui qui dépend d'une seule c
 - Retenez que l'impact climatique de la viande ne se limite pas au transport ou à l'élevage lui-même : la déforestation associée à l'élevage bovin, notamment en Amérique du Sud, en constitue une part majeure et souvent oubliée.
 - Comprenez qu'une hausse soudaine du prix du pain ou des céréales dans un pays donné peut avoir une origine géopolitique lointaine plutôt qu'une cause locale : la concentration des exportations mondiales de blé rend ce type de choc particulièrement probable.
 - Retenez que l'alimentation n'est jamais un sujet purement technique ou individuel : elle relie directement le contenu d'une assiette aux grands équilibres écologiques et géopolitiques mondiaux, un fil qui prolonge le paradoxe gaspillage/faim du chapitre précédent.
+
+![Schéma en quatre étapes : des exportateurs concentrés, un conflit en mer Noire, des prix en flambée, et 36 des 55 pays déjà en crise alimentaire touchés.](<../assets/schemas/alimentation-20-dependance-ble.svg> "Une chaîne concentrée amplifie un risque systémique.")
 
 ## Sources vérifiables
 
@@ -864,6 +944,8 @@ La discrimination liée au poids reste l'une des rares formes de discrimination 
 
 Les conséquences ne se limitent pas à un inconfort ponctuel : elles modifient durablement le rapport au système de santé lui-même. [Lorsque les patients vivent une stigmatisation liée au poids dans un contexte de soins, ils sont plus susceptibles d'éviter de chercher des soins à l'avenir, ce qui peut retarder le diagnostic et le traitement](https://www.thecardiologyadvisor.com/features/fatphobia-weight-discrimination-in-healthcare/). Un effet clinique direct aggrave encore ce tableau. [La grossophobie médicale contribue à des erreurs de diagnostic et peut aggraver des conditions de santé lorsque les soignants se focalisent sur le poids plutôt que sur d'autres facteurs pertinents](https://www.thecardiologyadvisor.com/features/fatphobia-weight-discrimination-in-healthcare/) — le filtre appliqué au patient masque littéralement le vrai symptôme derrière un seul chiffre.
 
+![Cycle en quatre nœuds : stigmatisation liée au poids en consultation, évitement des soins futurs, diagnostic et traitement retardés, santé aggravée.](<../assets/schemas/alimentation-21-evitement-soins.svg> "Le filtre du poids retarde les soins et peut masquer le vrai symptôme.")
+
 ### 21.2 Le filtre des réseaux sociaux : quand l'image affichée devient la référence
 
 Les comptes centrés sur la nutrition et le fitness ont un effet mesuré sur la perception du corps chez les jeunes femmes en particulier. [Les femmes qui suivaient des comptes d'influenceurs nutritionnels rapportaient des scores significativement plus élevés de symptômes de troubles du comportement alimentaire et d'insatisfaction corporelle](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11356888/). Le contenu dit de « fitspiration » constitue un vecteur particulièrement identifié. [L'exposition à des images montrant des corps minces et musclés peut contribuer à l'insatisfaction corporelle ; les personnes qui suivent davantage de comptes fitness sur Pinterest sont plus susceptibles de rapporter des intentions de recourir à des comportements extrêmes de perte de poids](https://www.davidson.edu/news/2024/06/03/fitspiration-social-media-posts-affect-body-image-heres-what-do-about-it).
@@ -881,6 +963,8 @@ Le terme est parfois utilisé de façon si large qu'il perd sa force. Ce chapitr
 - Désabonnez-vous ou limitez volontairement votre exposition aux comptes de « fitspiration » ou de nutrition extrême en cas d'insatisfaction corporelle déjà présente : l'effet de ce type de contenu sur l'image de soi est mesuré, pas seulement ressenti.
 - Développez, notamment chez les adolescentes, une connaissance explicite des techniques de retouche photo : ce savoir est identifié comme un facteur protecteur réel contre la comparaison corporelle nocive.
 - Retenez que les deux filtres de ce chapitre, médical et social, alimentent le même mécanisme déjà évoqué au chapitre 10 : plus la honte liée au corps augmente, moins les personnes concernées cherchent de l'aide.
+
+![Schéma en fourche : les comptes nutrition et fitness sont liés à plus de symptômes de troubles alimentaires, touchent surtout les femmes de 18 à 25 ans, et la connaissance des retouches protège.](<../assets/schemas/alimentation-21-reseaux.svg> "Savoir que le filtre existe en atténue déjà une partie de l'effet.")
 
 ## Sources vérifiables
 
@@ -905,6 +989,8 @@ La recherche animale éclaire le mécanisme biologique qui sous-tend cet effet a
 - Reconnaître qu'une envie précise d'aliments sucrés ou gras en période de stress n'est pas un manque de volonté, mais une réponse physiologique de régulation du cortisol documentée par la recherche.
 - Ne pas culpabiliser après un épisode ponctuel d'alimentation émotionnelle : c'est le schéma répété et non conscientisé qui pose problème (déjà abordé sous l'angle de la rigidité au chapitre 14), pas l'épisode isolé.
 
+![Schéma en trois étapes : le stress pousse vers des aliments riches en sucres et graisses saturées, qui diminuent le cortisol et le stress perçu.](<../assets/schemas/alimentation-22-stress-nourriture.svg> "Les aliments réconfortants soulagent vraiment, surtout les personnes les plus stressées.")
+
 ### 22.2 L'autre sens de l'autoroute : quand le microbiote influence directement l'humeur
 
 La section précédente décrivait le trafic dans le sens cerveau vers intestin. Dans l'autre sens, la composition du microbiote intestinal, déjà présentée au chapitre 8 pour son rôle digestif, influence directement des mécanismes cérébraux liés à l'humeur. [La dépression est de plus en plus associée au microbiote intestinal à travers l'axe microbiote-intestin-cerveau, des données émergentes l'établissant comme un déterminant critique dans la pathogenèse de la dépression](https://pubmed.ncbi.nlm.nih.gov/40690011/). Cette communication passe par des voies physiologiques précises et identifiées. [Les mécanismes clés incluent la modulation microbienne des niveaux de sérotonine, de dopamine et de GABA, l'inflammation systémique, la dérégulation de l'axe hypothalamo-hypophyso-surrénalien, et la signalisation par le nerf vague, qui constitue l'épine dorsale de cet axe bidirectionnel entre le microbiote intestinal et le système nerveux central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12507892/).
@@ -921,6 +1007,8 @@ L'axe intestin-cerveau explique une part du lien entre alimentation et humeur, p
 - Ne jamais dissocier complètement alimentation et santé mentale : l'axe intestin-cerveau montre que la composition du microbiote (largement influencée par les fibres, déjà détaillées au chapitre 8) a un effet mesuré sur des marqueurs de l'humeur, indépendamment de tout effet psychologique du repas lui-même.
 - Retenir que ce chapitre boucle une boucle avec le chapitre 8 : les fibres nourrissent un microbiote qui, à son tour, participe à la régulation de l'humeur — un exemple concret de la façon dont ce guide relie systématiquement physiologie et vécu psychologique.
 - Face à une alimentation émotionnelle répétée ou à des troubles de l'humeur qui semblent liés à l'alimentation, ne pas hésiter à consulter un professionnel de santé mentale en complément d'un accompagnement nutritionnel : les deux dimensions sont désormais documentées comme interconnectées, pas indépendantes.
+
+![Constellation : quatre voies de l'axe microbiote-intestin-cerveau, les neurotransmetteurs, l'inflammation, l'axe du stress et le nerf vague.](<../assets/schemas/alimentation-22-axe-intestin-cerveau.svg> "Le microbiote influence l'humeur par plusieurs voies physiologiques.")
 
 ## Sources vérifiables
 
@@ -942,6 +1030,8 @@ Un baromètre ne se contente pas d'indiquer le temps qu'il fait : sur certains m
 
 Les désaccords alimentaires, lorsqu'ils sont fréquents, ont un effet mesuré sur la santé des deux partenaires, pas seulement sur l'ambiance du repas — le baromètre, ici, tapote dans le mauvais sens. [Des rapports plus fréquents de désaccords de couple sur la nutrition étaient associés à une moins bonne alimentation pour les deux partenaires, via des symptômes dépressifs plus élevés](https://ifstudies.org/blog/are-couples-who-eat-together-happier-together). Un facteur souvent négligé aggrave ces tensions potentielles. [L'utilisation du téléphone pendant les repas partagés réduit significativement la satisfaction relationnelle et augmente les conflits entre partenaires](https://ifstudies.org/blog/are-couples-who-eat-together-happier-together) — un constat qui rejoint la « technoférence » déjà documentée ailleurs dans ce projet à propos du sommeil en couple.
 
+![Diagramme en barres : 67 % des couples qui mangent ensemble obtiennent le score de bonheur relationnel le plus élevé, contre 58 % de ceux qui mangent séparément.](<../assets/schemas/alimentation-23-couples-repas.svg> "Partager ses repas va avec une plus grande satisfaction de couple.")
+
 ### 23.2 Les enfants difficiles à table : un phénomène qui touche l'ensemble de la famille
 
 La sélectivité alimentaire chez l'enfant dépasse largement le simple caprice ponctuel et pèse concrètement sur l'ensemble de la dynamique familiale. [Elle peut entraîner des inquiétudes parentales, des conflits au moment des repas et de la culpabilité parentale ; ces comportements peuvent causer un stress considérable dans les relations familiales, et ont été identifiés comme un frein à l'organisation même de repas familiaux](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10975900/).
@@ -959,6 +1049,8 @@ Multiplier les repas partagés en couple ou en famille ne résout pas, à lui se
 - Face à un désaccord alimentaire récurrent en couple, traitez-le explicitement comme un sujet de discussion à part entière plutôt que de laisser la tension s'accumuler silencieusement : les données montrent un effet réel sur l'alimentation des deux personnes, via l'humeur.
 - Face à un enfant sélectif, privilégiez l'exposition répétée sans pression et la modélisation (manger soi-même l'aliment refusé avec plaisir visible) plutôt que la contrainte ou le laisser-faire total.
 - Alignez explicitement les deux parents sur une stratégie commune face à la sélectivité alimentaire d'un enfant : le désaccord de coparentalité est lui-même identifié comme un facteur aggravant, indépendamment de la stratégie choisie.
+
+![Schéma en fourche : la sélectivité alimentaire pèse sur la famille, dépend du style parental, se travaille par l'exposition répétée et l'exemple, et persiste parfois à l'âge adulte.](<../assets/schemas/alimentation-23-selectivite.svg> "Une intervention précoce et cohérente entre les parents compte.")
 
 ## Sources vérifiables
 
@@ -979,6 +1071,8 @@ L'exemple le plus documenté d'un régime traditionnel associé à une longévit
 
 Malgré ce feuillage opposé, un système racinaire commun relie ce régime à d'autres traditions associées à la santé à travers le monde. [De nombreuses caractéristiques du régime okinawaïen traditionnel sont partagées avec d'autres modèles reconnus comme sains, dont le régime méditerranéen, le régime DASH et le régime Portfolio ; tous sont associés à un risque réduit de maladie cardiovasculaire, parmi d'autres maladies liées à l'âge](https://www.sciencedirect.com/science/article/abs/pii/S0047637414000037) — les racines communes : forte présence de végétaux, faible transformation, densité nutritionnelle élevée, peu importe le ratio exact de macronutriments qui les recouvre en surface.
 
+![Diagramme en barres : le régime okinawaïen traditionnel apportait environ 85 % de glucides, 9 % de protéines et 6 % de lipides.](<../assets/schemas/alimentation-24-okinawa.svg> "Un feuillage très différent du régime méditerranéen, avec des racines communes.")
+
 ### 24.2 L'éthique alimentaire : un feuillage commun, des racines qui divergent
 
 Au-delà des bénéfices pour la santé déjà traités au chapitre 6, le choix de consommer ou non des produits animaux engage une question éthique distincte, structurée par plusieurs courants philosophiques qui se ressemblent en surface mais divergent en profondeur. [L'argument standard en faveur du véganisme éthique pointe la souffrance animale dans les élevages industriels et affirme qu'elle l'emporte largement sur des bénéfices compensatoires comme le plaisir de manger de la viande ; devenir végan constitue un moyen efficace et relativement peu coûteux de réduire cette demande et cette souffrance](https://www.wellbeingintlstudiesrepository.org/cgi/viewcontent.cgi?article=1005&context=acwp_aafhh). Un principe philosophique plus général est souvent mobilisé pour formaliser cet argument. [Certains philosophes font appel au principe du préjudice inutile, selon lequel il est moralement condamnable de causer ou de soutenir des pratiques qui infligent un préjudice extensif et inutile aux animaux](https://www.wellbeingintlstudiesrepository.org/cgi/viewcontent.cgi?article=1005&context=acwp_aafhh).
@@ -996,6 +1090,8 @@ Ce chapitre présente plusieurs cadres (bien-être animal, droits des animaux, l
 - Ne transposez jamais telle quelle une tradition culinaire hors de son contexte culturel complet (mode de vie, activité physique, structure sociale) : ces régimes s'inscrivent dans des modes de vie globaux, pas seulement dans une liste d'aliments à reproduire isolément.
 - Distinguez, dans toute discussion sur l'éthique alimentaire, la question du bien-être animal de celle des droits des animaux : ce sont deux positions différentes, souvent confondues, qui appellent des réponses pratiques différentes.
 - Ne présentez jamais le régime végétalien comme automatiquement exempt de tout préjudice animal : la critique de l'agriculture végétale industrielle montre que la question ne se réduit pas à une opposition binaire simple.
+
+![Schéma en fourche : quatre positions éthiques, le bien-être animal, les droits des animaux, la libération animale et la critique de l'agriculture végétale industrielle.](<../assets/schemas/alimentation-24-positions-ethiques.svg> "Ces positions se recoupent partiellement sans jamais se confondre.")
 
 ## Sources vérifiables
 
@@ -1016,6 +1112,8 @@ Un dictionnaire visuel s'est constitué au fil des siècles, où chaque aliment 
 Depuis l'Antiquité, la représentation picturale de la nourriture porte des significations bien au-delà de sa simple apparence visuelle. [Les artistes se sont tournés vers le langage de la table pour explorer les thèmes les plus profonds de la vie, comme la foi, le désir, la richesse, le pouvoir et l'inévitabilité de la mort ; la nourriture a été utilisée à travers les âges comme un symbole de classe, de genre et de commerce](https://artuk.org/discover/stories/lemons-and-lobsters-and-cabbages-oh-my-symbolic-food-in-painting). Cette fonction symbolique remonte à des pratiques funéraires très anciennes. [Des natures mortes alimentaires ont été retrouvées dans la majorité des tombes égyptiennes antiques, les gens croyant que ces peintures de nourriture deviendraient, dans l'au-delà, tangibles et disponibles pour nourrir le défunt](https://artuk.org/discover/stories/lemons-and-lobsters-and-cabbages-oh-my-symbolic-food-in-painting) — la première entrée du dictionnaire, où peindre un aliment revenait littéralement à le faire exister ailleurs.
 
 Le sommet de cette tradition se situe dans la peinture baroque hollandaise du XVIIe siècle, avec un usage social très concret. [Les natures mortes étaient utilisées un peu comme les rappeurs utilisent aujourd'hui les chansons de vantardise, pour démontrer la richesse ; un citron pouvait suggérer à la fois le luxe et le passage du temps, le raisin renvoyait à l'abondance ou au sacrifice, et le pain symbolisait à la fois la nourriture et le rituel sacré](https://nommemag.com/more-than-a-meal-the-symbolism-of-food-in-art-history/). Ce même dictionnaire pouvait aussi porter un avertissement moral plutôt qu'une simple célébration. [La nature morte peut être une célébration des plaisirs matériels, ou un avertissement sur le caractère éphémère de ces plaisirs et la brièveté de la vie humaine](https://nommemag.com/more-than-a-meal-the-symbolism-of-food-in-art-history/).
+
+![Constellation : le citron évoque le luxe, le raisin l'abondance, le pain la subsistance et le sel renversé le malheur.](<../assets/schemas/alimentation-25-dictionnaire.svg> "Chaque aliment représenté peut porter un sens précis.")
 
 ### 25.2 Le cinéma : le même dictionnaire, un nouveau support
 
@@ -1039,6 +1137,8 @@ Ce dictionnaire est réel et documenté, mais il ne s'applique pas à chaque ass
 - Voyez dans cette omniprésence artistique de la nourriture, du tombeau égyptien au film contemporain, la confirmation d'un constat déjà posé au chapitre 15 : l'alimentation humaine n'a jamais été qu'un acte biologique, elle a toujours porté du sens.
 - Ne cherchez pas systématiquement une signification cachée à chaque aliment représenté : le dictionnaire existe, mais tous les plats à l'écran n'y figurent pas.
 
+![Frise : natures mortes des tombes égyptiennes, La Cène à la Renaissance, peinture baroque hollandaise du XVIIe siècle, cinéma et pain et sel à bord de Mir.](<../assets/schemas/alimentation-25-frise.svg> "Le même vocabulaire d'aliments traverse la peinture, le cinéma et le folklore.")
+
 ## Sources vérifiables
 
 - Art UK, [Lemons and lobsters and cabbages, oh my! Symbolic food in painting](https://artuk.org/discover/stories/lemons-and-lobsters-and-cabbages-oh-my-symbolic-food-in-painting) ; vérification du 24 septembre 2026.
@@ -1053,6 +1153,8 @@ Ce dictionnaire est réel et documenté, mais il ne s'applique pas à chaque ass
 
 Un conducteur expérimenté ne pense plus consciemment à chaque geste : embrayer, vérifier le rétroviseur, doser l'accélérateur sont devenus automatiques après des années de pratique consciente. Ce n'est pas la même chose que quelqu'un qui n'a jamais appris à conduire et roule au hasard. Ce dernier chapitre referme le guide sur ce qui le traverse depuis le début : le calcul (chapitres 1 à 14), l'histoire et la société (chapitres 15 à 21), la relation à soi et aux autres (chapitres 22 à 25). Il propose une synthèse pratique, appuyée sur deux approches qui sortent du seul registre du contrôle conscient.
 
+![Schéma en quatre étapes : le calcul (chapitres 1 à 14), l'histoire et la société (15 à 21), la relation à soi et aux autres (22 à 25), la synthèse pratique (26).](<../assets/schemas/alimentation-26-parcours.svg> "Le dernier chapitre referme un guide construit en trois temps.")
+
 ### 26.1 L'alimentation intuitive : la conduite automatisée, pas la conduite sans permis
 
 **L'alimentation intuitive n'est pas une absence de méthode, mais un cadre structuré, développé et testé depuis les années 1990.** [Elle a été développée par les nutritionnistes Evelyn Tribole et Elyse Resch et comprend dix principes directeurs qui prônent le rejet de la mentalité de régime, la réconciliation avec la nourriture, et la redéfinition des aliments comme n'étant ni « bons » ni « mauvais »](https://www.ebsco.com/research-starters/nutrition-and-dietetics/intuitive-eating). Ses principes prolongent directement ce qui a été établi au chapitre 14 sur la restriction rigide. [Ils incluent le rejet de la mentalité de régime, le fait d'honorer la sensation de faim, la réconciliation avec la nourriture en abandonnant les idées de ce qui devrait ou ne devrait pas être mangé, et le fait d'arrêter de manger en ressentant la satiété](https://www.ebsco.com/research-starters/nutrition-and-dietetics/intuitive-eating) — le conducteur automatisé continue de respecter les mêmes règles que le débutant, il ne les pense simplement plus consciemment à chaque instant.
@@ -1062,6 +1164,8 @@ Cette approche dispose d'un socle de preuve conséquent, loin de l'image d'une m
 ⚖️ **Nuance : conduire en automatique suppose d'avoir d'abord appris à conduire**
 
 L'alimentation intuitive n'est pas un point de départ universel, c'est souvent un point d'arrivée. Une personne sortant tout juste d'années de restriction sévère, ou traversant un trouble du comportement alimentaire actif, a souvent besoin d'une phase plus structurée avant de pouvoir se fier à ses signaux internes, ceux-ci étant parfois brouillés au point de ne plus être fiables du tout. Recommander l'alimentation intuitive sans discernement à quelqu'un dont les signaux de faim et de satiété sont encore désorganisés reviendrait à lâcher le volant à quelqu'un qui n'a jamais pris de leçon de conduite. C'est un accompagnement professionnel, pas un livre ou un article, qui permet de juger du bon moment pour cette transition.
+
+![Constellation : quatre des dix principes de l'alimentation intuitive, rejeter la mentalité de régime, honorer la faim, se réconcilier avec la nourriture, respecter la satiété.](<../assets/schemas/alimentation-26-principes-intuitifs.svg> "Un cadre structuré, développé par Tribole et Resch, appuyé sur plus d'une centaine d'études.")
 
 ### 26.2 Cuisiner pour les autres : un acte de soin aux effets mesurables
 

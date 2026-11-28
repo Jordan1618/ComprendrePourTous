@@ -34,6 +34,8 @@ Le choix du **régime matrimonial** compte souvent plus que le choix du mariage 
 
 Ce qui recouvre les trois : le sentiment de solidité d'une relation n'a aucune valeur juridique tant qu'il n'est pas écrit. Le droit ne lit pas les intentions, il lit les actes signés.
 
+![Trois plaques empilées de la moins à la plus protectrice : union libre, PACS et mariage, avec leurs principales conséquences juridiques.](<../../assets/schemas/amour-09-trois-statuts.svg> "Le droit ne lit pas les intentions, il lit les actes signés.")
+
 ### 9.3 L'achat immobilier à deux, hors mariage
 
 C'est la situation où les erreurs coûtent le plus cher, et elle est très fréquente.
@@ -43,6 +45,8 @@ Deux personnes non mariées qui achètent ensemble sont en **indivision**. La r�
 Deuxième règle : « nul ne peut être contraint à demeurer dans l'indivision ». Chaque indivisaire peut provoquer la vente, ce qui peut obliger l'autre à vendre un logement qu'il occupe.
 
 La parade classique est la **convention d'indivision** rédigée chez le notaire, qui fixe les quotes-parts réelles, l'occupation, la répartition des charges, et peut organiser un droit de rachat prioritaire. [Le régime de l'indivision et la possibilité d'en sortir à tout moment sont fixés par le code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006432351) (code civil, article 815 ; vérification du 7 août 2026).
+
+![Schéma en quatre étapes : indivision, quotes-parts de l'acte qui font foi, possibilité pour chacun de provoquer la vente, convention d'indivision chez le notaire.](<../../assets/schemas/amour-09-achat-indivision.svg> "Vérifier les quotes-parts avant de signer, pas après.")
 
 ### 9.4 L'argent au quotidien : trois organisations
 

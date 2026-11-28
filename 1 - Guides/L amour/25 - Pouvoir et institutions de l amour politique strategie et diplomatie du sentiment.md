@@ -20,6 +20,8 @@ En France, [le mariage civil est le seul à produire des effets juridiques ; un 
 
 Cette différence institutionnelle a des conséquences concrètes pour les couples binationaux ou interconfessionnels, déjà évoquées sous l'angle culturel ailleurs dans ce guide : un couple peut se sentir marié religieusement dans un pays et juridiquement célibataire dans un autre, ou l'inverse, ce qui complique des démarches aussi variées que le regroupement familial, l'héritage transfrontalier ou la reconnaissance d'un divorce.
 
+![Diagramme de Venn à deux ensembles, mariage civil et mariage religieux, qui peuvent se cumuler mais dont seul le civil a des effets juridiques en France.](<../../assets/schemas/amour-25-civil-religieux.svg> "Un couple peut être marié religieusement dans un pays et célibataire juridiquement dans un autre.")
+
 ### 25.3 La reconnaissance constitutionnelle du droit de se marier, très inégale selon les pays
 
 Le droit de se marier avec la personne de son choix n'est pas garanti partout de la même manière. [Selon le site de référence Equaldex, 38 pays autorisaient en 2026 le mariage entre personnes de même sexe](https://tetu.com/2024/05/17/mariage-pour-tous-gay-homo-legalisation-liste-pays-monde-homosexualite-droits-lgbt/) (état des lieux mondial cité par Têtu, 2024, actualisé ; vérification du 21 septembre 2026). [Treize des vingt-sept pays de l'Union européenne disposent d'une telle loi, la Grèce étant devenue en février 2024 le seizième État membre et le premier pays de tradition chrétienne orthodoxe à l'adopter](https://www.touteleurope.eu/societe/le-mariage-homosexuel-en-europe/) (Toute l'Europe ; vérification du 21 septembre 2026). À l'inverse, plusieurs États ont inscrit dans leur propre constitution que le mariage est réservé à l'union d'un homme et d'une femme, verrouillant juridiquement toute évolution future sans révision constitutionnelle.
@@ -35,6 +37,8 @@ Le vocabulaire de la négociation, habituellement réservé à la diplomatie ou 
 💑 **Dans le couple**
 
 Rendre une négociation explicite ne la rend pas moins amoureuse. « On n'a jamais vraiment décidé qui fait quoi, on a juste fini par le faire comme ça » est une phrase qui, dite à voix haute, ouvre presque toujours une conversation plus utile que des mois de frustration silencieuse.
+
+![Schéma en quatre étapes : chacun cède sur certains points, rien n'est dit, les positions se figent, le désaccord ressemble à un conflit de personnalité.](<../../assets/schemas/amour-25-negociation-tacite.svg> "Rendre la négociation explicite ne la rend pas moins amoureuse.")
 
 ### 25.4 bis Quand le mariage était lui-même un outil diplomatique
 

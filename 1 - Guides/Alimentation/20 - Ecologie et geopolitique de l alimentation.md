@@ -20,6 +20,8 @@ Le mécanisme précis de ces émissions dépasse la seule image du transport ou 
 
 Un levier d'action individuel a été mesuré et comparé directement à une alternative plus populaire mais moins efficace. [Déplacer moins d'un jour par semaine de calories provenant de la viande rouge et des produits laitiers vers du poulet, du poisson, des œufs ou une alimentation végétale réduit davantage les émissions que le fait d'acheter uniquement des aliments produits localement](https://www.wri.org/insights/6-pressing-questions-about-beef-and-climate-change-answered) — un résultat qui contredit une intuition répandue sur l'efficacité du « manger local ».
 
+![Constellation autour de l'élevage : 14,5 % des émissions mondiales, le bœuf à 3 milliards de tonnes équivalent CO2, le méthane, la fermentation entérique, la déforestation.](<../../assets/schemas/alimentation-20-elevage-climat.svg> "La viande est le premier poste d'émissions de l'alimentation.")
+
 ### 20.2 La géopolitique alimentaire : quelques centrales pour tout le réseau mondial
 
 Au-delà de l'écologie, l'approvisionnement alimentaire mondial reste vulnérable à des tensions géopolitiques concentrées sur un nombre restreint de pays exportateurs. [Les conflits géopolitiques perturbent la circulation mondiale des denrées de base, entraînant des flambées de prix, une réduction des flux d'exportation et une volatilité accrue des chaînes d'approvisionnement](https://www.nature.com/nature-index/topics/l4/food-security-implications-of-geopolitical-conflicts). L'ampleur de la dépendance mondiale envers une poignée de pays exportateurs illustre concrètement ce risque. [36 des 55 pays déjà en crise alimentaire dépendent des exportations de l'Ukraine et de la Russie ; les perturbations affectant les exportations de céréales de la mer Noire ont démontré comment des chaînes d'approvisionnement concentrées peuvent amplifier un risque systémique](https://www.cfr.org/articles/hunger-warfare-and-a-fertilizer-crisis-are-straining-global-food-supplies) — deux centrales qui alimentent 36 foyers déjà fragiles, sans aucune source de secours.
@@ -35,6 +37,8 @@ Le réseau électrique le plus robuste n'est pas celui qui dépend d'une seule c
 - Retenez que l'impact climatique de la viande ne se limite pas au transport ou à l'élevage lui-même : la déforestation associée à l'élevage bovin, notamment en Amérique du Sud, en constitue une part majeure et souvent oubliée.
 - Comprenez qu'une hausse soudaine du prix du pain ou des céréales dans un pays donné peut avoir une origine géopolitique lointaine plutôt qu'une cause locale : la concentration des exportations mondiales de blé rend ce type de choc particulièrement probable.
 - Retenez que l'alimentation n'est jamais un sujet purement technique ou individuel : elle relie directement le contenu d'une assiette aux grands équilibres écologiques et géopolitiques mondiaux, un fil qui prolonge le paradoxe gaspillage/faim du chapitre précédent.
+
+![Schéma en quatre étapes : des exportateurs concentrés, un conflit en mer Noire, des prix en flambée, et 36 des 55 pays déjà en crise alimentaire touchés.](<../../assets/schemas/alimentation-20-dependance-ble.svg> "Une chaîne concentrée amplifie un risque systémique.")
 
 ## Sources vérifiables
 

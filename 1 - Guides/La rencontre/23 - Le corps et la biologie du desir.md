@@ -55,6 +55,8 @@ Un point souvent négligé : testostérone et ocytocine ne s'opposent pas simple
 
 La baisse de testostérone associée à la mise en couple n'est pas un problème à corriger, c'est une adaptation documentée dans plusieurs espèces, cohérente avec un investissement accru dans la relation plutôt que dans la recherche de nouveaux partenaires. Ce mécanisme rejoint ce qui est développé sur le basculement dopamine/ocytocine dans le chapitre [Ce que le cerveau décide avant vous](<01 - Ce que le cerveau decide avant vous.md>).
 
+![Trois niveaux superposés du plus au moins établi : hormones aux rôles documentés, odeur et complexe d'histocompatibilité comme piste débattue, phéromones humaines sans preuve solide.](<../../assets/schemas/rencontre-23-niveaux-de-preuve.svg> "Un domaine où la nuance protège contre les raccourcis commerciaux.")
+
 ### 23.5 Le signal le plus souvent mal interprété : l'angle évolutionniste
 
 [L'étude de référence menée par David Buss sur 37 cultures et plus de 10 000 participants a documenté des régularités interculturelles : dans la grande majorité des échantillons, les femmes valorisaient davantage les ressources financières potentielles d'un partenaire, tandis que les hommes valorisaient davantage la jeunesse et des indices de fertilité perçus](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/sex-differences-in-human-mate-preferences-evolutionary-hypotheses-tested-in-37-cultures/0E112ACEB2E7BC877805E3AC11ABC889) (Buss, « Sex differences in human mate preferences », *Behavioral and Brain Sciences*, 1989 ; vérification du 25 septembre 2026). Cette étude, déjà citée au chapitre 1 pour son constat général, mérite ici un complément important, souvent absent des résumés qui circulent, un débat scientifique à part entière qui mérite d'être posé comme tel plutôt que résumé en une phrase.
@@ -78,6 +80,8 @@ Une autre observation, moins commentée, concerne le contexte de la première re
 - Fixer une limite personnelle avant la soirée, pas pendant : une fois la myopie alcoolique installée, c'est justement la capacité à évaluer le risque qui se réduit en premier.
 - Prévenir un proche de l'endroit et de l'heure prévue d'un rendez-vous accompagné d'alcool, indépendamment de la confiance ressentie envers la personne rencontrée, en cohérence avec les réflexes de sécurité détaillés au chapitre [Sécurité et cadre légal](<08 - Securite et cadre legal.md>).
 - Se rappeler que le consentement donné sous myopie alcoolique reste un sujet juridiquement et éthiquement complexe : en cas de doute sur la capacité de l'autre à consentir pleinement, s'abstenir est le seul réflexe défendable.
+
+![Quatre étapes de gauche à droite : alcool, fenêtre d'attention rétrécie, risque différé ignoré, décision facilitée par le contexte.](<../../assets/schemas/rencontre-23-myopie-alcoolique.svg> "Fixer sa limite avant la soirée, pas pendant.")
 
 ### 23.7 Un dernier réglage : la chronobiologie du désir
 

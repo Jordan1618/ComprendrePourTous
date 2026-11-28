@@ -22,6 +22,8 @@ La recherche animale éclaire le mécanisme biologique qui sous-tend cet effet a
 - Reconnaître qu'une envie précise d'aliments sucrés ou gras en période de stress n'est pas un manque de volonté, mais une réponse physiologique de régulation du cortisol documentée par la recherche.
 - Ne pas culpabiliser après un épisode ponctuel d'alimentation émotionnelle : c'est le schéma répété et non conscientisé qui pose problème (déjà abordé sous l'angle de la rigidité au chapitre 14), pas l'épisode isolé.
 
+![Schéma en trois étapes : le stress pousse vers des aliments riches en sucres et graisses saturées, qui diminuent le cortisol et le stress perçu.](<../../assets/schemas/alimentation-22-stress-nourriture.svg> "Les aliments réconfortants soulagent vraiment, surtout les personnes les plus stressées.")
+
 ### 22.2 L'autre sens de l'autoroute : quand le microbiote influence directement l'humeur
 
 La section précédente décrivait le trafic dans le sens cerveau vers intestin. Dans l'autre sens, la composition du microbiote intestinal, déjà présentée au chapitre 8 pour son rôle digestif, influence directement des mécanismes cérébraux liés à l'humeur. [La dépression est de plus en plus associée au microbiote intestinal à travers l'axe microbiote-intestin-cerveau, des données émergentes l'établissant comme un déterminant critique dans la pathogenèse de la dépression](https://pubmed.ncbi.nlm.nih.gov/40690011/). Cette communication passe par des voies physiologiques précises et identifiées. [Les mécanismes clés incluent la modulation microbienne des niveaux de sérotonine, de dopamine et de GABA, l'inflammation systémique, la dérégulation de l'axe hypothalamo-hypophyso-surrénalien, et la signalisation par le nerf vague, qui constitue l'épine dorsale de cet axe bidirectionnel entre le microbiote intestinal et le système nerveux central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12507892/).
@@ -38,6 +40,8 @@ L'axe intestin-cerveau explique une part du lien entre alimentation et humeur, p
 - Ne jamais dissocier complètement alimentation et santé mentale : l'axe intestin-cerveau montre que la composition du microbiote (largement influencée par les fibres, déjà détaillées au chapitre 8) a un effet mesuré sur des marqueurs de l'humeur, indépendamment de tout effet psychologique du repas lui-même.
 - Retenir que ce chapitre boucle une boucle avec le chapitre 8 : les fibres nourrissent un microbiote qui, à son tour, participe à la régulation de l'humeur — un exemple concret de la façon dont ce guide relie systématiquement physiologie et vécu psychologique.
 - Face à une alimentation émotionnelle répétée ou à des troubles de l'humeur qui semblent liés à l'alimentation, ne pas hésiter à consulter un professionnel de santé mentale en complément d'un accompagnement nutritionnel : les deux dimensions sont désormais documentées comme interconnectées, pas indépendantes.
+
+![Constellation : quatre voies de l'axe microbiote-intestin-cerveau, les neurotransmetteurs, l'inflammation, l'axe du stress et le nerf vague.](<../../assets/schemas/alimentation-22-axe-intestin-cerveau.svg> "Le microbiote influence l'humeur par plusieurs voies physiologiques.")
 
 ## Sources vérifiables
 

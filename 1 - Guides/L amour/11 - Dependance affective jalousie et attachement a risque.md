@@ -14,6 +14,8 @@ licence: "CC BY 4.0"
 
 Un système d'alarme domestique bien réglé se déclenche quand une vraie menace se présente, et reste silencieux le reste du temps. Un système mal calibré se déclenche pour un courant d'air, ou pire, reste muet pendant un vrai cambriolage. La jalousie, l'attachement et la dépendance affective sont, à la base, des systèmes de détection de menace pour le lien. La question qui distingue le sain du problématique n'est presque jamais « le système existe-t-il », il existe chez tout le monde, mais « est-il bien calibré ».
 
+![Constellation autour des systèmes de détection de menace pour le lien : jalousie, dépendance affective, attachement évitant et attachement désorganisé.](<../../assets/schemas/amour-11-alarmes-du-lien.svg> "La question n'est pas si l'alarme existe, mais si elle est bien calibrée.")
+
 ### 11.2 La jalousie, une fonction évolutive documentée
 
 La jalousie a longtemps été présentée comme un simple défaut de caractère. La recherche en psychologie évolutionniste raconte autre chose. [Une série d'études menées par David Buss et ses collègues a montré que les hommes rapportent davantage de jalousie face à une infidélité sexuelle de leur partenaire, tandis que les femmes en rapportent davantage face à une infidélité émotionnelle, un écart retrouvé de façon robuste sur des mesures déclaratives comme physiologiques](https://pubmed.ncbi.nlm.nih.gov/1420958/) (Buss, Larsen, Westen & Semmelroth, *Psychological Science*, 1992 ; vérification du 21 septembre 2026). L'interprétation proposée : les deux sexes n'ont pas fait face historiquement au même risque reproductif en cas d'infidélité du partenaire, d'où deux formes de vigilance différemment calibrées. Cette lecture reste débattue dans la littérature, notamment sur l'ampleur réelle de l'écart selon les méthodes de mesure, mais l'existence d'une fonction protectrice de la jalousie, elle, est largement reconnue.
@@ -40,6 +42,8 @@ Le repère pratique le plus utile n'est pas « combien j'aime » mais « qu'est-
 - Nommer le besoin d'espace avant qu'il ne s'exprime par un silence ou une disparition, qui seront lus, à tort ou à raison, comme un rejet.
 
 Ce point mérite d'être répété sans détour, pour les deux sexes également : un homme peut être aussi dépendant, évitant ou désorganisé qu'une femme, et l'attachement à risque n'appartient à aucun genre en particulier, même si le vécu et l'expression diffèrent parfois selon les rôles sociaux attendus de chacun.
+
+![Cycle en trois étapes : l'un se rapproche, l'autre recule, chacun voit ses pires craintes confirmées, puis le mouvement recommence.](<../../assets/schemas/amour-11-effet-miroir.svg> "Ni l'un ni l'autre n'a dit quelque chose de faux sur ses intentions.")
 
 ### 11.5 Amour obsessionnel et frontière avec le TOC
 

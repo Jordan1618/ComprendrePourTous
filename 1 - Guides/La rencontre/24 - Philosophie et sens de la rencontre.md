@@ -27,6 +27,8 @@ Ce qui est en revanche observable empiriquement, ce n'est pas la nature métaphy
 - Se rappeler qu'une rencontre qui « semble écrite » l'est souvent parce que vos trajectoires se croisent structurellement, pas parce qu'une force extérieure l'a organisée : cette lucidité n'enlève rien à l'émotion vécue.
 - Face à l'expression fréquente « ça arrive quand on ne le cherche plus », garder en tête qu'elle décrit un biais de mémoire courant, on retient les rencontres qui confirment cette idée et on oublie celles qui la contredisent, plutôt qu'une loi psychologique démontrée.
 
+![Diagramme de Venn à deux ensembles : la part du hasard, qui croise votre route, et la part qui vous appartient, comment vous vous présentez, choisissez et réagissez, qui se recouvrent dans la rencontre.](<../../assets/schemas/rencontre-24-de-et-joueur.svg> "Une immense part de hasard, et une part entièrement à soi.")
+
 ### 24.3 L'éthique du choix face à l'abondance de partenaires potentiels
 
 L'angle éthique le plus directement actionnable de ce chapitre concerne un problème récent : que devient le choix moral quand les options disponibles ne sont plus une poignée de personnes croisées dans un cercle restreint, mais des centaines de profils accessibles en quelques glissements de doigt.
@@ -67,6 +69,8 @@ Cette distinction change concrètement le rapport au rejet. Un rejet n'est pas l
 - Avant d'envoyer un message ou de se rendre à un rendez-vous, se demander : « ai-je fait, de mon côté, ce qui dépend entièrement de moi ? » Si oui, la suite appartient à l'autre, pas à vous.
 - Après un rejet, séparer explicitement les deux catégories : ce que vous avez contrôlé, votre présentation, votre honnêteté, et ce que vous n'avez jamais contrôlé, la réponse de l'autre. Ruminer la seconde catégorie ne change rien et coûte de l'énergie inutilement.
 - Ne pas confondre stoïcisme et indifférence : l'école stoïcienne ne recommande pas de ne rien ressentir, elle recommande de ne pas fonder son équilibre sur ce qui échappe à sa volonté.
+
+![Schéma en arbre : face à l'attente et au rejet, ce qui dépend de soi, honnêteté, effort, comportement, et ce qui n'en dépend pas, la réponse et le choix de l'autre.](<../../assets/schemas/rencontre-24-dichotomie-controle.svg> "Ruminer ce qu'on ne contrôle pas coûte de l'énergie pour rien.")
 
 ### 24.6 Existentialisme : la rencontre comme choix qui engage
 

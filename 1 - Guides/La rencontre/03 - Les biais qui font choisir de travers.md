@@ -18,6 +18,8 @@ Choisir quelqu'un fonctionne pareil. Vous n'évaluez pas une personne : vous év
 
 Ce chapitre liste les biais dont l'effet est le plus documenté et le plus coûteux en matière de rencontre. L'objectif n'est pas de les éliminer — c'est hors de portée — mais de savoir où ils frappent, pour ajouter une vérification là où elle compte. [Amos Tversky et Daniel Kahneman ont montré que le jugement en situation d'incertitude s'appuie sur des raccourcis systématiques plutôt que sur une analyse exhaustive](https://www.jstor.org/stable/1738360) (Tversky & Kahneman, « Judgment under uncertainty: heuristics and biases », *Science*, 1974 ; vérification du 7 août 2026).
 
+![Schéma en étoile : au centre, ce que l'attention éclaire, relié à six biais : halo, confirmation, sur-confiance, coût engagé, idéalisation à distance et disponibilité.](<../../assets/schemas/rencontre-03-six-biais.svg> "Les six biais les plus coûteux en matière de rencontre.")
+
 ### 3.2 L'effet de halo : une qualité qui contamine tout le reste
 
 C'est le biais le mieux établi en psychologie sociale, décrit par Edward Thorndike dès 1920. Une caractéristique positive saillante déteint sur l'évaluation de caractéristiques qui n'ont rien à voir.
@@ -37,6 +39,8 @@ Exemple typique. Vous avez décidé que la personne est bienveillante. Elle est 
 Le même comportement reçoit deux lectures opposées selon l'hypothèse de départ. Et comme l'hypothèse de départ a été formée en une fraction de seconde sur des données minimales, tout l'édifice repose sur presque rien.
 
 **Le correctif concret** : cherchez activement l'information contraire. Pas en doutant de tout, mais en posant une question précise : **« qu'est-ce que j'ai vu qui ne colle pas avec ce que je pense de cette personne ? »** Si vous ne trouvez rien du tout après plusieurs rencontres, ce n'est pas qu'il n'y a rien : c'est que vous ne regardez pas. [Raymond Nickerson a passé en revue plusieurs décennies de recherche sur le biais de confirmation et montré son caractère quasi systématique dans le jugement humain](https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf) (Nickerson, « Confirmation bias: a ubiquitous phenomenon in many guises », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
+
+![Schéma en arbre : un même comportement, être sec avec un serveur, reçoit deux lectures opposées selon l'hypothèse de départ.](<../../assets/schemas/rencontre-03-meme-comportement.svg> "Le biais de confirmation lit le même fait dans deux sens.")
 
 ### 3.4 La sur-confiance dans ses propres critères
 

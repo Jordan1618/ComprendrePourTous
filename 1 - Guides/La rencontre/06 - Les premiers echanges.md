@@ -18,6 +18,8 @@ Deux façons de tomber. Monter quatre marches d'un coup : raconter son divorce o
 
 Ce qui crée du lien, c'est **la réciprocité progressive**, pas l'intensité de ce qui est dit. [Cette progression correspond à la théorie de la pénétration sociale d'Irwin Altman et Dalmas Taylor, selon laquelle l'intimité se construit par un dévoilement de soi progressif et réciproque](https://archive.org/details/socialpenetratio00altm) (Altman & Taylor, *Social Penetration: The Development of Interpersonal Relationships*, Holt, Rinehart and Winston, 1973 ; vérification du 7 août 2026).
 
+![Schéma en arbre : trois façons de se dévoiler, quatre marches d'un coup, ne jamais monter, ou la réciprocité progressive qui crée du lien.](<../../assets/schemas/rencontre-06-escalier.svg> "Le rythme compte autant que le contenu.")
+
 ### 6.2 Le résultat le plus solide sur la question
 
 C'est l'un des rares protocoles expérimentaux à avoir produit un effet net sur la proximité entre inconnus. Arthur Aron et ses collègues ont fait échanger des paires d'inconnus pendant environ trois quarts d'heure autour d'une série de questions **progressivement plus personnelles**, en comparant à des paires ayant discuté de sujets superficiels. [Le groupe à dévoilement croissant rapportait un sentiment de proximité nettement supérieur](https://journals.sagepub.com/doi/10.1177/0146167297234003) (Aron et coll., *Personality and Social Psychology Bulletin*, 1997 ; vérification du 6 août 2026).
@@ -47,6 +49,8 @@ Cinq reformulations rendent presque n'importe quelle question exploitable.
 **Poser la deuxième question.** La plupart des conversations changent de sujet après une réponse. Rester une question de plus sur le même sujet est ce qui distingue une conversation d'un échange d'informations.
 
 **Se souvenir et revenir.** Mentionner à la rencontre suivante quelque chose de mineur dit la fois d'avant produit un effet considérable, parce que c'est une preuve d'attention non simulable. [La réactivité perçue — le fait de se sentir compris, validé et pris en compte — est un facteur central de la construction de l'intimité dans les échanges](https://www.researchgate.net/publication/347687013_Intimacy_as_an_interpersonal_process) (Reis & Shaver, « Intimacy as an interpersonal process », dans *Handbook of Personal Relationships*, Wiley, 1988 ; vérification du 7 août 2026).
+
+![Trois gestes d'écoute de gauche à droite : reprendre le mot exact, poser la deuxième question, se souvenir et revenir.](<../../assets/schemas/rencontre-06-trois-gestes.svg> "Écouter est une action observable, pas une attitude.")
 
 ### 6.5 Les signaux non verbaux, sans surinterprétation
 

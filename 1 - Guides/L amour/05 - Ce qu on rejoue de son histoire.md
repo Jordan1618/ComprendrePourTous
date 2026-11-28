@@ -24,6 +24,8 @@ Cette grille a une propriété redoutable : elle **s'auto-confirme**. Quelqu'un 
 
 C'est ce qui explique pourquoi les schémas se répètent avec des partenaires différents. Ce n'est pas de la malchance dans le recrutement. C'est une grille de lecture qui produit les mêmes interprétations, donc les mêmes réactions, donc des issues comparables. [Une revue historique retrace la formulation de ce concept par Bowlby et sa validation empirique ultérieure](http://www.psychology.sunysb.edu/attachment/online/inge_origins.pdf) (Bretherton, *Developmental Psychology*, 1992 ; vérification du 7 août 2026).
 
+![Cycle en cinq étapes : un délai de réponse est lu comme un abandon, provoque reproches et retrait, rend le départ plus probable et renforce la grille de lecture.](<../../assets/schemas/amour-05-grille-auto-confirmee.svg> "Les mêmes interprétations produisent les mêmes réactions, d'un partenaire à l'autre.")
+
 ### 5.3 La répétition familiale, sans caricature
 
 L'idée qu'on « épouse son père » ou « sa mère » est une simplification. Ce qui se répète est plus subtil et mieux documenté : ce n'est pas un physique ni un métier, c'est une **dynamique** et un **rôle**.
@@ -35,6 +37,8 @@ Trois formes fréquentes, décrites par leur mécanisme.
 **La réparation par procuration.** Chercher chez un partenaire ce qu'un parent n'a pas donné, et lui demander implicitement de réparer quelque chose d'antérieur à lui. Cette attente est structurellement impossible à satisfaire, ce qui produit une déception récurrente que le partenaire ne comprend pas.
 
 **L'inversion du rôle.** Avoir occupé enfant une place d'adulte — soutenir un parent fragile, arbitrer les conflits — et reprendre automatiquement ce rôle en couple : être celui qui gère, qui apaise, qui prend en charge. Cela fonctionne, jusqu'au moment où l'épuisement arrive. [Une méta-analyse a établi une transmission mesurable des représentations d'attachement entre les parents et leurs enfants](https://pubmed.ncbi.nlm.nih.gov/7777645/) (van IJzendoorn, *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
+
+![Constellation autour de l'idée de dynamique et de rôle : la répétition du familier, la réparation par procuration et l'inversion du rôle.](<../../assets/schemas/amour-05-trois-repetitions.svg> "Ce n'est ni un physique ni un métier qui se répète, mais une dynamique.")
 
 ### 5.4 Ce qui distingue une explication d'une excuse
 

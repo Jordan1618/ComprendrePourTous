@@ -18,6 +18,8 @@ Le régime agricole, qui structure aujourd'hui presque toute l'alimentation huma
 
 Contrairement à une image souvent centrée sur la viande, ce régime préagricole reposait en réalité largement sur les végétaux. [Il était très varié, saisonnier et localisé, composé de gibier sauvage, de poisson, de fruits, de légumes, de noix et de racines ; chez le peuple !Kung, les aliments végétaux fournissaient 60 à 80 % du régime annuel en poids, la viande étant un mets d'exception plutôt qu'un aliment de base](https://www.nationalgeographic.com/foodfeatures/evolution-of-diet/). Des recherches récentes confirment ce constat pour des populations spécifiques. [Des données isotopiques ont montré que des chasseurs-cueilleurs du Paléolithique supérieur en Afrique du Nord avaient un régime fortement végétal, plusieurs milliers d'années avant l'avènement de l'agriculture](https://theconversation.com/hunter-gatherer-diets-werent-always-heavy-on-meat-morocco-study-reveals-a-plant-based-diet-230950).
 
+![Schéma en fourche : le régime des chasseurs-cueilleurs mêlait gibier, poisson et végétaux, avec 60 à 80 % de végétaux chez les !Kung et un régime fortement végétal en Afrique du Nord.](<../../assets/schemas/alimentation-15-regime-prehistorique.svg> "Il n'y a jamais eu un seul menu humain originel.")
+
 ### 15.2 22h48 : la révolution agricole change tout en une heure d'horloge
 
 Le basculement vers l'agriculture, bien qu'occupant une portion minuscule de la journée entière, a radicalement transformé les sociétés humaines en très peu de temps. [Cette transition, appelée néolithisation, est l'une des révolutions alimentaires les plus importantes de l'histoire humaine ; pratiquée de façon sporadique pendant les 13 000 dernières années et largement établie depuis seulement 7 000 ans, elle a alimenté une croissance démographique mondiale de 4 millions à 7 milliards d'habitants depuis 10 000 avant notre ère](https://foodsystemprimer.org/production/history-of-agriculture). Une heure d'horloge a suffi à faire passer l'espèce d'un mode de vie à un autre, de façon quasi irréversible.
@@ -36,6 +38,8 @@ L'horloge de 24 heures pourrait laisser croire qu'un seul régime « authentique
 - Relativisez l'idée d'un régime alimentaire humain « naturel » figé : l'alimentation humaine a radicalement changé au moins deux fois, et le régime préagricole lui-même variait fortement selon les régions et les époques.
 - Retenez que l'ultra-transformation, souvent présentée comme un simple prolongement de la conservation traditionnelle, correspond à une rupture technique récente et qualitativement différente, née d'une échelle industrielle et chimique inédite.
 - Gardez ce repère historique en tête pour la suite du guide : les prochains chapitres montreront comment cette histoire longue façonne encore aujourd'hui la façon de partager un repas, les interdits alimentaires et l'industrie agroalimentaire elle-même.
+
+![Frise : 200 000 ans de chasse et cueillette, révolution agricole il y a 10 000 à 12 000 ans, conserve d'Appert en 1810, aliments ultra-transformés à l'époque récente.](<../../assets/schemas/alimentation-15-frise.svg> "Agriculture puis industrialisation ont transformé l'alimentation sur un temps très court.")
 
 ## Sources vérifiables
 

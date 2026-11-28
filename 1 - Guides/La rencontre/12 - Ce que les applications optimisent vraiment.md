@@ -22,6 +22,8 @@ Une application de rencontre gratuite ou freemium ne vend pas des rencontres ré
 
 Une rencontre réussie qui débouche sur un couple stable est, du point de vue strictement économique de la plateforme, la perte d'un utilisateur payant. Cette tension structurelle ne signifie pas que les applications cherchent délibérément à saboter les rencontres, mais elle explique pourquoi les mécaniques de gamification (notifications, likes limités, boost payant) ressemblent tant à celles des réseaux sociaux, développées plus en détail dans le guide [Réseaux sociaux](<../Reseaux sociaux/README.md>). [Une recherche combinant entretiens et analyse systématique de trente applications sérieuses documente des utilisateurs qui décrivent une expérience manipulatrice et épuisante émotionnellement, proche de l'addiction ressentie sur les réseaux sociaux classiques](https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/5_3_2/189) (Weizenbaum Journal of the Digital Society, « Dark Patterns and Addictive Designs », 2023 ; vérification du 18 septembre 2026).
 
+![Trois étapes de gauche à droite : application gratuite ou freemium, vente d'attention et d'abonnements, un couple stable signifie un utilisateur payant perdu.](<../../assets/schemas/rencontre-12-economie-attention.svg> "Une tension structurelle entre rencontre réussie et modèle économique.")
+
 ### 12.3 La surcharge cognitive du swipe : décider en une fraction de seconde, encore et encore
 
 Le geste du swipe transforme une décision normalement lente et multicritère (est-ce que cette personne me correspond) en une décision binaire et quasi instantanée, répétée des dizaines voire des centaines de fois par session. Ce format a une conséquence directe sur ce qui est réellement évalué : en l'absence de temps pour traiter une information complexe, le cerveau retombe sur les heuristiques les plus rapides, essentiellement visuelles.
@@ -47,6 +49,8 @@ Ce résultat a une portée pratique directe : aucun algorithme, aussi sophistiqu
 👁️ **Vu de l'autre côté**
 
 Beaucoup d'utilisateurs vivent l'échec d'un match qui semblait pourtant parfait sur le papier comme une preuve que l'application les a mal évalués, ou pire, comme une preuve qu'il y aurait un problème chez eux. La recherche dit autre chose : ce n'est l'échec de personne, c'est la limite structurelle de toute prédiction de désir avant contact réel. On continue de chercher une explication rationnelle à un échec qui n'a, en réalité, jamais été prévisible dès le départ.
+
+![Schéma en arbre : à partir de plus de cent traits déclarés, l'apprentissage automatique prédit modestement les tendances générales mais pas l'attirance pour une personne précise.](<../../assets/schemas/rencontre-12-limite-algorithme.svg> "Le matching réduit le bassin, il ne remplace pas la rencontre.")
 
 ### 12.6 Le plat mystère de la carte : phéromones et mythe scientifique
 

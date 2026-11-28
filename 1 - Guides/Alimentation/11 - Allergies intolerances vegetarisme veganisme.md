@@ -18,6 +18,8 @@ La confusion entre allergie et intolérance est fréquente, alors que les deux r
 
 L'intolérance au lactose illustre bien cette distinction et son ampleur mondiale. [Causée par un déficit en lactase, l'enzyme qui décompose le lactose, elle est la réaction alimentaire indésirable la plus fréquente au monde, avec une prévalence mondiale estimée entre 57 et 65 %](https://pmc.ncbi.nlm.nih.gov/articles/PMC12029945/). Cette prévalence varie énormément selon l'origine géographique. [Elle touche plus de 90 % des adultes dans certaines communautés d'Asie de l'Est, contre seulement environ 5 % des personnes d'origine nord-européenne](https://www.uniteddigestive.com/food-intolerances-vs-food-allergies-understanding-the-difference/). Les allergies, elles, touchent une part plus restreinte mais en augmentation. [Elles touchent environ 6 à 8 % des enfants de moins de trois ans et jusqu'à 3 % des adultes ; leur prévalence chez les enfants a augmenté de 50 % entre 1997 et 2011](https://www.mayoclinic.org/diseases-conditions/food-allergy/expert-answers/food-allergy/faq-20058538).
 
+![Diagramme de Venn : l'allergie relève du système immunitaire, l'intolérance de la digestion ; toutes deux sont des réactions alimentaires indésirables.](<../../assets/schemas/alimentation-11-allergie-intolerance.svg> "Deux mécanismes différents, avec une gravité très différente.")
+
 ### 11.2 Végétarisme et véganisme : des carences prévisibles, pas une fatalité
 
 Les régimes végétariens et surtout végans exposent à un risque de carence documenté sur plusieurs nutriments précis, déjà évoqué au chapitre 6, mais qui mérite d'être détaillé pour être réellement anticipé. [Les personnes suivant un régime végan ou végétarien présentent un risque accru de carences, en particulier en protéines, vitamine B12, fer, calcium, zinc, oméga-3 et vitamine D, largement attribuable à la densité plus faible de certains nutriments dans les aliments végétaux](https://pmc.ncbi.nlm.nih.gov/articles/PMC10180846/).
@@ -33,6 +35,8 @@ Contrairement à « actually » et « actuellement », dont la confusion n'a jam
 - Face à un doute sur une réaction alimentaire, orientez vers un diagnostic médical précis plutôt que vers une éviction alimentaire large et non ciblée : les deux mécanismes appellent des prises en charge différentes.
 - Si vous êtes végane, considérez la supplémentation en vitamine B12 comme non négociable plutôt que facultative : c'est le seul nutriment de cette liste pour lequel aucune source végétale fiable n'existe.
 - Associez systématiquement les sources de fer végétal à un aliment riche en vitamine C (agrumes, poivron, kiwi) pour en améliorer l'absorption, plus faible que celle du fer animal. Ces risques ne remettent pas en cause les bénéfices du régime végétalien vus au chapitre 6 : ils appellent une planification rigoureuse, pas un renoncement.
+
+![Diagramme en barres : environ 10 % d'absorption pour le fer végétal, 25 à 30 % pour le fer animal.](<../../assets/schemas/alimentation-11-absorption-fer.svg> "Le fer végétal est moins bien absorbé, d'où l'intérêt de l'associer à la vitamine C.")
 
 ## Sources vérifiables
 

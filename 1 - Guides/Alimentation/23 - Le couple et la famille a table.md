@@ -18,6 +18,8 @@ Un baromètre ne se contente pas d'indiquer le temps qu'il fait : sur certains m
 
 Les désaccords alimentaires, lorsqu'ils sont fréquents, ont un effet mesuré sur la santé des deux partenaires, pas seulement sur l'ambiance du repas — le baromètre, ici, tapote dans le mauvais sens. [Des rapports plus fréquents de désaccords de couple sur la nutrition étaient associés à une moins bonne alimentation pour les deux partenaires, via des symptômes dépressifs plus élevés](https://ifstudies.org/blog/are-couples-who-eat-together-happier-together). Un facteur souvent négligé aggrave ces tensions potentielles. [L'utilisation du téléphone pendant les repas partagés réduit significativement la satisfaction relationnelle et augmente les conflits entre partenaires](https://ifstudies.org/blog/are-couples-who-eat-together-happier-together) — un constat qui rejoint la « technoférence » déjà documentée ailleurs dans ce projet à propos du sommeil en couple.
 
+![Diagramme en barres : 67 % des couples qui mangent ensemble obtiennent le score de bonheur relationnel le plus élevé, contre 58 % de ceux qui mangent séparément.](<../../assets/schemas/alimentation-23-couples-repas.svg> "Partager ses repas va avec une plus grande satisfaction de couple.")
+
 ### 23.2 Les enfants difficiles à table : un phénomène qui touche l'ensemble de la famille
 
 La sélectivité alimentaire chez l'enfant dépasse largement le simple caprice ponctuel et pèse concrètement sur l'ensemble de la dynamique familiale. [Elle peut entraîner des inquiétudes parentales, des conflits au moment des repas et de la culpabilité parentale ; ces comportements peuvent causer un stress considérable dans les relations familiales, et ont été identifiés comme un frein à l'organisation même de repas familiaux](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10975900/).
@@ -35,6 +37,8 @@ Multiplier les repas partagés en couple ou en famille ne résout pas, à lui se
 - Face à un désaccord alimentaire récurrent en couple, traitez-le explicitement comme un sujet de discussion à part entière plutôt que de laisser la tension s'accumuler silencieusement : les données montrent un effet réel sur l'alimentation des deux personnes, via l'humeur.
 - Face à un enfant sélectif, privilégiez l'exposition répétée sans pression et la modélisation (manger soi-même l'aliment refusé avec plaisir visible) plutôt que la contrainte ou le laisser-faire total.
 - Alignez explicitement les deux parents sur une stratégie commune face à la sélectivité alimentaire d'un enfant : le désaccord de coparentalité est lui-même identifié comme un facteur aggravant, indépendamment de la stratégie choisie.
+
+![Schéma en fourche : la sélectivité alimentaire pèse sur la famille, dépend du style parental, se travaille par l'exposition répétée et l'exemple, et persiste parfois à l'âge adulte.](<../../assets/schemas/alimentation-23-selectivite.svg> "Une intervention précoce et cohérente entre les parents compte.")
 
 ## Sources vérifiables
 

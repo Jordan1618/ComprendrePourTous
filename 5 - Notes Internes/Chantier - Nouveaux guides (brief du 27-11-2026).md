@@ -105,3 +105,5 @@ Demande : au moins 1 ou 2 schémas par chapitre dans chaque guide existant (452 
 État des schémas (28/11/2026) : faits L'amitié (50), Le sommeil (32), Les émotions (40), Réseaux sociaux (40). Reste : Massage professionnel, Pour Nous, IST, Alimentation, L'amour, La rencontre, Les nouvelles compositions familiales, Maladie grave et handicap, Psychologie de la personnalité, Pour Lui, Pour Elle, Questions et communication.
 
 Mise à jour schémas (28/11/2026) : faits aussi Massage professionnel (42), Pour Nous (50), IST (50). Total 304 schémas sur 7 guides. Reste : Alimentation, L'amour, La rencontre, Les nouvelles compositions familiales, Maladie grave et handicap, Psychologie de la personnalité, Pour Lui, Pour Elle, Questions et communication.
+
+Mise à jour schémas (28/11/2026) : faits aussi Alimentation (52), L'amour (56), La rencontre (56). Total 468 schémas sur 10 guides. Reste : Les nouvelles compositions familiales, Maladie grave et handicap, Psychologie de la personnalité, Pour Lui, Pour Elle, Questions et communication.

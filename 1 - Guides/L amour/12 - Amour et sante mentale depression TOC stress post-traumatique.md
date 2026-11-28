@@ -43,6 +43,8 @@ Ce fait a une conséquence relationnelle directe et rarement discutée francheme
 - Parler ouvertement d'un changement de désir lié à un traitement plutôt que de laisser le partenaire construire sa propre explication, presque toujours plus inquiétante que la réalité pharmacologique.
 - Ne jamais arrêter un traitement psychotrope pour préserver la vie sexuelle du couple sans en parler d'abord au médecin prescripteur : le risque de rechute dépasse largement le bénéfice espéré.
 
+![Barres sur la part des personnes traitées par ISRS qui ont des dysfonctions sexuelles : 30 %, 50 % et jusqu'à 73 % selon les études.](<../../assets/schemas/amour-12-isrs-libido.svg> "Une baisse de libido sous traitement est le plus souvent un effet pharmacologique, pas un rejet.")
+
 ### 12.5 L'alexithymie, ou aimer sans savoir le dire
 
 L'alexithymie désigne une difficulté à identifier et à nommer ses propres émotions, alors même qu'elles sont bien ressenties dans le corps. [Une étude de l'Université du Missouri a montré que l'alexithymie constitue un prédicteur significatif d'insatisfaction conjugale, y compris chez le partenaire qui n'est lui-même pas alexithymique et qui souffre du manque de validation émotionnelle](https://alexithymiatest.com/fr/blog/alexithymia-in-relationships-using-test-results-to-improve-communication) (Frye-Cox, Université du Missouri, synthèse de recherche ; vérification du 21 septembre 2026). Le trouble concernerait environ 10 % de la population générale selon les instruments de mesure utilisés.
@@ -52,6 +54,8 @@ Le décalage typique en couple : une personne alexithymique ressent bien l'amour
 ### 12.6 Quand le TOC s'installe sur le couple
 
 Le trouble obsessionnel compulsif, déjà croisé au [chapitre 11](<11 - Dependance affective jalousie et attachement a risque.md>) pour sa parenté biochimique avec le tout début d'un amour naissant, peut aussi s'installer durablement sur la relation elle-même, sous une forme connue des cliniciens sous le nom de TOC relationnel. Il se manifeste par des doutes intrusifs et répétitifs sur la relation (« est-ce que je l'aime vraiment », « est-ce le bon partenaire ») qui ne se résolvent jamais malgré les réassurances obtenues, suivies de vérifications compulsives, demander encore, comparer encore, analyser chaque micro-signal. La différence avec un doute ordinaire de couple tient à la répétition sans fin et à l'absence de soulagement durable après chaque réassurance obtenue, qui recommence son cycle en quelques heures ou quelques jours. Ce trouble se traite, en général par thérapie cognitivo-comportementale spécialisée, pas en apportant toujours plus de preuves d'amour, une stratégie qui entretient le cycle plutôt qu'elle ne l'interrompt.
+
+![Cycle en quatre étapes : doute intrusif sur la relation, demande de réassurance, soulagement bref, retour du doute en quelques heures ou jours.](<../../assets/schemas/amour-12-cycle-toc-relationnel.svg> "Apporter plus de preuves d'amour entretient le cycle au lieu de l'interrompre.")
 
 ### 12.7 La dépression face à l'amour, dans les deux sens
 

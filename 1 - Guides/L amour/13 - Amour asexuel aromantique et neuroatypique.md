@@ -20,6 +20,8 @@ Imaginez deux cadrans sur un même tableau de bord : l'un indique l'attirance se
 
 Le modèle de l'attraction scindée, qui distingue orientation romantique (homoromantique, hétéroromantique, biromantique, aromantique) et orientation sexuelle, n'a pas fait l'objet d'une validation empirique complète à ce jour ; il reste un outil de description utile pour les personnes concernées plutôt qu'une théorie scientifique définitivement établie, ce qu'il faut dire explicitement plutôt que de le présenter comme un fait acquis.
 
+![Diagramme de Venn à deux ensembles, attirance sexuelle et attirance romantique, dont l'intersection indique qu'elles sont souvent ensemble mais peuvent se dissocier.](<../../assets/schemas/amour-13-deux-cadrans.svg> "Asexualité et aromantisme ne se recouvrent que partiellement.")
+
 ### 13.3 Ce que vivre sans attirance romantique change, et ne change pas
 
 Une personne aromantique ne ressent pas, ou très peu, le désir de construire une relation de couple au sens romantique classique, mais elle peut tout à fait ressentir de l'attachement profond, de l'affection intense et un engagement à long terme envers des personnes de son entourage, souvent sous forme d'amitiés qui occupent, dans sa vie, la place structurante qu'un couple occupe pour d'autres. [Les recherches qualitatives menées avec la communauté aromantique décrivent cette expérience comme à la fois libératrice et parfois source d'isolement, dans une société largement construite autour de la présomption que tout le monde recherche un partenaire romantique](https://www.tandfonline.com/doi/full/10.1080/19317611.2024.2311158) (exploration qualitative de l'aromantisme, *International Journal of Sexual Health*, 2024 ; vérification du 21 septembre 2026).
@@ -47,6 +49,8 @@ Un autre effet moins visible de cette invisibilisation : les personnes a-spec r�
 - Asexuel n'est pas la même chose qu'abstinent : l'abstinence est un choix de comportement, l'asexualité est une absence d'attirance, ce qui n'a rien à voir avec le fait d'avoir ou non une activité sexuelle par ailleurs.
 
 Ce qui recouvre les trois confusions : ces mots décrivent une orientation, pas un manque ou une étape transitoire vers autre chose.
+
+![Schéma en fourche : asexuel n'est pas aromantique, aromantique n'est pas célibataire par choix, asexuel n'est pas abstinent.](<../../assets/schemas/amour-13-trois-confusions.svg> "Ces mots décrivent une orientation, pas une étape transitoire.")
 
 ### 13.5 L'amour platonique intense, une expérience réelle et sous-étudiée
 

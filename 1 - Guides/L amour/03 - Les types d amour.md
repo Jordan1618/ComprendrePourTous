@@ -36,6 +36,8 @@ Une précaution d'abord, souvent absente des vulgarisations. Ces mots n'étaient
 
 À ces six, on ajoute souvent **mania**, l'amour obsessionnel et possessif, et **pragma**, l'amour mûr et pragmatique de ceux qui durent. Ces deux-là viennent en réalité d'une autre grille, présentée plus bas. La distinction entre éros, philia et agapè est développée respectivement dans [*Le Banquet*](https://fr.wikisource.org/wiki/Le_Banquet_(trad._Cousin)) de Platon et l'[*Éthique à Nicomaque*](https://fr.wikisource.org/wiki/Morale_%C3%A0_Nicomaque/Texte_entier) d'Aristote, livres VIII et IX (vérification du 7 août 2026).
 
+![Constellation autour du mot amour : éros, philia, storgê, agapè, ludus et philautia, chacun avec une courte définition.](<../../assets/schemas/amour-03-mots-grecs.svg> "Une relation contient plusieurs de ces liens, dans des proportions qui changent.")
+
 ### 3.3 Pourquoi cette grille est un outil, pas une culture générale
 
 Voici l'usage concret, et c'est tout l'intérêt du chapitre.
@@ -91,6 +93,8 @@ La conversation qui déplace vraiment quelque chose, à froid, tient en deux tem
 - Vérifiez la réciprocité du style avant d'accuser l'autre de mal aimer. Un désaccord de style se négocie ; un défaut d'amour ne s'argumente pas.
 - Prenez Fromm au sérieux : si aimer est une capacité, elle s'exerce. Les gestes du chapitre 7 — répondre aux sollicitations, réagir aux bonnes nouvelles — sont exactement cet exercice.
 - Méfiez-vous de mania déguisée en grand amour. L'intensité obsessionnelle est souvent produite par l'incertitude, pas par la personne. Le repère est simple : soulagement quand elle revient, ou joie ?
+
+![Schéma en fourche : trois styles primaires, éros, ludus et storgê, et trois styles composites, mania, pragma et agapè, chacun formé de deux styles primaires.](<../../assets/schemas/amour-03-couleurs-lee.svg> "Un écart de style entre deux personnes n'est pas un défaut d'amour.")
 
 ### 3.6 Ce que ce chapitre ne prétend pas
 

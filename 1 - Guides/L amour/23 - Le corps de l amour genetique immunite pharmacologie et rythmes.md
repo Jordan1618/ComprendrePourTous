@@ -40,6 +40,8 @@ Ce qui recouvre les trois : un signal biologique réel et faible n'est pas la m�
 
 Ce résultat n'a aucune application pratique individuelle : personne ne choisit un partenaire sur la base de son typage HLA, et aucun test commercial vendu sous cet argument n'a de valeur prédictive sérieuse à l'échelle d'un individu. Le seul intérêt de ce savoir est de désamorcer une fausse évidence : « on est faits l'un pour l'autre biologiquement » relève de la poésie, pas de la génétique.
 
+![Schéma en fourche : une étude sur 508 personnes associe la dissimilarité HLA à la satisfaction, une analyse HapMap ne trouve aucune preuve à l'échelle des populations.](<../../assets/schemas/amour-23-hla-debat.svg> "Un signal biologique faible n'est pas une loi du choix amoureux.")
+
 ### 23.4 Ce que l'épigénétique de l'attachement précoce change vraiment
 
 L'épigénétique décrit comment l'environnement modifie l'expression des gènes sans changer leur séquence, notamment par méthylation de l'ADN. Le gène du récepteur à l'ocytocine (OXTR) est l'un des plus étudiés sous cet angle.
@@ -69,6 +71,8 @@ Le décalage le plus banal reste concret : un couple composé d'une personne du 
 👁️ **Vu de l'autre côté**
 
 La personne du soir vit souvent l'insistance matinale du partenaire du matin comme une pression, presque une intrusion, avant même d'avoir émergé. La personne du matin vit le silence ou l'irritabilité du soir comme un désintérêt. Aucun des deux ne fait exprès. « Tu es toujours fatigué·e quand j'ai envie de parler » et « tu me parles toujours quand je n'ai plus rien à donner » décrivent la même horloge biologique vue de ses deux extrémités.
+
+![Constellation autour du corps de l'amour : génétique, épigénétique, pharmacologie et chronotype.](<../../assets/schemas/amour-23-terrain-et-meteo.svg> "Chaque mécanisme explique une fraction minoritaire d'une vie amoureuse.")
 
 ### 23.7 Ce que ce chapitre ne prétend pas dire
 

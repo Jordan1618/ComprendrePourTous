@@ -36,6 +36,8 @@ Les victimes d'arnaques sentimentales se heurtent fréquemment à un jugement im
 
 [Nathalie, 51 ans, a raconté à France 3 avoir versé plus de 20 000 euros à un homme rencontré en ligne, qui se présentait sous une fausse identité militaire et invoquait des missions à l'étranger pour justifier l'impossibilité de toute rencontre physique](https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente/angouleme/temoignages-toutes-les-semaines-des-gens-se-font-voler-plus-de-100-000-euros-le-piege-des-brouteurs-cyberescrocs-de-l-amour-2900183.html) (France 3 Nouvelle-Aquitaine, reportage sur les « brouteurs », cyberescrocs de l'amour ; vérification du 18 septembre 2026). [Myriam, dont le témoignage a été recueilli par Europe 1, décrit avoir versé 6 000 euros présentés comme une caution urgente à quelqu'un qu'elle n'avait jamais rencontré, et raconte la honte ressentie après avoir compris s'être fait piéger](https://www.europe1.fr/societe/myriam-a-ete-victime-dune-arnaque-aux-sentiments-jai-honte-de-metre-fait-avoir-4027792) (Europe 1, « Myriam a été victime d'une arnaque aux sentiments », 2023 ; vérification du 18 septembre 2026). Ces deux récits illustrent, à des échelles différentes, le même schéma décrit plus haut : patience, distance imposée, puis demande financière présentée comme exceptionnelle et urgente.
 
+![Quatre étapes de gauche à droite : confiance installée, isolement progressif, demande d'argent urgente, demandes répétées sous des prétextes croissants.](<../../assets/schemas/rencontre-15-scenario-arnaque.svg> "Le pêcheur patient : la demande financière vient en dernier.")
+
 ### 15.4 Les signaux qui reviennent le plus souvent
 
 **La distance imposée.** La personne évoque systématiquement des empêchements géographiques ou professionnels (mission à l'étranger, plateforme pétrolière, mission humanitaire) qui rendent toute rencontre physique impossible pendant des mois, tout en maintenant une intensité relationnelle élevée à distance.
@@ -45,6 +47,8 @@ Les victimes d'arnaques sentimentales se heurtent fréquemment à un jugement im
 **La demande financière progressive.** Elle commence rarement par un montant important : un petit service, un cadeau, une avance remboursable rapidement. Chaque paiement accepté rend le suivant plus facile à demander et plus difficile à refuser, un mécanisme d'engagement croissant bien documenté en psychologie sociale de l'influence.
 
 **Le refus systématique de la visioconférence.** Un profil qui refuse, sous des prétextes variés et répétés, tout appel vidéo en direct, alors qu'il communique abondamment par messages et parfois par appels vocaux préenregistrés ou déformés.
+
+![Schéma en étoile : l'arnaque sentimentale au centre, reliée à quatre signaux, distance imposée, accélération verbale, demande financière progressive et refus de la visioconférence.](<../../assets/schemas/rencontre-15-quatre-signaux.svg> "Les signaux qui reviennent le plus souvent.")
 
 ### 15.5 Vérification et sécurité avant un rendez-vous
 

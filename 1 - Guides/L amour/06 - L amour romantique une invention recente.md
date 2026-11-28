@@ -18,6 +18,8 @@ Il faut séparer deux choses qu'on mélange en permanence.
 
 **Le fait de fonder le mariage sur ce sentiment**, en revanche, est récent et localisé. Pendant l'essentiel de l'histoire humaine, le mariage a été une affaire d'alliance entre familles, de transmission de patrimoine et d'organisation du travail. L'amour pouvait exister, avant ou après, mais il n'était pas le critère de la décision. [L'historienne Stephanie Coontz a documenté ce basculement](https://www.powells.com/book/marriage-a-history-how-love-conquered-marriage-9780143036678) : l'idée que le mariage devrait reposer sur l'amour s'est imposée en Occident à partir de la fin du XVIIIe siècle, et s'est généralisée au XXe (Coontz, *Marriage, a History*, 2005 ; vérification du 6 août 2026).
 
+![Frise en quatre jalons : mariage d'alliance pendant l'essentiel de l'histoire, bascule vers l'amour à la fin du XVIIIe siècle, généralisation au XXe, mariage plus désirable mais plus fragile.](<../../assets/schemas/amour-06-mariage-bascule.svg> "Le critère de l'engagement a changé, et ce critère est par nature variable.")
+
 ### 6.2 Pourquoi ce basculement rend le couple plus fragile — et plus intense
 
 C'est le paradoxe central de ce chapitre, et il explique beaucoup de choses sur la vie amoureuse contemporaine.
@@ -41,6 +43,8 @@ Ce n'est pas un plaidoyer pour revoir ses attentes à la baisse. C'est une invit
 👁️ **Vu de l'autre côté**
 
 Dans un couple, les deux partenaires ne portent pas toujours la même liste d'attentes envers l'autre, et ce déséquilibre reste souvent invisible tant qu'il n'est pas nommé. L'un peut attendre surtout un partenaire de vie fiable, dans la continuité d'un modèle plus ancien, pendant que l'autre attend un moteur de développement personnel et une source d'excitation constante. Vécu à la première personne : *je pensais qu'on allait bien parce qu'on ne se disputait pas, jusqu'à ce qu'il me dise qu'il s'ennuyait, et j'ai compris qu'il attendait de moi quelque chose que je ne savais même pas être censée fournir.*
+
+![Constellation autour d'un conjoint unique : partenaire sexuel, meilleur ami, confident thérapeutique, co-parent, moteur de développement personnel et source d'excitation durable.](<../../assets/schemas/amour-06-attentes-un-seul-conjoint.svg> "Cette demande était autrefois répartie sur une communauté entière.")
 
 ### 6.4 Ce que la culture nous a appris de faux
 

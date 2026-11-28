@@ -18,6 +18,8 @@ Une prévision météo à cinq jours donne une estimation utile pour planifier s
 
 Plusieurs formules existent pour estimer ce métabolisme de base à partir de l'âge, du poids, de la taille et du sexe, avec des fiabilités différentes. [L'équation de Mifflin-St Jeor est plus susceptible que les autres d'estimer le métabolisme de base à moins de 10 % de la valeur mesurée par calorimétrie indirecte](https://www.inchcalculator.com/mifflin-st-jeor-calculator/), la méthode de référence en laboratoire. Une étude plus récente nuance cependant cette fiabilité. [Comparées à la calorimétrie indirecte, 36,8 % des mesures avec la méthode de Harris-Benedict et 50,4 % avec Mifflin-St Jeor se situaient dans une marge d'accord de ± 10 %](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11365691/) — même la meilleure formule ne tombe juste, à 10 % près, qu'une fois sur deux.
 
+![Schéma en trois étapes : le métabolisme de base est multiplié par un facteur d'activité de 1,2 à plus de 1,7 pour obtenir la dépense énergétique totale.](<../../assets/schemas/alimentation-03-bmr-tdee.svg> "La dépense totale s'obtient en multipliant le métabolisme de base par un facteur d'activité.")
+
 ### 3.2 Pourquoi deux prévisions identiques sur le papier peuvent annoncer des journées très différentes
 
 C'est le point le plus important de ce chapitre, et le plus souvent ignoré par les applications qui affichent un chiffre unique sans marge d'erreur. [La précision des calculateurs de calories varie d'environ 325 calories en moyenne ; une marge d'erreur de ± 400 à 500 calories signifie que deux personnes du même âge, de la même taille et du même poids peuvent avoir un besoin réel différant de 800 à 1000 calories par jour](https://medium.com/@sezagouri/beyond-the-equation-why-caloric-calculators-miss-the-mark-and-how-to-fix-it-bf3bd0b521cf). Pour les bracelets connectés, l'écart est encore plus large. [Les marges d'erreur des trackers d'activité atteignent 27 % à 93 % dans les études de validation](https://medium.com/@sezagouri/beyond-the-equation-why-caloric-calculators-miss-the-mark-and-how-to-fix-it-bf3bd0b521cf).
@@ -35,6 +37,8 @@ Rejeter le calcul de TDEE comme totalement inutile serait aussi excessif que de 
 - Ajustez ce chiffre de départ en observant l'évolution réelle du poids sur deux à trois semaines plutôt qu'en faisant confiance uniquement au calcul théorique : c'est l'ajustement empirique, la fenêtre qu'on regarde, pas la prévision initiale, qui donne le chiffre vraiment utile.
 - Méfiez-vous particulièrement du calcul chez une personne très musclée (besoins probablement sous-estimés) ou en situation de surpoids important (besoins probablement surestimés) : ce sont les deux profils où l'erreur de méthode est la plus systématique et la plus prévisible.
 - Retenez la distinction entre métabolisme de base et dépense totale, base de tout calcul ultérieur d'objectif au chapitre 4.
+
+![Schéma en fourche : quatre sources d'imprécision du calcul des besoins, les calculateurs, les bracelets connectés, la biologie individuelle et les profils extrêmes.](<../../assets/schemas/alimentation-03-marges-erreur.svg> "Le calcul donne une direction, jamais une mesure exacte.")
 
 ## Sources vérifiables
 

@@ -22,6 +22,8 @@ Chez les jeunes adultes, l'ampleur cumulée de ces trois troubles devient consid
 
 🗣️ **Témoignage réel.** [« L'anorexie mentale est une tueuse silencieuse. On ne s'engage pas dans ces comportements dans le but de mourir, mais la réalité, c'est qu'ils sont mortels »](https://www.rethink.org/news-and-stories/blogs/2024/02/anorexia-nervosa-is-a-silent-killer-anjolas-story/) (Anjola, témoignage publié par Rethink Mental Illness).
 
+![Diagramme en barres : prévalence à vie de 0,80 % pour l'anorexie, 0,28 % pour la boulimie et 0,85 % pour l'hyperphagie boulimique.](<../../assets/schemas/alimentation-10-prevalence-vie.svg> "L'hyperphagie boulimique est le trouble le plus répandu des trois.")
+
 ### 10.2 Un écart massif entre le besoin et le recours effectif aux soins
 
 Malgré la gravité documentée de ces troubles, la grande majorité des personnes concernées ne reçoivent jamais de traitement. [Moins d'un tiers des personnes souffrant d'un trouble du comportement alimentaire ont cherché de l'aide, une amélioration de seulement 8 % en plus d'une décennie ; seulement 19 à 36 % accèdent à un traitement au cours d'une année donnée, contre 35 à 41 % des personnes souffrant d'autres troubles de santé mentale](https://pmc.ncbi.nlm.nih.gov/articles/PMC11893227/). Chez les étudiants, cet écart atteint des proportions encore plus marquées : [sur les campus universitaires, 14 % des étudiantes et 4 % des étudiants présentent un dépistage positif pour un trouble du comportement alimentaire cliniquement significatif, avec environ 80 % de ces étudiants ne recevant aucun traitement](https://pmc.ncbi.nlm.nih.gov/articles/PMC11893227/).
@@ -47,6 +49,8 @@ Un malentendu fréquent consiste à chercher les signes d'un trouble alimentaire
 - Face à un adolescent concerné, savoir que l'implication active des parents dans le traitement (plutôt qu'une thérapie individuelle isolée) dispose d'un socle de preuve solide, en particulier avant 18 ans et dans les premières années de la maladie.
 - Rester lucide sur les limites de cette approche : un échec ou une persistance des symptômes malgré une thérapie familiale bien menée touche une famille sur trois environ, ce qui n'est ni un signe d'échec parental ni une raison d'abandonner l'accompagnement professionnel.
 - Retenir, comme le rappelle le témoignage cité, que la dangerosité de ces troubles ne se mesure pas à une intention consciente de se faire du mal : c'est ce décalage qui rend le repérage précoce si difficile, et si nécessaire.
+
+![Schéma en fourche : avec la thérapie familiale, plus de 50 % de rémission complète et 10 % de rechute ; avec la thérapie individuelle, 23 % de rémission et 40 % de rechute.](<../../assets/schemas/alimentation-10-therapie-familiale.svg> "Avant 18 ans, l'implication des parents donne les meilleurs résultats mesurés.")
 
 ## Sources vérifiables
 

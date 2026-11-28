@@ -1,0 +1,1456 @@
+[
+ {
+  "name": "rencontre-01-portier",
+  "type": "flow",
+  "title": "Réaction d'abord, explication ensuite",
+  "items": [
+   {
+    "label": "Vous croisez quelqu'un",
+    "detail": "Le portier trie sans rien expliquer"
+   },
+   {
+    "label": "Jugement en 0,1 seconde",
+    "detail": "Fiabilité, compétence, attirance"
+   },
+   {
+    "label": "Impression installée",
+    "detail": "Rapide et stable, pas forcément juste"
+   },
+   {
+    "label": "Le directeur justifie",
+    "detail": "Le raisonnement conscient arrive après coup"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : rencontre, jugement en un dixième de seconde, impression installée, justification par le raisonnement conscient.",
+  "caption": "L'ordre réel des opérations : la réaction vient avant l'explication.",
+  "before": "1.3 Ce que le corps fabrique",
+  "chapter": "1 - Guides/La rencontre/01 - Ce que le cerveau decide avant vous.md"
+ },
+ {
+  "name": "rencontre-01-trois-systemes",
+  "type": "hub",
+  "title": "Trois systèmes, pas une seule attirance",
+  "center": "Attirance",
+  "items": [
+   {
+    "label": "Désir sexuel",
+    "detail": "Androgènes et œstrogènes, peu sélectif"
+   },
+   {
+    "label": "Attirance romantique",
+    "detail": "Dopamine haute, sérotonine basse"
+   },
+   {
+    "label": "Attachement",
+    "detail": "Ocytocine et vasopressine, calme et durée"
+   }
+  ],
+  "source": "D'après Fisher, Aron et Brown, 2005",
+  "alt": "Schéma en étoile : l'attirance au centre, reliée à trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement.",
+  "caption": "Trois systèmes partiellement indépendants, qui ne s'allument pas forcément ensemble.",
+  "before": "1.4 Pourquoi la dopamine",
+  "chapter": "1 - Guides/La rencontre/01 - Ce que le cerveau decide avant vous.md"
+ },
+ {
+  "name": "rencontre-02-boucle-anxieux-evitant",
+  "type": "cycle",
+  "title": "Le piège anxieux-évitant",
+  "center": "Boucle",
+  "items": [
+   {
+    "label": "L'évitant prend de la distance"
+   },
+   {
+    "label": "L'anxieux se rapproche et réclame"
+   },
+   {
+    "label": "L'évitant, envahi, s'éloigne"
+   },
+   {
+    "label": "L'anxieux intensifie"
+   },
+   {
+    "label": "L'évitant revient"
+   },
+   {
+    "label": "Soulagement massif"
+   }
+  ],
+  "note": "L'intensité vient du cycle, pas de la personne.",
+  "alt": "Cycle de six étapes : l'évitant s'éloigne, l'anxieux réclame, l'évitant s'éloigne davantage, l'anxieux intensifie, l'évitant revient, soulagement, puis la boucle recommence.",
+  "caption": "Un système d'alarme qui s'allume et s'éteint en boucle.",
+  "before": "2.5 Ce que ça change",
+  "chapter": "1 - Guides/La rencontre/02 - Les styles d attachement.md"
+ },
+ {
+  "name": "rencontre-02-quatre-configurations",
+  "type": "fork",
+  "title": "Quatre configurations d'attachement",
+  "root": "Premières semaines d'une rencontre",
+  "items": [
+   {
+    "label": "Sécure",
+    "detail": "Pose la question au lieu de tester"
+   },
+   {
+    "label": "Anxieux",
+    "detail": "Peur d'être quitté, se rapproche"
+   },
+   {
+    "label": "Évitant",
+    "detail": "Peur d'être absorbé, prend de la distance"
+   },
+   {
+    "label": "Désorganisé",
+    "detail": "Veut la proximité et la craint"
+   }
+  ],
+  "alt": "Schéma en arbre : à partir des premières semaines d'une rencontre, quatre branches, sécure, anxieux, évitant et désorganisé, avec leur comportement typique.",
+  "caption": "Ce que chaque configuration fait concrètement, plutôt que des étiquettes.",
+  "before": "2.4 Le piège",
+  "chapter": "1 - Guides/La rencontre/02 - Les styles d attachement.md"
+ },
+ {
+  "name": "rencontre-03-six-biais",
+  "type": "hub",
+  "title": "Six biais qui faussent le choix",
+  "center": "Ce que l'attention éclaire",
+  "items": [
+   {
+    "label": "Halo",
+    "detail": "Une qualité contamine le reste"
+   },
+   {
+    "label": "Confirmation",
+    "detail": "La deuxième impression sert la première"
+   },
+   {
+    "label": "Sur-confiance",
+    "detail": "Les critères déclarés prédisent mal"
+   },
+   {
+    "label": "Coût engagé",
+    "detail": "On reste parce qu'on a déjà donné"
+   },
+   {
+    "label": "Idéalisation",
+    "detail": "Plus on écrit, plus on invente"
+   },
+   {
+    "label": "Disponibilité",
+    "detail": "On croit connaître le marché"
+   }
+  ],
+  "alt": "Schéma en étoile : au centre, ce que l'attention éclaire, relié à six biais : halo, confirmation, sur-confiance, coût engagé, idéalisation à distance et disponibilité.",
+  "caption": "Les six biais les plus coûteux en matière de rencontre.",
+  "before": "3.2 L'effet de halo",
+  "chapter": "1 - Guides/La rencontre/03 - Les biais qui font choisir de travers.md"
+ },
+ {
+  "name": "rencontre-03-meme-comportement",
+  "type": "fork",
+  "title": "Un comportement, deux lectures",
+  "root": "Elle est sèche avec un serveur",
+  "items": [
+   {
+    "label": "Je la crois bienveillante",
+    "detail": "Elle a eu une journée difficile"
+   },
+   {
+    "label": "Je la crois froide",
+    "detail": "Preuve de plus : elle est froide"
+   }
+  ],
+  "note": "La lecture suit l'hypothèse de départ, pas le comportement.",
+  "alt": "Schéma en arbre : un même comportement, être sec avec un serveur, reçoit deux lectures opposées selon l'hypothèse de départ.",
+  "caption": "Le biais de confirmation lit le même fait dans deux sens.",
+  "before": "3.4 La sur-confiance",
+  "chapter": "1 - Guides/La rencontre/03 - Les biais qui font choisir de travers.md"
+ },
+ {
+  "name": "rencontre-04-canaux",
+  "type": "fork",
+  "title": "Le basculement des canaux de rencontre",
+  "root": "Rencontre des couples (données américaines)",
+  "items": [
+   {
+    "label": "Canaux traditionnels",
+    "detail": "Amis, famille, voisinage, collègues : déclin continu"
+   },
+   {
+    "label": "Rencontre en ligne",
+    "detail": "De marginale à premier mode, couples hétéros"
+   },
+   {
+    "label": "Couples de même sexe",
+    "detail": "Bascule plus précoce encore"
+   }
+  ],
+  "note": "Chiffres états-uniens : à ne pas transposer tels quels à la France.",
+  "alt": "Schéma en arbre : la rencontre des couples américains se divise en canaux traditionnels en déclin, rencontre en ligne devenue dominante, et bascule plus précoce chez les couples de même sexe.",
+  "caption": "Les canaux traditionnels reculent pendant que la rencontre en ligne domine.",
+  "before": "4.3 L'homogamie",
+  "chapter": "1 - Guides/La rencontre/04 - Ou les gens se rencontrent vraiment.md"
+ },
+ {
+  "name": "rencontre-04-origine-homogamie",
+  "type": "flow",
+  "title": "D'où vient l'homogamie",
+  "items": [
+   {
+    "label": "Lieux de vie",
+    "detail": "Études, travail, quartier, loisirs"
+   },
+   {
+    "label": "Déjà triés socialement",
+    "detail": "Le bassin est étroit"
+   },
+   {
+    "label": "On croise des semblables",
+    "detail": "On ne rejette pas, on ne croise pas"
+   },
+   {
+    "label": "Couples homogames",
+    "detail": "Diplôme, origine, âge, zone"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : lieux de vie, tri social préalable, rencontre de semblables, couples homogames.",
+  "caption": "Le tri se fait en amont, ce qui permet de le corriger en changeant de bassin.",
+  "before": "4.4 Ce que change",
+  "chapter": "1 - Guides/La rencontre/04 - Ou les gens se rencontrent vraiment.md"
+ },
+ {
+  "name": "rencontre-05-logique-produit",
+  "type": "fork",
+  "title": "Quatre effets de la logique du produit",
+  "root": "Modèle économique des applications",
+  "items": [
+   {
+    "label": "Choix abondant",
+    "detail": "Moins bonne décision, moins de satisfaction"
+   },
+   {
+    "label": "Évaluation par photo",
+    "detail": "Le halo est amplifié"
+   },
+   {
+    "label": "Récompense variable",
+    "detail": "Elle installe l'habitude"
+   },
+   {
+    "label": "Flux déséquilibrés",
+    "detail": "Afflux d'un côté, silence de l'autre"
+   }
+  ],
+  "alt": "Schéma en arbre : le modèle économique des applications produit quatre effets, choix abondant, évaluation par photo, récompense variable et flux déséquilibrés.",
+  "caption": "Quatre effets indépendants de toute mauvaise intention des concepteurs.",
+  "before": "5.3 Ce que les applications font bien",
+  "chapter": "1 - Guides/La rencontre/05 - Les applications de rencontre.md"
+ },
+ {
+  "name": "rencontre-05-usage-raisonne",
+  "type": "flow",
+  "title": "Utiliser une application en connaissance de cause",
+  "items": [
+   {
+    "label": "Une fenêtre",
+    "detail": "Vingt minutes, deux ou trois fois par semaine"
+   },
+   {
+    "label": "Message précis",
+    "detail": "Citer un élément du profil"
+   },
+   {
+    "label": "Passer à la voix",
+    "detail": "Un appel de dix minutes"
+   },
+   {
+    "label": "Dire son intention",
+    "detail": "Sérieux ou non, explicitement"
+   },
+   {
+    "label": "Menu fermé",
+    "detail": "Jeudi soir ou samedi après-midi ?"
+   }
+  ],
+  "alt": "Cinq étapes de gauche à droite : une fenêtre d'usage, un message précis, le passage à la voix, l'intention explicite, une proposition à menu fermé.",
+  "caption": "Du premier message à la proposition de rendez-vous.",
+  "before": "5.5 Une précision",
+  "chapter": "1 - Guides/La rencontre/05 - Les applications de rencontre.md"
+ },
+ {
+  "name": "rencontre-06-escalier",
+  "type": "fork",
+  "title": "L'escalier du dévoilement",
+  "root": "Se dévoiler peu à peu",
+  "items": [
+   {
+    "label": "Quatre marches d'un coup",
+    "detail": "L'autre devient témoin, pas partenaire"
+   },
+   {
+    "label": "Ne jamais monter",
+    "detail": "Agréable, mais personne n'a rencontré personne"
+   },
+   {
+    "label": "Réciprocité progressive",
+    "detail": "Une marche chacun : ce qui crée le lien"
+   }
+  ],
+  "alt": "Schéma en arbre : trois façons de se dévoiler, quatre marches d'un coup, ne jamais monter, ou la réciprocité progressive qui crée du lien.",
+  "caption": "Le rythme compte autant que le contenu.",
+  "before": "6.2 Le résultat le plus solide",
+  "chapter": "1 - Guides/La rencontre/06 - Les premiers echanges.md"
+ },
+ {
+  "name": "rencontre-06-trois-gestes",
+  "type": "flow",
+  "title": "Trois gestes d'écoute visibles",
+  "items": [
+   {
+    "label": "Reprendre le mot exact",
+    "detail": "« Épuisant comment ? »"
+   },
+   {
+    "label": "Poser la deuxième question",
+    "detail": "Rester sur le même sujet"
+   },
+   {
+    "label": "Se souvenir et revenir",
+    "detail": "Un détail mineur, à la rencontre suivante"
+   }
+  ],
+  "alt": "Trois gestes d'écoute de gauche à droite : reprendre le mot exact, poser la deuxième question, se souvenir et revenir.",
+  "caption": "Écouter est une action observable, pas une attitude.",
+  "before": "6.5 Les signaux non verbaux",
+  "chapter": "1 - Guides/La rencontre/06 - Les premiers echanges.md"
+ },
+ {
+  "name": "rencontre-07-six-signaux",
+  "type": "hub",
+  "title": "Six signaux qui reviennent le plus",
+  "center": "Signaux d'alerte",
+  "items": [
+   {
+    "label": "Accélération",
+    "detail": "Intensité disproportionnée très tôt"
+   },
+   {
+    "label": "Isolement progressif",
+    "detail": "Vos proches deviennent un coût"
+   },
+   {
+    "label": "Refus mineurs ignorés",
+    "detail": "Il insiste après un non"
+   },
+   {
+    "label": "Inversion de responsabilité",
+    "detail": "Tous les ex sont fous ou toxiques"
+   },
+   {
+    "label": "Mots et actes",
+    "detail": "Promesses mineures non tenues"
+   },
+   {
+    "label": "Traitement des tiers",
+    "detail": "Comment il parle à ceux qui ne servent pas"
+   }
+  ],
+  "note": "Aucun ne prouve rien seul : comptent la répétition et l'accumulation.",
+  "alt": "Schéma en étoile : les signaux d'alerte au centre, reliés à six signaux : accélération, isolement, refus mineurs ignorés, inversion de responsabilité, décalage entre mots et actes, traitement des tiers.",
+  "caption": "Regroupés par mécanisme plutôt que par gravité apparente.",
+  "before": "7.4 Le test décisif",
+  "chapter": "1 - Guides/La rencontre/07 - Les signaux d alerte documentes.md"
+ },
+ {
+  "name": "rencontre-07-test-nommer",
+  "type": "fork",
+  "title": "Nommer un inconfort, puis observer",
+  "root": "Vous le dites une fois, calmement",
+  "items": [
+   {
+    "label": "Elle ou il écoute",
+    "detail": "Prend l'information, ajuste : relation viable"
+   },
+   {
+    "label": "Elle ou il se défend",
+    "detail": "Banal, récupérable si ponctuel"
+   },
+   {
+    "label": "Elle ou il retourne la situation",
+    "detail": "Signal le plus fiable de tous"
+   }
+  ],
+  "alt": "Schéma en arbre : après avoir nommé un inconfort, trois réponses possibles, écouter et ajuster, se défendre ou minimiser, retourner la situation contre vous.",
+  "caption": "Trois réponses, très inégalement informatives.",
+  "before": "7.5 Ce que ce chapitre ne dit pas",
+  "chapter": "1 - Guides/La rencontre/07 - Les signaux d alerte documentes.md"
+ },
+ {
+  "name": "rencontre-08-checklist",
+  "type": "timeline",
+  "title": "La checklist avant et pendant",
+  "items": [
+   {
+    "label": "Avant : trace",
+    "detail": "La personne existe ailleurs, sans incohérence"
+   },
+   {
+    "label": "Avant : image",
+    "detail": "Recherche inversée sur une photo"
+   },
+   {
+    "label": "Avant : appel",
+    "detail": "Vocal ou vidéo, la vérification la plus efficace"
+   },
+   {
+    "label": "Pendant : lieu",
+    "detail": "Public, arrivée et départ autonomes"
+   },
+   {
+    "label": "Pendant : proche",
+    "detail": "Quelqu'un sait où vous êtes"
+   },
+   {
+    "label": "Pendant : verre",
+    "detail": "Gardez-le, gardez vos moyens de rentrer"
+   }
+  ],
+  "alt": "Frise de six jalons : trois vérifications avant le rendez-vous, existence, recherche inversée d'image, appel, puis trois règles pendant, lieu public, proche prévenu, verre et retour maîtrisés.",
+  "caption": "Des gestes de quelques minutes qui éliminent les risques évitables.",
+  "before": "8.4 Le cadre légal",
+  "chapter": "1 - Guides/La rencontre/08 - Securite et cadre legal.md"
+ },
+ {
+  "name": "rencontre-08-cadre-legal",
+  "type": "fork",
+  "title": "Trois notions du cadre légal",
+  "root": "Droit français",
+  "items": [
+   {
+    "label": "Consentement",
+    "detail": "Libre, éclairé, révocable à tout moment"
+   },
+   {
+    "label": "Images intimes",
+    "detail": "Diffusion sans accord : délit, art. 226-2-1"
+   },
+   {
+    "label": "Harcèlement",
+    "detail": "Y compris numérique, il est réprimé"
+   }
+  ],
+  "alt": "Schéma en arbre : le droit français repose ici sur trois notions, le consentement libre et révocable, la diffusion d'images intimes sans accord, et le harcèlement numérique.",
+  "caption": "Trois notions, avec des ressources : Pharos, 3018, 17 et 114 par SMS.",
+  "before": "8.5 Les arnaques",
+  "chapter": "1 - Guides/La rencontre/08 - Securite et cadre legal.md"
+ },
+ {
+  "name": "rencontre-09-classement-predictif",
+  "type": "layers",
+  "title": "Ce qui prédit la suite, par ordre décroissant",
+  "items": [
+   {
+    "label": "1. Traitement du désaccord",
+    "detail": "Parler du problème, pas de la personne"
+   },
+   {
+    "label": "2. Mots et actes",
+    "detail": "Mesurable sur des détails sans enjeu"
+   },
+   {
+    "label": "3. Réaction à l'inconfort",
+    "detail": "Prend l'information ou la retourne"
+   },
+   {
+    "label": "4. Calme ressenti",
+    "detail": "Prédit mieux la durée que l'intensité"
+   },
+   {
+    "label": "5. Traitement des tiers",
+    "detail": "Ceux dont on n'attend rien"
+   }
+  ],
+  "note": "Prédit mal : intensité du début, goûts communs, critères déclarés.",
+  "alt": "Cinq niveaux superposés, du plus prédictif au moins prédictif : traitement du désaccord, cohérence entre mots et actes, réaction à un inconfort exprimé, calme ressenti, traitement des tiers.",
+  "caption": "Classement par valeur prédictive décroissante.",
+  "before": "9.3 Le calendrier",
+  "chapter": "1 - Guides/La rencontre/09 - Mieux choisir la synthese.md"
+ },
+ {
+  "name": "rencontre-09-calendrier",
+  "type": "timeline",
+  "title": "Quoi observer, et quand",
+  "items": [
+   {
+    "label": "Semaines 1 à 2",
+    "detail": "Ne rien conclure, passer vite à la voix"
+   },
+   {
+    "label": "Semaines 3 à 6",
+    "detail": "Fenêtre la plus informative : la première friction"
+   },
+   {
+    "label": "Mois 2 à 4",
+    "detail": "Style d'attachement lisible, dopamine qui redescend"
+   },
+   {
+    "label": "Mois 4 à 6",
+    "detail": "Est-ce que j'aime qui je suis avec elle ?"
+   }
+  ],
+  "alt": "Frise de quatre jalons : semaines 1 à 2, semaines 3 à 6, mois 2 à 4, mois 4 à 6, avec ce qu'il faut observer à chaque période.",
+  "caption": "Chaque période a sa question.",
+  "before": "9.4 Les six questions",
+  "chapter": "1 - Guides/La rencontre/09 - Mieux choisir la synthese.md"
+ },
+ {
+  "name": "rencontre-10-filtres-exposition",
+  "type": "flow",
+  "title": "Du filtre social à l'attirance",
+  "items": [
+   {
+    "label": "Filtres de vie",
+    "detail": "Quartier, école, métier, amis"
+   },
+   {
+    "label": "Champ des possibles réduit",
+    "detail": "Avant tout choix conscient"
+   },
+   {
+    "label": "Exposition répétée",
+    "detail": "Collègue, voisin, cours du soir"
+   },
+   {
+    "label": "Appréciation accrue",
+    "detail": "La familiarité seule suffit"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : filtres de vie, champ des possibles réduit, exposition répétée, appréciation accrue par simple familiarité.",
+  "caption": "L'homogamie combine un tri en amont et l'effet de simple exposition.",
+  "before": "10.3 Le réseau d'amis communs",
+  "chapter": "1 - Guides/La rencontre/10 - Homogamie et reseau social.md"
+ },
+ {
+  "name": "rencontre-10-amis-famille",
+  "type": "bars",
+  "title": "Rencontres par amis et famille, 1995 et 2017",
+  "items": [
+   {
+    "label": "Amis communs, 1995",
+    "value": 33,
+    "display": "33 %"
+   },
+   {
+    "label": "Amis communs, 2017",
+    "value": 20,
+    "display": "20 %"
+   },
+   {
+    "label": "Famille, 1995",
+    "value": 15,
+    "display": "15 %"
+   },
+   {
+    "label": "Famille, 2017",
+    "value": 7,
+    "display": "7 %"
+   }
+  ],
+  "max": 40,
+  "unit": "%",
+  "source": "D'après Rosenfeld, Thomas et Hausen, 2019",
+  "note": "Enquête américaine : part des couples formés par chaque canal.",
+  "alt": "Graphique en barres : les couples formés par des amis communs passent de 33 % en 1995 à 20 % en 2017, ceux formés par la famille de 15 % à 7 %.",
+  "caption": "L'intermédiation par l'entourage a nettement reculé en vingt-deux ans.",
+  "before": "10.4 Le désamour",
+  "chapter": "1 - Guides/La rencontre/10 - Homogamie et reseau social.md"
+ },
+ {
+  "name": "rencontre-11-quatre-pas",
+  "type": "timeline",
+  "title": "Les pas de la danse du premier contact",
+  "items": [
+   {
+    "label": "Synchronie",
+    "detail": "Le corps imite sans décider"
+   },
+   {
+    "label": "Attachement",
+    "detail": "Je peux me détendre, ou rester en alerte ?"
+   },
+   {
+    "label": "Échange social",
+    "detail": "Calcul silencieux des coûts et bénéfices"
+   },
+   {
+    "label": "Humour",
+    "detail": "Il signale créativité et ingéniosité"
+   }
+  ],
+  "alt": "Frise de quatre jalons : synchronie du corps, évaluation de la sécurité par l'attachement, calcul d'échange social, humour comme signal de créativité.",
+  "caption": "Ce qui se joue en silence avant que la conversation ne dise grand-chose.",
+  "before": "11.5 Le rythme qui compte",
+  "chapter": "1 - Guides/La rencontre/11 - L effet miroir et l echange social.md"
+ },
+ {
+  "name": "rencontre-11-similarite",
+  "type": "venn",
+  "title": "Deux similarités sous un même mot",
+  "items": [
+   {
+    "label": "Similarité de surface",
+    "detail": "Goûts musicaux et culturels"
+   },
+   {
+    "label": "Similarité de fond",
+    "detail": "Valeurs sur argent, famille, temps"
+   }
+  ],
+  "overlap": "Le mot « similarité »",
+  "note": "Seule la similarité de fond prédit la durée.",
+  "alt": "Diagramme de Venn à deux ensembles : similarité de surface, goûts culturels, et similarité de fond, valeurs, qui partagent le seul mot similarité.",
+  "caption": "Un raccourci utile n'est pas un test de compatibilité.",
+  "before": "11.6 La piste de danse",
+  "chapter": "1 - Guides/La rencontre/11 - L effet miroir et l echange social.md"
+ },
+ {
+  "name": "rencontre-12-economie-attention",
+  "type": "flow",
+  "title": "Ce que l'application vend vraiment",
+  "items": [
+   {
+    "label": "Application gratuite ou freemium",
+    "detail": "Pas de rencontres facturées"
+   },
+   {
+    "label": "Elle vend attention et abonnements",
+    "detail": "Premium et achats intégrés"
+   },
+   {
+    "label": "Un couple stable",
+    "detail": "Un utilisateur payant de perdu"
+   }
+  ],
+  "note": "Marché mondial évalué à environ 10,5 milliards de dollars en 2024.",
+  "alt": "Trois étapes de gauche à droite : application gratuite ou freemium, vente d'attention et d'abonnements, un couple stable signifie un utilisateur payant perdu.",
+  "caption": "Une tension structurelle entre rencontre réussie et modèle économique.",
+  "before": "12.3 La surcharge cognitive",
+  "chapter": "1 - Guides/La rencontre/12 - Ce que les applications optimisent vraiment.md"
+ },
+ {
+  "name": "rencontre-12-limite-algorithme",
+  "type": "fork",
+  "title": "Ce que l'algorithme prédit, ou non",
+  "root": "Plus de 100 traits déclarés, speed dating",
+  "items": [
+   {
+    "label": "Modestement prédit",
+    "detail": "Tendance générale à désirer ou être désiré"
+   },
+   {
+    "label": "Impossible à prédire",
+    "detail": "L'attirance pour telle personne précise"
+   }
+  ],
+  "source": "D'après Joel, Eastwick et Finkel, 2017",
+  "alt": "Schéma en arbre : à partir de plus de cent traits déclarés, l'apprentissage automatique prédit modestement les tendances générales mais pas l'attirance pour une personne précise.",
+  "caption": "Le matching réduit le bassin, il ne remplace pas la rencontre.",
+  "before": "12.6 Le plat mystère",
+  "chapter": "1 - Guides/La rencontre/12 - Ce que les applications optimisent vraiment.md"
+ },
+ {
+  "name": "rencontre-13-veuvage-interet",
+  "type": "bars",
+  "title": "Intérêt pour une relation après un veuvage",
+  "items": [
+   {
+    "label": "Hommes veufs",
+    "value": 37,
+    "display": "37 %"
+   },
+   {
+    "label": "Femmes veuves",
+    "value": 15,
+    "display": "15 %"
+   }
+  ],
+  "max": 50,
+  "unit": "%",
+  "source": "D'après Carr, 2004",
+  "note": "Veufs et veuves de 65 ans et plus, intéressés par une nouvelle relation amoureuse.",
+  "alt": "Graphique en barres : dix-huit mois après le décès du conjoint, 37 % des hommes et 15 % des femmes de 65 ans et plus se disent intéressés par une nouvelle relation.",
+  "caption": "Chez les hommes, l'intérêt dépend fortement du soutien des amis.",
+  "before": "13.4 Rencontres tardives",
+  "chapter": "1 - Guides/La rencontre/13 - Rencontrer apres une rupture un deuil ou apres 50 ans.md"
+ },
+ {
+  "name": "rencontre-13-trois-trajectoires",
+  "type": "fork",
+  "title": "Trois façons de rencontrer avec une histoire",
+  "root": "Rencontrer avec une histoire derrière soi",
+  "items": [
+   {
+    "label": "Après une longue rupture",
+    "detail": "Une compétence relationnelle accumulée"
+   },
+   {
+    "label": "Après un deuil",
+    "detail": "Une absence imposée, pas une rupture"
+   },
+   {
+    "label": "Après 50 ans",
+    "detail": "Compagnie et respect mutuel d'abord"
+   }
+  ],
+  "alt": "Schéma en arbre : rencontrer avec une histoire derrière soi, trois cas, après une longue rupture, après un deuil du conjoint, après 50 ans.",
+  "caption": "Trois contextes qui partagent une rencontre non partie d'une page blanche.",
+  "before": "13.5 Géographie",
+  "chapter": "1 - Guides/La rencontre/13 - Rencontrer apres une rupture un deuil ou apres 50 ans.md"
+ },
+ {
+  "name": "rencontre-14-romance-travail",
+  "type": "bars",
+  "title": "Romances au travail, ce que disent les concernés",
+  "items": [
+   {
+    "label": "Citent l'amour comme motivation",
+    "value": 57,
+    "display": "57 %"
+   },
+   {
+    "label": "Ont caché une relation à l'équipe",
+    "value": 56,
+    "display": "56 %"
+   }
+  ],
+  "max": 100,
+  "unit": "%",
+  "source": "D'après SHRM, 2024",
+  "note": "Parts calculées parmi les travailleurs américains ayant vécu une romance au travail.",
+  "alt": "Graphique en barres : parmi les personnes ayant vécu une romance au travail, 57 % citent l'amour comme motivation et 56 % ont caché une relation à leur équipe.",
+  "caption": "La dissimulation traduit une conscience du risque spécifique du lieu de travail.",
+  "before": "14.3 Le déséquilibre hiérarchique",
+  "chapter": "1 - Guides/La rencontre/14 - Rencontres professionnelles et vulnerabilite.md"
+ },
+ {
+  "name": "rencontre-14-pente-terrain-plat",
+  "type": "fork",
+  "title": "Le même geste, deux terrains",
+  "root": "Inviter quelqu'un à prendre un café",
+  "items": [
+   {
+    "label": "Terrain plat",
+    "detail": "Statut égal : l'invitation se refuse librement"
+   },
+   {
+    "label": "Pente",
+    "detail": "Dépendance : manager, professeur, soignant. Le geste pèse plus"
+   }
+  ],
+  "alt": "Schéma en arbre : une même invitation à prendre un café, sur un terrain plat entre personnes de statut égal elle se refuse librement, sur une pente de dépendance elle pèse davantage.",
+  "caption": "Le poids du geste dépend du rapport de pouvoir.",
+  "before": "14.4 Rencontrer en contexte",
+  "chapter": "1 - Guides/La rencontre/14 - Rencontres professionnelles et vulnerabilite.md"
+ },
+ {
+  "name": "rencontre-15-scenario-arnaque",
+  "type": "flow",
+  "title": "Le scénario de l'arnaque organisée",
+  "items": [
+   {
+    "label": "Confiance installée",
+    "detail": "Sur plusieurs semaines ou mois"
+   },
+   {
+    "label": "Isolement progressif",
+    "detail": "Messageries privées, silence vers l'entourage"
+   },
+   {
+    "label": "Demande d'argent",
+    "detail": "Présentée comme une urgence ponctuelle"
+   },
+   {
+    "label": "Demandes répétées",
+    "detail": "Prétextes croissants"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : confiance installée, isolement progressif, demande d'argent urgente, demandes répétées sous des prétextes croissants.",
+  "caption": "Le pêcheur patient : la demande financière vient en dernier.",
+  "before": "15.4 Les signaux",
+  "chapter": "1 - Guides/La rencontre/15 - Arnaques sentimentales et verification.md"
+ },
+ {
+  "name": "rencontre-15-quatre-signaux",
+  "type": "hub",
+  "title": "Quatre signaux d'une arnaque sentimentale",
+  "center": "Arnaque sentimentale",
+  "items": [
+   {
+    "label": "Distance imposée",
+    "detail": "Mission à l'étranger, plateforme pétrolière"
+   },
+   {
+    "label": "Accélération verbale",
+    "detail": "Déclarations intenses sans rencontre"
+   },
+   {
+    "label": "Demande progressive",
+    "detail": "Un petit service d'abord"
+   },
+   {
+    "label": "Refus de la vidéo",
+    "detail": "Prétextes variés et répétés"
+   }
+  ],
+  "note": "Une accumulation de signaux justifie d'arrêter la relation.",
+  "alt": "Schéma en étoile : l'arnaque sentimentale au centre, reliée à quatre signaux, distance imposée, accélération verbale, demande financière progressive et refus de la visioconférence.",
+  "caption": "Les signaux qui reviennent le plus souvent.",
+  "before": "15.5 Vérification",
+  "chapter": "1 - Guides/La rencontre/15 - Arnaques sentimentales et verification.md"
+ },
+ {
+  "name": "rencontre-16-desir-autisme",
+  "type": "bars",
+  "title": "Adultes autistes : désir et expérience amoureuse",
+  "items": [
+   {
+    "label": "Déjà une relation amoureuse",
+    "value": 73,
+    "display": "73 %"
+   },
+   {
+    "label": "Aucun désir d'en avoir une",
+    "value": 7,
+    "display": "7 %"
+   }
+  ],
+  "max": 100,
+  "unit": "%",
+  "source": "D'après Strunz et coll., 2017",
+  "note": "Étude sur 229 adultes autistes de haut niveau ou Asperger.",
+  "alt": "Graphique en barres : sur 229 adultes autistes, 73 % ont déjà eu une relation amoureuse et 7 % déclarent n'avoir aucun désir d'en avoir une.",
+  "caption": "Le désir de relation est bien présent, les obstacles portent sur le décodage social.",
+  "before": "16.3 Ce que les applications changent",
+  "chapter": "1 - Guides/La rencontre/16 - Neuroatypie anxiete sociale et applications de niche.md"
+ },
+ {
+  "name": "rencontre-16-paradoxe-anxiete",
+  "type": "fork",
+  "title": "Le paradoxe de l'application et de l'anxiété",
+  "root": "Anxiété sociale et application de rencontre",
+  "items": [
+   {
+    "label": "Entraînement progressif",
+    "detail": "Exposition sociale douce pour certaines personnes"
+   },
+   {
+    "label": "Renforcement de l'évitement",
+    "detail": "Hausse de l'affect négatif après usage"
+   }
+  ],
+  "note": "La différence tient à la façon dont rejet et échec sont vécus.",
+  "alt": "Schéma en arbre : l'anxiété sociale face aux applications de rencontre peut mener à un entraînement progressif ou à un renforcement de l'évitement.",
+  "caption": "Le même outil peut aider ou enfermer.",
+  "before": "16.5 Le rôle des applications spécialisées",
+  "chapter": "1 - Guides/La rencontre/16 - Neuroatypie anxiete sociale et applications de niche.md"
+ },
+ {
+  "name": "rencontre-17-frise-intermediaires",
+  "type": "timeline",
+  "title": "Cinq formes d'intermédiaire au fil du temps",
+  "items": [
+   {
+    "label": "Longtemps",
+    "detail": "Alliance entre familles"
+   },
+   {
+    "label": "XVIIIe siècle",
+    "detail": "Bascule vers le mariage d'amour"
+   },
+   {
+    "label": "XIXe siècle",
+    "detail": "Petites annonces, bals, matrimoniales"
+   },
+   {
+    "label": "Milieu du XXe siècle",
+    "detail": "Le bal de village du samedi soir"
+   },
+   {
+    "label": "Aujourd'hui",
+    "detail": "Le swipe algorithmique"
+   }
+  ],
+  "alt": "Frise de cinq jalons : alliance entre familles, bascule vers le mariage d'amour au XVIIIe siècle, petites annonces et matrimoniales au XIXe, bal de village jusqu'au milieu du XXe, swipe aujourd'hui.",
+  "caption": "L'intermédiaire n'a jamais disparu, il a changé de forme.",
+  "before": "17.8 Ce que cette histoire",
+  "chapter": "1 - Guides/La rencontre/17 - Une histoire de la rencontre.md"
+ },
+ {
+  "name": "rencontre-17-mariage-arrange",
+  "type": "bars",
+  "title": "Le mariage arrangé, deux ordres de grandeur",
+  "items": [
+   {
+    "label": "Inde, part arrangée",
+    "value": 90,
+    "display": "environ 90 %"
+   },
+   {
+    "label": "Japon, miai, 2020",
+    "value": 5.5,
+    "display": "environ 5,5 %"
+   }
+  ],
+  "max": 100,
+  "unit": "%",
+  "note": "Deux sources de nature différente : compilation de données pour l'Inde, enquête nationale pour le Japon.",
+  "alt": "Graphique en barres : environ 90 % des mariages restent arrangés en Inde, environ 5,5 % des mariages passaient par le miai au Japon en 2020.",
+  "caption": "La prévalence du mariage arrangé varie très fortement selon les régions.",
+  "before": "17.4 Sociologie des petites annonces",
+  "chapter": "1 - Guides/La rencontre/17 - Une histoire de la rencontre.md"
+ },
+ {
+  "name": "rencontre-18-unions-france",
+  "type": "bars",
+  "title": "Mariages et Pacs en France",
+  "items": [
+   {
+    "label": "Mariages 2023",
+    "value": 242000,
+    "display": "242 000"
+   },
+   {
+    "label": "Mariages 2024",
+    "value": 247000,
+    "display": "247 000"
+   },
+   {
+    "label": "Pacs conclus 2023",
+    "value": 204000,
+    "display": "204 000"
+   }
+  ],
+  "max": 300000,
+  "source": "D'après Insee, Bilan démographique 2024",
+  "alt": "Graphique en barres : 242 000 mariages en 2023, 247 000 en 2024, et environ 204 000 Pacs conclus en 2023 en France.",
+  "caption": "Le Pacs complète le mariage plus qu'il ne signale un recul de la vie à deux.",
+  "before": "18.4 L'industrie du mariage",
+  "chapter": "1 - Guides/La rencontre/18 - Le marche matrimonial economie droit et RGPD.md"
+ },
+ {
+  "name": "rencontre-18-trois-statuts",
+  "type": "layers",
+  "title": "Trois statuts d'union en France",
+  "items": [
+   {
+    "label": "Mariage",
+    "detail": "Droits successoraux et fiscaux étendus"
+   },
+   {
+    "label": "Pacs",
+    "detail": "Plus souple, protection moindre au décès"
+   },
+   {
+    "label": "Union libre",
+    "detail": "Quasiment aucun droit automatique"
+   }
+  ],
+  "note": "Une longue vie commune sans mariage ni Pacs n'ouvre pas de droits comparables.",
+  "alt": "Trois niveaux superposés, du plus protecteur au moins protecteur : mariage, Pacs, union libre.",
+  "caption": "Les droits varient fortement selon le statut choisi.",
+  "before": "18.7 Droit à l'image",
+  "chapter": "1 - Guides/La rencontre/18 - Le marche matrimonial economie droit et RGPD.md"
+ },
+ {
+  "name": "rencontre-19-contextes-niche",
+  "type": "fork",
+  "title": "Rencontrer sans que ce soit tout l'enjeu",
+  "root": "Terrain neutre, pression réduite",
+  "items": [
+   {
+    "label": "Speed dating",
+    "detail": "Rotation chronométrée, impression en quelques minutes"
+   },
+   {
+    "label": "Jeux vidéo en ligne",
+    "detail": "Fiabilité révélée par la coopération"
+   },
+   {
+    "label": "Communautés de passion",
+    "detail": "Le sujet de conversation est déjà donné"
+   },
+   {
+    "label": "Ateliers créatifs",
+    "detail": "Un objet tiers organise l'échange"
+   }
+  ],
+  "alt": "Schéma en arbre : un terrain neutre réduit la pression, avec quatre contextes, speed dating, jeux vidéo en ligne, communautés de passion et ateliers créatifs.",
+  "caption": "Quatre contextes de niche où la rencontre n'est pas le seul objectif.",
+  "before": "19.6 Rencontres en contexte religieux",
+  "chapter": "1 - Guides/La rencontre/19 - Speed dating jeux video et communautes de passion.md"
+ },
+ {
+  "name": "rencontre-19-shidduch",
+  "type": "flow",
+  "title": "Le déroulé d'un shidduch",
+  "items": [
+   {
+    "label": "Le shadchan propose",
+    "detail": "Un intermédiaire organise la mise en relation"
+   },
+   {
+    "label": "Rendez-vous public",
+    "detail": "Le plus souvent dans un lieu public"
+   },
+   {
+    "label": "Règles explicites",
+    "detail": "Contact physique encadré avant le mariage"
+   },
+   {
+    "label": "Aucune obligation",
+    "detail": "Si le courant ne passe pas"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : le shadchan propose, rendez-vous dans un lieu public, règles de contact explicites, aucune obligation de mariage.",
+  "caption": "Un système de mise en relation entièrement structuré.",
+  "before": "19.7 Rencontres via l'art",
+  "chapter": "1 - Guides/La rencontre/19 - Speed dating jeux video et communautes de passion.md"
+ },
+ {
+  "name": "rencontre-20-negation",
+  "type": "flow",
+  "title": "Le mécanisme de la négation",
+  "items": [
+   {
+    "label": "Remarque dévalorisante",
+    "detail": "Glissée en début d'échange"
+   },
+   {
+    "label": "Personne déstabilisée",
+    "detail": "L'estime de soi est touchée"
+   },
+   {
+    "label": "Quête de validation",
+    "detail": "Auprès de celui qui a déstabilisé"
+   },
+   {
+    "label": "Déséquilibre de pouvoir",
+    "detail": "La relation démarre sur une asymétrie"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : remarque dévalorisante, personne déstabilisée, quête de validation auprès de l'auteur, déséquilibre de pouvoir installé.",
+  "caption": "Un mécanisme qui fonctionne, mais en manipulant l'estime de soi.",
+  "before": "20.4 Humour et mèmes",
+  "chapter": "1 - Guides/La rencontre/20 - La pickup culture et les coachs en rencontre.md"
+ },
+ {
+  "name": "rencontre-20-mythes-fiction",
+  "type": "fork",
+  "title": "Deux mythes de la fiction face aux données",
+  "root": "La fiction romantique",
+  "items": [
+   {
+    "label": "Le coup de foudre",
+    "detail": "Réel : signal dopaminergique, pas compatibilité"
+   },
+   {
+    "label": "Insister après un refus",
+    "detail": "Réel : schéma à risque et signal d'alerte"
+   }
+  ],
+  "alt": "Schéma en arbre : la fiction romantique véhicule deux mythes, le coup de foudre, qui est en réalité un signal dopaminergique, et l'insistance après un refus, qui est un schéma à risque.",
+  "caption": "Ce que la fiction présente comme une preuve d'amour.",
+  "before": "20.7 Ce que ce chapitre ne dit pas",
+  "chapter": "1 - Guides/La rencontre/20 - La pickup culture et les coachs en rencontre.md"
+ },
+ {
+  "name": "rencontre-21-erasmus",
+  "type": "bars",
+  "title": "Relations nées pendant un séjour Erasmus",
+  "items": [
+   {
+    "label": "Forment une relation la première année",
+    "value": 40,
+    "display": "environ 40 %"
+   },
+   {
+    "label": "De ces relations, poursuivies après le retour",
+    "value": 30,
+    "display": "environ 30 %"
+   }
+  ],
+  "max": 100,
+  "unit": "%",
+  "source": "D'après United Citizens of Europe",
+  "note": "Le second chiffre est une part des relations formées, pas des participants.",
+  "alt": "Graphique en barres : environ 40 % des anciens Erasmus forment une relation la première année, et environ 30 % de ces relations se poursuivent après le retour.",
+  "caption": "La durée limitée du séjour accélère l'engagement.",
+  "before": "21.3 Tourisme amoureux",
+  "chapter": "1 - Guides/La rencontre/21 - Rencontrer en mobilite en crise ou via clubs.md"
+ },
+ {
+  "name": "rencontre-21-decor-instable",
+  "type": "fork",
+  "title": "Rencontrer quand le décor bouge",
+  "root": "Un contexte instable ou rétréci",
+  "items": [
+   {
+    "label": "Mobilité",
+    "detail": "Accélération liée à la durée limitée du séjour"
+   },
+   {
+    "label": "Crise",
+    "detail": "Besoin de connexion accru, échange à distance"
+   },
+   {
+    "label": "Clubs et associations",
+    "detail": "Exposition répétée après 50 ou 60 ans"
+   }
+  ],
+  "alt": "Schéma en arbre : dans un contexte instable ou rétréci, trois dynamiques, la mobilité accélère l'engagement, la crise pousse à l'échange à distance, les clubs recréent l'exposition répétée.",
+  "caption": "Le contexte façonne la nature de l'accélération et du consentement.",
+  "before": "21.6 Ce qui reste",
+  "chapter": "1 - Guides/La rencontre/21 - Rencontrer en mobilite en crise ou via clubs.md"
+ },
+ {
+  "name": "rencontre-22-ruptures-cacioppo",
+  "type": "bars",
+  "title": "Taux de rupture selon le mode de rencontre",
+  "items": [
+   {
+    "label": "Couples formés en ligne",
+    "value": 6,
+    "display": "environ 6 %"
+   },
+   {
+    "label": "Couples formés hors ligne",
+    "value": 7.6,
+    "display": "7,6 %"
+   }
+  ],
+  "max": 10,
+  "unit": "%",
+  "source": "D'après Cacioppo et coll., 2013",
+  "note": "Satisfaction conjugale : 5,64 contre 5,48. Étude de plus de 19 000 personnes mariées.",
+  "alt": "Graphique en barres : taux de rupture d'environ 6 % pour les couples formés en ligne contre 7,6 % hors ligne, dans une étude de plus de 19 000 personnes.",
+  "caption": "Un écart modeste, avec des réserves méthodologiques.",
+  "before": "22.3 Ce que les cohortes",
+  "chapter": "1 - Guides/La rencontre/22 - Ce que dix ans de recherche disent des couples en ligne.md"
+ },
+ {
+  "name": "rencontre-22-trois-explications",
+  "type": "hub",
+  "title": "Trois explications de l'écart favorable",
+  "center": "Écart favorable",
+  "items": [
+   {
+    "label": "Similarité renforcée",
+    "detail": "Les utilisateurs la recherchent activement"
+   },
+   {
+    "label": "Bassin élargi",
+    "detail": "Plus de partenaires compatibles possibles"
+   },
+   {
+    "label": "Attentes explicites",
+    "detail": "Le profil force à les formuler tôt"
+   }
+  ],
+  "note": "Aucune étude n'a isolé le poids relatif de chacune.",
+  "alt": "Schéma en étoile : l'écart favorable au centre, relié à trois explications, similarité renforcée, bassin élargi, attentes explicites.",
+  "caption": "Trois mécanismes probables, développés ailleurs dans le guide.",
+  "before": "22.5 Ce que ces données",
+  "chapter": "1 - Guides/La rencontre/22 - Ce que dix ans de recherche disent des couples en ligne.md"
+ },
+ {
+  "name": "rencontre-23-niveaux-de-preuve",
+  "type": "layers",
+  "title": "Signaux du corps, du mieux au moins établi",
+  "items": [
+   {
+    "label": "Hormones",
+    "detail": "Testostérone, ocytocine : rôles documentés"
+   },
+   {
+    "label": "Odeur et CMH",
+    "detail": "Piste débattue, réplications mitigées"
+   },
+   {
+    "label": "Phéromones humaines",
+    "detail": "Aucune preuve solide, pas d'organe voméronasal fonctionnel"
+   }
+  ],
+  "alt": "Trois niveaux superposés du plus au moins établi : hormones aux rôles documentés, odeur et complexe d'histocompatibilité comme piste débattue, phéromones humaines sans preuve solide.",
+  "caption": "Un domaine où la nuance protège contre les raccourcis commerciaux.",
+  "before": "23.5 Le signal le plus souvent",
+  "chapter": "1 - Guides/La rencontre/23 - Le corps et la biologie du desir.md"
+ },
+ {
+  "name": "rencontre-23-myopie-alcoolique",
+  "type": "flow",
+  "title": "La myopie alcoolique",
+  "items": [
+   {
+    "label": "Alcool",
+    "detail": "Le récepteur se dérègle"
+   },
+   {
+    "label": "Fenêtre rétrécie",
+    "detail": "Signaux immédiats et saillants priment"
+   },
+   {
+    "label": "Risque différé ignoré",
+    "detail": "Le jugement n'est pas supprimé, il est rétréci"
+   },
+   {
+    "label": "Décision facilitée",
+    "detail": "Préservatif plus irrégulier, rapport moins planifié"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : alcool, fenêtre d'attention rétrécie, risque différé ignoré, décision facilitée par le contexte.",
+  "caption": "Fixer sa limite avant la soirée, pas pendant.",
+  "before": "23.7 Un dernier réglage",
+  "chapter": "1 - Guides/La rencontre/23 - Le corps et la biologie du desir.md"
+ },
+ {
+  "name": "rencontre-24-de-et-joueur",
+  "type": "venn",
+  "title": "Le dé et le joueur",
+  "items": [
+   {
+    "label": "Part du hasard",
+    "detail": "Qui croise votre route"
+   },
+   {
+    "label": "Part qui vous appartient",
+    "detail": "Se présenter, choisir, réagir"
+   }
+  ],
+  "overlap": "La rencontre",
+  "alt": "Diagramme de Venn à deux ensembles : la part du hasard, qui croise votre route, et la part qui vous appartient, comment vous vous présentez, choisissez et réagissez, qui se recouvrent dans la rencontre.",
+  "caption": "Une immense part de hasard, et une part entièrement à soi.",
+  "before": "24.3 L'éthique du choix",
+  "chapter": "1 - Guides/La rencontre/24 - Philosophie et sens de la rencontre.md"
+ },
+ {
+  "name": "rencontre-24-dichotomie-controle",
+  "type": "fork",
+  "title": "La dichotomie du contrôle d'Épictète",
+  "root": "Attente et rejet en rencontre",
+  "items": [
+   {
+    "label": "Dépend de vous",
+    "detail": "Honnêteté, effort, comportement avant et après"
+   },
+   {
+    "label": "Ne dépend pas de vous",
+    "detail": "La réponse, le choix, la perception de l'autre"
+   }
+  ],
+  "alt": "Schéma en arbre : face à l'attente et au rejet, ce qui dépend de soi, honnêteté, effort, comportement, et ce qui n'en dépend pas, la réponse et le choix de l'autre.",
+  "caption": "Ruminer ce qu'on ne contrôle pas coûte de l'énergie pour rien.",
+  "before": "24.6 Existentialisme",
+  "chapter": "1 - Guides/La rencontre/24 - Philosophie et sens de la rencontre.md"
+ },
+ {
+  "name": "rencontre-25-signal-corporel",
+  "type": "flow",
+  "title": "Pourquoi les signaux corporels se perdent",
+  "items": [
+   {
+    "label": "Un signal corporel",
+    "detail": "Regard tenu, posture, effleurement"
+   },
+   {
+    "label": "Lu par chacun",
+    "detail": "Avec son propre référentiel"
+   },
+   {
+    "label": "Décalage de perception",
+    "detail": "Invitation et rejet perçus différemment"
+   },
+   {
+    "label": "La parole tranche",
+    "detail": "Elle garde le dernier mot"
+   }
+  ],
+  "alt": "Quatre étapes de gauche à droite : un signal corporel, lu avec le référentiel de chacun, décalage de perception, la parole explicite tranche.",
+  "caption": "Un langage sans grammaire fixe, qui ne remplace jamais une parole claire.",
+  "before": "25.3 La voix",
+  "chapter": "1 - Guides/La rencontre/25 - Corps genre et intimite dans les premiers instants.md"
+ },
+ {
+  "name": "rencontre-25-desir-spontane-reactif",
+  "type": "fork",
+  "title": "Deux rythmes de désir",
+  "root": "Désir dans les premiers échanges",
+  "items": [
+   {
+    "label": "Désir spontané",
+    "detail": "Envie ressentie avant tout contact"
+   },
+   {
+    "label": "Désir réactif",
+    "detail": "Se déclenche en réponse à un contexte engagé"
+   }
+  ],
+  "source": "D'après Basson, 2002",
+  "note": "Aucun des deux rythmes n'est anormal.",
+  "alt": "Schéma en arbre : le désir dans les premiers échanges peut être spontané, ressenti avant tout contact, ou réactif, déclenché par un contexte déjà engagé.",
+  "caption": "Deux personnes intéressées peuvent ressentir le désir à des moments différents.",
+  "before": "25.6 Neutralité de genre",
+  "chapter": "1 - Guides/La rencontre/25 - Corps genre et intimite dans les premiers instants.md"
+ },
+ {
+  "name": "rencontre-26-troisieme-lieu",
+  "type": "hub",
+  "title": "Ce qui fait un troisième lieu",
+  "center": "Troisième lieu",
+  "items": [
+   {
+    "label": "Terrain neutre",
+    "detail": "On y va et vient librement"
+   },
+   {
+    "label": "Nivellement social",
+    "detail": "Le statut devient secondaire"
+   },
+   {
+    "label": "Conversation d'abord",
+    "detail": "C'est l'activité principale"
+   },
+   {
+    "label": "Accessibilité",
+    "detail": "Ouvert et facile d'accès"
+   },
+   {
+    "label": "Habitués accueillants",
+    "detail": "Ils donnent le ton"
+   },
+   {
+    "label": "Ambiance ludique",
+    "detail": "Légère, sans enjeu"
+   }
+  ],
+  "source": "D'après Oldenburg",
+  "note": "Oldenburg décrit huit caractéristiques, six sont montrées ici.",
+  "alt": "Schéma en étoile : le troisième lieu au centre, relié à six de ses huit caractéristiques, terrain neutre, nivellement social, conversation, accessibilité, habitués accueillants, ambiance ludique.",
+  "caption": "Un café de quartier en remplit les critères, un bar bruyant non.",
+  "before": "26.3 Rencontrer en milieu rural",
+  "chapter": "1 - Guides/La rencontre/26 - Le decor de la rencontre.md"
+ },
+ {
+  "name": "rencontre-26-marche-epais-mince",
+  "type": "fork",
+  "title": "Marché épais, marché mince",
+  "root": "Densité du territoire",
+  "items": [
+   {
+    "label": "Centre de Londres",
+    "detail": "200 000 à 500 000 profils dans seize kilomètres"
+   },
+   {
+    "label": "Zone rurale écossaise",
+    "detail": "50 à 200 profils dans le même rayon"
+   }
+  ],
+  "note": "Ordre de grandeur issu d'une analyse sectorielle, pas d'une étude académique.",
+  "alt": "Schéma en arbre : selon la densité du territoire, un utilisateur au centre de Londres accède à 200 000 à 500 000 profils dans seize kilomètres, contre 50 à 200 en zone rurale écossaise.",
+  "caption": "En zone rurale, la rareté change les comportements observés.",
+  "before": "26.4 Le sport et les clubs",
+  "chapter": "1 - Guides/La rencontre/26 - Le decor de la rencontre.md"
+ },
+ {
+  "name": "rencontre-27-signalement-police",
+  "type": "bars",
+  "title": "Signalements ayant mené à une enquête",
+  "items": [
+   {
+    "label": "Hommes hétéros, personnes homosexuelles ou bisexuelles",
+    "value": 70,
+    "display": "environ 70 %"
+   },
+   {
+    "label": "Femmes hétérosexuelles",
+    "value": 57,
+    "display": "57 %"
+   }
+  ],
+  "max": 100,
+  "unit": "%",
+  "source": "D'après Australian Institute of Criminology, 2023",
+  "note": "Violences en personne après une rencontre sur application, signalées à la police.",
+  "alt": "Graphique en barres : environ 70 % des signalements des hommes hétérosexuels et des personnes homosexuelles ou bisexuelles donnent lieu à une enquête, contre 57 % pour les femmes hétérosexuelles.",
+  "caption": "Un écart de treize points selon le profil de la victime.",
+  "before": "27.3 Épidémiologie",
+  "chapter": "1 - Guides/La rencontre/27 - Ce que dit la donnee.md"
+ },
+ {
+  "name": "rencontre-27-verifie-pas-sur",
+  "type": "venn",
+  "title": "Profil vérifié, profil sans risque",
+  "items": [
+   {
+    "label": "Identité vérifiée",
+    "detail": "Documents officiels, vérification faciale"
+   },
+   {
+    "label": "Sécurité comportementale",
+    "detail": "Intentions et conduite réelles au rendez-vous"
+   }
+  ],
+  "overlap": "Deux garanties distinctes",
+  "note": "L'une ne remplace pas l'autre.",
+  "alt": "Diagramme de Venn : l'identité vérifiée et la sécurité comportementale sont deux garanties distinctes qui ne se remplacent pas.",
+  "caption": "La vérification confirme qui est la personne, pas ce qu'elle fera.",
+  "before": "27.5 Résilience",
+  "chapter": "1 - Guides/La rencontre/27 - Ce que dit la donnee.md"
+ },
+ {
+  "name": "rencontre-28-regle-37",
+  "type": "flow",
+  "title": "La règle des 37 %",
+  "items": [
+   {
+    "label": "Observer sans choisir",
+    "detail": "Les premiers 37 % des candidats"
+   },
+   {
+    "label": "Choisir ensuite",
+    "detail": "Le premier qui surpasse tous les précédents"
+   },
+   {
+    "label": "Environ 37 % de réussite",
+    "detail": "Quel que soit le nombre de candidats"
+   }
+  ],
+  "note": "Un jeu d'esprit, pas une recette : la vie ne présente pas les candidats un par un.",
+  "alt": "Trois étapes de gauche à droite : observer sans choisir les premiers 37 % des candidats, choisir le premier qui surpasse les précédents, environ 37 % de chances de choisir le meilleur.",
+  "caption": "Le problème de la secrétaire, formalisé comme problème d'arrêt optimal.",
+  "before": "28.5 Humour et autodérision",
+  "chapter": "1 - Guides/La rencontre/28 - La rencontre dans l art et la culture populaire.md"
+ },
+ {
+  "name": "rencontre-28-autoderision",
+  "type": "fork",
+  "title": "L'autodérision selon le statut perçu",
+  "root": "Humour qui se moque de soi",
+  "items": [
+   {
+    "label": "Statut perçu élevé",
+    "detail": "Attractivité accrue à long terme, pour les deux sexes"
+   },
+   {
+    "label": "Statut perçu bas",
+    "detail": "Pas d'effet documenté"
+   }
+  ],
+  "source": "D'après Greengross et Miller, 2008",
+  "note": "C'est la confiance perçue qui attire, plus que la blague.",
+  "alt": "Schéma en arbre : l'humour autodérisoire augmente l'attractivité à long terme quand le statut perçu est élevé, et n'a pas cet effet quand il est bas.",
+  "caption": "L'autodérision amplifie une confiance déjà perçue.",
+  "before": "28.6 Vêtements",
+  "chapter": "1 - Guides/La rencontre/28 - La rencontre dans l art et la culture populaire.md"
+ }
+]

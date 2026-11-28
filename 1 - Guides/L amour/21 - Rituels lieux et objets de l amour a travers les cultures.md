@@ -34,6 +34,8 @@ Le traitement pictural de l'amour a ensuite évolué avec chaque courant artisti
 
 Ce qui recouvre les trois : la force d'un rituel amoureux ne dépend pas de son ancienneté réelle, mais de la force du récit collectif qui s'est construit autour de lui.
 
+![Frise en quatre jalons : date supposée de 1303, récit de Luigi da Porto dans les années 1530, pièce de Shakespeare vers 1595, tombeau de Juliette qui est une cuve vide du XIIIe siècle.](<../../assets/schemas/amour-21-verone.svg> "La force du récit compte plus que l'authenticité du lieu.")
+
 ### 21.4 Le tourisme romantique, une construction culturelle récente
 
 Le tourisme dit romantique, voyages de noces, escapades pour la Saint-Valentin, séjours dans des lieux réputés propices à la déclaration, s'est construit comme catégorie touristique à part entière au cours du XXe siècle, prolongeant commercialement les rituels déjà présentés au [chapitre 18 de ce guide](<18 - L amour l argent et le droit.md>) sur l'économie de la Saint-Valentin. Les destinations « romantiques » ne le sont jamais par nature : elles le deviennent par accumulation de récits, de films, de campagnes marketing, qui transforment progressivement un lieu ordinaire en symbole. Ce mécanisme touche autant de grandes villes (Paris, Venise) que des lieux plus confidentiels, dont la réputation romantique reste largement locale ou nationale, sans que la beauté objective d'un lieu explique jamais, à elle seule, son statut de destination romantique reconnue.
@@ -45,6 +47,8 @@ Le repas partagé occupe, dans la plupart des cultures, une place rituelle dans 
 💑 **Dans le couple**
 
 Deux partenaires issus de traditions culturelles différentes sur le rôle du repas dans la vie de couple gagnent à expliciter, plutôt qu'à supposer partagée, la signification qu'ils attachent chacun à ce rituel : pour l'un, cuisiner pour l'autre peut être la preuve d'amour la plus forte qui soit ; pour l'autre, ce sera plutôt le fait de partager un moment de calme ensemble, indépendamment de qui a préparé le repas.
+
+![Schéma en fourche : le repas amoureux prend quatre formes, dîner aux chandelles, plat unique partagé, mets préparé pour l'autre et repas familial élargi.](<../../assets/schemas/amour-21-repas-amoureux.svg> "Expliciter le sens du repas évite de supposer un code commun.")
 
 ### 21.6 La mode et les codes vestimentaires de la séduction
 

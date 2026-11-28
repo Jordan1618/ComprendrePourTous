@@ -50,6 +50,8 @@ Le partenaire qui voit l'autre s'effondrer d'estime de soi après un conflit, un
 
 Cette théorie a une conséquence pratique directe : chercher à faire remonter l'estime de soi d'un partenaire en la travaillant uniquement « de l'intérieur », par des exercices individuels, ignore souvent la cause réelle si celle-ci est relationnelle. Un sentiment de sécurité et de valeur retrouvé dans la relation elle-même agit alors plus efficacement qu'un travail isolé sur la confiance en soi.
 
+![Constellation autour de la mesure de l'amour : théorie de Sternberg, échelle de l'amour-passion, comparaison avec l'addiction et théorie du sociomètre.](<../../assets/schemas/amour-16-instruments.svg> "Ces instruments ne mesurent pas la même chose, et aucun ne sert à diagnostiquer son couple.")
+
 ### 16.6 L'érotomanie, la limite clinique de l'amour non réciproque
 
 Un dernier instrument mérite une mention en creux : il n'existe, à ce jour, aucune échelle validée capable de distinguer de façon fiable un amour non réciproque ordinaire d'un état délirant naissant. Le diagnostic reste clinique, posé par un professionnel formé, jamais par un questionnaire.
@@ -59,6 +61,8 @@ Un dernier instrument mérite une mention en creux : il n'existe, à ce jour, au
 🗣️ **Témoignage réel**
 
 La littérature clinique documente des cas individuels d'érotomanie sous forme d'études de cas publiées par des psychiatres, notamment un cas masculin republié en 2020 dans la littérature médicale internationale. Une recherche sérieuse n'a pas permis de retrouver, à cette date, un témoignage à la première personne, publié et nommé, écrit par une personne elle-même concernée par ce trouble précis ; le signaler ici plutôt que d'en fabriquer un.
+
+![Schéma en trois étapes de l'érotomanie, ou syndrome de Clérambault : espoir, dépit, puis rancune avec risque de passage à l'acte.](<../../assets/schemas/amour-16-phases-erotomanie.svg> "Ce trouble rare se distingue de l'amour non réciproque ordinaire par la perte de contact avec la réalité.")
 
 ### 16.7 Pourquoi tant d'échelles différentes, et laquelle croire
 

@@ -37,6 +37,8 @@ Une personne qui a suivi une formation de coach en séduction croit souvent sinc
 - Si une technique de conversation ou de séduction repose explicitement sur le fait de déstabiliser l'estime de soi de l'autre avant de la restaurer, considérez-la comme un signal d'alerte en soi, indépendamment de son efficacité apparente à court terme.
 - Face à une remarque qui vous met mal à l'aise dès les premières minutes d'une rencontre, faites confiance à ce malaise plutôt que de chercher une explication qui l'excuse : c'est un des signaux les plus précoces et les plus fiables décrits au chapitre 7 de ce guide.
 
+![Quatre étapes de gauche à droite : remarque dévalorisante, personne déstabilisée, quête de validation auprès de l'auteur, déséquilibre de pouvoir installé.](<../../assets/schemas/rencontre-20-negation.svg> "Un mécanisme qui fonctionne, mais en manipulant l'estime de soi.")
+
 ### 20.4 Humour et mèmes comme culture commune de la génération des applications
 
 La génération qui a grandi avec les applications de rencontre a développé un registre commun d'humour et de références, largement diffusé sous forme de mèmes, qui fonctionne comme un langage partagé sur l'expérience du swipe, du ghosting ou du rendez-vous raté. Ce registre culturel a une fonction sociale documentée : il transforme une expérience individuelle souvent frustrante, décrite au chapitre 12 de ce guide sur la surcharge de choix et au chapitre 15 sur le ghosting, en une expérience collective et normalisée, ce qui réduit l'isolement ressenti face à un échec de rencontre.
@@ -62,6 +64,8 @@ Un autre mythe récurrent, celui de la persévérance héroïque face à un refu
 
 - Reconnaissez la fiction romantique pour ce qu'elle est, un genre narratif qui a besoin de résolution rapide et spectaculaire, pas un guide de comportement relationnel fiable.
 - Face à un refus, respectez-le la première fois : la persévérance qui « finit par payer » dans les films n'a pas d'équivalent documenté comme stratégie relationnelle saine dans la recherche en psychologie sociale.
+
+![Schéma en arbre : la fiction romantique véhicule deux mythes, le coup de foudre, qui est en réalité un signal dopaminergique, et l'insistance après un refus, qui est un schéma à risque.](<../../assets/schemas/rencontre-20-mythes-fiction.svg> "Ce que la fiction présente comme une preuve d'amour.")
 
 ### 20.7 Ce que ce chapitre ne dit pas
 

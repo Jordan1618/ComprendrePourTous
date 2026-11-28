@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "L'amour"
 sujet: "commun"
 chapitres: 28
-mots: 45811
+mots: 47786
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/L amour"
@@ -79,6 +79,8 @@ Ces trois moteurs peuvent tourner ensemble, séparément, ou dans le désordre. 
 
 La conséquence pratique est considérable. **Un amour qui « s'éteint » est presque toujours un système qui s'arrête, pas les trois.** Ce n'est pas la même chose de perdre le désir, de perdre l'obsession, ou de perdre l'attachement — et les réponses à apporter sont totalement différentes.
 
+![Schéma en fourche : l'amour se divise en trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement, chacun avec ses hormones et sa fonction.](<../assets/schemas/amour-01-trois-systemes.svg> "Un amour qui s'éteint est presque toujours un seul de ces trois systèmes qui s'arrête.")
+
 ### 1.3 Ce que l'imagerie montre, et ce qu'elle ne montre pas
 
 Les études d'imagerie cérébrale sur des personnes récemment tombées amoureuses montrent une activation des régions riches en dopamine associées à la récompense et à la motivation, plutôt que des zones dites « émotionnelles ». Autrement dit : au niveau cérébral, l'amour naissant ressemble davantage à un **système de motivation** qu'à une émotion comme la joie ou la tristesse. C'est un état de poursuite d'un objectif.
@@ -94,6 +96,8 @@ C'est exactement la trajectoire d'une relation. Au début, tout est incertain : 
 **Ce ralentissement n'est pas une panne. C'est le fonctionnement normal du système.** Le confondre avec la fin de l'amour est probablement l'erreur d'interprétation la plus coûteuse en matière de vie amoureuse. Elle conduit à quitter des relations solides pour retrouver une intensité qui, par construction, se dégradera de la même façon à chaque fois.
 
 La baisse de sérotonine observée dans la phase d'attirance intense, rapprochée par certains travaux des profils observés dans les troubles obsessionnels, éclaire l'aspect envahissant de cette période : penser à quelqu'un des heures par jour n'est pas un signe de la qualité du lien, c'est un état neurochimique transitoire. [Le signal dopaminergique code une erreur de prédiction de récompense, maximale en situation d'incertitude et non de gain acquis](https://journals.physiology.org/doi/full/10.1152/jn.1998.80.1.1) (Schultz, *Journal of Neurophysiology*, 1998 ; vérification du 7 août 2026).
+
+![Schéma en quatre étapes : l'incertitude fait monter la dopamine, puis la personne devient fiable et prévisible, et le moteur de l'attirance ralentit normalement.](<../assets/schemas/amour-01-dopamine-incertitude.svg> "Le ralentissement du début est le fonctionnement normal du système, pas une panne.")
 
 ### 1.5 L'ocytocine, sans la légende
 
@@ -170,6 +174,8 @@ Un couple qui dit « ça ne va plus » gagne énormément à identifier **laquel
 
 ⚖️ **Nuance.** Le mot « passion » porte, dans le langage courant, une connotation presque exclusivement positive et intense, ce qui brouille sa définition technique. Dans le triangle de Sternberg, la passion n'est pas une qualité morale supérieure aux deux autres composantes, c'est une composante parmi trois, ni plus noble ni plus authentique que l'intimité ou l'engagement. Un couple qui a perdu sa passion n'a pas perdu « le vrai amour » : il a perdu une composante spécifique, mesurable, qui peut se retravailler ou coexister durablement sans être la plus intense des trois.
 
+![Diagramme de Venn à trois ensembles, intimité, passion et engagement, dont l'intersection centrale est l'amour complet.](<../assets/schemas/amour-02-triangle-sternberg.svg> "Nommer la composante qui manque permet de diagnostiquer au lieu de conclure globalement.")
+
 ### 2.4 Ce qui remplace la flambée, quand ça se passe bien
 
 Trois choses s'installent quand le système d'attachement prend le relais, et elles sont peu spectaculaires — d'où le fait qu'on les remarque mal.
@@ -187,6 +193,8 @@ Trois choses s'installent quand le système d'attachement prend le relais, et el
 Le moment le plus risqué d'une relation n'est pas le conflit : c'est le **passage de la flambée à la braise**, quand l'un des deux l'interprète comme un désamour. Ce passage se traverse d'autant mieux qu'il est nommé à l'avance.
 
 La formulation utile, à froid : **« je pense qu'on est en train de passer de la première phase à la deuxième. Ce que je ressens a changé, ce n'est pas moins, c'est autrement. Toi ? »** Elle transforme une inquiétude solitaire en constat partagé.
+
+![Schéma en trois étapes : la flambée obsessionnelle décroît entre douze et vingt-quatre mois, le système d'attachement prend le relais, puis s'installe la braise.](<../assets/schemas/amour-02-flambee-braise.svg> "Ce qui disparaît est la part obsessionnelle, l'intensité peut se maintenir.")
 
 ### 2.5 La limite de l'analogie du feu
 
@@ -238,6 +246,8 @@ Une précaution d'abord, souvent absente des vulgarisations. Ces mots n'étaient
 **Philautia** — l'amour de soi. Aristote la sépare nettement en deux. Le mauvais amour de soi cherche pour soi les honneurs, l'argent, les plaisirs, aux dépens des autres. Le bon consiste à vouloir pour soi ce qui est réellement bon, et c'est **la condition des autres amours** : on ne peut pas offrir à autrui un rapport qu'on ne s'accorde pas à soi-même.
 
 À ces six, on ajoute souvent **mania**, l'amour obsessionnel et possessif, et **pragma**, l'amour mûr et pragmatique de ceux qui durent. Ces deux-là viennent en réalité d'une autre grille, présentée plus bas. La distinction entre éros, philia et agapè est développée respectivement dans [*Le Banquet*](https://fr.wikisource.org/wiki/Le_Banquet_(trad._Cousin)) de Platon et l'[*Éthique à Nicomaque*](https://fr.wikisource.org/wiki/Morale_%C3%A0_Nicomaque/Texte_entier) d'Aristote, livres VIII et IX (vérification du 7 août 2026).
+
+![Constellation autour du mot amour : éros, philia, storgê, agapè, ludus et philautia, chacun avec une courte définition.](<../assets/schemas/amour-03-mots-grecs.svg> "Une relation contient plusieurs de ces liens, dans des proportions qui changent.")
 
 ### 3.3 Pourquoi cette grille est un outil, pas une culture générale
 
@@ -295,6 +305,8 @@ La conversation qui déplace vraiment quelque chose, à froid, tient en deux tem
 - Prenez Fromm au sérieux : si aimer est une capacité, elle s'exerce. Les gestes du chapitre 7 — répondre aux sollicitations, réagir aux bonnes nouvelles — sont exactement cet exercice.
 - Méfiez-vous de mania déguisée en grand amour. L'intensité obsessionnelle est souvent produite par l'incertitude, pas par la personne. Le repère est simple : soulagement quand elle revient, ou joie ?
 
+![Schéma en fourche : trois styles primaires, éros, ludus et storgê, et trois styles composites, mania, pragma et agapè, chacun formé de deux styles primaires.](<../assets/schemas/amour-03-couleurs-lee.svg> "Un écart de style entre deux personnes n'est pas un défaut d'amour.")
+
 ### 3.6 Ce que ce chapitre ne prétend pas
 
 ⚖️ **Nuance.** Il ne dit pas qu'il existerait un classement des amours, du plus bas au plus noble. Cette hiérarchie est une lecture tardive, souvent utilisée pour dévaloriser le désir, et elle ne résiste pas à l'examen : une relation sans éros ne tient pas mieux qu'une relation sans philia.
@@ -323,6 +335,8 @@ Cela crée un problème d'ingénierie : il faut que les adultes restent ensemble
 
 Cette explication est plausible et cohérente avec plusieurs faits, mais elle demande d'être maniée avec précaution — c'est l'objet de la fin de ce chapitre. [L'hypothèse d'un attachement de couple comme solution à la dépendance prolongée du petit humain s'appuie sur le même cadre que celui utilisé pour expliquer les trois systèmes cérébraux de l'amour](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, *Journal of Comparative Neurology*, 2005 ; vérification du 7 août 2026).
 
+![Schéma en quatre étapes : un cerveau volumineux, un petit dépendant des années, la nécessité que les adultes restent ensemble, l'attachement amoureux comme colle.](<../assets/schemas/amour-04-chaine-colle.svg> "C'est une hypothèse plausible, pas une preuve.")
+
 ### 4.2 Ce qui rend l'hypothèse crédible
 
 Plusieurs éléments convergent.
@@ -350,6 +364,8 @@ Trois précautions, sans lesquelles ce type de raisonnement devient de la mauvai
 Cette confusion entre moyenne de groupe et destin individuel ne se vit pas de façon neutre selon qui l'entend. Une femme à qui l'on répète qu'elle « recherche naturellement » la sécurité matérielle avant tout se voit réduite à une moyenne statistique qui ne dit rien de ses propres priorités. Un homme à qui l'on répète qu'il serait « naturellement » porté vers la multiplication des partenaires se voit prêter un déterminisme qui excuse d'avance des comportements qu'il n'a jamais choisis. Dans les deux cas, l'argument évolutionniste sert moins à décrire qu'à fermer une conversation qui mériterait d'être ouverte.
 
 ⚖️ **Nuance.** [Confondre une explication d'origine et une justification morale correspond à ce que la philosophie appelle le sophisme naturaliste](https://www.gutenberg.org/ebooks/53430) (Moore, *Principia Ethica*, Cambridge University Press, 1903 ; vérification du 7 août 2026) : « c'est naturel » n'est ni un synonyme de « c'est bon » ni de « c'est obligatoire ». Ce sophisme n'est pas une subtilité académique réservée aux philosophes : c'est l'argument le plus fréquemment mobilisé, en ligne comme en conversation, pour justifier l'infidélité, la jalousie possessive ou des rôles de genre rigides au nom d'une « nature humaine » présentée comme indiscutable. Repérer ce glissement, de la description à la prescription, désarme l'essentiel de ce type d'argumentation sans même avoir besoin de contester les faits évolutionnistes sur lesquels elle prétend s'appuyer.
+
+![Schéma en fourche : un mécanisme sélectionné par l'évolution n'est ni une preuve, ni une justification, ni un destin individuel.](<../assets/schemas/amour-04-trois-limites.svg> "Cet angle explique des tendances de population, pas une personne précise.")
 
 ### 4.4 Ce que ça change concrètement
 
@@ -395,6 +411,8 @@ Cette grille a une propriété redoutable : elle **s'auto-confirme**. Quelqu'un 
 
 C'est ce qui explique pourquoi les schémas se répètent avec des partenaires différents. Ce n'est pas de la malchance dans le recrutement. C'est une grille de lecture qui produit les mêmes interprétations, donc les mêmes réactions, donc des issues comparables. [Une revue historique retrace la formulation de ce concept par Bowlby et sa validation empirique ultérieure](http://www.psychology.sunysb.edu/attachment/online/inge_origins.pdf) (Bretherton, *Developmental Psychology*, 1992 ; vérification du 7 août 2026).
 
+![Cycle en cinq étapes : un délai de réponse est lu comme un abandon, provoque reproches et retrait, rend le départ plus probable et renforce la grille de lecture.](<../assets/schemas/amour-05-grille-auto-confirmee.svg> "Les mêmes interprétations produisent les mêmes réactions, d'un partenaire à l'autre.")
+
 ### 5.3 La répétition familiale, sans caricature
 
 L'idée qu'on « épouse son père » ou « sa mère » est une simplification. Ce qui se répète est plus subtil et mieux documenté : ce n'est pas un physique ni un métier, c'est une **dynamique** et un **rôle**.
@@ -406,6 +424,8 @@ Trois formes fréquentes, décrites par leur mécanisme.
 **La réparation par procuration.** Chercher chez un partenaire ce qu'un parent n'a pas donné, et lui demander implicitement de réparer quelque chose d'antérieur à lui. Cette attente est structurellement impossible à satisfaire, ce qui produit une déception récurrente que le partenaire ne comprend pas.
 
 **L'inversion du rôle.** Avoir occupé enfant une place d'adulte — soutenir un parent fragile, arbitrer les conflits — et reprendre automatiquement ce rôle en couple : être celui qui gère, qui apaise, qui prend en charge. Cela fonctionne, jusqu'au moment où l'épuisement arrive. [Une méta-analyse a établi une transmission mesurable des représentations d'attachement entre les parents et leurs enfants](https://pubmed.ncbi.nlm.nih.gov/7777645/) (van IJzendoorn, *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
+
+![Constellation autour de l'idée de dynamique et de rôle : la répétition du familier, la réparation par procuration et l'inversion du rôle.](<../assets/schemas/amour-05-trois-repetitions.svg> "Ce n'est ni un physique ni un métier qui se répète, mais une dynamique.")
 
 ### 5.4 Ce qui distingue une explication d'une excuse
 
@@ -456,6 +476,8 @@ Il faut séparer deux choses qu'on mélange en permanence.
 
 **Le fait de fonder le mariage sur ce sentiment**, en revanche, est récent et localisé. Pendant l'essentiel de l'histoire humaine, le mariage a été une affaire d'alliance entre familles, de transmission de patrimoine et d'organisation du travail. L'amour pouvait exister, avant ou après, mais il n'était pas le critère de la décision. [L'historienne Stephanie Coontz a documenté ce basculement](https://www.powells.com/book/marriage-a-history-how-love-conquered-marriage-9780143036678) : l'idée que le mariage devrait reposer sur l'amour s'est imposée en Occident à partir de la fin du XVIIIe siècle, et s'est généralisée au XXe (Coontz, *Marriage, a History*, 2005 ; vérification du 6 août 2026).
 
+![Frise en quatre jalons : mariage d'alliance pendant l'essentiel de l'histoire, bascule vers l'amour à la fin du XVIIIe siècle, généralisation au XXe, mariage plus désirable mais plus fragile.](<../assets/schemas/amour-06-mariage-bascule.svg> "Le critère de l'engagement a changé, et ce critère est par nature variable.")
+
 ### 6.2 Pourquoi ce basculement rend le couple plus fragile — et plus intense
 
 C'est le paradoxe central de ce chapitre, et il explique beaucoup de choses sur la vie amoureuse contemporaine.
@@ -479,6 +501,8 @@ Ce n'est pas un plaidoyer pour revoir ses attentes à la baisse. C'est une invit
 👁️ **Vu de l'autre côté**
 
 Dans un couple, les deux partenaires ne portent pas toujours la même liste d'attentes envers l'autre, et ce déséquilibre reste souvent invisible tant qu'il n'est pas nommé. L'un peut attendre surtout un partenaire de vie fiable, dans la continuité d'un modèle plus ancien, pendant que l'autre attend un moteur de développement personnel et une source d'excitation constante. Vécu à la première personne : *je pensais qu'on allait bien parce qu'on ne se disputait pas, jusqu'à ce qu'il me dise qu'il s'ennuyait, et j'ai compris qu'il attendait de moi quelque chose que je ne savais même pas être censée fournir.*
+
+![Constellation autour d'un conjoint unique : partenaire sexuel, meilleur ami, confident thérapeutique, co-parent, moteur de développement personnel et source d'excitation durable.](<../assets/schemas/amour-06-attentes-un-seul-conjoint.svg> "Cette demande était autrefois répartie sur une communauté entière.")
 
 ### 6.4 Ce que la culture nous a appris de faux
 
@@ -527,6 +551,8 @@ Les travaux qui l'ont testé aboutissent à des résultats mitigés. Les analyse
 
 Cela ne veut pas dire que le modèle est nuisible. Cela veut dire qu'il faut lui donner son vrai statut : **un outil de conversation utile, pas une description validée du fonctionnement humain**.
 
+![Schéma en fourche : le modèle des cinq langages de l'amour est utile comme grille de conversation, mais ses cinq catégories et son hypothèse centrale ne sont pas validées.](<../assets/schemas/amour-07-statut-des-langages.svg> "Un outil de conversation, pas une description validée du fonctionnement humain.")
+
 ### 7.3 Ce qui, en revanche, est solidement établi
 
 La recherche empirique sur ce qui prédit la satisfaction et la durée d'un couple existe, et elle est robuste. Elle pointe vers d'autres choses.
@@ -542,6 +568,8 @@ La recherche empirique sur ce qui prédit la satisfaction et la durée d'un coup
 👁️ **Vu de l'autre côté**
 
 Le retrait, quatrième comportement destructeur de la liste de Gottman, n'est presque jamais perçu de la même façon des deux côtés. Celui qui se retire vit souvent ce geste comme une protection, une façon d'éviter que la dispute ne dégénère. Celui qui reçoit ce silence le vit comme un abandon en plein milieu d'un désaccord qui comptait. Vécu à la première personne : *je me taisais pour ne pas dire quelque chose que j'aurais regretté, et je pensais que c'était responsable ; elle, de son côté, avait l'impression de parler dans le vide, et c'est ce silence, pas mes mots, qui la blessait le plus.*
+
+![Constellation autour de la satisfaction du couple : réponse aux sollicitations, ratio positif sur négatif, capitalisation des bonnes nouvelles et absence de mépris.](<../assets/schemas/amour-07-ce-qui-est-etabli.svg> "Ces leviers sont mieux étayés que les cinq catégories de Chapman.")
 
 ### 7.4 Comment utiliser l'idée sans se tromper
 
@@ -586,6 +614,8 @@ L'implication est décisive et va à l'encontre de tout ce que la culture racont
 
 Ce modèle est développé dans le guide [Pour Elle](<../1 - Guides/Pour Elle/README.md>), chapitre 9. [Ce modèle a été développé à l'Institut Kinsey à partir de recherches sur la réponse sexuelle](https://www.sciencedirect.com/science/article/abs/pii/S0149763400000245) (Bancroft & Janssen, *Neuroscience & Biobehavioral Reviews*, 2000 ; vérification du 7 août 2026).
 
+![Schéma en fourche : la réponse sexuelle dépend d'un accélérateur sensible aux stimuli érotiques et d'un frein sensible à tout ce qui inhibe.](<../assets/schemas/amour-08-double-controle.svg> "Le plus souvent le problème est un frein enfoncé, pas un accélérateur défaillant.")
+
 ### 8.2 Désir spontané et désir réactif
 
 Deuxième idée qui règle beaucoup de malentendus. Le **désir spontané** apparaît sans déclencheur : on a envie, puis on cherche une occasion. Le **désir réactif** apparaît en réponse à une stimulation : on n'avait pas envie, le contexte s'installe, et l'envie vient ensuite.
@@ -627,6 +657,8 @@ Trois leviers, par ordre d'efficacité documentée.
 La conversation la plus difficile est celle sur l'écart de désir, parce que chacun y entend quelque chose de menaçant : celui qui désire moins entend « tu es défectueux », celui qui désire plus entend « tu n'es plus attirant ».
 
 La formulation qui désamorce, à froid et hors de la chambre : **« je crois qu'on n'a pas un problème d'envie, on a un problème de freins. Est-ce qu'on peut lister ce qui, dans nos semaines, appuie sur le frein ? »** Elle transforme un procès en inventaire, et elle met les deux du même côté.
+
+![Schéma en trois étapes classées par efficacité documentée : lever les freins, programmer un moment protégé, chercher la nouveauté partagée hors du lit.](<../assets/schemas/amour-08-trois-leviers.svg> "Ajouter de l'accélérateur avec le frein serré n'avance à rien.")
 
 ### 8.5 La limite de l'analogie du frein et de l'accélérateur
 
@@ -673,6 +705,8 @@ Le choix du **régime matrimonial** compte souvent plus que le choix du mariage 
 
 Ce qui recouvre les trois : le sentiment de solidité d'une relation n'a aucune valeur juridique tant qu'il n'est pas écrit. Le droit ne lit pas les intentions, il lit les actes signés.
 
+![Trois plaques empilées de la moins à la plus protectrice : union libre, PACS et mariage, avec leurs principales conséquences juridiques.](<../assets/schemas/amour-09-trois-statuts.svg> "Le droit ne lit pas les intentions, il lit les actes signés.")
+
 ### 9.3 L'achat immobilier à deux, hors mariage
 
 C'est la situation où les erreurs coûtent le plus cher, et elle est très fréquente.
@@ -682,6 +716,8 @@ Deux personnes non mariées qui achètent ensemble sont en **indivision**. La r�
 Deuxième règle : « nul ne peut être contraint à demeurer dans l'indivision ». Chaque indivisaire peut provoquer la vente, ce qui peut obliger l'autre à vendre un logement qu'il occupe.
 
 La parade classique est la **convention d'indivision** rédigée chez le notaire, qui fixe les quotes-parts réelles, l'occupation, la répartition des charges, et peut organiser un droit de rachat prioritaire. [Le régime de l'indivision et la possibilité d'en sortir à tout moment sont fixés par le code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006432351) (code civil, article 815 ; vérification du 7 août 2026).
+
+![Schéma en quatre étapes : indivision, quotes-parts de l'acte qui font foi, possibilité pour chacun de provoquer la vente, convention d'indivision chez le notaire.](<../assets/schemas/amour-09-achat-indivision.svg> "Vérifier les quotes-parts avant de signer, pas après.")
 
 ### 9.4 L'argent au quotidien : trois organisations
 
@@ -757,6 +793,8 @@ Helen Fisher et son équipe ont passé au scanner des personnes récemment rejet
 
 Un détail compte particulièrement : [plus le nombre de jours écoulés depuis la rupture augmente, plus l'activité de la zone associée à l'attachement, le pallidum ventral, diminue](https://pubmed.ncbi.nlm.nih.gov/20445032/) (même étude). Le cerveau finit littéralement par se désengager, mesurablement, avec le temps. Ce n'est pas qu'une formule de réconfort : « ça passera » est une description neurobiologique exacte, pas seulement un vœu pieux.
 
+![Schéma en trois étapes : pic de craving, phase de protestation, puis redescente progressive avec une activité de l'attachement qui diminue au fil des jours.](<../assets/schemas/amour-10-sevrage-rupture.svg> "« Ça passera » est une description neurobiologique exacte.")
+
 ### 10.3 Pourquoi l'intensité initiale s'estompe biologiquement, même sans rupture
 
 Avant de parler de rupture, il faut comprendre pourquoi la passion s'essouffle même dans les histoires qui continuent. La dopamine code une erreur de prédiction de récompense : elle monte quand un gain est incertain, elle redescend quand il devient prévisible, comme détaillé au [chapitre 1](<../1 - Guides/L amour/01 - Ce que le cerveau appelle amour.md>). Une équipe italienne a montré que [les personnes récemment tombées amoureuses présentaient un taux de transporteur de la sérotonine plaquettaire environ 40 % plus bas que des témoins, un niveau indiscernable de celui mesuré chez des patients souffrant de trouble obsessionnel compulsif sévère](https://pubmed.ncbi.nlm.nih.gov/10405096/) (Marazziti, Akiskal, Rossi & Cassano, *Psychological Medicine*, 1999 ; vérification du 21 septembre 2026). Ce taux revient à la normale en douze à dix-huit mois, indépendamment du sort de la relation. La pensée obsédante du tout début n'est donc pas un indicateur de la profondeur du lien : c'est une fenêtre biologique qui se referme, qu'on reste ensemble ou non.
@@ -785,6 +823,8 @@ Le coup de foudre existe comme phénomène subjectif documenté : [une étude n�
 
 Ce que le coup de foudre révèle : un système d'excitation physiologique (rythme cardiaque, sudation, respiration accélérée) déclenché très vite, parfois en quelques secondes, par des signaux essentiellement visuels. Ce qu'il masque : tout ce que les systèmes d'attirance romantique et d'attachement mettent, eux, des semaines ou des mois à construire, la confiance, la compatibilité réelle, la manière de traverser un désaccord. Confondre l'intensité du démarrage avec la solidité de ce qui suivra est une des erreurs de lecture les plus fréquentes en la matière, dans un sens comme dans l'autre : certaines relations sans coup de foudre initial deviennent des histoires solides, dans la plupart des cas construites plus lentement.
 
+![Schéma en fourche : le coup de foudre révèle une attirance physique intense et rapide, mais masque ce que l'attirance romantique et l'attachement construisent plus lentement.](<../assets/schemas/amour-10-coup-de-foudre.svg> "L'intensité du démarrage prédit peu la qualité ou la durée du lien.")
+
 ### 10.7 Ce qui aide réellement à traverser une rupture
 
 Le versant pratique est aussi documenté. Puisque le circuit engagé est proche de celui de l'addiction, les mêmes leviers généraux de gestion du craving s'appliquent, dans une mesure comparable mais pas identique : réduire l'exposition aux signaux déclencheurs (photos, messages, comptes suivis), reconstruire une routine, et laisser le temps faire ce que l'étude sur le pallidum ventral a mesuré : un désengagement progressif, réel, mesurable, qui n'a pas besoin d'être forcé pour advenir.
@@ -809,6 +849,8 @@ Sur les forums et espaces d'échange consacrés au deuil amoureux, un motif revi
 ### 11.1 L'analogie du système d'alarme mal calibré
 
 Un système d'alarme domestique bien réglé se déclenche quand une vraie menace se présente, et reste silencieux le reste du temps. Un système mal calibré se déclenche pour un courant d'air, ou pire, reste muet pendant un vrai cambriolage. La jalousie, l'attachement et la dépendance affective sont, à la base, des systèmes de détection de menace pour le lien. La question qui distingue le sain du problématique n'est presque jamais « le système existe-t-il », il existe chez tout le monde, mais « est-il bien calibré ».
+
+![Constellation autour des systèmes de détection de menace pour le lien : jalousie, dépendance affective, attachement évitant et attachement désorganisé.](<../assets/schemas/amour-11-alarmes-du-lien.svg> "La question n'est pas si l'alarme existe, mais si elle est bien calibrée.")
 
 ### 11.2 La jalousie, une fonction évolutive documentée
 
@@ -836,6 +878,8 @@ Le repère pratique le plus utile n'est pas « combien j'aime » mais « qu'est-
 - Nommer le besoin d'espace avant qu'il ne s'exprime par un silence ou une disparition, qui seront lus, à tort ou à raison, comme un rejet.
 
 Ce point mérite d'être répété sans détour, pour les deux sexes également : un homme peut être aussi dépendant, évitant ou désorganisé qu'une femme, et l'attachement à risque n'appartient à aucun genre en particulier, même si le vécu et l'expression diffèrent parfois selon les rôles sociaux attendus de chacun.
+
+![Cycle en trois étapes : l'un se rapproche, l'autre recule, chacun voit ses pires craintes confirmées, puis le mouvement recommence.](<../assets/schemas/amour-11-effet-miroir.svg> "Ni l'un ni l'autre n'a dit quelque chose de faux sur ses intentions.")
 
 ### 11.5 Amour obsessionnel et frontière avec le TOC
 
@@ -903,6 +947,8 @@ Ce fait a une conséquence relationnelle directe et rarement discutée francheme
 - Parler ouvertement d'un changement de désir lié à un traitement plutôt que de laisser le partenaire construire sa propre explication, presque toujours plus inquiétante que la réalité pharmacologique.
 - Ne jamais arrêter un traitement psychotrope pour préserver la vie sexuelle du couple sans en parler d'abord au médecin prescripteur : le risque de rechute dépasse largement le bénéfice espéré.
 
+![Barres sur la part des personnes traitées par ISRS qui ont des dysfonctions sexuelles : 30 %, 50 % et jusqu'à 73 % selon les études.](<../assets/schemas/amour-12-isrs-libido.svg> "Une baisse de libido sous traitement est le plus souvent un effet pharmacologique, pas un rejet.")
+
 ### 12.5 L'alexithymie, ou aimer sans savoir le dire
 
 L'alexithymie désigne une difficulté à identifier et à nommer ses propres émotions, alors même qu'elles sont bien ressenties dans le corps. [Une étude de l'Université du Missouri a montré que l'alexithymie constitue un prédicteur significatif d'insatisfaction conjugale, y compris chez le partenaire qui n'est lui-même pas alexithymique et qui souffre du manque de validation émotionnelle](https://alexithymiatest.com/fr/blog/alexithymia-in-relationships-using-test-results-to-improve-communication) (Frye-Cox, Université du Missouri, synthèse de recherche ; vérification du 21 septembre 2026). Le trouble concernerait environ 10 % de la population générale selon les instruments de mesure utilisés.
@@ -912,6 +958,8 @@ Le décalage typique en couple : une personne alexithymique ressent bien l'amour
 ### 12.6 Quand le TOC s'installe sur le couple
 
 Le trouble obsessionnel compulsif, déjà croisé au [chapitre 11](<../1 - Guides/L amour/11 - Dependance affective jalousie et attachement a risque.md>) pour sa parenté biochimique avec le tout début d'un amour naissant, peut aussi s'installer durablement sur la relation elle-même, sous une forme connue des cliniciens sous le nom de TOC relationnel. Il se manifeste par des doutes intrusifs et répétitifs sur la relation (« est-ce que je l'aime vraiment », « est-ce le bon partenaire ») qui ne se résolvent jamais malgré les réassurances obtenues, suivies de vérifications compulsives, demander encore, comparer encore, analyser chaque micro-signal. La différence avec un doute ordinaire de couple tient à la répétition sans fin et à l'absence de soulagement durable après chaque réassurance obtenue, qui recommence son cycle en quelques heures ou quelques jours. Ce trouble se traite, en général par thérapie cognitivo-comportementale spécialisée, pas en apportant toujours plus de preuves d'amour, une stratégie qui entretient le cycle plutôt qu'elle ne l'interrompt.
+
+![Cycle en quatre étapes : doute intrusif sur la relation, demande de réassurance, soulagement bref, retour du doute en quelques heures ou jours.](<../assets/schemas/amour-12-cycle-toc-relationnel.svg> "Apporter plus de preuves d'amour entretient le cycle au lieu de l'interrompre.")
 
 ### 12.7 La dépression face à l'amour, dans les deux sens
 
@@ -942,6 +990,8 @@ Imaginez deux cadrans sur un même tableau de bord : l'un indique l'attirance se
 
 Le modèle de l'attraction scindée, qui distingue orientation romantique (homoromantique, hétéroromantique, biromantique, aromantique) et orientation sexuelle, n'a pas fait l'objet d'une validation empirique complète à ce jour ; il reste un outil de description utile pour les personnes concernées plutôt qu'une théorie scientifique définitivement établie, ce qu'il faut dire explicitement plutôt que de le présenter comme un fait acquis.
 
+![Diagramme de Venn à deux ensembles, attirance sexuelle et attirance romantique, dont l'intersection indique qu'elles sont souvent ensemble mais peuvent se dissocier.](<../assets/schemas/amour-13-deux-cadrans.svg> "Asexualité et aromantisme ne se recouvrent que partiellement.")
+
 ### 13.3 Ce que vivre sans attirance romantique change, et ne change pas
 
 Une personne aromantique ne ressent pas, ou très peu, le désir de construire une relation de couple au sens romantique classique, mais elle peut tout à fait ressentir de l'attachement profond, de l'affection intense et un engagement à long terme envers des personnes de son entourage, souvent sous forme d'amitiés qui occupent, dans sa vie, la place structurante qu'un couple occupe pour d'autres. [Les recherches qualitatives menées avec la communauté aromantique décrivent cette expérience comme à la fois libératrice et parfois source d'isolement, dans une société largement construite autour de la présomption que tout le monde recherche un partenaire romantique](https://www.tandfonline.com/doi/full/10.1080/19317611.2024.2311158) (exploration qualitative de l'aromantisme, *International Journal of Sexual Health*, 2024 ; vérification du 21 septembre 2026).
@@ -969,6 +1019,8 @@ Un autre effet moins visible de cette invisibilisation : les personnes a-spec r�
 - Asexuel n'est pas la même chose qu'abstinent : l'abstinence est un choix de comportement, l'asexualité est une absence d'attirance, ce qui n'a rien à voir avec le fait d'avoir ou non une activité sexuelle par ailleurs.
 
 Ce qui recouvre les trois confusions : ces mots décrivent une orientation, pas un manque ou une étape transitoire vers autre chose.
+
+![Schéma en fourche : asexuel n'est pas aromantique, aromantique n'est pas célibataire par choix, asexuel n'est pas abstinent.](<../assets/schemas/amour-13-trois-confusions.svg> "Ces mots décrivent une orientation, pas une étape transitoire.")
 
 ### 13.5 L'amour platonique intense, une expérience réelle et sous-étudiée
 
@@ -1005,6 +1057,8 @@ Amour romantique et amour parental ne sont pas deux plantes différentes : ce so
 
 Un autre indice de cette parenté biologique concerne les endorphines : [une étude a montré des niveaux de bêta-endorphine plus élevés chez les personnes en début de relation romantique par rapport à des célibataires, et ce même schéma a été retrouvé chez de jeunes parents comparés à des personnes sans enfant](http://gormanlab.ucsd.edu/courses/files/psy132/FeldmanOxytocin.pdf) (synthèse sur l'ocytocine et l'affiliation sociale humaine, Feldman ; vérification du 21 septembre 2026), suggérant un rôle partagé de ces neuropeptides dans les deux formes d'attachement.
 
+![Diagramme de Venn à deux ensembles, amour romantique et amour parental, dont l'intersection est l'ocytocine et les endorphines.](<../assets/schemas/amour-14-deux-branches.svg> "Parenté biochimique réelle, mais fonctions différentes.")
+
 ### 14.3 Ce qui distingue les deux, malgré tout
 
 Cette parenté ne signifie pas non plus que les deux formes d'amour se substituent l'une à l'autre : un enfant très aimé par ses parents ne comble pas, structurellement, le besoin d'attachement romantique à l'âge adulte, et inversement, un amour romantique intense ne remplace pas le lien parental pour un enfant qui en a besoin.
@@ -1024,6 +1078,8 @@ Grandir avec des parents séparés laisse une empreinte statistiquement mesurabl
 👁️ **Vu de l'autre côté**
 
 Un partenaire dont les parents ne se sont jamais séparés peut avoir du mal à comprendre pourquoi une demande d'engagement, pourtant sincère et réfléchie, déclenche une prudence disproportionnée chez l'autre. Ce n'est pas un manque de confiance en la relation actuelle : c'est une prédiction apprise très tôt, sur la base d'un seul exemple vécu de très près, qui met plus de temps à se réviser qu'une simple discussion ne peut le faire.
+
+![Schéma en trois étapes : le conflit parental, un effet réel mais modeste mesuré sur 92 études, puis une appréhension de l'engagement à l'âge adulte.](<../assets/schemas/amour-14-divorce-parental.svg> "Une empreinte statistique, jamais un déterminisme.")
 
 ### 14.5 Le deuxième amour, après un premier qui a marqué
 
@@ -1080,6 +1136,8 @@ L'équivalent masculin, souvent appelé andropause, suit une trajectoire netteme
 
 Le passage de la ménopause ou de l'andropause dans un couple gagne à être traité comme un sujet de conversation ouverte plutôt qu'un tabou individuel. Un désir qui change, dans un sens ou dans l'autre, n'est ni une trahison ni un signal d'alarme en soi : c'est une donnée physiologique qui se négocie, exactement comme les autres évolutions traversées ensemble au fil d'une vie de couple. Voir la notion [Désir spontané et désir réactif](<../2 - Notions/Désir spontané et désir réactif.md>) pour un outil qui aide souvent à reformuler ce que « avoir moins envie » signifie réellement à cet âge.
 
+![Diagramme de Venn à deux ensembles, ménopause et andropause, dont l'intersection indique des causes multifactorielles à négocier à deux.](<../assets/schemas/amour-15-menopause-andropause.svg> "L'andropause n'est ni universelle ni brutale, contrairement à ce que son nom suggère.")
+
 ### 15.6 Rejet répété et capacité à aimer de nouveau
 
 L'effet cumulatif de rejets amoureux successifs, déjà abordé sous l'angle du deuil unique au [chapitre 10](<../1 - Guides/L amour/10 - Le rejet et la rupture ce que dit la neurobiologie.md>), mérite un développement propre. [Une blessure émotionnelle comme le rejet active des régions cérébrales associées à la douleur physique, et une blessure non résolue peut mener à une baisse de confiance, davantage de conflits et une insécurité d'attachement durable](https://pmc.ncbi.nlm.nih.gov/articles/PMC12679299/) (synthèse sur la théorie des messages d'amour et de rejet dans le fonctionnement du couple ; vérification du 21 septembre 2026). Le mécanisme documenté est cumulatif : chaque rejet renforce statistiquement l'attente d'un rejet futur, un biais d'anticipation qui, sans être irréversible, demande un travail actif pour ne pas se transformer en évitement systématique de tout nouvel engagement.
@@ -1089,6 +1147,8 @@ La bonne nouvelle, documentée dans la même littérature : un facteur de résil
 👁️ **Vu de l'autre côté**
 
 Une personne qui a traversé plusieurs rejets ou ruptures difficiles peut sembler, à un nouveau partenaire, excessivement prudente ou distante au début d'une relation. Ce n'est généralement pas un manque d'intérêt réel : c'est un système de prédiction de la douleur devenu plus sensible avec l'expérience, qui a besoin de davantage de preuves de fiabilité avant de se réengager pleinement, pas d'un partenaire qui abandonne au premier signe de prudence.
+
+![Frise en cinq jalons : enfance, couples mariés depuis 21 ans, ménopause, andropause et rejets répétés, avec un chiffre ou un mécanisme pour chacun.](<../assets/schemas/amour-15-trajectoire-vie.svg> "L'âge change la forme de la capacité à aimer, pas son existence.")
 
 ### 15.7 Une trajectoire, pas une ligne droite
 
@@ -1147,6 +1207,8 @@ Le partenaire qui voit l'autre s'effondrer d'estime de soi après un conflit, un
 
 Cette théorie a une conséquence pratique directe : chercher à faire remonter l'estime de soi d'un partenaire en la travaillant uniquement « de l'intérieur », par des exercices individuels, ignore souvent la cause réelle si celle-ci est relationnelle. Un sentiment de sécurité et de valeur retrouvé dans la relation elle-même agit alors plus efficacement qu'un travail isolé sur la confiance en soi.
 
+![Constellation autour de la mesure de l'amour : théorie de Sternberg, échelle de l'amour-passion, comparaison avec l'addiction et théorie du sociomètre.](<../assets/schemas/amour-16-instruments.svg> "Ces instruments ne mesurent pas la même chose, et aucun ne sert à diagnostiquer son couple.")
+
 ### 16.6 L'érotomanie, la limite clinique de l'amour non réciproque
 
 Un dernier instrument mérite une mention en creux : il n'existe, à ce jour, aucune échelle validée capable de distinguer de façon fiable un amour non réciproque ordinaire d'un état délirant naissant. Le diagnostic reste clinique, posé par un professionnel formé, jamais par un questionnaire.
@@ -1156,6 +1218,8 @@ Un dernier instrument mérite une mention en creux : il n'existe, à ce jour, au
 🗣️ **Témoignage réel**
 
 La littérature clinique documente des cas individuels d'érotomanie sous forme d'études de cas publiées par des psychiatres, notamment un cas masculin republié en 2020 dans la littérature médicale internationale. Une recherche sérieuse n'a pas permis de retrouver, à cette date, un témoignage à la première personne, publié et nommé, écrit par une personne elle-même concernée par ce trouble précis ; le signaler ici plutôt que d'en fabriquer un.
+
+![Schéma en trois étapes de l'érotomanie, ou syndrome de Clérambault : espoir, dépit, puis rancune avec risque de passage à l'acte.](<../assets/schemas/amour-16-phases-erotomanie.svg> "Ce trouble rare se distingue de l'amour non réciproque ordinaire par la perte de contact avec la réalité.")
 
 ### 16.7 Pourquoi tant d'échelles différentes, et laquelle croire
 
@@ -1200,6 +1264,8 @@ Cette bascule reste, aujourd'hui encore, une exception à l'échelle mondiale pl
 
 Ce qui recouvre les trois : c'est le degré de consentement des deux personnes concernées qui distingue un mariage arrangé légitime d'un mariage forcé, pas le fait que la famille ait initié la rencontre.
 
+![Frise en quatre jalons : amour courtois au XIIe siècle, début du mariage d'amour à la fin du XVIIIe, bascule au début du XIXe, coexistence des modèles aujourd'hui.](<../assets/schemas/amour-17-courtois-au-mariage.svg> "Aucune de ces conceptions n'a de statut intemporel.")
+
 ### 17.4 Individualisme, collectivisme : deux cadres différents pour aimer
 
 [L'individualisme et le collectivisme expliquent une bonne part des différences culturelles observées autour de l'amour romantique et de l'importance accordée à l'intimité émotionnelle dans le mariage](https://spssi.onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-4560.1993.tb01168.x) (Dion & Dion, *Journal of Social Issues*, 1993 ; vérification du 21 septembre 2026). Dans les sociétés individualistes, l'amour est généralement considéré comme une base légitime et même nécessaire au mariage. Dans les sociétés plus collectivistes, l'amour ressenti avant le mariage peut au contraire être perçu comme un élément perturbateur, motivé par un intérêt égoïste susceptible de nuire à la loyauté due à la famille élargie.
@@ -1219,6 +1285,8 @@ Dans un couple où l'un vient d'un cadre plus individualiste et l'autre d'un cad
 [Une enquête nationale menée aux États-Unis a trouvé qu'environ une personne sur six, 16,8 %, exprime un désir d'engagement dans une relation polyamoureuse, et qu'environ une sur neuf, 10,7 %, en a fait l'expérience concrète à un moment de sa vie](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023325/) (étude nationale sur le désir, la familiarité et l'engagement polyamoureux, *Journal of Sex Research*, 2021 ; vérification du 21 septembre 2026). Cette pratique reste plus fréquente chez les jeunes générations, les personnes non hétérosexuelles et les personnes vivant en zone urbaine, sans différence significative selon l'affiliation politique, le revenu ou l'origine ethnique dans les études les plus larges.
 
 Le polyamour n'est pas une invention contemporaine : des formes de relations multiples consenties ont existé dans diverses sociétés à travers l'histoire, sous des formes culturellement très variées ; ce qui est plus récent est sa reconnaissance comme identité relationnelle revendiquée et étudiée pour elle-même. Le polyamour ne recoupe pas l'infidélité : la distinction centrale, documentée dans l'ensemble de cette littérature, tient au consentement informé de toutes les parties impliquées, condition qui n'a rien d'accessoire dans la définition même de la pratique.
+
+![Deux barres issues d'une enquête américaine : 16,8 % expriment un désir de relation polyamoureuse et 10,7 % en ont fait l'expérience.](<../assets/schemas/amour-17-polyamour-mesure.svg> "Le polyamour se distingue de l'infidélité par le consentement informé de tous.")
 
 ### 17.6 Ce que l'histoire longue montre sur l'évolution du sentiment lui-même
 
@@ -1259,6 +1327,8 @@ La pression sociale associée au montant dépensé pour un cadeau romantique n'a
 
 Cette expansion du marché romantique ne se limite plus au couple lui-même : une part croissante des dépenses de Saint-Valentin, plusieurs milliards de dollars aux États-Unis, se porte désormais sur des cadeaux destinés aux enfants, aux parents, à la fratrie, voire aux animaux de compagnie, signe que la logique commerciale associée à cette fête déborde largement son objet initial pour investir l'ensemble des liens affectifs d'une personne.
 
+![Deux barres : 29,1 milliards de dollars de dépenses totales pour la Saint-Valentin aux États-Unis en 2026, dont 14,5 milliards en cadeaux au partenaire romantique.](<../assets/schemas/amour-18-saint-valentin.svg> "Un rituel affectif devenu un secteur économique à part entière.")
+
 ### 18.3 Ce que change, très concrètement, le statut juridique du couple
 
 En droit français, trois statuts organisent très différemment la vie à deux, et les confondre coûte cher en cas de rupture ou de décès. [L'union libre ne bénéficie d'aucune reconnaissance légale formelle : les concubins ne disposent d'aucune protection patrimoniale automatique, et en cas de décès, le concubin survivant n'a aucun droit sur le logement ou les comptes de l'autre, sauf disposition prise en amont](https://planetejustice.fr/blog/union-libre-concubinage-droits-protection-2026/) (synthèse juridique sur le concubinage en droit français ; vérification du 21 septembre 2026). [Le PACS crée un lien juridique plus souple que le mariage, avec un régime par défaut de séparation de biens et une solidarité limitée aux dettes du quotidien](https://www.justice.fr/fiche/mariage-pacs-concubinage-union-libre-differences) (Justice.fr, fiche pratique mariage, PACS, concubinage ; vérification du 21 septembre 2026), tandis que le mariage confère des droits et devoirs renforcés, avec un choix explicite de régime matrimonial fixé aux [articles 1387 et suivants du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006439078) (Code civil, régimes matrimoniaux ; vérification du 21 septembre 2026).
@@ -1279,6 +1349,8 @@ L'adoption de cette loi n'a pas été un processus lisse : elle a suscité une o
 👁️ **Vu de l'autre côté**
 
 Pour un couple marié depuis longtemps avant 2013, l'accès au mariage pour les couples de même sexe n'a rien changé à sa propre situation juridique et pouvait sembler une question abstraite. Pour un couple qui attendait cette loi, elle a changé le statut réel du lien : passer d'une union sans reconnaissance patrimoniale complète à un mariage aux mêmes droits que n'importe quel autre couple. Vécu à la première personne : *on était ensemble depuis douze ans avant la loi, et jusque-là, si l'un de nous mourait, l'autre n'héritait de rien automatiquement ; ce jour-là, ce n'est pas notre amour qui a changé, c'est ce qui nous protégeait qui est enfin devenu réel.*
+
+![Frise en quatre jalons : création du PACS en 1999, adoption de la loi le 23 avril 2013, promulgation le 17 mai 2013, 38 pays reconnaissant le mariage de même sexe en 2026.](<../assets/schemas/amour-18-mariage-pour-tous.svg> "Le cadre juridique de l'amour reste un objet de lutte politique.")
 
 ### 18.5 Argent et couple : un facteur de conflit sous-estimé
 
@@ -1322,9 +1394,13 @@ Le [chapitre 17 de ce guide](<../1 - Guides/L amour/17 - Une histoire et une geo
 
 Une génération qui a grandi avec des décennies de comédies romantiques bâties sur le même schéma narratif hérité de l'amour courtois peut avoir intériorisé des attentes irréalistes sur ce à quoi devrait ressembler une déclaration, une réconciliation ou un « happy end », sans en avoir toujours conscience. Ce n'est pas de la naïveté : c'est l'effet cumulé de centaines d'heures d'exposition à un même modèle narratif, présenté comme la norme alors qu'il n'est qu'une convention de genre.
 
+![Frise en trois jalons : récits prévisibles avant les années 1960, récits plus nuancés ensuite, diversification des représentations à la fin du XXe siècle.](<../assets/schemas/amour-19-cinema-evolution.svg> "Une représentation de plus en plus individualisée de l'amour.")
+
 ### 19.5 La chanson d'amour, moins universelle qu'on ne le croit
 
 Contrairement à une intuition répandue selon laquelle la musique serait un langage universel, [une étude menée dans une trentaine de sociétés à travers le monde a trouvé que les participants identifiaient facilement les morceaux dansants, les berceuses et les chants de guérison propres à des cultures qu'ils ne connaissaient pas, mais reconnaissaient beaucoup plus difficilement les chansons d'amour, seuls 12 groupes sur 28 y parvenant correctement, contre la totalité des groupes pour les berceuses](https://www.mcgill.ca/newsroom/fr/channels/news/la-chanson-est-universelle-302755) (étude cross-culturelle sur la reconnaissance des fonctions musicales, Université McGill ; vérification du 21 septembre 2026). Autrement dit : ce que chaque culture considère comme les codes sonores de l'amour, rythme, tonalité, instrumentation, varie fortement d'une société à l'autre, contrairement aux fonctions plus biologiquement ancrées comme bercer un enfant.
+
+![Deux barres : 12 groupes sur 28 reconnaissent une chanson d'amour d'une autre culture, contre la totalité des groupes pour les berceuses.](<../assets/schemas/amour-19-chansons-amour.svg> "Les codes sonores de l'amour varient plus que ceux de la berceuse.")
 
 ### 19.6 Le fandom et le shipping, une forme d'attachement à part entière
 
@@ -1372,6 +1448,8 @@ Ce cadre résonne directement avec la dépendance affective traitée au [chapitr
 
 Une personne formée à la culture occidentale dominante, qui associe amour intense et fusion exclusive, peut percevoir la distinction bouddhiste entre amour et attachement comme une froideur ou un manque d'engagement réel. Ce n'est pas ce que cette tradition propose : elle affirme au contraire qu'un amour libéré de l'avidité de possession est plus stable, pas moins réel, qu'un amour construit sur la peur de perdre l'autre.
 
+![Schéma en fourche : le stoïcisme distingue l'événement du jugement, le bouddhisme distingue metta de l'attachement.](<../assets/schemas/amour-20-stoicisme-bouddhisme.svg> "Le problème n'est pas d'aimer fort mais de faire dépendre son équilibre d'un événement.")
+
 ### 20.4 Sartre et Beauvoir : l'amour comme choix renégocié
 
 [Simone de Beauvoir et Jean-Paul Sartre ont construit, dès le début de leur relation, un pacte de liberté inhabituel pour leur époque : la possibilité d'avoir des relations avec d'autres personnes, à condition d'une transparence totale entre eux, plutôt que de feindre une monogamie qu'ils jugeaient hypocrite](https://www.literaryladiesguide.com/literary-musings/simone-de-beauvoir-and-jean-paul-sartre-an-existential-love-story/) (synthèse historique sur la relation Beauvoir-Sartre ; vérification du 21 septembre 2026). Ce choix découlait directement de leur philosophie existentialiste : pour Sartre, l'être humain est fondamentalement libre et se définit par ses choix, non par une nature figée ; appliqué à l'amour, cela signifie qu'aucune forme relationnelle n'est plus « naturelle » ou plus légitime qu'une autre, seule la lucidité du choix assumé compte.
@@ -1387,6 +1465,8 @@ Ce couple, souvent cité en référence dans les débats contemporains sur le po
 Les traditions religieuses ont chacune développé un vocabulaire spécifique pour distinguer différentes formes d'amour, là où le français n'a qu'un seul mot. [L'agapè grecque et chrétienne désigne un amour inconditionnel, celui des principes, qui persiste même en l'absence de retour ou de mérite, contrairement à l'éros qui cherche une satisfaction personnelle](https://www.revienslanuit.org/lamour-agape-un-pilier-fondamental-pour-les-relations-contemporaines/) (synthèse sur l'amour agapè ; vérification du 21 septembre 2026). [Dans la tradition juive, l'ahava n'est pas qu'un sentiment mais reste profondément liée à l'action, à la relation et à l'engagement concret, le commandement d'aimer son prochain comme soi-même étant considéré par le rabbin Akiba comme le principe le plus fondamental de la Torah](https://fr.wikipedia.org/wiki/Amour_de_Dieu) (synthèse sur l'ahava dans la tradition juive ; vérification du 21 septembre 2026). [Dans le soufisme, l'ishq désigne un amour pur et inconditionnel qui relie l'âme au divin, souvent décrit avec une intensité presque douloureuse, un feu qui consume le cœur jusqu'à l'anéantissement du soi, appelé fana](https://aljamal-asso.fr/lexique-du-soufisme/definition-ishq-amour-divin/) (synthèse sur l'ishq dans le soufisme ; vérification du 21 septembre 2026).
 
 Ce que ces trois traditions ont en commun, malgré des vocabulaires et des théologies très différentes : elles situent toutes une forme d'amour au-delà de la satisfaction individuelle, orientée vers l'autre ou vers le divin, plutôt que vers ce que la relation rapporte en retour à la personne qui aime.
+
+![Constellation autour d'un amour orienté au-delà de soi : agapè chrétienne, ahava juive et ishq soufie.](<../assets/schemas/amour-20-trois-mots-religieux.svg> "Trois vocabulaires, une même orientation vers l'autre ou le divin.")
 
 ### 20.7 Ce que ces philosophies changent concrètement, au quotidien
 
@@ -1432,6 +1512,8 @@ Le traitement pictural de l'amour a ensuite évolué avec chaque courant artisti
 
 Ce qui recouvre les trois : la force d'un rituel amoureux ne dépend pas de son ancienneté réelle, mais de la force du récit collectif qui s'est construit autour de lui.
 
+![Frise en quatre jalons : date supposée de 1303, récit de Luigi da Porto dans les années 1530, pièce de Shakespeare vers 1595, tombeau de Juliette qui est une cuve vide du XIIIe siècle.](<../assets/schemas/amour-21-verone.svg> "La force du récit compte plus que l'authenticité du lieu.")
+
 ### 21.4 Le tourisme romantique, une construction culturelle récente
 
 Le tourisme dit romantique, voyages de noces, escapades pour la Saint-Valentin, séjours dans des lieux réputés propices à la déclaration, s'est construit comme catégorie touristique à part entière au cours du XXe siècle, prolongeant commercialement les rituels déjà présentés au [chapitre 18 de ce guide](<../1 - Guides/L amour/18 - L amour l argent et le droit.md>) sur l'économie de la Saint-Valentin. Les destinations « romantiques » ne le sont jamais par nature : elles le deviennent par accumulation de récits, de films, de campagnes marketing, qui transforment progressivement un lieu ordinaire en symbole. Ce mécanisme touche autant de grandes villes (Paris, Venise) que des lieux plus confidentiels, dont la réputation romantique reste largement locale ou nationale, sans que la beauté objective d'un lieu explique jamais, à elle seule, son statut de destination romantique reconnue.
@@ -1443,6 +1525,8 @@ Le repas partagé occupe, dans la plupart des cultures, une place rituelle dans 
 💑 **Dans le couple**
 
 Deux partenaires issus de traditions culturelles différentes sur le rôle du repas dans la vie de couple gagnent à expliciter, plutôt qu'à supposer partagée, la signification qu'ils attachent chacun à ce rituel : pour l'un, cuisiner pour l'autre peut être la preuve d'amour la plus forte qui soit ; pour l'autre, ce sera plutôt le fait de partager un moment de calme ensemble, indépendamment de qui a préparé le repas.
+
+![Schéma en fourche : le repas amoureux prend quatre formes, dîner aux chandelles, plat unique partagé, mets préparé pour l'autre et repas familial élargi.](<../assets/schemas/amour-21-repas-amoureux.svg> "Expliciter le sens du repas évite de supposer un code commun.")
 
 ### 21.6 La mode et les codes vestimentaires de la séduction
 
@@ -1497,11 +1581,15 @@ Les personnes concernées par ces mariages arrangés à des fins diplomatiques, 
 
 [En France, 93 % des femmes nées en 1930 s'étaient mariées avant leurs 50 ans, contre 82 % de celles nées en 1960 ; la même tendance touche les hommes, 86 % des nés en 1930 contre 77 % des nés en 1960](https://www.insee.fr/fr/statistiques/1892240) (Insee, statistiques de nuptialité ; vérification du 21 septembre 2026). [Le nombre annuel de mariages a également nettement reculé depuis son pic de 1972, année où 417 000 couples s'étaient mariés en France métropolitaine, un niveau jamais retrouvé depuis](https://www.insee.fr/fr/statistiques/1379729) (Insee Focus, nuptialité ; vérification du 21 septembre 2026). Cette baisse ne signifie pas un recul de l'amour lui-même : elle reflète plutôt une diversification des formes d'union déjà présentées au [chapitre 18](<../1 - Guides/L amour/18 - L amour l argent et le droit.md>), union libre et PACS captant une part croissante des couples qui, une génération plus tôt, seraient passés directement par le mariage.
 
+![Quatre barres sur la part de personnes mariées avant 50 ans : 93 % des femmes nées en 1930, 82 % de celles nées en 1960, 86 % des hommes nés en 1930, 77 % de ceux nés en 1960.](<../assets/schemas/amour-22-nuptialite.svg> "Cette baisse mesure un choix de statut, pas un recul de l'amour.")
+
 ### 22.5 L'écologie, un nouveau critère de compatibilité amoureuse
 
 [Une étude a trouvé que 70 % des femmes âgées de 18 à 24 ans jugent plus désirable une personne qui prend activement des mesures pour réduire son empreinte écologique](https://www.slate.fr/story/247952/sensibilite-ecologie-critere-couple-rencontres-amour-convictions-opinions-femmes-hommes-environnement-politique) (enquête Bumble sur l'écologie comme critère de rencontre ; vérification du 21 septembre 2026), signe que la sensibilité environnementale s'est installée comme un marqueur de compatibilité amoureuse comparable à d'autres valeurs plus classiquement citées, comme le rapport à la famille ou à l'argent. Une autre enquête a documenté un écart de genre sur ce terrain : [71 % des femmes britanniques déclaraient chercher à vivre de façon plus éthique, contre 59 % des hommes](https://www.slate.fr/story/247952/sensibilite-ecologie-critere-couple-rencontres-amour-convictions-opinions-femmes-hommes-environnement-politique) (enquête Mintel citée dans la même source ; vérification du 21 septembre 2026), un écart qui peut devenir source de tension quand les convictions écologiques divergent nettement entre les deux partenaires d'un couple.
 
 Le sacrifice matériel volontaire pour des raisons écologiques, moins d'avion, moins de viande, moins de consommation, entre parfois en tension avec des rituels romantiques traditionnels comme le voyage de noces lointain déjà évoqué au [chapitre 21](<../1 - Guides/L amour/21 - Rituels lieux et objets de l amour a travers les cultures.md>). Contrairement à l'idée que l'écologie serait nécessairement synonyme de sacrifice du bonheur, les données disponibles suggèrent qu'il est possible d'être à la fois plus heureux et plus respectueux de l'environnement, et que les couples qui pratiquent activement une écocitoyenneté partagée semblent mieux traverser les désaccords qui naissent de ce sujet, sans que ce résultat, issu d'enquêtes de marché plutôt que d'études académiques contrôlées, doive être surinterprété.
+
+![Schéma en fourche : guerre, diplomatie, démographie et écologie redéfinissent chacune l'éventail des choix amoureux disponibles.](<../assets/schemas/amour-22-quatre-marees.svg> "Ces marées façonnent les rencontres possibles avant même qu'un sentiment naisse.")
 
 ### 22.6 Ce que ces quatre marées ont en commun
 
@@ -1555,6 +1643,8 @@ Ce qui recouvre les trois : un signal biologique réel et faible n'est pas la m�
 
 Ce résultat n'a aucune application pratique individuelle : personne ne choisit un partenaire sur la base de son typage HLA, et aucun test commercial vendu sous cet argument n'a de valeur prédictive sérieuse à l'échelle d'un individu. Le seul intérêt de ce savoir est de désamorcer une fausse évidence : « on est faits l'un pour l'autre biologiquement » relève de la poésie, pas de la génétique.
 
+![Schéma en fourche : une étude sur 508 personnes associe la dissimilarité HLA à la satisfaction, une analyse HapMap ne trouve aucune preuve à l'échelle des populations.](<../assets/schemas/amour-23-hla-debat.svg> "Un signal biologique faible n'est pas une loi du choix amoureux.")
+
 ### 23.4 Ce que l'épigénétique de l'attachement précoce change vraiment
 
 L'épigénétique décrit comment l'environnement modifie l'expression des gènes sans changer leur séquence, notamment par méthylation de l'ADN. Le gène du récepteur à l'ocytocine (OXTR) est l'un des plus étudiés sous cet angle.
@@ -1585,6 +1675,8 @@ Le décalage le plus banal reste concret : un couple composé d'une personne du 
 
 La personne du soir vit souvent l'insistance matinale du partenaire du matin comme une pression, presque une intrusion, avant même d'avoir émergé. La personne du matin vit le silence ou l'irritabilité du soir comme un désintérêt. Aucun des deux ne fait exprès. « Tu es toujours fatigué·e quand j'ai envie de parler » et « tu me parles toujours quand je n'ai plus rien à donner » décrivent la même horloge biologique vue de ses deux extrémités.
 
+![Constellation autour du corps de l'amour : génétique, épigénétique, pharmacologie et chronotype.](<../assets/schemas/amour-23-terrain-et-meteo.svg> "Chaque mécanisme explique une fraction minoritaire d'une vie amoureuse.")
+
 ### 23.7 Ce que ce chapitre ne prétend pas dire
 
 Il est tentant, une fois qu'on a lu qu'un gène, une molécule ou une horloge interne joue un rôle, de tout y ramener. Ce chapitre fait le choix inverse : chacun des mécanismes décrits ici explique une fraction minoritaire de ce qui se joue dans une vie amoureuse, à côté de l'histoire personnelle, du contexte social, du hasard des rencontres et des choix faits au jour le jour. La génétique du pair-bonding chez le campagnol des prairies a longtemps servi de métaphore commode aux médias généralistes pour parler d'un supposé « gène de la fidélité » chez l'humain ; la littérature scientifique elle-même est nettement plus prudente, et ce chapitre a choisi de rester au niveau de preuve réellement établi plutôt que d'amplifier une trouvaille de laboratoire en loi générale.
@@ -1614,6 +1706,8 @@ Ce guide et le guide [La rencontre](<../1 - Guides/La rencontre/README.md>) ont 
 
 Cette donnée a une conséquence directe sur la diversité réelle des couples formés aujourd'hui : moins de rencontres passent par des cercles homogènes (études, milieu professionnel fermé, réseau familial), plus les couples ont statistiquement des chances de croiser des profils sociaux différents des leurs, même si d'autres mécanismes de tri (algorithmes, photos, présentation de soi) peuvent recréer une homogamie sous une autre forme.
 
+![Trois barres sur la part de couples où les deux partenaires ont le même diplôme : 50 % pour les couples formés pendant les études, 35 % pour l'ensemble, 26 % pour ceux formés sur Internet.](<../assets/schemas/amour-24-homogamie-cadre.svg> "Le cadre de rencontre trie les profils, indépendamment des préférences.")
+
 ### 24.3 L'anthropologie comparée : l'amour romantique n'est pas une invention occidentale
 
 Le chapitre 6 de ce guide a montré que l'amour romantique, comme idéal social dominant du mariage, est une invention historiquement récente en Occident. Cela ne veut pas dire que le sentiment amoureux lui-même y est né.
@@ -1629,6 +1723,8 @@ Voici un domaine où la loi tranche nettement, à rebours de l'idée que « l'ad
 À l'impôt sur le revenu, [le mariage et le Pacs créent un foyer fiscal commun avec deux parts, tandis que les concubins restent en principe imposés séparément et ne peuvent pas se déclarer à charge l'un de l'autre](https://www.impots.gouv.fr/particulier/mariage-et-impots-en-commun) (impots.gouv.fr ; vérification du 21 septembre 2026). L'écart devient spectaculaire en matière de succession : [la succession entre époux ou partenaires de Pacs est totalement exonérée de droits, tandis qu'un concubin sans lien de Pacs qui hérite par testament est taxé à 60 % au-delà d'un abattement de 1 594 euros](https://www.gestion-patrimoine.finance/gestion-privee/actualite/statut-couple-succession-mariage-pacs-concubinage/) (synthèse notariale citant le code général des impôts ; vérification du 21 septembre 2026). Concrètement, un concubin qui hérite d'un bien estimé à 300 000 euros peut devoir s'acquitter de près de 180 000 euros de droits, quand le même héritage entre époux ne coûterait rien fiscalement.
 
 Le Pacs se situe entre les deux, mais avec un piège fréquent : il n'accorde **aucune vocation successorale automatique**, contrairement au mariage. Sans testament rédigé, un partenaire pacsé peut se retrouver dans la même situation qu'un concubin au décès de l'autre, malgré des années d'imposition commune. Ce point recoupe ce que le chapitre 9 de ce guide détaille déjà sur les statuts du couple.
+
+![Schéma en fourche : succession exonérée entre époux ou partenaires de Pacs, taxée à 60 % pour un concubin, soit près de 180 000 euros sur 300 000 euros.](<../assets/schemas/amour-24-succession-statuts.svg> "L'écart fiscal entre statuts devient spectaculaire au moment du décès.")
 
 ### 24.5 L'amour comme marché : rencontre, thérapie, cadeaux
 
@@ -1691,6 +1787,8 @@ En France, [le mariage civil est le seul à produire des effets juridiques ; un 
 
 Cette différence institutionnelle a des conséquences concrètes pour les couples binationaux ou interconfessionnels, déjà évoquées sous l'angle culturel ailleurs dans ce guide : un couple peut se sentir marié religieusement dans un pays et juridiquement célibataire dans un autre, ou l'inverse, ce qui complique des démarches aussi variées que le regroupement familial, l'héritage transfrontalier ou la reconnaissance d'un divorce.
 
+![Diagramme de Venn à deux ensembles, mariage civil et mariage religieux, qui peuvent se cumuler mais dont seul le civil a des effets juridiques en France.](<../assets/schemas/amour-25-civil-religieux.svg> "Un couple peut être marié religieusement dans un pays et célibataire juridiquement dans un autre.")
+
 ### 25.3 La reconnaissance constitutionnelle du droit de se marier, très inégale selon les pays
 
 Le droit de se marier avec la personne de son choix n'est pas garanti partout de la même manière. [Selon le site de référence Equaldex, 38 pays autorisaient en 2026 le mariage entre personnes de même sexe](https://tetu.com/2024/05/17/mariage-pour-tous-gay-homo-legalisation-liste-pays-monde-homosexualite-droits-lgbt/) (état des lieux mondial cité par Têtu, 2024, actualisé ; vérification du 21 septembre 2026). [Treize des vingt-sept pays de l'Union européenne disposent d'une telle loi, la Grèce étant devenue en février 2024 le seizième État membre et le premier pays de tradition chrétienne orthodoxe à l'adopter](https://www.touteleurope.eu/societe/le-mariage-homosexuel-en-europe/) (Toute l'Europe ; vérification du 21 septembre 2026). À l'inverse, plusieurs États ont inscrit dans leur propre constitution que le mariage est réservé à l'union d'un homme et d'une femme, verrouillant juridiquement toute évolution future sans révision constitutionnelle.
@@ -1706,6 +1804,8 @@ Le vocabulaire de la négociation, habituellement réservé à la diplomatie ou 
 💑 **Dans le couple**
 
 Rendre une négociation explicite ne la rend pas moins amoureuse. « On n'a jamais vraiment décidé qui fait quoi, on a juste fini par le faire comme ça » est une phrase qui, dite à voix haute, ouvre presque toujours une conversation plus utile que des mois de frustration silencieuse.
+
+![Schéma en quatre étapes : chacun cède sur certains points, rien n'est dit, les positions se figent, le désaccord ressemble à un conflit de personnalité.](<../assets/schemas/amour-25-negociation-tacite.svg> "Rendre la négociation explicite ne la rend pas moins amoureuse.")
 
 ### 25.4 bis Quand le mariage était lui-même un outil diplomatique
 
@@ -1752,6 +1852,8 @@ Le désir sexuel et l'amour ressemblent à deux stations de radio qui émettent 
 
 Sur le plan comportemental, le désir peut viser plusieurs partenaires potentiels et vise une satisfaction plutôt immédiate ; l'amour se concentre sur une personne précise et vise le maintien d'un lien dans la durée. Cette distinction a une conséquence clinique concrète, déjà évoquée au chapitre 8 de ce guide sur le désir dans la durée : perdre le désir pour quelqu'un qu'on aime toujours profondément n'est ni contradictoire ni rare, ce sont deux systèmes qui peuvent évoluer indépendamment.
 
+![Diagramme de Venn à deux ensembles, désir et amour, dont l'intersection est le circuit de la récompense et de la motivation.](<../assets/schemas/amour-26-desir-amour.svg> "Perdre le désir pour quelqu'un qu'on aime n'est ni contradictoire ni rare.")
+
 ### 26.3 Différences de genre dans l'expression de l'amour : ce que montrent les méta-analyses, avec nuance
 
 Les études de genre sur l'amour donnent des résultats plus modestes et plus dépendants de la méthode de mesure que ce que le sens commun suppose.
@@ -1767,6 +1869,8 @@ Dans la plupart des cas, ce que la recherche retrouve n'est donc pas une différ
 - « Il existe un écart de 33 % dans la fréquence d'amour ressenti » ne veut pas dire un écart dans l'amour porté au partenaire : la quasi-totalité de cet écart s'explique par le temps passé avec de jeunes enfants, pas par l'amour de couple lui-même.
 
 Ce qui recouvre les trois : ce que ces études mesurent, c'est un contexte d'expression différent, jamais une différence de nature entre les genres.
+
+![Schéma en trois étapes : un écart global de 33 % dans l'amour ressenti, dont 79 % s'expliquent par le temps passé avec de jeunes enfants, sans différence pour l'amour du partenaire.](<../assets/schemas/amour-26-ecart-genre.svg> "Un contexte d'expression différent, jamais une différence de nature entre les genres.")
 
 ### 26.4 Le toucher, un canal biologique à part entière
 
@@ -1829,6 +1933,8 @@ Le changement ne touche pas que le vocabulaire, il touche la manière même de f
 
 Une personne plus âgée qui reçoit un message très court peut y lire un désintérêt, quand il s'agit simplement d'un code générationnel différent. À l'inverse, un message trop long ou un appel téléphonique non annoncé peut être perçu par une personne plus jeune comme intrusif, alors qu'il s'agit, dans l'esprit de qui l'envoie, d'une marque d'attention et de sérieux.
 
+![Deux barres sur la préférence pour l'appel téléphonique afin d'organiser un rendez-vous : 60 % des baby-boomers contre 34 % de la génération Z.](<../assets/schemas/amour-27-appel-generations.svg> "Un message court n'est pas forcément un désintérêt, c'est un code générationnel.")
+
 ### 27.3 Raconter son histoire d'amour façonne la relation qu'on vit
 
 Le récit qu'un couple se raconte sur lui-même n'est pas un décor accessoire, il agit en retour sur la relation elle-même.
@@ -1850,6 +1956,8 @@ Longtemps, l'école française a traité la sexualité sans vraiment traiter le 
 [Le ministère de l'Éducation nationale a publié en février 2025 le premier programme complet d'éducation à la vie affective, relationnelle et à la sexualité, avec un minimum de trois séances annuelles obligatoires de la maternelle au lycée](https://www.education.gouv.fr/education-la-vie-affective-relationnelle-et-la-sexualite-le-programme-de-l-education-nationale-est-462573) (ministère de l'Éducation nationale, arrêté du 3 février 2025 ; vérification du 21 septembre 2026). En primaire, l'accent est mis uniquement sur la vie affective et relationnelle, sans aborder la sexualité à proprement parler ; au collège, [des scènes de rencontre amoureuse issues de la littérature, du cinéma ou du théâtre peuvent être étudiées pour identifier et analyser les notions de consentement ou, à l'inverse, les mécanismes de contrôle et de domination psychologique](https://www.franceinfo.fr/societe/education/education-affective-et-sexuelle-a-l-ecole-que-contient-le-programme-qui-sera-applique-a-la-rentree-de-septembre_7058762.html) (France Info, présentation du programme, 2025 ; vérification du 21 septembre 2026).
 
 Ce chapitre note un fait simple : la plupart des adultes d'aujourd'hui n'ont reçu aucune éducation formelle sur le fonctionnement du sentiment amoureux, la gestion d'une rupture ou la reconnaissance d'une relation malsaine, ce qui explique en partie pourquoi tant de mécanismes évoqués dans ce guide (les langages de l'amour, le contrôle coercitif, la négociation implicite) sont découverts sur le tas, à l'âge adulte, plutôt qu'appris.
+
+![Trois plaques empilées : un minimum de trois séances par an de la maternelle au lycée, vie affective seule en primaire, analyse du consentement et du contrôle au collège.](<../assets/schemas/amour-27-education-affective.svg> "Un programme récent : la plupart des adultes n'ont rien reçu de tel.")
 
 ### 27.6 La réputation amoureuse : un regard social encore inégal selon le genre
 
@@ -1892,6 +2000,8 @@ Le chiffre le plus répété (« un mariage sur deux se termine en divorce ») e
 
 Sur la satisfaction conjugale au long cours, [un modèle intégrant plusieurs études longitudinales montre que la satisfaction tend à décliner après les premières années puis, dans certains parcours, à remonter aux étapes ultérieures du cycle de vie, les couples durablement insatisfaits étant progressivement sortis de l'échantillon par la séparation](https://dx.doi.org/10.1177/00332941211000651) (Abreu-Afonso et coll., « How Couple's Relationship Lasts Over Time? A Model for Marital Satisfaction », *Psychological Reports*, 2022 ; vérification du 21 septembre 2026), un biais statistique connu sous le nom de biais de survie qui explique en partie pourquoi les couples âgés interrogés paraissent, en moyenne, plus satisfaits.
 
+![Schéma en trois étapes : la satisfaction décline, les couples insatisfaits se séparent, les couples restants paraissent plus satisfaits en moyenne.](<../assets/schemas/amour-28-biais-survie.svg> "Ne jamais lire un chiffre de divorce isolé comme un pronostic individuel.")
+
 ### 28.3 La dimension épidémiologique : un renvoi plutôt qu'une redite
 
 La vie sentimentale a une dimension épidémiologique réelle, à travers la transmission des infections sexuellement transmissibles, mais ce sujet est déjà traité en profondeur, infection par infection, dans le guide dédié [IST, dépistage et prévention](<../1 - Guides/IST, depistage et prevention/README.md>), qui couvre le panorama de la transmission, le dépistage en pratique, la manière d'en parler en couple et la sociologie de la stigmatisation associée. Le répéter ici ferait doublon.
@@ -1917,6 +2027,8 @@ Ce constat rejoint directement la notion de contrôle coercitif : la sortie d'un
 👁️ **Vu de l'autre côté**
 
 La personne qui multiplie les messages après une rupture ne se perçoit, dans la plupart des cas, pas comme menaçante : elle vit son propre geste comme une tentative de compréhension ou de réconciliation légitime. La personne qui les reçoit vit une réalité entièrement différente, celle d'une vigilance permanente qui ne s'arrête jamais vraiment. Vécu à la première personne : *chaque notification me faisait sursauter, même des semaines après, même pour un message anodin ; ce n'était plus lui que je craignais, c'était le téléphone lui-même.* Cet écart de perception explique en partie pourquoi tant de comportements de harcèlement post-rupture ne sont pas reconnus comme tels par leurs propres auteurs.
+
+![Deux barres issues d'études auprès d'étudiants : environ 40 % ont eu au moins un comportement de harcèlement après la rupture, 8 à 11 % une forme sévère.](<../assets/schemas/amour-28-harcelement-post-rupture.svg> "La fin d'une relation d'emprise n'est pas la fin immédiate du danger.")
 
 ### 28.5 La sécurité numérique de la vie amoureuse
 

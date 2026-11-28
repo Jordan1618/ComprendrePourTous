@@ -26,6 +26,8 @@ Le changement ne touche pas que le vocabulaire, il touche la manière même de f
 
 Une personne plus âgée qui reçoit un message très court peut y lire un désintérêt, quand il s'agit simplement d'un code générationnel différent. À l'inverse, un message trop long ou un appel téléphonique non annoncé peut être perçu par une personne plus jeune comme intrusif, alors qu'il s'agit, dans l'esprit de qui l'envoie, d'une marque d'attention et de sérieux.
 
+![Deux barres sur la préférence pour l'appel téléphonique afin d'organiser un rendez-vous : 60 % des baby-boomers contre 34 % de la génération Z.](<../../assets/schemas/amour-27-appel-generations.svg> "Un message court n'est pas forcément un désintérêt, c'est un code générationnel.")
+
 ### 27.3 Raconter son histoire d'amour façonne la relation qu'on vit
 
 Le récit qu'un couple se raconte sur lui-même n'est pas un décor accessoire, il agit en retour sur la relation elle-même.
@@ -47,6 +49,8 @@ Longtemps, l'école française a traité la sexualité sans vraiment traiter le 
 [Le ministère de l'Éducation nationale a publié en février 2025 le premier programme complet d'éducation à la vie affective, relationnelle et à la sexualité, avec un minimum de trois séances annuelles obligatoires de la maternelle au lycée](https://www.education.gouv.fr/education-la-vie-affective-relationnelle-et-la-sexualite-le-programme-de-l-education-nationale-est-462573) (ministère de l'Éducation nationale, arrêté du 3 février 2025 ; vérification du 21 septembre 2026). En primaire, l'accent est mis uniquement sur la vie affective et relationnelle, sans aborder la sexualité à proprement parler ; au collège, [des scènes de rencontre amoureuse issues de la littérature, du cinéma ou du théâtre peuvent être étudiées pour identifier et analyser les notions de consentement ou, à l'inverse, les mécanismes de contrôle et de domination psychologique](https://www.franceinfo.fr/societe/education/education-affective-et-sexuelle-a-l-ecole-que-contient-le-programme-qui-sera-applique-a-la-rentree-de-septembre_7058762.html) (France Info, présentation du programme, 2025 ; vérification du 21 septembre 2026).
 
 Ce chapitre note un fait simple : la plupart des adultes d'aujourd'hui n'ont reçu aucune éducation formelle sur le fonctionnement du sentiment amoureux, la gestion d'une rupture ou la reconnaissance d'une relation malsaine, ce qui explique en partie pourquoi tant de mécanismes évoqués dans ce guide (les langages de l'amour, le contrôle coercitif, la négociation implicite) sont découverts sur le tas, à l'âge adulte, plutôt qu'appris.
+
+![Trois plaques empilées : un minimum de trois séances par an de la maternelle au lycée, vie affective seule en primaire, analyse du consentement et du contrôle au collège.](<../../assets/schemas/amour-27-education-affective.svg> "Un programme récent : la plupart des adultes n'ont rien reçu de tel.")
 
 ### 27.6 La réputation amoureuse : un regard social encore inégal selon le genre
 

@@ -26,6 +26,8 @@ Ce que cette même recherche documente aussi, ce sont les obstacles spécifiques
 
 Une personne neurotypique qui rencontre une personne autiste peut interpréter, à tort, une difficulté de contact visuel prolongé ou une réponse très littérale à une question comme un désintérêt. C'est souvent l'inverse : l'engagement dans la conversation peut être total, simplement exprimé par des canaux différents de ceux attendus par défaut. Nommer directement la question plutôt que de deviner à partir de signaux non fiables évite un malentendu fréquent et évitable.
 
+![Graphique en barres : sur 229 adultes autistes, 73 % ont déjà eu une relation amoureuse et 7 % déclarent n'avoir aucun désir d'en avoir une.](<../../assets/schemas/rencontre-16-desir-autisme.svg> "Le désir de relation est bien présent, les obstacles portent sur le décodage social.")
+
 ### 16.3 Ce que les applications changent pour les personnes autistes
 
 [Une recherche récente sur les jeunes adultes autistes qui utilisent des applications de rencontre décrit ces plateformes comme un « intermédiaire » facilitant, où le format écrit et asynchrone réduit la charge cognitive du décodage en temps réel des signaux sociaux non verbaux, tout en introduisant ses propres défis, notamment l'ambiguïté du ton à l'écrit et la difficulté à interpréter les silences ou délais de réponse](https://link.springer.com/article/10.1007/s10803-026-07528-5) (« Online Dating as a Middleman: Autistic Young Adults' Pursuit of Romantic Connection », *Journal of Autism and Developmental Disorders*, 2026 ; vérification du 18 septembre 2026).
@@ -52,6 +54,8 @@ Une fois la relation formée, l'anxiété sociale ne s'efface pas d'un coup avec
 - Fixez-vous un nombre limité de conversations actives à la fois plutôt que d'en multiplier les fronts : l'anxiété sociale se nourrit de la charge cumulée, pas seulement de chaque interaction individuelle.
 - Si un rejet ou un ghosting sur l'application déclenche systématiquement une spirale d'évitement des jours suivants, c'est un signal à prendre au sérieux, éventuellement à discuter avec un professionnel plutôt qu'à minimiser : l'outil censé faciliter la rencontre est alors en train de produire l'effet inverse.
 - Ne faites pas de l'application le seul terrain d'entraînement social : alterner avec des contextes en présentiel à plus faible enjeu (activité de groupe, cours) répartit la charge et réduit le risque de dépendance à un seul canal.
+
+![Schéma en arbre : l'anxiété sociale face aux applications de rencontre peut mener à un entraînement progressif ou à un renforcement de l'évitement.](<../../assets/schemas/rencontre-16-paradoxe-anxiete.svg> "Le même outil peut aider ou enfermer.")
 
 ### 16.5 Le rôle des applications spécialisées : religion, orientation, niche
 

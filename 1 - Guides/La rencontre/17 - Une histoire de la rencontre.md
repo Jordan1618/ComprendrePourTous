@@ -32,6 +32,8 @@ Le point commun de ces systèmes contemporains n'est plus, dans la plupart des c
 
 Le consentement dans un mariage arrangé contemporain ne se vit pas de la même façon selon la personne concernée, même au sein d'une même famille. Un des deux enfants peut vivre l'entremise familiale comme un soutien bienvenu, une façon de déléguer une recherche jugée fastidieuse à des personnes de confiance, quand l'autre la vit comme une pression difficile à refuser sans abîmer un lien familial auquel il ou elle tient. La même pratique, décrite de l'extérieur en une phrase, recouvre des vécus intérieurs radicalement différents selon qui la raconte.
 
+![Graphique en barres : environ 90 % des mariages restent arrangés en Inde, environ 5,5 % des mariages passaient par le miai au Japon en 2020.](<../../assets/schemas/rencontre-17-mariage-arrange.svg> "La prévalence du mariage arrangé varie très fortement selon les régions.")
+
 ### 17.4 Sociologie des petites annonces avant Internet
 
 Avant l'application, il y a eu la petite annonce imprimée. Les rubriques de « petites annonces matrimoniales » apparues dans la presse européenne dès le XIXe siècle remplissaient une fonction que l'on redécouvre aujourd'hui : élargir le bassin de rencontre au-delà du seul cercle géographique et social immédiat, pour des personnes que la structure sociale de proximité, décrite au chapitre 10, ne suffisait pas à mettre en relation, notamment en zone rurale isolée ou après un veuvage.
@@ -59,6 +61,8 @@ Les couples formés dans un lieu de culte partagent souvent, dès le départ, un
 L'idée d'un événement dédié à la rencontre en vue du mariage n'est pas née avec le speed dating contemporain, traité au chapitre 19 de ce guide. Les bals de mariage et salons matrimoniaux, organisés dès le XIXe siècle dans plusieurs grandes villes européennes, réunissaient des candidats au mariage dans un cadre explicitement dédié à cette fin, parfois avec l'appui de matrimoniales, des intermédiaires professionnels rémunérés pour organiser des présentations, ancêtres directs des agences matrimoniales et, plus loin encore, des applications actuelles.
 
 Ce format assumait une chose que beaucoup d'utilisateurs d'applications modernes redécouvrent aujourd'hui, parfois avec un sentiment de nouveauté : rendre explicite l'objectif de rencontre, plutôt que de le dissimuler derrière une autre activité, réduit une partie de l'ambiguïté et de l'anxiété liées à l'interprétation des intentions de l'autre.
+
+![Frise de cinq jalons : alliance entre familles, bascule vers le mariage d'amour au XVIIIe siècle, petites annonces et matrimoniales au XIXe, bal de village jusqu'au milieu du XXe, swipe aujourd'hui.](<../../assets/schemas/rencontre-17-frise-intermediaires.svg> "L'intermédiaire n'a jamais disparu, il a changé de forme.")
 
 ### 17.8 Ce que cette histoire enseigne pour aujourd'hui
 

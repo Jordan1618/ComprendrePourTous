@@ -38,6 +38,8 @@ L'équivalent masculin, souvent appelé andropause, suit une trajectoire netteme
 
 Le passage de la ménopause ou de l'andropause dans un couple gagne à être traité comme un sujet de conversation ouverte plutôt qu'un tabou individuel. Un désir qui change, dans un sens ou dans l'autre, n'est ni une trahison ni un signal d'alarme en soi : c'est une donnée physiologique qui se négocie, exactement comme les autres évolutions traversées ensemble au fil d'une vie de couple. Voir la notion [Désir spontané et désir réactif](<../../2 - Notions/Désir spontané et désir réactif.md>) pour un outil qui aide souvent à reformuler ce que « avoir moins envie » signifie réellement à cet âge.
 
+![Diagramme de Venn à deux ensembles, ménopause et andropause, dont l'intersection indique des causes multifactorielles à négocier à deux.](<../../assets/schemas/amour-15-menopause-andropause.svg> "L'andropause n'est ni universelle ni brutale, contrairement à ce que son nom suggère.")
+
 ### 15.6 Rejet répété et capacité à aimer de nouveau
 
 L'effet cumulatif de rejets amoureux successifs, déjà abordé sous l'angle du deuil unique au [chapitre 10](<10 - Le rejet et la rupture ce que dit la neurobiologie.md>), mérite un développement propre. [Une blessure émotionnelle comme le rejet active des régions cérébrales associées à la douleur physique, et une blessure non résolue peut mener à une baisse de confiance, davantage de conflits et une insécurité d'attachement durable](https://pmc.ncbi.nlm.nih.gov/articles/PMC12679299/) (synthèse sur la théorie des messages d'amour et de rejet dans le fonctionnement du couple ; vérification du 21 septembre 2026). Le mécanisme documenté est cumulatif : chaque rejet renforce statistiquement l'attente d'un rejet futur, un biais d'anticipation qui, sans être irréversible, demande un travail actif pour ne pas se transformer en évitement systématique de tout nouvel engagement.
@@ -47,6 +49,8 @@ La bonne nouvelle, documentée dans la même littérature : un facteur de résil
 👁️ **Vu de l'autre côté**
 
 Une personne qui a traversé plusieurs rejets ou ruptures difficiles peut sembler, à un nouveau partenaire, excessivement prudente ou distante au début d'une relation. Ce n'est généralement pas un manque d'intérêt réel : c'est un système de prédiction de la douleur devenu plus sensible avec l'expérience, qui a besoin de davantage de preuves de fiabilité avant de se réengager pleinement, pas d'un partenaire qui abandonne au premier signe de prudence.
+
+![Frise en cinq jalons : enfance, couples mariés depuis 21 ans, ménopause, andropause et rejets répétés, avec un chiffre ou un mécanisme pour chacun.](<../../assets/schemas/amour-15-trajectoire-vie.svg> "L'âge change la forme de la capacité à aimer, pas son existence.")
 
 ### 15.7 Une trajectoire, pas une ligne droite
 

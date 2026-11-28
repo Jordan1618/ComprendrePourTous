@@ -34,6 +34,8 @@ Quatre effets, indépendants de toute mauvaise intention des concepteurs.
 
 Ces deux expériences ne se croisent presque jamais, chacune restant persuadée que l'autre a la vie plus facile. Côté afflux, la lassitude de trier des dizaines de profils par jour se transforme vite en un mode de sélection expéditif et cynique, sans que la personne s'en rende toujours compte elle-même. Côté silence, l'absence de réponse répétée s'interprète en rejet personnel répété, alors qu'elle tient souvent, justement, à cette lassitude de l'autre camp. Les deux versants du même produit se nourrissent l'un l'autre sans jamais se voir.
 
+![Schéma en arbre : le modèle économique des applications produit quatre effets, choix abondant, évaluation par photo, récompense variable et flux déséquilibrés.](<../../assets/schemas/rencontre-05-logique-produit.svg> "Quatre effets indépendants de toute mauvaise intention des concepteurs.")
+
 ### 5.3 Ce que les applications font bien
 
 Il serait malhonnête de s'arrêter là. Elles font trois choses qu'aucun autre canal ne fait aussi bien.
@@ -57,6 +59,8 @@ Ce qui ressort de façon robuste : **la durée de la phase écrite est inverseme
 - Écrivez votre intention explicitement, même si elle est inconfortable à formuler. « Je cherche quelque chose de sérieux » et « je ne cherche rien de sérieux en ce moment » font gagner un temps considérable aux deux parties.
 - Utilisez le levier du menu fermé pour proposer une rencontre : **« jeudi soir ou samedi après-midi ? »** aboutit bien plus souvent que « on se voit quand ? », qui demande à l'autre de faire tout le travail.
 - Si vous constatez que vous ouvrez l'application par réflexe, sans intention, désinstallez-la une semaine. Le manque ressenti vous dira si vous cherchiez quelqu'un ou une stimulation.
+
+![Cinq étapes de gauche à droite : une fenêtre d'usage, un message précis, le passage à la voix, l'intention explicite, une proposition à menu fermé.](<../../assets/schemas/rencontre-05-usage-raisonne.svg> "Du premier message à la proposition de rendez-vous.")
 
 ### 5.5 Une précision sur les données personnelles
 

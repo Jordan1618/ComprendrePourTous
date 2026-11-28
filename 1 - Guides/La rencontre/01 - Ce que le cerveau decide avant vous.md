@@ -26,6 +26,8 @@ Ce résultat mérite d'être lu correctement, parce qu'il est souvent déformé.
 
 Concrètement : votre impression sur quelqu'un est en grande partie formée avant le premier mot échangé. Tout ce qui suit — la conversation, l'humour, ce que la personne raconte de sa vie — vient se poser sur une base déjà installée, et sert souvent à la confirmer plutôt qu'à la corriger.
 
+![Quatre étapes de gauche à droite : rencontre, jugement en un dixième de seconde, impression installée, justification par le raisonnement conscient.](<../../assets/schemas/rencontre-01-portier.svg> "L'ordre réel des opérations : la réaction vient avant l'explication.")
+
 ### 1.3 Ce que le corps fabrique : trois systèmes, pas un seul
 
 L'erreur la plus répandue consiste à traiter « l'attirance » comme une chose unique, qui serait présente ou absente. [Les travaux d'Helen Fisher, anthropologue à l'université Rutgers, distinguent trois systèmes cérébraux qui fonctionnent de façon partiellement indépendante](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, *Journal of Comparative Neurology*, 2005 ; vérification du 6 août 2026) :
@@ -37,6 +39,8 @@ L'erreur la plus répandue consiste à traiter « l'attirance » comme une chose
 Ces trois systèmes ne s'allument pas forcément ensemble, ni dans l'ordre. On peut désirer sans être attaché, être attaché sans désirer, être obsédé par quelqu'un sans que ce soit ni du désir ni de l'attachement.
 
 Ce découpage a une conséquence pratique immédiate : **« j'ai un coup de foudre » n'est pas une information sur la personne en face, c'est une information sur l'état de votre système dopaminergique.** L'intensité ressentie ne dit rien de la compatibilité à deux ans. Ce sont deux mesures différentes, souvent confondues.
+
+![Schéma en étoile : l'attirance au centre, reliée à trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement.](<../../assets/schemas/rencontre-01-trois-systemes.svg> "Trois systèmes partiellement indépendants, qui ne s'allument pas forcément ensemble.")
 
 ### 1.4 Pourquoi la dopamine ment sur la durée
 

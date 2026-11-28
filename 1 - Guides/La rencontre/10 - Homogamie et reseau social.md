@@ -29,6 +29,8 @@ Appliqué à la rencontre, ce mécanisme explique une partie de la puissance de 
 - Si une attirance naît pour quelqu'un que vous croisez très souvent, posez-vous la question inverse de celle qu'on pose d'habitude : « est-ce que je l'apprécierais autant si je le croisais une seule fois ? » La familiarité gonfle l'appréciation sans forcément la justifier.
 - Ne confondez pas « je le connais bien » et « je le connais mieux que quelqu'un que je viens de rencontrer ». La première phrase est souvent vraie seulement en fréquence, pas en profondeur.
 
+![Quatre étapes de gauche à droite : filtres de vie, champ des possibles réduit, exposition répétée, appréciation accrue par simple familiarité.](<../../assets/schemas/rencontre-10-filtres-exposition.svg> "L'homogamie combine un tri en amont et l'effet de simple exposition.")
+
 ### 10.3 Le réseau d'amis communs : un filtre de confiance avant d'être un filtre de goût
 
 Historiquement, la rencontre passait très majoritairement par l'entourage : la famille, les amis, les voisins jouaient le rôle d'intermédiaires. [Les données de l'enquête américaine « How Couples Meet and Stay Together » montrent qu'en 1995, 33 % des couples s'étaient rencontrés par des amis communs et 15 % par la famille ; en 2017, ces chiffres étaient tombés respectivement à 20 % et 7 %](https://web.stanford.edu/~mrosenfe/Rosenfeld_et_al_disintermediating_appendices.pdf) (Rosenfeld, Thomas & Hausen, « Disintermediating your Friends », *PNAS*, 2019 ; vérification du 18 septembre 2026).
@@ -38,6 +40,8 @@ Le réseau d'amis communs ne fait pas que présenter des personnes : il présél
 💑 **Dans le couple**
 
 Les couples formés par des amis communs bénéficient souvent d'un filet de sécurité relationnel que les autres modes de rencontre n'offrent pas de la même façon : un tiers de confiance qui connaît les deux partenaires, qui peut objectiver un conflit, qui incarne une mémoire commune avant même que le couple existe. Ce n'est pas une garantie de réussite, mais c'est une ressource relationnelle réelle, à ne pas sous-estimer quand elle existe.
+
+![Graphique en barres : les couples formés par des amis communs passent de 33 % en 1995 à 20 % en 2017, ceux formés par la famille de 15 % à 7 %.](<../../assets/schemas/rencontre-10-amis-famille.svg> "L'intermédiation par l'entourage a nettement reculé en vingt-deux ans.")
 
 ### 10.4 Le désamour de la sérendipité : pourquoi on rencontre de moins en moins par hasard
 

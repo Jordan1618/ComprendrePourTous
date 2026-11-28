@@ -50,11 +50,15 @@ Les communautés organisées autour d'une passion commune, qu'elle soit littéra
 
 Ce type de rencontre bénéficie aussi d'un avantage structurel sur le plan de l'échange social décrit au chapitre 11 : le sujet de conversation initial est déjà donné, ce qui réduit la charge de la première prise de contact et le risque de silence gênant qui pèse sur beaucoup de premiers rendez-vous classiques.
 
+![Schéma en arbre : un terrain neutre réduit la pression, avec quatre contextes, speed dating, jeux vidéo en ligne, communautés de passion et ateliers créatifs.](<../../assets/schemas/rencontre-19-contextes-niche.svg> "Quatre contextes de niche où la rencontre n'est pas le seul objectif.")
+
 ### 19.6 Rencontres en contexte religieux organisé : shidduch et au-delà
 
 Au-delà des applications de niche religieuses décrites au chapitre 16, certaines communautés maintiennent des systèmes de mise en relation entièrement organisés et structurés. [Le shidduch, pratiqué dans les communautés juives orthodoxes, repose sur un intermédiaire, le shadchan, qui propose des rencontres construites autour d'un objectif de mariage rapide, avec des règles précises encadrant la fréquentation avant l'union](https://en.wikipedia.org/wiki/Shidduch) (« Shidduch », vérification du 18 septembre 2026). Les rendez-vous s'y déroulent le plus souvent dans des lieux publics, avec des règles explicites sur le contact physique avant le mariage, et le processus n'implique aucune obligation de mariage avec la personne présentée si le courant ne passe pas.
 
 Les données disponibles sur ce système, bien que difficiles à comparer directement avec la population générale faute de méthodologie commune, indiquent des taux de divorce nettement inférieurs à la moyenne dans certaines communautés observant strictement ce système. Cette donnée doit être lue avec prudence : elle reflète autant un cadre communautaire et religieux global, avec ses propres normes de maintien du mariage, qu'un effet propre au mode de rencontre lui-même.
+
+![Quatre étapes de gauche à droite : le shadchan propose, rendez-vous dans un lieu public, règles de contact explicites, aucune obligation de mariage.](<../../assets/schemas/rencontre-19-shidduch.svg> "Un système de mise en relation entièrement structuré.")
 
 ### 19.7 Rencontres via l'art et les ateliers créatifs
 

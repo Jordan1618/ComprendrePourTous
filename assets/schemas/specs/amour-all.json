@@ -1,0 +1,1417 @@
+[
+ {
+  "chapter": "1 - Guides/L amour/01 - Ce que le cerveau appelle amour.md",
+  "name": "amour-01-trois-systemes",
+  "type": "fork",
+  "title": "Trois systèmes, trois fonctions",
+  "root": "Ce qu'on appelle amour",
+  "items": [
+   {
+    "label": "Désir sexuel",
+    "detail": "Androgènes et œstrogènes. Pousse vers l'accouplement, peu sélectif."
+   },
+   {
+    "label": "Attirance romantique",
+    "detail": "Dopamine haute, sérotonine basse. Concentre l'énergie sur une personne."
+   },
+   {
+    "label": "Attachement",
+    "detail": "Ocytocine et vasopressine. Maintient le lien dans la durée."
+   }
+  ],
+  "source": "D'après Fisher, Aron et Brown, 2005",
+  "alt": "Schéma en fourche : l'amour se divise en trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement, chacun avec ses hormones et sa fonction.",
+  "caption": "Un amour qui s'éteint est presque toujours un seul de ces trois systèmes qui s'arrête.",
+  "before": "1.3 Ce que l"
+ },
+ {
+  "chapter": "1 - Guides/L amour/01 - Ce que le cerveau appelle amour.md",
+  "name": "amour-01-dopamine-incertitude",
+  "type": "flow",
+  "title": "Pourquoi l'intensité du début retombe",
+  "items": [
+   {
+    "label": "Incertitude",
+    "detail": "Chaque message est une récompense possible."
+   },
+   {
+    "label": "Dopamine en hausse",
+    "detail": "Elle code l'anticipation, pas le plaisir."
+   },
+   {
+    "label": "Personne fiable",
+    "detail": "Tout devient prévisible, l'incertitude disparaît."
+   },
+   {
+    "label": "Moteur ralenti",
+    "detail": "Fonctionnement normal, pas la fin de l'amour."
+   }
+  ],
+  "alt": "Schéma en quatre étapes : l'incertitude fait monter la dopamine, puis la personne devient fiable et prévisible, et le moteur de l'attirance ralentit normalement.",
+  "caption": "Le ralentissement du début est le fonctionnement normal du système, pas une panne.",
+  "before": "1.5 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/02 - Passion et attachement.md",
+  "name": "amour-02-triangle-sternberg",
+  "type": "venn",
+  "title": "Le triangle de Sternberg",
+  "items": [
+   {
+    "label": "Intimité",
+    "detail": "Proximité, confidence"
+   },
+   {
+    "label": "Passion",
+    "detail": "Attirance, désir"
+   },
+   {
+    "label": "Engagement",
+    "detail": "Décision de rester, projet"
+   }
+  ],
+  "overlap": "Amour complet",
+  "source": "D'après Sternberg, 1986",
+  "alt": "Diagramme de Venn à trois ensembles, intimité, passion et engagement, dont l'intersection centrale est l'amour complet.",
+  "caption": "Nommer la composante qui manque permet de diagnostiquer au lieu de conclure globalement.",
+  "before": "2.4 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/02 - Passion et attachement.md",
+  "name": "amour-02-flambee-braise",
+  "type": "flow",
+  "title": "De la flambée à la braise",
+  "items": [
+   {
+    "label": "Flambée",
+    "detail": "Obsession et anxiété, nette décroissance entre 12 et 24 mois."
+   },
+   {
+    "label": "Relais d'attachement",
+    "detail": "Le système d'attachement prend le relais."
+   },
+   {
+    "label": "Braise",
+    "detail": "Régulation mutuelle, prévisibilité, histoire commune."
+   }
+  ],
+  "alt": "Schéma en trois étapes : la flambée obsessionnelle décroît entre douze et vingt-quatre mois, le système d'attachement prend le relais, puis s'installe la braise.",
+  "caption": "Ce qui disparaît est la part obsessionnelle, l'intensité peut se maintenir.",
+  "before": "2.5 La limite"
+ },
+ {
+  "chapter": "1 - Guides/L amour/03 - Les types d amour.md",
+  "name": "amour-03-mots-grecs",
+  "type": "hub",
+  "title": "Six mots pour six liens",
+  "center": "Amour",
+  "items": [
+   {
+    "label": "Éros",
+    "detail": "Le désir, ce qui manque"
+   },
+   {
+    "label": "Philia",
+    "detail": "L'amitié profonde"
+   },
+   {
+    "label": "Storgê",
+    "detail": "L'affection familiale"
+   },
+   {
+    "label": "Agapè",
+    "detail": "L'amour qui donne"
+   },
+   {
+    "label": "Ludus",
+    "detail": "Le jeu, la séduction"
+   },
+   {
+    "label": "Philautia",
+    "detail": "L'amour de soi"
+   }
+  ],
+  "note": "Cette liste est une reconstruction moderne, utile comme grille.",
+  "alt": "Constellation autour du mot amour : éros, philia, storgê, agapè, ludus et philautia, chacun avec une courte définition.",
+  "caption": "Une relation contient plusieurs de ces liens, dans des proportions qui changent.",
+  "before": "3.3 Pourquoi"
+ },
+ {
+  "chapter": "1 - Guides/L amour/03 - Les types d amour.md",
+  "name": "amour-03-couleurs-lee",
+  "type": "fork",
+  "title": "Les six couleurs de Lee",
+  "root": "Styles amoureux (Lee, 1973)",
+  "items": [
+   {
+    "label": "Primaires",
+    "detail": "Éros, ludus, storgê"
+   },
+   {
+    "label": "Mania",
+    "detail": "Éros plus ludus : possessif, jaloux"
+   },
+   {
+    "label": "Pragma",
+    "detail": "Ludus plus storgê : choix méthodique"
+   },
+   {
+    "label": "Agapè",
+    "detail": "Éros plus storgê : don de soi"
+   }
+  ],
+  "source": "D'après Lee et Hendrick & Hendrick, 1986",
+  "alt": "Schéma en fourche : trois styles primaires, éros, ludus et storgê, et trois styles composites, mania, pragma et agapè, chacun formé de deux styles primaires.",
+  "caption": "Un écart de style entre deux personnes n'est pas un défaut d'amour.",
+  "before": "3.6 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/04 - Pourquoi l amour existe.md",
+  "name": "amour-04-chaine-colle",
+  "type": "flow",
+  "title": "L'hypothèse de la colle",
+  "items": [
+   {
+    "label": "Gros cerveau",
+    "detail": "Le bébé naît inachevé."
+   },
+   {
+    "label": "Dépendance longue",
+    "detail": "Le petit reste dépendant des années."
+   },
+   {
+    "label": "Adultes ensemble",
+    "detail": "Un accord rationnel ne suffit pas."
+   },
+   {
+    "label": "Attachement amoureux",
+    "detail": "La colle, réutilisant le circuit parent-enfant."
+   }
+  ],
+  "alt": "Schéma en quatre étapes : un cerveau volumineux, un petit dépendant des années, la nécessité que les adultes restent ensemble, l'attachement amoureux comme colle.",
+  "caption": "C'est une hypothèse plausible, pas une preuve.",
+  "before": "4.2 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/04 - Pourquoi l amour existe.md",
+  "name": "amour-04-trois-limites",
+  "type": "fork",
+  "title": "Ce que l'angle évolutionniste ne dit pas",
+  "root": "Un mécanisme a été sélectionné",
+  "items": [
+   {
+    "label": "Ce n'est pas une preuve",
+    "detail": "Un récit cohérent n'est pas une démonstration."
+   },
+   {
+    "label": "Ce n'est pas une justification",
+    "detail": "Naturel ne veut pas dire bon."
+   },
+   {
+    "label": "Ce n'est pas un destin",
+    "detail": "Les groupes se recoupent, les individus varient."
+   }
+  ],
+  "alt": "Schéma en fourche : un mécanisme sélectionné par l'évolution n'est ni une preuve, ni une justification, ni un destin individuel.",
+  "caption": "Cet angle explique des tendances de population, pas une personne précise.",
+  "before": "4.4 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/05 - Ce qu on rejoue de son histoire.md",
+  "name": "amour-05-grille-auto-confirmee",
+  "type": "cycle",
+  "title": "Une grille qui s'auto-confirme",
+  "center": "Peur d'être abandonné",
+  "items": [
+   {
+    "label": "Délai de réponse"
+   },
+   {
+    "label": "Lu comme un abandon"
+   },
+   {
+    "label": "Reproches, retrait, tests"
+   },
+   {
+    "label": "Départ plus probable"
+   },
+   {
+    "label": "Grille renforcée"
+   }
+  ],
+  "alt": "Cycle en cinq étapes : un délai de réponse est lu comme un abandon, provoque reproches et retrait, rend le départ plus probable et renforce la grille de lecture.",
+  "caption": "Les mêmes interprétations produisent les mêmes réactions, d'un partenaire à l'autre.",
+  "before": "5.3 La répétition"
+ },
+ {
+  "chapter": "1 - Guides/L amour/05 - Ce qu on rejoue de son histoire.md",
+  "name": "amour-05-trois-repetitions",
+  "type": "hub",
+  "title": "Ce qui se répète en amour",
+  "center": "Dynamique et rôle",
+  "items": [
+   {
+    "label": "Le familier",
+    "detail": "Le calme paraît fade, l'imprévu est lisible."
+   },
+   {
+    "label": "La réparation",
+    "detail": "Demander au partenaire de réparer l'antérieur."
+   },
+   {
+    "label": "L'inversion du rôle",
+    "detail": "Reprendre le rôle d'adulte tenu enfant."
+   }
+  ],
+  "alt": "Constellation autour de l'idée de dynamique et de rôle : la répétition du familier, la réparation par procuration et l'inversion du rôle.",
+  "caption": "Ce n'est ni un physique ni un métier qui se répète, mais une dynamique.",
+  "before": "5.4 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/06 - L amour romantique une invention recente.md",
+  "name": "amour-06-mariage-bascule",
+  "type": "timeline",
+  "title": "Quand l'amour devient critère du mariage",
+  "items": [
+   {
+    "label": "Longtemps",
+    "detail": "Mariage d'alliance, de patrimoine et de travail."
+   },
+   {
+    "label": "Fin XVIIIe siècle",
+    "detail": "En Occident, l'amour devient le fondement."
+   },
+   {
+    "label": "XXe siècle",
+    "detail": "Le mariage d'amour se généralise."
+   },
+   {
+    "label": "Aujourd'hui",
+    "detail": "Plus désirable, mais plus optionnel et fragile."
+   }
+  ],
+  "source": "D'après Coontz, 2005",
+  "alt": "Frise en quatre jalons : mariage d'alliance pendant l'essentiel de l'histoire, bascule vers l'amour à la fin du XVIIIe siècle, généralisation au XXe, mariage plus désirable mais plus fragile.",
+  "caption": "Le critère de l'engagement a changé, et ce critère est par nature variable.",
+  "before": "6.2 Pourquoi"
+ },
+ {
+  "chapter": "1 - Guides/L amour/06 - L amour romantique une invention recente.md",
+  "name": "amour-06-attentes-un-seul-conjoint",
+  "type": "hub",
+  "title": "Tout ce qu'on attend d'un seul conjoint",
+  "center": "Un conjoint",
+  "items": [
+   {
+    "label": "Partenaire sexuel"
+   },
+   {
+    "label": "Meilleur ami"
+   },
+   {
+    "label": "Confident thérapeutique"
+   },
+   {
+    "label": "Co-parent"
+   },
+   {
+    "label": "Moteur de développement"
+   },
+   {
+    "label": "Source d'excitation durable"
+   }
+  ],
+  "source": "D'après Finkel, 2017",
+  "alt": "Constellation autour d'un conjoint unique : partenaire sexuel, meilleur ami, confident thérapeutique, co-parent, moteur de développement personnel et source d'excitation durable.",
+  "caption": "Cette demande était autrefois répartie sur une communauté entière.",
+  "before": "6.4 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/07 - Les langages de l amour.md",
+  "name": "amour-07-statut-des-langages",
+  "type": "fork",
+  "title": "Les cinq langages, où en est-on",
+  "root": "Modèle de Chapman (1992)",
+  "items": [
+   {
+    "label": "Utile",
+    "detail": "Une grille de conversation en couple."
+   },
+   {
+    "label": "Non retrouvé",
+    "detail": "Cinq catégories nettes dans les questionnaires."
+   },
+   {
+    "label": "Non soutenu",
+    "detail": "Parler le langage de l'autre rendrait plus satisfait."
+   }
+  ],
+  "source": "D'après Impett, Park et Muise, 2024",
+  "alt": "Schéma en fourche : le modèle des cinq langages de l'amour est utile comme grille de conversation, mais ses cinq catégories et son hypothèse centrale ne sont pas validées.",
+  "caption": "Un outil de conversation, pas une description validée du fonctionnement humain.",
+  "before": "7.3 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/07 - Les langages de l amour.md",
+  "name": "amour-07-ce-qui-est-etabli",
+  "type": "hub",
+  "title": "Ce que la recherche retient",
+  "center": "Satisfaction du couple",
+  "items": [
+   {
+    "label": "Réponse aux sollicitations",
+    "detail": "Gottman : les bids du quotidien."
+   },
+   {
+    "label": "Ratio positif/négatif",
+    "detail": "Bien étayé en principe, moins le chiffre."
+   },
+   {
+    "label": "Capitalisation",
+    "detail": "Réagir avec enthousiasme aux bonnes nouvelles."
+   },
+   {
+    "label": "Éviter le mépris",
+    "detail": "Le comportement destructeur le plus constant."
+   }
+  ],
+  "alt": "Constellation autour de la satisfaction du couple : réponse aux sollicitations, ratio positif sur négatif, capitalisation des bonnes nouvelles et absence de mépris.",
+  "caption": "Ces leviers sont mieux étayés que les cinq catégories de Chapman.",
+  "before": "7.4 Comment"
+ },
+ {
+  "chapter": "1 - Guides/L amour/08 - Le desir dans la duree.md",
+  "name": "amour-08-double-controle",
+  "type": "fork",
+  "title": "Accélérateur et frein du désir",
+  "root": "Réponse sexuelle",
+  "items": [
+   {
+    "label": "Accélérateur",
+    "detail": "Sensible aux stimuli érotiques."
+   },
+   {
+    "label": "Frein",
+    "detail": "Stress, fatigue, ressentiment, charge mentale, peur d'être jugé."
+   }
+  ],
+  "source": "D'après Bancroft et Janssen, 2000",
+  "alt": "Schéma en fourche : la réponse sexuelle dépend d'un accélérateur sensible aux stimuli érotiques et d'un frein sensible à tout ce qui inhibe.",
+  "caption": "Le plus souvent le problème est un frein enfoncé, pas un accélérateur défaillant.",
+  "before": "8.2 Désir"
+ },
+ {
+  "chapter": "1 - Guides/L amour/08 - Le desir dans la duree.md",
+  "name": "amour-08-trois-leviers",
+  "type": "flow",
+  "title": "Trois leviers, par ordre d'efficacité",
+  "items": [
+   {
+    "label": "Lever les freins",
+    "detail": "Rééquilibrer la charge, traiter le conflit, dormir."
+   },
+   {
+    "label": "Programmer",
+    "detail": "Un moment protégé, sans obligation de résultat."
+   },
+   {
+    "label": "Nouveauté partagée",
+    "detail": "Activités nouvelles à deux, hors du lit."
+   }
+  ],
+  "alt": "Schéma en trois étapes classées par efficacité documentée : lever les freins, programmer un moment protégé, chercher la nouveauté partagée hors du lit.",
+  "caption": "Ajouter de l'accélérateur avec le frein serré n'avance à rien.",
+  "before": "8.5 La limite"
+ },
+ {
+  "chapter": "1 - Guides/L amour/09 - Ce que l amour engage.md",
+  "name": "amour-09-trois-statuts",
+  "type": "layers",
+  "title": "Trois statuts, trois niveaux de protection",
+  "items": [
+   {
+    "label": "Union libre",
+    "detail": "Aucune obligation, aucune protection, pas de vocation successorale."
+   },
+   {
+    "label": "PACS",
+    "detail": "Aide réciproque, exonération de succession si testament."
+   },
+   {
+    "label": "Mariage",
+    "detail": "Devoir de secours, héritage automatique, logement protégé."
+   }
+  ],
+  "alt": "Trois plaques empilées de la moins à la plus protectrice : union libre, PACS et mariage, avec leurs principales conséquences juridiques.",
+  "caption": "Le droit ne lit pas les intentions, il lit les actes signés.",
+  "before": "9.3 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/09 - Ce que l amour engage.md",
+  "name": "amour-09-achat-indivision",
+  "type": "flow",
+  "title": "Acheter à deux sans être marié",
+  "items": [
+   {
+    "label": "Indivision",
+    "detail": "Deux non-mariés qui achètent ensemble."
+   },
+   {
+    "label": "Quotes-parts de l'acte",
+    "detail": "Elles font foi, quel que soit qui rembourse."
+   },
+   {
+    "label": "Vente possible",
+    "detail": "Chacun peut provoquer la vente."
+   },
+   {
+    "label": "Convention d'indivision",
+    "detail": "Chez le notaire : parts réelles, occupation, rachat."
+   }
+  ],
+  "alt": "Schéma en quatre étapes : indivision, quotes-parts de l'acte qui font foi, possibilité pour chacun de provoquer la vente, convention d'indivision chez le notaire.",
+  "caption": "Vérifier les quotes-parts avant de signer, pas après.",
+  "before": "9.4 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/10 - Le rejet et la rupture ce que dit la neurobiologie.md",
+  "name": "amour-10-sevrage-rupture",
+  "type": "flow",
+  "title": "La rupture comme sevrage",
+  "items": [
+   {
+    "label": "Pic de craving",
+    "detail": "Mêmes circuits que le craving de cocaïne."
+   },
+   {
+    "label": "Phase de protestation",
+    "detail": "Motivation, récompense, douleur émotionnelle."
+   },
+   {
+    "label": "Redescente",
+    "detail": "Le pallidum ventral s'active de moins en moins."
+   }
+  ],
+  "source": "D'après Fisher et coll., 2010",
+  "alt": "Schéma en trois étapes : pic de craving, phase de protestation, puis redescente progressive avec une activité de l'attachement qui diminue au fil des jours.",
+  "caption": "« Ça passera » est une description neurobiologique exacte.",
+  "before": "10.3 Pourquoi"
+ },
+ {
+  "chapter": "1 - Guides/L amour/10 - Le rejet et la rupture ce que dit la neurobiologie.md",
+  "name": "amour-10-coup-de-foudre",
+  "type": "fork",
+  "title": "Le coup de foudre",
+  "root": "Coup de foudre",
+  "items": [
+   {
+    "label": "Ce qu'il révèle",
+    "detail": "Une excitation physique rapide, surtout visuelle."
+   },
+   {
+    "label": "Ce qu'il masque",
+    "detail": "Confiance, compatibilité, gestion des désaccords : semaines ou mois."
+   }
+  ],
+  "source": "D'après Zsok et coll., 2017",
+  "alt": "Schéma en fourche : le coup de foudre révèle une attirance physique intense et rapide, mais masque ce que l'attirance romantique et l'attachement construisent plus lentement.",
+  "caption": "L'intensité du démarrage prédit peu la qualité ou la durée du lien.",
+  "before": "10.7 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/11 - Dependance affective jalousie et attachement a risque.md",
+  "name": "amour-11-effet-miroir",
+  "type": "cycle",
+  "title": "L'effet miroir anxieux et évitant",
+  "items": [
+   {
+    "label": "L'un se rapproche"
+   },
+   {
+    "label": "L'autre recule"
+   },
+   {
+    "label": "Chacun voit ses craintes confirmées"
+   }
+  ],
+  "center": "Personne n'a tort",
+  "alt": "Cycle en trois étapes : l'un se rapproche, l'autre recule, chacun voit ses pires craintes confirmées, puis le mouvement recommence.",
+  "caption": "Ni l'un ni l'autre n'a dit quelque chose de faux sur ses intentions.",
+  "before": "11.5 Amour"
+ },
+ {
+  "chapter": "1 - Guides/L amour/11 - Dependance affective jalousie et attachement a risque.md",
+  "name": "amour-11-alarmes-du-lien",
+  "type": "hub",
+  "title": "Des alarmes pour protéger le lien",
+  "center": "Détection de menace pour le lien",
+  "items": [
+   {
+    "label": "Jalousie",
+    "detail": "Signal utile si on en parle, emprise si on contrôle."
+   },
+   {
+    "label": "Dépendance affective",
+    "detail": "Que reste-t-il de moi hors de la relation ?"
+   },
+   {
+    "label": "Attachement évitant",
+    "detail": "Fuir par peur de l'envahissement."
+   },
+   {
+    "label": "Attachement désorganisé",
+    "detail": "Proximité désirée et redoutée à la fois."
+   }
+  ],
+  "alt": "Constellation autour des systèmes de détection de menace pour le lien : jalousie, dépendance affective, attachement évitant et attachement désorganisé.",
+  "caption": "La question n'est pas si l'alarme existe, mais si elle est bien calibrée.",
+  "before": "11.2 La jalousie"
+ },
+ {
+  "chapter": "1 - Guides/L amour/12 - Amour et sante mentale depression TOC stress post-traumatique.md",
+  "name": "amour-12-isrs-libido",
+  "type": "bars",
+  "title": "Dysfonctions sexuelles sous ISRS",
+  "unit": "%",
+  "max": 80,
+  "items": [
+   {
+    "label": "Estimation basse",
+    "value": 30,
+    "display": "30 %"
+   },
+   {
+    "label": "Estimation haute",
+    "value": 50,
+    "display": "50 %"
+   },
+   {
+    "label": "Études les plus hautes",
+    "value": 73,
+    "display": "jusqu'à 73 %"
+   }
+  ],
+  "note": "Fourchette d'une même revue critique, les études hautes rapportent 58 à 73 %.",
+  "alt": "Barres sur la part des personnes traitées par ISRS qui ont des dysfonctions sexuelles : 30 %, 50 % et jusqu'à 73 % selon les études.",
+  "caption": "Une baisse de libido sous traitement est le plus souvent un effet pharmacologique, pas un rejet.",
+  "before": "12.5 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/12 - Amour et sante mentale depression TOC stress post-traumatique.md",
+  "name": "amour-12-cycle-toc-relationnel",
+  "type": "cycle",
+  "title": "Le cycle du TOC relationnel",
+  "items": [
+   {
+    "label": "Doute intrusif"
+   },
+   {
+    "label": "Réassurance demandée"
+   },
+   {
+    "label": "Soulagement bref"
+   },
+   {
+    "label": "Le doute revient"
+   }
+  ],
+  "center": "Heures ou jours",
+  "alt": "Cycle en quatre étapes : doute intrusif sur la relation, demande de réassurance, soulagement bref, retour du doute en quelques heures ou jours.",
+  "caption": "Apporter plus de preuves d'amour entretient le cycle au lieu de l'interrompre.",
+  "before": "12.7 La dépression"
+ },
+ {
+  "chapter": "1 - Guides/L amour/13 - Amour asexuel aromantique et neuroatypique.md",
+  "name": "amour-13-deux-cadrans",
+  "type": "venn",
+  "title": "Deux cadrans distincts",
+  "items": [
+   {
+    "label": "Attirance sexuelle",
+    "detail": "Absente ou rare chez une personne asexuelle"
+   },
+   {
+    "label": "Attirance romantique",
+    "detail": "Absente ou rare chez une personne aromantique"
+   }
+  ],
+  "overlap": "Souvent ensemble, dissociables",
+  "note": "Chez les personnes asexuelles interrogées, 74 % ressentent une attirance romantique (Antonsen et coll., 2020).",
+  "alt": "Diagramme de Venn à deux ensembles, attirance sexuelle et attirance romantique, dont l'intersection indique qu'elles sont souvent ensemble mais peuvent se dissocier.",
+  "caption": "Asexualité et aromantisme ne se recouvrent que partiellement.",
+  "before": "13.3 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/13 - Amour asexuel aromantique et neuroatypique.md",
+  "name": "amour-13-trois-confusions",
+  "type": "fork",
+  "title": "Trois confusions à éviter",
+  "root": "Orientation, pas manque",
+  "items": [
+   {
+    "label": "Asexuel n'est pas aromantique",
+    "detail": "Attirance sexuelle et romantique sont deux cadrans."
+   },
+   {
+    "label": "Aromantique n'est pas célibataire par choix",
+    "detail": "C'est une orientation, pas une phase."
+   },
+   {
+    "label": "Asexuel n'est pas abstinent",
+    "detail": "L'abstinence est un choix, l'asexualité une absence d'attirance."
+   }
+  ],
+  "alt": "Schéma en fourche : asexuel n'est pas aromantique, aromantique n'est pas célibataire par choix, asexuel n'est pas abstinent.",
+  "caption": "Ces mots décrivent une orientation, pas une étape transitoire.",
+  "before": "13.5 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/14 - L amour parental et hormonal compare a l amour romantique.md",
+  "name": "amour-14-deux-branches",
+  "type": "venn",
+  "title": "Deux branches d'un même tronc",
+  "items": [
+   {
+    "label": "Amour romantique",
+    "detail": "Désir sexuel et incertitude au début"
+   },
+   {
+    "label": "Amour parental",
+    "detail": "Quasi immédiat, protection asymétrique"
+   }
+  ],
+  "overlap": "Ocytocine, endorphines",
+  "source": "D'après Schneiderman et coll., 2012",
+  "alt": "Diagramme de Venn à deux ensembles, amour romantique et amour parental, dont l'intersection est l'ocytocine et les endorphines.",
+  "caption": "Parenté biochimique réelle, mais fonctions différentes.",
+  "before": "14.3 Ce qui"
+ },
+ {
+  "chapter": "1 - Guides/L amour/14 - L amour parental et hormonal compare a l amour romantique.md",
+  "name": "amour-14-divorce-parental",
+  "type": "flow",
+  "title": "Du divorce des parents à l'engagement",
+  "items": [
+   {
+    "label": "Conflit parental",
+    "detail": "Le facteur le mieux corrélé, plus que la séparation."
+   },
+   {
+    "label": "Effet réel mais modeste",
+    "detail": "0,14 écart-type sur 92 études (Amato et Keith)."
+   },
+   {
+    "label": "Appréhension de l'engagement",
+    "detail": "Besoin de garanties et de communication explicite."
+   }
+  ],
+  "alt": "Schéma en trois étapes : le conflit parental, un effet réel mais modeste mesuré sur 92 études, puis une appréhension de l'engagement à l'âge adulte.",
+  "caption": "Une empreinte statistique, jamais un déterminisme.",
+  "before": "14.5 Le deuxième"
+ },
+ {
+  "chapter": "1 - Guides/L amour/15 - Amour et age enfance vieillissement menopause et andropause.md",
+  "name": "amour-15-trajectoire-vie",
+  "type": "timeline",
+  "title": "L'amour au fil de l'âge",
+  "items": [
+   {
+    "label": "Enfance",
+    "detail": "Premier gabarit de l'amour, révisable."
+   },
+   {
+    "label": "Couples de 21 ans",
+    "detail": "Activité dopaminergique comparable aux nouveaux amoureux."
+   },
+   {
+    "label": "Ménopause",
+    "detail": "Jusqu'à 75 % rapportent une baisse de libido."
+   },
+   {
+    "label": "Andropause",
+    "detail": "Environ 20 % des 65 ans et plus sous la norme."
+   },
+   {
+    "label": "Rejets répétés",
+    "detail": "Chaque rejet renforce l'attente du suivant."
+   }
+  ],
+  "alt": "Frise en cinq jalons : enfance, couples mariés depuis 21 ans, ménopause, andropause et rejets répétés, avec un chiffre ou un mécanisme pour chacun.",
+  "caption": "L'âge change la forme de la capacité à aimer, pas son existence.",
+  "before": "15.7 Une"
+ },
+ {
+  "chapter": "1 - Guides/L amour/15 - Amour et age enfance vieillissement menopause et andropause.md",
+  "name": "amour-15-menopause-andropause",
+  "type": "venn",
+  "title": "Ménopause et andropause",
+  "items": [
+   {
+    "label": "Ménopause",
+    "detail": "Transition plus nette, jusqu'à 75 % de baisse"
+   },
+   {
+    "label": "Andropause",
+    "detail": "Déclin progressif de la testostérone"
+   }
+  ],
+  "overlap": "Multifactoriel, à négocier à deux",
+  "note": "Les deux chiffres viennent de synthèses cliniques différentes.",
+  "alt": "Diagramme de Venn à deux ensembles, ménopause et andropause, dont l'intersection indique des causes multifactorielles à négocier à deux.",
+  "caption": "L'andropause n'est ni universelle ni brutale, contrairement à ce que son nom suggère.",
+  "before": "15.6 Rejet"
+ },
+ {
+  "chapter": "1 - Guides/L amour/16 - Mesurer l amour theories et echelles de la recherche.md",
+  "name": "amour-16-instruments",
+  "type": "hub",
+  "title": "Quatre façons d'étudier l'amour",
+  "center": "Mesurer l'amour",
+  "items": [
+   {
+    "label": "Sternberg",
+    "detail": "Structure en trois composantes"
+   },
+   {
+    "label": "Amour-passion",
+    "detail": "Intensité (Hatfield et Sprecher, 1986)"
+   },
+   {
+    "label": "Amour et addiction",
+    "detail": "Symptômes proches, version naturelle"
+   },
+   {
+    "label": "Sociomètre",
+    "detail": "L'estime de soi comme jauge (Leary)"
+   }
+  ],
+  "alt": "Constellation autour de la mesure de l'amour : théorie de Sternberg, échelle de l'amour-passion, comparaison avec l'addiction et théorie du sociomètre.",
+  "caption": "Ces instruments ne mesurent pas la même chose, et aucun ne sert à diagnostiquer son couple.",
+  "before": "16.6 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/16 - Mesurer l amour theories et echelles de la recherche.md",
+  "name": "amour-16-phases-erotomanie",
+  "type": "flow",
+  "title": "Les phases de l'érotomanie",
+  "items": [
+   {
+    "label": "Espoir",
+    "detail": "Conviction d'être aimé malgré l'absence de signes."
+   },
+   {
+    "label": "Dépit",
+    "detail": "Le scénario fictif résiste au rejet."
+   },
+   {
+    "label": "Rancune",
+    "detail": "Risque de passage à l'acte, vigilance médicale."
+   }
+  ],
+  "alt": "Schéma en trois étapes de l'érotomanie, ou syndrome de Clérambault : espoir, dépit, puis rancune avec risque de passage à l'acte.",
+  "caption": "Ce trouble rare se distingue de l'amour non réciproque ordinaire par la perte de contact avec la réalité.",
+  "before": "16.7 Pourquoi"
+ },
+ {
+  "chapter": "1 - Guides/L amour/17 - Une histoire et une geographie de l amour du courtois au polyamour.md",
+  "name": "amour-17-courtois-au-mariage",
+  "type": "timeline",
+  "title": "Du fin'amor au mariage d'amour",
+  "items": [
+   {
+    "label": "XIIe siècle",
+    "detail": "Troubadours : amour courtois, hors mariage."
+   },
+   {
+    "label": "Fin XVIIIe siècle",
+    "detail": "Le mariage d'amour commence à s'imposer."
+   },
+   {
+    "label": "Début XIXe siècle",
+    "detail": "La logique d'alliance bascule."
+   },
+   {
+    "label": "Aujourd'hui",
+    "detail": "Mariage arrangé et mariage d'amour coexistent."
+   }
+  ],
+  "alt": "Frise en quatre jalons : amour courtois au XIIe siècle, début du mariage d'amour à la fin du XVIIIe, bascule au début du XIXe, coexistence des modèles aujourd'hui.",
+  "caption": "Aucune de ces conceptions n'a de statut intemporel.",
+  "before": "17.4 Individualisme"
+ },
+ {
+  "chapter": "1 - Guides/L amour/17 - Une histoire et une geographie de l amour du courtois au polyamour.md",
+  "name": "amour-17-polyamour-mesure",
+  "type": "bars",
+  "title": "Le polyamour, une pratique mesurée",
+  "unit": "%",
+  "max": 25,
+  "items": [
+   {
+    "label": "Désir d'un engagement polyamoureux",
+    "value": 16.8,
+    "display": "16,8 %"
+   },
+   {
+    "label": "Expérience concrète au cours de la vie",
+    "value": 10.7,
+    "display": "10,7 %"
+   }
+  ],
+  "source": "Enquête nationale américaine, Journal of Sex Research, 2021",
+  "alt": "Deux barres issues d'une enquête américaine : 16,8 % expriment un désir de relation polyamoureuse et 10,7 % en ont fait l'expérience.",
+  "caption": "Le polyamour se distingue de l'infidélité par le consentement informé de tous.",
+  "before": "17.6 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/18 - L amour l argent et le droit.md",
+  "name": "amour-18-saint-valentin",
+  "type": "bars",
+  "title": "La Saint-Valentin aux États-Unis, en 2026",
+  "unit": "milliards de dollars",
+  "max": 35,
+  "items": [
+   {
+    "label": "Dépenses totales",
+    "value": 29.1,
+    "display": "29,1"
+   },
+   {
+    "label": "Cadeaux au partenaire",
+    "value": 14.5,
+    "display": "14,5"
+   }
+  ],
+  "source": "National Retail Federation",
+  "alt": "Deux barres : 29,1 milliards de dollars de dépenses totales pour la Saint-Valentin aux États-Unis en 2026, dont 14,5 milliards en cadeaux au partenaire romantique.",
+  "caption": "Un rituel affectif devenu un secteur économique à part entière.",
+  "before": "18.3 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/18 - L amour l argent et le droit.md",
+  "name": "amour-18-mariage-pour-tous",
+  "type": "timeline",
+  "title": "Le mariage pour tous en France",
+  "items": [
+   {
+    "label": "1999",
+    "detail": "Création du PACS, accès limité aux droits."
+   },
+   {
+    "label": "23 avril 2013",
+    "detail": "Adoption : 331 voix contre 225, 10 abstentions."
+   },
+   {
+    "label": "17 mai 2013",
+    "detail": "Promulgation : quatorzième pays au monde."
+   },
+   {
+    "label": "2026",
+    "detail": "38 pays reconnaissent ce mariage."
+   }
+  ],
+  "alt": "Frise en quatre jalons : création du PACS en 1999, adoption de la loi le 23 avril 2013, promulgation le 17 mai 2013, 38 pays reconnaissant le mariage de même sexe en 2026.",
+  "caption": "Le cadre juridique de l'amour reste un objet de lutte politique.",
+  "before": "18.5 Argent"
+ },
+ {
+  "chapter": "1 - Guides/L amour/19 - L amour dans le mythe la litterature le cinema et la chanson.md",
+  "name": "amour-19-cinema-evolution",
+  "type": "timeline",
+  "title": "Le cinéma romantique se diversifie",
+  "items": [
+   {
+    "label": "Avant les années 1960",
+    "detail": "Sacrifice, amour pur, fins heureuses garanties."
+   },
+   {
+    "label": "Décennies suivantes",
+    "detail": "Amours contrariées, ruptures assumées."
+   },
+   {
+    "label": "Fin XXe, début XXIe",
+    "detail": "Relations homosexuelles enfin visibles."
+   }
+  ],
+  "alt": "Frise en trois jalons : récits prévisibles avant les années 1960, récits plus nuancés ensuite, diversification des représentations à la fin du XXe siècle.",
+  "caption": "Une représentation de plus en plus individualisée de l'amour.",
+  "before": "19.5 La chanson"
+ },
+ {
+  "chapter": "1 - Guides/L amour/19 - L amour dans le mythe la litterature le cinema et la chanson.md",
+  "name": "amour-19-chansons-amour",
+  "type": "bars",
+  "title": "Reconnaître une chanson d'amour étrangère",
+  "unit": "groupes sur 28",
+  "max": 28,
+  "items": [
+   {
+    "label": "Chansons d'amour",
+    "value": 12,
+    "display": "12 sur 28"
+   },
+   {
+    "label": "Berceuses",
+    "value": 28,
+    "display": "tous"
+   }
+  ],
+  "note": "Berceuses : la totalité des groupes les reconnaît, soit 28 sur 28.",
+  "source": "Étude cross-culturelle, Université McGill",
+  "alt": "Deux barres : 12 groupes sur 28 reconnaissent une chanson d'amour d'une autre culture, contre la totalité des groupes pour les berceuses.",
+  "caption": "Les codes sonores de l'amour varient plus que ceux de la berceuse.",
+  "before": "19.6 Le fandom"
+ },
+ {
+  "chapter": "1 - Guides/L amour/20 - Les philosophies de l amour de Platon aux penseuses contemporaines.md",
+  "name": "amour-20-stoicisme-bouddhisme",
+  "type": "fork",
+  "title": "Aimer sans s'accrocher",
+  "root": "Deux traditions",
+  "items": [
+   {
+    "label": "Stoïcisme",
+    "detail": "Ce n'est pas l'événement, c'est le jugement (Épictète)."
+   },
+   {
+    "label": "Bouddhisme",
+    "detail": "Metta souhaite le bonheur de l'autre, l'attachement veut retenir."
+   }
+  ],
+  "alt": "Schéma en fourche : le stoïcisme distingue l'événement du jugement, le bouddhisme distingue metta de l'attachement.",
+  "caption": "Le problème n'est pas d'aimer fort mais de faire dépendre son équilibre d'un événement.",
+  "before": "20.4 Sartre"
+ },
+ {
+  "chapter": "1 - Guides/L amour/20 - Les philosophies de l amour de Platon aux penseuses contemporaines.md",
+  "name": "amour-20-trois-mots-religieux",
+  "type": "hub",
+  "title": "Un amour au-delà de soi",
+  "center": "Amour sans retour attendu",
+  "items": [
+   {
+    "label": "Agapè",
+    "detail": "Chrétienne : inconditionnel, sans mérite ni retour."
+   },
+   {
+    "label": "Ahava",
+    "detail": "Juive : liée à l'action et à l'engagement."
+   },
+   {
+    "label": "Ishq",
+    "detail": "Soufie : feu qui mène à l'anéantissement du soi."
+   }
+  ],
+  "alt": "Constellation autour d'un amour orienté au-delà de soi : agapè chrétienne, ahava juive et ishq soufie.",
+  "caption": "Trois vocabulaires, une même orientation vers l'autre ou le divin.",
+  "before": "20.7 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/21 - Rituels lieux et objets de l amour a travers les cultures.md",
+  "name": "amour-21-verone",
+  "type": "timeline",
+  "title": "Vérone, de la légende au tombeau",
+  "items": [
+   {
+    "label": "1303",
+    "detail": "Date supposée de l'histoire des amants."
+   },
+   {
+    "label": "Années 1530",
+    "detail": "Luigi da Porto la raconte pour la première fois."
+   },
+   {
+    "label": "Vers 1595",
+    "detail": "Shakespeare compose sa pièce."
+   },
+   {
+    "label": "Aujourd'hui",
+    "detail": "Une cuve vide du XIIIe siècle attire les visiteurs."
+   }
+  ],
+  "alt": "Frise en quatre jalons : date supposée de 1303, récit de Luigi da Porto dans les années 1530, pièce de Shakespeare vers 1595, tombeau de Juliette qui est une cuve vide du XIIIe siècle.",
+  "caption": "La force du récit compte plus que l'authenticité du lieu.",
+  "before": "21.4 Le tourisme"
+ },
+ {
+  "chapter": "1 - Guides/L amour/21 - Rituels lieux et objets de l amour a travers les cultures.md",
+  "name": "amour-21-repas-amoureux",
+  "type": "fork",
+  "title": "Le repas amoureux selon les cultures",
+  "root": "Un même rituel",
+  "items": [
+   {
+    "label": "Dîner aux chandelles",
+    "detail": "Convention occidentale, tête-à-tête."
+   },
+   {
+    "label": "Plat unique partagé",
+    "detail": "Un seul récipient pour deux."
+   },
+   {
+    "label": "Mets préparé pour l'autre",
+    "detail": "Preuve d'attention."
+   },
+   {
+    "label": "Repas familial élargi",
+    "detail": "Plutôt que le couple isolé."
+   }
+  ],
+  "alt": "Schéma en fourche : le repas amoureux prend quatre formes, dîner aux chandelles, plat unique partagé, mets préparé pour l'autre et repas familial élargi.",
+  "caption": "Expliciter le sens du repas évite de supposer un code commun.",
+  "before": "21.6 La mode"
+ },
+ {
+  "chapter": "1 - Guides/L amour/22 - L amour et les grands mouvements du monde guerre diplomatie demographie ecologie.md",
+  "name": "amour-22-nuptialite",
+  "type": "bars",
+  "title": "Mariés avant 50 ans en France",
+  "unit": "%",
+  "max": 100,
+  "items": [
+   {
+    "label": "Femmes nées en 1930",
+    "value": 93,
+    "display": "93 %"
+   },
+   {
+    "label": "Femmes nées en 1960",
+    "value": 82,
+    "display": "82 %"
+   },
+   {
+    "label": "Hommes nés en 1930",
+    "value": 86,
+    "display": "86 %"
+   },
+   {
+    "label": "Hommes nés en 1960",
+    "value": 77,
+    "display": "77 %"
+   }
+  ],
+  "source": "Insee",
+  "alt": "Quatre barres sur la part de personnes mariées avant 50 ans : 93 % des femmes nées en 1930, 82 % de celles nées en 1960, 86 % des hommes nés en 1930, 77 % de ceux nés en 1960.",
+  "caption": "Cette baisse mesure un choix de statut, pas un recul de l'amour.",
+  "before": "22.5 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/22 - L amour et les grands mouvements du monde guerre diplomatie demographie ecologie.md",
+  "name": "amour-22-quatre-marees",
+  "type": "fork",
+  "title": "Quatre marées sur les choix amoureux",
+  "root": "Éventail des choix possibles",
+  "items": [
+   {
+    "label": "Guerre",
+    "detail": "Restreint qui peut se rencontrer."
+   },
+   {
+    "label": "Diplomatie",
+    "detail": "Impose parfois un partenaire."
+   },
+   {
+    "label": "Démographie",
+    "detail": "Élargit les statuts au-delà du mariage."
+   },
+   {
+    "label": "Écologie",
+    "detail": "Ajoute un critère de compatibilité."
+   }
+  ],
+  "alt": "Schéma en fourche : guerre, diplomatie, démographie et écologie redéfinissent chacune l'éventail des choix amoureux disponibles.",
+  "caption": "Ces marées façonnent les rencontres possibles avant même qu'un sentiment naisse.",
+  "before": "22.6 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/23 - Le corps de l amour genetique immunite pharmacologie et rythmes.md",
+  "name": "amour-23-hla-debat",
+  "type": "fork",
+  "title": "Immunité et choix du partenaire",
+  "root": "Compatibilité HLA",
+  "items": [
+   {
+    "label": "Chaix et coll., 2016",
+    "detail": "508 personnes : plus de dissimilarité, plus de satisfaction."
+   },
+   {
+    "label": "Derti et coll., 2010",
+    "detail": "Aucune preuve convaincante à l'échelle des populations."
+   }
+  ],
+  "note": "La littérature ne tranche pas : le signal est probablement faible.",
+  "alt": "Schéma en fourche : une étude sur 508 personnes associe la dissimilarité HLA à la satisfaction, une analyse HapMap ne trouve aucune preuve à l'échelle des populations.",
+  "caption": "Un signal biologique faible n'est pas une loi du choix amoureux.",
+  "before": "23.4 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/23 - Le corps de l amour genetique immunite pharmacologie et rythmes.md",
+  "name": "amour-23-terrain-et-meteo",
+  "type": "hub",
+  "title": "Terrain et météo du corps amoureux",
+  "center": "Le corps de l'amour",
+  "items": [
+   {
+    "label": "Génétique",
+    "detail": "AVPR1A : effet modeste, quelques pour cent."
+   },
+   {
+    "label": "Épigénétique",
+    "detail": "OXTR : trace des soins précoces, modifiable."
+   },
+   {
+    "label": "Pharmacologie",
+    "detail": "ISRS, contraception hormonale, alcool."
+   },
+   {
+    "label": "Chronotype",
+    "detail": "Horloge du matin ou du soir."
+   }
+  ],
+  "alt": "Constellation autour du corps de l'amour : génétique, épigénétique, pharmacologie et chronotype.",
+  "caption": "Chaque mécanisme explique une fraction minoritaire d'une vie amoureuse.",
+  "before": "23.7 Ce que"
+ },
+ {
+  "chapter": "1 - Guides/L amour/24 - Ce que l amour coute et rapporte economie sociologie et anthropologie comparee.md",
+  "name": "amour-24-homogamie-cadre",
+  "type": "bars",
+  "title": "Même diplôme selon le cadre de rencontre",
+  "unit": "%",
+  "max": 60,
+  "items": [
+   {
+    "label": "Couples formés pendant les études",
+    "value": 50,
+    "display": "50 %"
+   },
+   {
+    "label": "Ensemble des couples",
+    "value": 35,
+    "display": "35 %"
+   },
+   {
+    "label": "Couples formés sur Internet",
+    "value": 26,
+    "display": "26 %"
+   }
+  ],
+  "source": "Ined, enquête Épic, 2023",
+  "alt": "Trois barres sur la part de couples où les deux partenaires ont le même diplôme : 50 % pour les couples formés pendant les études, 35 % pour l'ensemble, 26 % pour ceux formés sur Internet.",
+  "caption": "Le cadre de rencontre trie les profils, indépendamment des préférences.",
+  "before": "24.3 L"
+ },
+ {
+  "chapter": "1 - Guides/L amour/24 - Ce que l amour coute et rapporte economie sociologie et anthropologie comparee.md",
+  "name": "amour-24-succession-statuts",
+  "type": "fork",
+  "title": "Hériter de son partenaire",
+  "root": "Décès du partenaire",
+  "items": [
+   {
+    "label": "Époux ou Pacs",
+    "detail": "Succession totalement exonérée de droits."
+   },
+   {
+    "label": "Concubin, par testament",
+    "detail": "60 % au-delà de 1 594 euros d'abattement."
+   },
+   {
+    "label": "Exemple : 300 000 euros",
+    "detail": "Près de 180 000 euros de droits pour un concubin."
+   }
+  ],
+  "note": "Le Pacs n'ouvre pas de vocation successorale : sans testament, le partenaire n'hérite pas.",
+  "alt": "Schéma en fourche : succession exonérée entre époux ou partenaires de Pacs, taxée à 60 % pour un concubin, soit près de 180 000 euros sur 300 000 euros.",
+  "caption": "L'écart fiscal entre statuts devient spectaculaire au moment du décès.",
+  "before": "L'amour comme marché"
+ },
+ {
+  "chapter": "1 - Guides/L amour/25 - Pouvoir et institutions de l amour politique strategie et diplomatie du sentiment.md",
+  "name": "amour-25-civil-religieux",
+  "type": "venn",
+  "title": "Mariage civil et mariage religieux",
+  "items": [
+   {
+    "label": "Mariage civil",
+    "detail": "Seul à produire des effets juridiques en France"
+   },
+   {
+    "label": "Mariage religieux",
+    "detail": "Sans mariage civil, aucune existence légale"
+   }
+  ],
+  "overlap": "Peuvent se cumuler",
+  "alt": "Diagramme de Venn à deux ensembles, mariage civil et mariage religieux, qui peuvent se cumuler mais dont seul le civil a des effets juridiques en France.",
+  "caption": "Un couple peut être marié religieusement dans un pays et célibataire juridiquement dans un autre.",
+  "before": "25.3 La reconnaissance"
+ },
+ {
+  "chapter": "1 - Guides/L amour/25 - Pouvoir et institutions de l amour politique strategie et diplomatie du sentiment.md",
+  "name": "amour-25-negociation-tacite",
+  "type": "flow",
+  "title": "La négociation domestique tacite",
+  "items": [
+   {
+    "label": "Chacun cède",
+    "detail": "Sur certains points, pour garder un équilibre."
+   },
+   {
+    "label": "Rien n'est dit",
+    "detail": "Personne ne négocie explicitement."
+   },
+   {
+    "label": "Les positions se figent",
+    "detail": "Habitude, défaut, modèles familiaux."
+   },
+   {
+    "label": "Conflit de négociation",
+    "detail": "Il ressemble à un différend de personnalité."
+   }
+  ],
+  "alt": "Schéma en quatre étapes : chacun cède sur certains points, rien n'est dit, les positions se figent, le désaccord ressemble à un conflit de personnalité.",
+  "caption": "Rendre la négociation explicite ne la rend pas moins amoureuse.",
+  "before": "25.4 bis"
+ },
+ {
+  "chapter": "1 - Guides/L amour/26 - Corps genre et sensorialite de l amour.md",
+  "name": "amour-26-desir-amour",
+  "type": "venn",
+  "title": "Désir et amour",
+  "items": [
+   {
+    "label": "Désir",
+    "detail": "Accouplement, plusieurs partenaires possibles, satisfaction immédiate"
+   },
+   {
+    "label": "Amour",
+    "detail": "Attachement, une personne précise, lien durable"
+   }
+  ],
+  "overlap": "Récompense et motivation",
+  "source": "D'après Diamond, 2004 et Cacioppo et coll., 2012",
+  "alt": "Diagramme de Venn à deux ensembles, désir et amour, dont l'intersection est le circuit de la récompense et de la motivation.",
+  "caption": "Perdre le désir pour quelqu'un qu'on aime n'est ni contradictoire ni rare.",
+  "before": "26.3 Différences"
+ },
+ {
+  "chapter": "1 - Guides/L amour/26 - Corps genre et sensorialite de l amour.md",
+  "name": "amour-26-ecart-genre",
+  "type": "flow",
+  "title": "L'écart de 33 % dans l'amour ressenti",
+  "items": [
+   {
+    "label": "Écart global",
+    "detail": "33 % dans la fréquence d'amour ressenti."
+   },
+   {
+    "label": "79 % expliqués",
+    "detail": "Les hommes passent moins de temps avec de jeunes enfants."
+   },
+   {
+    "label": "Amour du partenaire",
+    "detail": "Pas de différence notable chez les couples mariés étudiés."
+   }
+  ],
+  "source": "D'après l'Association for Psychological Science, 2024",
+  "alt": "Schéma en trois étapes : un écart global de 33 % dans l'amour ressenti, dont 79 % s'expliquent par le temps passé avec de jeunes enfants, sans différence pour l'amour du partenaire.",
+  "caption": "Un contexte d'expression différent, jamais une différence de nature entre les genres.",
+  "before": "26.4 Le toucher"
+ },
+ {
+  "chapter": "1 - Guides/L amour/27 - Parler d amour langage generation et interculturalite.md",
+  "name": "amour-27-appel-generations",
+  "type": "bars",
+  "title": "Préférer l'appel pour un rendez-vous",
+  "unit": "%",
+  "max": 100,
+  "items": [
+   {
+    "label": "Baby-boomers",
+    "value": 60,
+    "display": "60 %"
+   },
+   {
+    "label": "Génération Z",
+    "value": 34,
+    "display": "34 %"
+   }
+  ],
+  "note": "Les messages d'ouverture comptent en moyenne 17 mots chez les baby-boomers, 6 chez la génération Z.",
+  "alt": "Deux barres sur la préférence pour l'appel téléphonique afin d'organiser un rendez-vous : 60 % des baby-boomers contre 34 % de la génération Z.",
+  "caption": "Un message court n'est pas forcément un désintérêt, c'est un code générationnel.",
+  "before": "27.3 Raconter"
+ },
+ {
+  "chapter": "1 - Guides/L amour/27 - Parler d amour langage generation et interculturalite.md",
+  "name": "amour-27-education-affective",
+  "type": "layers",
+  "title": "L'éducation affective à l'école",
+  "items": [
+   {
+    "label": "De la maternelle au lycée",
+    "detail": "Minimum de trois séances annuelles obligatoires."
+   },
+   {
+    "label": "Primaire",
+    "detail": "Vie affective et relationnelle, sans sexualité."
+   },
+   {
+    "label": "Collège",
+    "detail": "Scènes de rencontre : consentement, contrôle, domination."
+   }
+  ],
+  "source": "Éducation nationale, arrêté du 3 février 2025",
+  "alt": "Trois plaques empilées : un minimum de trois séances par an de la maternelle au lycée, vie affective seule en primaire, analyse du consentement et du contrôle au collège.",
+  "caption": "Un programme récent : la plupart des adultes n'ont rien reçu de tel.",
+  "before": "27.6 La réputation"
+ },
+ {
+  "chapter": "1 - Guides/L amour/28 - Risques et donnees de l amour statistiques prevention et securite.md",
+  "name": "amour-28-biais-survie",
+  "type": "flow",
+  "title": "Le biais de survie conjugal",
+  "items": [
+   {
+    "label": "Satisfaction en baisse",
+    "detail": "Elle décline après les premières années."
+   },
+   {
+    "label": "Séparations",
+    "detail": "Les couples durablement insatisfaits quittent l'échantillon."
+   },
+   {
+    "label": "Couples âgés plus satisfaits",
+    "detail": "Ceux qui restent paraissent plus heureux en moyenne."
+   }
+  ],
+  "source": "D'après Abreu-Afonso et coll., 2022",
+  "alt": "Schéma en trois étapes : la satisfaction décline, les couples insatisfaits se séparent, les couples restants paraissent plus satisfaits en moyenne.",
+  "caption": "Ne jamais lire un chiffre de divorce isolé comme un pronostic individuel.",
+  "before": "28.3 La dimension"
+ },
+ {
+  "chapter": "1 - Guides/L amour/28 - Risques et donnees de l amour statistiques prevention et securite.md",
+  "name": "amour-28-harcelement-post-rupture",
+  "type": "bars",
+  "title": "Harcèlement après une rupture",
+  "unit": "%",
+  "max": 50,
+  "items": [
+   {
+    "label": "Au moins un comportement",
+    "value": 40,
+    "display": "environ 40 %"
+   },
+   {
+    "label": "Forme sévère (6 ou plus)",
+    "value": 11,
+    "display": "8 à 11 %"
+   }
+  ],
+  "note": "Études auprès d'étudiants. Barre sévère tracée à 11 %, haut de la fourchette.",
+  "alt": "Deux barres issues d'études auprès d'étudiants : environ 40 % ont eu au moins un comportement de harcèlement après la rupture, 8 à 11 % une forme sévère.",
+  "caption": "La fin d'une relation d'emprise n'est pas la fin immédiate du danger.",
+  "before": "28.5 La sécurité"
+ }
+]

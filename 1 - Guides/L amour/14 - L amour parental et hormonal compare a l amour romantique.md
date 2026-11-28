@@ -20,6 +20,8 @@ Amour romantique et amour parental ne sont pas deux plantes différentes : ce so
 
 Un autre indice de cette parenté biologique concerne les endorphines : [une étude a montré des niveaux de bêta-endorphine plus élevés chez les personnes en début de relation romantique par rapport à des célibataires, et ce même schéma a été retrouvé chez de jeunes parents comparés à des personnes sans enfant](http://gormanlab.ucsd.edu/courses/files/psy132/FeldmanOxytocin.pdf) (synthèse sur l'ocytocine et l'affiliation sociale humaine, Feldman ; vérification du 21 septembre 2026), suggérant un rôle partagé de ces neuropeptides dans les deux formes d'attachement.
 
+![Diagramme de Venn à deux ensembles, amour romantique et amour parental, dont l'intersection est l'ocytocine et les endorphines.](<../../assets/schemas/amour-14-deux-branches.svg> "Parenté biochimique réelle, mais fonctions différentes.")
+
 ### 14.3 Ce qui distingue les deux, malgré tout
 
 Cette parenté ne signifie pas non plus que les deux formes d'amour se substituent l'une à l'autre : un enfant très aimé par ses parents ne comble pas, structurellement, le besoin d'attachement romantique à l'âge adulte, et inversement, un amour romantique intense ne remplace pas le lien parental pour un enfant qui en a besoin.
@@ -39,6 +41,8 @@ Grandir avec des parents séparés laisse une empreinte statistiquement mesurabl
 👁️ **Vu de l'autre côté**
 
 Un partenaire dont les parents ne se sont jamais séparés peut avoir du mal à comprendre pourquoi une demande d'engagement, pourtant sincère et réfléchie, déclenche une prudence disproportionnée chez l'autre. Ce n'est pas un manque de confiance en la relation actuelle : c'est une prédiction apprise très tôt, sur la base d'un seul exemple vécu de très près, qui met plus de temps à se réviser qu'une simple discussion ne peut le faire.
+
+![Schéma en trois étapes : le conflit parental, un effet réel mais modeste mesuré sur 92 études, puis une appréhension de l'engagement à l'âge adulte.](<../../assets/schemas/amour-14-divorce-parental.svg> "Une empreinte statistique, jamais un déterminisme.")
 
 ### 14.5 Le deuxième amour, après un premier qui a marqué
 

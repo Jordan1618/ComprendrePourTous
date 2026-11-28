@@ -18,6 +18,8 @@ Les deux approches produisent des résultats mesurables à court terme, avec un 
 
 Comparés entre eux et face à des approches plus classiques, ces régimes ne se distinguent pas nettement à long terme. [Un régime kéto, un jeûne alterné modifié ou une alimentation tardive à horaires restreints peuvent conduire à une perte de poids plus importante comparée à un régime méditerranéen](https://apcz.umk.pl/JEHS/article/view/55560) à court terme, mais leur avantage réel reste flou une fois qu'on regarde plus loin. [La question de savoir s'ils sont supérieurs aux régimes classiques à restriction calorique, s'ils conduisent de façon sûre à une perte durable et à des bénéfices globaux pour la santé, n'est toujours pas prouvée de façon univoque](https://apcz.umk.pl/JEHS/article/view/55560).
 
+![Schéma en fourche : le jeûne intermittent agit surtout par la restriction calorique, le kéto par la restriction calorique, la gluconéogenèse et la perte d'eau.](<../../assets/schemas/alimentation-06-keto-jeune.svg> "Le mécanisme de base reste un déficit calorique, sous des coupes différentes.")
+
 ### 6.2 Paléo et végan : des coupes opposées, une même faille commune
 
 Le régime paléo montre des pistes intéressantes en prévention, mais sur une base de preuve encore fragile. [La plupart des études suggèrent des bénéfices possibles dans la prévention du syndrome métabolique, du diabète de type 2, du surpoids et des maladies cardiovasculaires ; les conclusions restent incertaines en raison du nombre limité d'études menées sur un large échantillon et sur une longue période](https://www.sciencedirect.com/science/article/pii/S004896972101785X). Son revers documenté tempère largement cet optimisme. [Il peut offrir des bénéfices à court terme, mais comporte des risques substantiels de carences nutritionnelles et un risque accru de maladie cardiovasculaire ; une adhésion à long terme ne peut pas être recommandée](https://www.sciencedirect.com/science/article/pii/S004896972101785X).
@@ -33,6 +35,8 @@ Ces deux termes désignent, dans la bouche de la plupart des gens, une vague dir
 - Pour le paléo comme pour le végan, anticipez activement le risque de carence plutôt que de le découvrir après coup : ce sont les deux régimes de ce chapitre les plus susceptibles de créer des déséquilibres s'ils ne sont pas planifiés avec attention.
 - Jugez un régime sur sa tenabilité à long terme pour vous, pas seulement sur ses résultats à trois mois : c'est précisément sur ce point que la recherche manque encore de recul solide pour kéto, jeûne intermittent et paléo.
 - Avant de juger un régime « efficace » ou « dangereux » sur la base d'un article ou d'un témoignage, demandez de quelle version précise il s'agit : le mot recouvre souvent des pratiques très différentes du protocole réellement étudié.
+
+![Diagramme de Venn : le paléo et le végan partagent un risque de carences nutritionnelles si l'alimentation n'est pas planifiée.](<../../assets/schemas/alimentation-06-paleo-vegan.svg> "Deux régimes opposés, taillés par exclusion, avec le même risque de carence.")
 
 ## Sources vérifiables
 

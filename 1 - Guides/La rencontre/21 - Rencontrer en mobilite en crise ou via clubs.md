@@ -25,6 +25,8 @@ Le contexte de mobilité crée une pression temporelle particulière : la durée
 - Nommez explicitement, dans une relation née en contexte de mobilité, la question de l'après séjour dès que la relation devient sérieuse plutôt que de la repousser : l'incertitude sur la suite pèse plus lourd dans ce contexte que dans une relation à durée non limitée par construction.
 - Ne confondez pas l'intensité liée à la contrainte de temps avec une compatibilité plus forte que la moyenne : le mécanisme dopaminergique décrit au chapitre 1 de ce guide s'applique aussi à la rareté temporelle perçue.
 
+![Graphique en barres : environ 40 % des anciens Erasmus forment une relation la première année, et environ 30 % de ces relations se poursuivent après le retour.](<../../assets/schemas/rencontre-21-erasmus.svg> "La durée limitée du séjour accélère l'engagement.")
+
 ### 21.3 Tourisme amoureux et zones grises légales
 
 Le tourisme amoureux, la pratique de voyager spécifiquement dans l'intention de rencontrer des partenaires dans un pays où le rapport économique ou de statut social diffère fortement du pays d'origine, recoupe une partie des enjeux documentés au chapitre 18 de ce guide sur le marché matrimonial international. La zone grise légale tient au fait que ces relations peuvent aller d'une rencontre parfaitement sincère à une transaction déguisée où l'échange économique reste implicite mais structurant, sans que le droit ne tranche clairement entre ces situations tant qu'aucune contrepartie financière directe n'est formalisée.
@@ -58,6 +60,8 @@ Pour les personnes de plus de 50 ou 60 ans, les clubs et associations restent un
 
 - Privilégiez, pour une rencontre après 60 ans, un engagement associatif régulier plutôt qu'une seule application, pour recréer les conditions d'exposition répétée qui favorisent historiquement la rencontre à cet âge.
 - Ne réduisez pas la recherche de lien social à la seule recherche d'un partenaire amoureux : le tissu associatif reconstruit, à cet âge, une richesse relationnelle qui a une valeur en soi, indépendamment de son issue amoureuse.
+
+![Schéma en arbre : dans un contexte instable ou rétréci, trois dynamiques, la mobilité accélère l'engagement, la crise pousse à l'échange à distance, les clubs recréent l'exposition répétée.](<../../assets/schemas/rencontre-21-decor-instable.svg> "Le contexte façonne la nature de l'accélération et du consentement.")
 
 ### 21.6 Ce qui reste après la crise ou le retour
 

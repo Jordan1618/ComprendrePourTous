@@ -43,6 +43,8 @@ Un couple qui dit « ça ne va plus » gagne énormément à identifier **laquel
 
 ⚖️ **Nuance.** Le mot « passion » porte, dans le langage courant, une connotation presque exclusivement positive et intense, ce qui brouille sa définition technique. Dans le triangle de Sternberg, la passion n'est pas une qualité morale supérieure aux deux autres composantes, c'est une composante parmi trois, ni plus noble ni plus authentique que l'intimité ou l'engagement. Un couple qui a perdu sa passion n'a pas perdu « le vrai amour » : il a perdu une composante spécifique, mesurable, qui peut se retravailler ou coexister durablement sans être la plus intense des trois.
 
+![Diagramme de Venn à trois ensembles, intimité, passion et engagement, dont l'intersection centrale est l'amour complet.](<../../assets/schemas/amour-02-triangle-sternberg.svg> "Nommer la composante qui manque permet de diagnostiquer au lieu de conclure globalement.")
+
 ### 2.4 Ce qui remplace la flambée, quand ça se passe bien
 
 Trois choses s'installent quand le système d'attachement prend le relais, et elles sont peu spectaculaires — d'où le fait qu'on les remarque mal.
@@ -60,6 +62,8 @@ Trois choses s'installent quand le système d'attachement prend le relais, et el
 Le moment le plus risqué d'une relation n'est pas le conflit : c'est le **passage de la flambée à la braise**, quand l'un des deux l'interprète comme un désamour. Ce passage se traverse d'autant mieux qu'il est nommé à l'avance.
 
 La formulation utile, à froid : **« je pense qu'on est en train de passer de la première phase à la deuxième. Ce que je ressens a changé, ce n'est pas moins, c'est autrement. Toi ? »** Elle transforme une inquiétude solitaire en constat partagé.
+
+![Schéma en trois étapes : la flambée obsessionnelle décroît entre douze et vingt-quatre mois, le système d'attachement prend le relais, puis s'installe la braise.](<../../assets/schemas/amour-02-flambee-braise.svg> "Ce qui disparaît est la part obsessionnelle, l'intensité peut se maintenir.")
 
 ### 2.5 La limite de l'analogie du feu
 

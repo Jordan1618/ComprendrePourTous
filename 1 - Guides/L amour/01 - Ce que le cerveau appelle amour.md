@@ -28,6 +28,8 @@ Ces trois moteurs peuvent tourner ensemble, séparément, ou dans le désordre. 
 
 La conséquence pratique est considérable. **Un amour qui « s'éteint » est presque toujours un système qui s'arrête, pas les trois.** Ce n'est pas la même chose de perdre le désir, de perdre l'obsession, ou de perdre l'attachement — et les réponses à apporter sont totalement différentes.
 
+![Schéma en fourche : l'amour se divise en trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement, chacun avec ses hormones et sa fonction.](<../../assets/schemas/amour-01-trois-systemes.svg> "Un amour qui s'éteint est presque toujours un seul de ces trois systèmes qui s'arrête.")
+
 ### 1.3 Ce que l'imagerie montre, et ce qu'elle ne montre pas
 
 Les études d'imagerie cérébrale sur des personnes récemment tombées amoureuses montrent une activation des régions riches en dopamine associées à la récompense et à la motivation, plutôt que des zones dites « émotionnelles ». Autrement dit : au niveau cérébral, l'amour naissant ressemble davantage à un **système de motivation** qu'à une émotion comme la joie ou la tristesse. C'est un état de poursuite d'un objectif.
@@ -43,6 +45,8 @@ C'est exactement la trajectoire d'une relation. Au début, tout est incertain : 
 **Ce ralentissement n'est pas une panne. C'est le fonctionnement normal du système.** Le confondre avec la fin de l'amour est probablement l'erreur d'interprétation la plus coûteuse en matière de vie amoureuse. Elle conduit à quitter des relations solides pour retrouver une intensité qui, par construction, se dégradera de la même façon à chaque fois.
 
 La baisse de sérotonine observée dans la phase d'attirance intense, rapprochée par certains travaux des profils observés dans les troubles obsessionnels, éclaire l'aspect envahissant de cette période : penser à quelqu'un des heures par jour n'est pas un signe de la qualité du lien, c'est un état neurochimique transitoire. [Le signal dopaminergique code une erreur de prédiction de récompense, maximale en situation d'incertitude et non de gain acquis](https://journals.physiology.org/doi/full/10.1152/jn.1998.80.1.1) (Schultz, *Journal of Neurophysiology*, 1998 ; vérification du 7 août 2026).
+
+![Schéma en quatre étapes : l'incertitude fait monter la dopamine, puis la personne devient fiable et prévisible, et le moteur de l'attirance ralentit normalement.](<../../assets/schemas/amour-01-dopamine-incertitude.svg> "Le ralentissement du début est le fonctionnement normal du système, pas une panne.")
 
 ### 1.5 L'ocytocine, sans la légende
 

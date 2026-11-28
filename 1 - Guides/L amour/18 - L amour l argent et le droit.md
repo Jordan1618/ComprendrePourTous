@@ -28,6 +28,8 @@ La pression sociale associée au montant dépensé pour un cadeau romantique n'a
 
 Cette expansion du marché romantique ne se limite plus au couple lui-même : une part croissante des dépenses de Saint-Valentin, plusieurs milliards de dollars aux États-Unis, se porte désormais sur des cadeaux destinés aux enfants, aux parents, à la fratrie, voire aux animaux de compagnie, signe que la logique commerciale associée à cette fête déborde largement son objet initial pour investir l'ensemble des liens affectifs d'une personne.
 
+![Deux barres : 29,1 milliards de dollars de dépenses totales pour la Saint-Valentin aux États-Unis en 2026, dont 14,5 milliards en cadeaux au partenaire romantique.](<../../assets/schemas/amour-18-saint-valentin.svg> "Un rituel affectif devenu un secteur économique à part entière.")
+
 ### 18.3 Ce que change, très concrètement, le statut juridique du couple
 
 En droit français, trois statuts organisent très différemment la vie à deux, et les confondre coûte cher en cas de rupture ou de décès. [L'union libre ne bénéficie d'aucune reconnaissance légale formelle : les concubins ne disposent d'aucune protection patrimoniale automatique, et en cas de décès, le concubin survivant n'a aucun droit sur le logement ou les comptes de l'autre, sauf disposition prise en amont](https://planetejustice.fr/blog/union-libre-concubinage-droits-protection-2026/) (synthèse juridique sur le concubinage en droit français ; vérification du 21 septembre 2026). [Le PACS crée un lien juridique plus souple que le mariage, avec un régime par défaut de séparation de biens et une solidarité limitée aux dettes du quotidien](https://www.justice.fr/fiche/mariage-pacs-concubinage-union-libre-differences) (Justice.fr, fiche pratique mariage, PACS, concubinage ; vérification du 21 septembre 2026), tandis que le mariage confère des droits et devoirs renforcés, avec un choix explicite de régime matrimonial fixé aux [articles 1387 et suivants du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006439078) (Code civil, régimes matrimoniaux ; vérification du 21 septembre 2026).
@@ -48,6 +50,8 @@ L'adoption de cette loi n'a pas été un processus lisse : elle a suscité une o
 👁️ **Vu de l'autre côté**
 
 Pour un couple marié depuis longtemps avant 2013, l'accès au mariage pour les couples de même sexe n'a rien changé à sa propre situation juridique et pouvait sembler une question abstraite. Pour un couple qui attendait cette loi, elle a changé le statut réel du lien : passer d'une union sans reconnaissance patrimoniale complète à un mariage aux mêmes droits que n'importe quel autre couple. Vécu à la première personne : *on était ensemble depuis douze ans avant la loi, et jusque-là, si l'un de nous mourait, l'autre n'héritait de rien automatiquement ; ce jour-là, ce n'est pas notre amour qui a changé, c'est ce qui nous protégeait qui est enfin devenu réel.*
+
+![Frise en quatre jalons : création du PACS en 1999, adoption de la loi le 23 avril 2013, promulgation le 17 mai 2013, 38 pays reconnaissant le mariage de même sexe en 2026.](<../../assets/schemas/amour-18-mariage-pour-tous.svg> "Le cadre juridique de l'amour reste un objet de lutte politique.")
 
 ### 18.5 Argent et couple : un facteur de conflit sous-estimé
 

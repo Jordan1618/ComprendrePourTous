@@ -44,6 +44,8 @@ Regroupés par mécanisme plutôt que par gravité apparente.
 
 **Le traitement des tiers.** Comment la personne parle aux serveurs, aux chauffeurs, aux gens qui ne lui servent à rien. C'est un indicateur classique et robuste : la façon de traiter ceux dont on n'a pas besoin dit le rapport au pouvoir, pas la politesse. [Michael Johnson a distingué, à partir de données de terrain, le contrôle coercitif d'une violence situationnelle plus ponctuelle et symétrique entre partenaires](https://pubmed.ncbi.nlm.nih.gov/17043363/) (Johnson, « Conflict and control: gender symmetry and asymmetry in domestic violence », *Violence Against Women*, 2006 ; vérification du 7 août 2026).
 
+![Schéma en étoile : les signaux d'alerte au centre, reliés à six signaux : accélération, isolement, refus mineurs ignorés, inversion de responsabilité, décalage entre mots et actes, traitement des tiers.](<../../assets/schemas/rencontre-07-six-signaux.svg> "Regroupés par mécanisme plutôt que par gravité apparente.")
+
 ### 7.4 Le test décisif : nommer, puis observer
 
 Voici l'outil le plus utile de ce chapitre, et il ne demande aucune expertise.
@@ -57,6 +59,8 @@ Trois réponses possibles, et elles sont très inégalement informatives.
 - **La personne retourne la situation contre vous.** Vous finissez par vous excuser. Vous avez signalé un inconfort et vous repartez coupable. **C'est le signal le plus fiable de tous** — celui qui indique que ce qui vous gêne ne sera jamais négociable.
 
 Ce test est précieux parce qu'il ne demande pas d'interpréter une personne. Il observe une réponse à un comportement. [La réaction de l'autre à un inconfort exprimé est l'un des marqueurs cliniques utilisés pour repérer un fonctionnement de contrôle plutôt que ponctuel](https://archive.org/details/coercivecontrole0000star) (Stark, *Coercive Control: How Men Entrap Women in Personal Life*, Oxford University Press, 2007 ; vérification du 7 août 2026).
+
+![Schéma en arbre : après avoir nommé un inconfort, trois réponses possibles, écouter et ajuster, se défendre ou minimiser, retourner la situation contre vous.](<../../assets/schemas/rencontre-07-test-nommer.svg> "Trois réponses, très inégalement informatives.")
 
 ### 7.5 Ce que ce chapitre ne dit pas
 

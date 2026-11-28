@@ -32,9 +32,13 @@ Le [chapitre 17 de ce guide](<17 - Une histoire et une geographie de l amour du 
 
 Une génération qui a grandi avec des décennies de comédies romantiques bâties sur le même schéma narratif hérité de l'amour courtois peut avoir intériorisé des attentes irréalistes sur ce à quoi devrait ressembler une déclaration, une réconciliation ou un « happy end », sans en avoir toujours conscience. Ce n'est pas de la naïveté : c'est l'effet cumulé de centaines d'heures d'exposition à un même modèle narratif, présenté comme la norme alors qu'il n'est qu'une convention de genre.
 
+![Frise en trois jalons : récits prévisibles avant les années 1960, récits plus nuancés ensuite, diversification des représentations à la fin du XXe siècle.](<../../assets/schemas/amour-19-cinema-evolution.svg> "Une représentation de plus en plus individualisée de l'amour.")
+
 ### 19.5 La chanson d'amour, moins universelle qu'on ne le croit
 
 Contrairement à une intuition répandue selon laquelle la musique serait un langage universel, [une étude menée dans une trentaine de sociétés à travers le monde a trouvé que les participants identifiaient facilement les morceaux dansants, les berceuses et les chants de guérison propres à des cultures qu'ils ne connaissaient pas, mais reconnaissaient beaucoup plus difficilement les chansons d'amour, seuls 12 groupes sur 28 y parvenant correctement, contre la totalité des groupes pour les berceuses](https://www.mcgill.ca/newsroom/fr/channels/news/la-chanson-est-universelle-302755) (étude cross-culturelle sur la reconnaissance des fonctions musicales, Université McGill ; vérification du 21 septembre 2026). Autrement dit : ce que chaque culture considère comme les codes sonores de l'amour, rythme, tonalité, instrumentation, varie fortement d'une société à l'autre, contrairement aux fonctions plus biologiquement ancrées comme bercer un enfant.
+
+![Deux barres : 12 groupes sur 28 reconnaissent une chanson d'amour d'une autre culture, contre la totalité des groupes pour les berceuses.](<../../assets/schemas/amour-19-chansons-amour.svg> "Les codes sonores de l'amour varient plus que ceux de la berceuse.")
 
 ### 19.6 Le fandom et le shipping, une forme d'attachement à part entière
 

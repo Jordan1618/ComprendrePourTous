@@ -18,6 +18,8 @@ L'implication est décisive et va à l'encontre de tout ce que la culture racont
 
 Ce modèle est développé dans le guide [Pour Elle](<../Pour Elle/README.md>), chapitre 9. [Ce modèle a été développé à l'Institut Kinsey à partir de recherches sur la réponse sexuelle](https://www.sciencedirect.com/science/article/abs/pii/S0149763400000245) (Bancroft & Janssen, *Neuroscience & Biobehavioral Reviews*, 2000 ; vérification du 7 août 2026).
 
+![Schéma en fourche : la réponse sexuelle dépend d'un accélérateur sensible aux stimuli érotiques et d'un frein sensible à tout ce qui inhibe.](<../../assets/schemas/amour-08-double-controle.svg> "Le plus souvent le problème est un frein enfoncé, pas un accélérateur défaillant.")
+
 ### 8.2 Désir spontané et désir réactif
 
 Deuxième idée qui règle beaucoup de malentendus. Le **désir spontané** apparaît sans déclencheur : on a envie, puis on cherche une occasion. Le **désir réactif** apparaît en réponse à une stimulation : on n'avait pas envie, le contexte s'installe, et l'envie vient ensuite.
@@ -59,6 +61,8 @@ Trois leviers, par ordre d'efficacité documentée.
 La conversation la plus difficile est celle sur l'écart de désir, parce que chacun y entend quelque chose de menaçant : celui qui désire moins entend « tu es défectueux », celui qui désire plus entend « tu n'es plus attirant ».
 
 La formulation qui désamorce, à froid et hors de la chambre : **« je crois qu'on n'a pas un problème d'envie, on a un problème de freins. Est-ce qu'on peut lister ce qui, dans nos semaines, appuie sur le frein ? »** Elle transforme un procès en inventaire, et elle met les deux du même côté.
+
+![Schéma en trois étapes classées par efficacité documentée : lever les freins, programmer un moment protégé, chercher la nouveauté partagée hors du lit.](<../../assets/schemas/amour-08-trois-leviers.svg> "Ajouter de l'accélérateur avec le frein serré n'avance à rien.")
 
 ### 8.5 La limite de l'analogie du frein et de l'accélérateur
 

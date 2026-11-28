@@ -20,6 +20,8 @@ Le désir sexuel et l'amour ressemblent à deux stations de radio qui émettent 
 
 Sur le plan comportemental, le désir peut viser plusieurs partenaires potentiels et vise une satisfaction plutôt immédiate ; l'amour se concentre sur une personne précise et vise le maintien d'un lien dans la durée. Cette distinction a une conséquence clinique concrète, déjà évoquée au chapitre 8 de ce guide sur le désir dans la durée : perdre le désir pour quelqu'un qu'on aime toujours profondément n'est ni contradictoire ni rare, ce sont deux systèmes qui peuvent évoluer indépendamment.
 
+![Diagramme de Venn à deux ensembles, désir et amour, dont l'intersection est le circuit de la récompense et de la motivation.](<../../assets/schemas/amour-26-desir-amour.svg> "Perdre le désir pour quelqu'un qu'on aime n'est ni contradictoire ni rare.")
+
 ### 26.3 Différences de genre dans l'expression de l'amour : ce que montrent les méta-analyses, avec nuance
 
 Les études de genre sur l'amour donnent des résultats plus modestes et plus dépendants de la méthode de mesure que ce que le sens commun suppose.
@@ -35,6 +37,8 @@ Dans la plupart des cas, ce que la recherche retrouve n'est donc pas une différ
 - « Il existe un écart de 33 % dans la fréquence d'amour ressenti » ne veut pas dire un écart dans l'amour porté au partenaire : la quasi-totalité de cet écart s'explique par le temps passé avec de jeunes enfants, pas par l'amour de couple lui-même.
 
 Ce qui recouvre les trois : ce que ces études mesurent, c'est un contexte d'expression différent, jamais une différence de nature entre les genres.
+
+![Schéma en trois étapes : un écart global de 33 % dans l'amour ressenti, dont 79 % s'expliquent par le temps passé avec de jeunes enfants, sans différence pour l'amour du partenaire.](<../../assets/schemas/amour-26-ecart-genre.svg> "Un contexte d'expression différent, jamais une différence de nature entre les genres.")
 
 ### 26.4 Le toucher, un canal biologique à part entière
 

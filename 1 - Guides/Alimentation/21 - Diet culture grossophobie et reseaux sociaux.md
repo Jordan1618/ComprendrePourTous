@@ -18,6 +18,8 @@ La discrimination liée au poids reste l'une des rares formes de discrimination 
 
 Les conséquences ne se limitent pas à un inconfort ponctuel : elles modifient durablement le rapport au système de santé lui-même. [Lorsque les patients vivent une stigmatisation liée au poids dans un contexte de soins, ils sont plus susceptibles d'éviter de chercher des soins à l'avenir, ce qui peut retarder le diagnostic et le traitement](https://www.thecardiologyadvisor.com/features/fatphobia-weight-discrimination-in-healthcare/). Un effet clinique direct aggrave encore ce tableau. [La grossophobie médicale contribue à des erreurs de diagnostic et peut aggraver des conditions de santé lorsque les soignants se focalisent sur le poids plutôt que sur d'autres facteurs pertinents](https://www.thecardiologyadvisor.com/features/fatphobia-weight-discrimination-in-healthcare/) — le filtre appliqué au patient masque littéralement le vrai symptôme derrière un seul chiffre.
 
+![Cycle en quatre nœuds : stigmatisation liée au poids en consultation, évitement des soins futurs, diagnostic et traitement retardés, santé aggravée.](<../../assets/schemas/alimentation-21-evitement-soins.svg> "Le filtre du poids retarde les soins et peut masquer le vrai symptôme.")
+
 ### 21.2 Le filtre des réseaux sociaux : quand l'image affichée devient la référence
 
 Les comptes centrés sur la nutrition et le fitness ont un effet mesuré sur la perception du corps chez les jeunes femmes en particulier. [Les femmes qui suivaient des comptes d'influenceurs nutritionnels rapportaient des scores significativement plus élevés de symptômes de troubles du comportement alimentaire et d'insatisfaction corporelle](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11356888/). Le contenu dit de « fitspiration » constitue un vecteur particulièrement identifié. [L'exposition à des images montrant des corps minces et musclés peut contribuer à l'insatisfaction corporelle ; les personnes qui suivent davantage de comptes fitness sur Pinterest sont plus susceptibles de rapporter des intentions de recourir à des comportements extrêmes de perte de poids](https://www.davidson.edu/news/2024/06/03/fitspiration-social-media-posts-affect-body-image-heres-what-do-about-it).
@@ -35,6 +37,8 @@ Le terme est parfois utilisé de façon si large qu'il perd sa force. Ce chapitr
 - Désabonnez-vous ou limitez volontairement votre exposition aux comptes de « fitspiration » ou de nutrition extrême en cas d'insatisfaction corporelle déjà présente : l'effet de ce type de contenu sur l'image de soi est mesuré, pas seulement ressenti.
 - Développez, notamment chez les adolescentes, une connaissance explicite des techniques de retouche photo : ce savoir est identifié comme un facteur protecteur réel contre la comparaison corporelle nocive.
 - Retenez que les deux filtres de ce chapitre, médical et social, alimentent le même mécanisme déjà évoqué au chapitre 10 : plus la honte liée au corps augmente, moins les personnes concernées cherchent de l'aide.
+
+![Schéma en fourche : les comptes nutrition et fitness sont liés à plus de symptômes de troubles alimentaires, touchent surtout les femmes de 18 à 25 ans, et la connaissance des retouches protège.](<../../assets/schemas/alimentation-21-reseaux.svg> "Savoir que le filtre existe en atténue déjà une partie de l'effet.")
 
 ## Sources vérifiables
 

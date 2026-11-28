@@ -33,6 +33,8 @@ Une limite méthodologique importante s'applique à l'ensemble de ces travaux : 
 - Retenir le facteur de risque le mieux documenté, l'intensité d'usage et le partage d'informations personnelles, plutôt qu'un chiffre de prévalence globale qui n'est, à ce jour, pas établi de façon fiable.
 - Signaler tout incident, même mineur, aux services compétents et à la plateforme concernée : les écarts de traitement documentés selon le profil de la victime rendent le signalement systématique d'autant plus utile pour objectiver la réalité du phénomène.
 
+![Graphique en barres : environ 70 % des signalements des hommes hétérosexuels et des personnes homosexuelles ou bisexuelles donnent lieu à une enquête, contre 57 % pour les femmes hétérosexuelles.](<../../assets/schemas/rencontre-27-signalement-police.svg> "Un écart de treize points selon le profil de la victime.")
+
 ### 27.3 Épidémiologie des infections sexuellement transmissibles et première rencontre
 
 L'angle épidémiologique concerne un moment très concret : le passage d'une rencontre à une première relation sexuelle avec un nouveau partenaire, moment où le risque de transmission d'une infection sexuellement transmissible (IST) est statistiquement le plus élevé, faute de connaissance mutuelle du statut sérologique.
@@ -58,6 +60,8 @@ Ces dispositifs constituent une avancée normative réelle, à nuancer sur un po
 
 - Activer systématiquement les fonctionnalités de sécurité disponibles sur l'application utilisée, bouton d'alerte, partage de trajet, plutôt que de les découvrir après un incident.
 - Ne jamais confondre un profil vérifié avec un profil sans risque : la vérification d'identité et la sécurité comportementale sont deux garanties distinctes, l'une ne remplace pas l'autre.
+
+![Diagramme de Venn : l'identité vérifiée et la sécurité comportementale sont deux garanties distinctes qui ne se remplacent pas.](<../../assets/schemas/rencontre-27-verifie-pas-sur.svg> "La vérification confirme qui est la personne, pas ce qu'elle fera.")
 
 ### 27.5 Résilience après une mauvaise expérience de rencontre
 

@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un conducteur expérimenté ne pense plus consciemment à chaque geste : embrayer, vérifier le rétroviseur, doser l'accélérateur sont devenus automatiques après des années de pratique consciente. Ce n'est pas la même chose que quelqu'un qui n'a jamais appris à conduire et roule au hasard. Ce dernier chapitre referme le guide sur ce qui le traverse depuis le début : le calcul (chapitres 1 à 14), l'histoire et la société (chapitres 15 à 21), la relation à soi et aux autres (chapitres 22 à 25). Il propose une synthèse pratique, appuyée sur deux approches qui sortent du seul registre du contrôle conscient.
 
+![Schéma en quatre étapes : le calcul (chapitres 1 à 14), l'histoire et la société (15 à 21), la relation à soi et aux autres (22 à 25), la synthèse pratique (26).](<../../assets/schemas/alimentation-26-parcours.svg> "Le dernier chapitre referme un guide construit en trois temps.")
+
 ### 26.1 L'alimentation intuitive : la conduite automatisée, pas la conduite sans permis
 
 **L'alimentation intuitive n'est pas une absence de méthode, mais un cadre structuré, développé et testé depuis les années 1990.** [Elle a été développée par les nutritionnistes Evelyn Tribole et Elyse Resch et comprend dix principes directeurs qui prônent le rejet de la mentalité de régime, la réconciliation avec la nourriture, et la redéfinition des aliments comme n'étant ni « bons » ni « mauvais »](https://www.ebsco.com/research-starters/nutrition-and-dietetics/intuitive-eating). Ses principes prolongent directement ce qui a été établi au chapitre 14 sur la restriction rigide. [Ils incluent le rejet de la mentalité de régime, le fait d'honorer la sensation de faim, la réconciliation avec la nourriture en abandonnant les idées de ce qui devrait ou ne devrait pas être mangé, et le fait d'arrêter de manger en ressentant la satiété](https://www.ebsco.com/research-starters/nutrition-and-dietetics/intuitive-eating) — le conducteur automatisé continue de respecter les mêmes règles que le débutant, il ne les pense simplement plus consciemment à chaque instant.
@@ -21,6 +23,8 @@ Cette approche dispose d'un socle de preuve conséquent, loin de l'image d'une m
 ⚖️ **Nuance : conduire en automatique suppose d'avoir d'abord appris à conduire**
 
 L'alimentation intuitive n'est pas un point de départ universel, c'est souvent un point d'arrivée. Une personne sortant tout juste d'années de restriction sévère, ou traversant un trouble du comportement alimentaire actif, a souvent besoin d'une phase plus structurée avant de pouvoir se fier à ses signaux internes, ceux-ci étant parfois brouillés au point de ne plus être fiables du tout. Recommander l'alimentation intuitive sans discernement à quelqu'un dont les signaux de faim et de satiété sont encore désorganisés reviendrait à lâcher le volant à quelqu'un qui n'a jamais pris de leçon de conduite. C'est un accompagnement professionnel, pas un livre ou un article, qui permet de juger du bon moment pour cette transition.
+
+![Constellation : quatre des dix principes de l'alimentation intuitive, rejeter la mentalité de régime, honorer la faim, se réconcilier avec la nourriture, respecter la satiété.](<../../assets/schemas/alimentation-26-principes-intuitifs.svg> "Un cadre structuré, développé par Tribole et Resch, appuyé sur plus d'une centaine d'études.")
 
 ### 26.2 Cuisiner pour les autres : un acte de soin aux effets mesurables
 

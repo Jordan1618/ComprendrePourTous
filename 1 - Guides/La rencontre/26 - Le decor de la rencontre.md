@@ -27,6 +27,8 @@ Cette théorie a une conséquence directe et rarement nommée sur le choix d'un 
 - Privilégier un lieu où l'on peut parler sans élever la voix, ce critère simple élimine à lui seul une grande partie des mauvais choix de premier rendez-vous.
 - Repérer, dans son propre quartier, deux ou trois vrais troisièmes lieux au sens d'Oldenburg, accessibles, calmes, propices à la conversation, plutôt que de se rabattre systématiquement sur le même bar générique faute d'alternative identifiée.
 
+![Schéma en étoile : le troisième lieu au centre, relié à six de ses huit caractéristiques, terrain neutre, nivellement social, conversation, accessibilité, habitués accueillants, ambiance ludique.](<../../assets/schemas/rencontre-26-troisieme-lieu.svg> "Un café de quartier en remplit les critères, un bar bruyant non.")
+
 ### 26.3 Rencontrer en milieu rural face au milieu urbain : une différence de structure, pas seulement de nombre
 
 L'écart entre rencontre en ville et rencontre à la campagne dépasse la simple question du nombre de personnes disponibles ; les économistes qui étudient les marchés du mariage utilisent une distinction précise pour le décrire.
@@ -38,6 +40,8 @@ Cette différence de densité change concrètement les comportements observés. 
 👁️ **Vu de l'autre côté**
 
 Une personne venue d'un territoire dense qui s'installe en zone rurale, ou l'inverse, vit souvent un choc d'attentes non nommé : l'une trouve l'autre trop pressée de passer à autre chose au moindre désaccord, l'autre trouve la première étrangement patiente avec des débuts de relation qu'elle aurait, ailleurs, abandonnés depuis longtemps. Aucun des deux comportements n'est faux ; chacun est cohérent avec la structure du marché où il s'est formé.
+
+![Schéma en arbre : selon la densité du territoire, un utilisateur au centre de Londres accède à 200 000 à 500 000 profils dans seize kilomètres, contre 50 à 200 en zone rurale écossaise.](<../../assets/schemas/rencontre-26-marche-epais-mince.svg> "En zone rurale, la rareté change les comportements observés.")
 
 ### 26.4 Le sport et les clubs comme lieu de rencontre : la force du contexte partagé
 

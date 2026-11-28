@@ -32,6 +32,8 @@ Deux sources de gaspillage financier, rarement identifiées comme telles, pèsen
 - Privilégier les aliments dans leur forme la moins transformée (bloc plutôt que râpé, légumineuses sèches ou en conserve nature plutôt que déjà préparées) : l'écart de prix avec leur version transformée dépasse souvent l'écart de commodité gagné.
 - Établir une liste de courses à partir du plan de repas de la semaine plutôt que d'improviser sur place, et éviter de faire ses courses le ventre vide : ce sont deux leviers directement documentés contre les achats impulsifs et le gaspillage.
 
+![Schéma en fourche : un surcoût moyen de 1,48 dollar par jour, les aliments moins transformés moins chers, 390 dollars de gaspillage par an, et 10 % de facture en plus pour les achats non planifiés.](<../../assets/schemas/alimentation-14-budget.svg> "Le degré de transformation et le gaspillage pèsent plus que le choix des aliments.")
+
 ### 14.3 L'élastique trop tendu : pourquoi la rigidité totale échoue plus souvent que la souplesse
 
 Le principe le plus contre-intuitif de ce chapitre concerne la façon de réagir à un écart par rapport à un plan alimentaire. **L'effet de violation de l'abstinence désigne la croyance selon laquelle un seul écart rendrait tout l'effort vain**, la pensée « tout ou rien » en étant l'exemple typique. [Une analyse par apprentissage automatique portant sur plus de 1300 personnes a montré que la combinaison d'une faible alimentation intuitive et d'une pensée « tout ou rien » élevée prédisait l'hyperphagie dans 84 % des cas](https://www.craigleetherapy.co.uk/blog-1/how-the-abstinence-violation-effect-fuels-bing-eating-and-how-to-stop).
@@ -46,6 +48,8 @@ Rien dans la biologie ne transforme un repas isolé en catastrophe : c'est l'int
 - Traiter un écart alimentaire isolé comme un événement neutre et ponctuel, pas comme l'échec de tout un plan : c'est précisément cette interprétation « tout ou rien » qui est associée statistiquement à l'hyperphagie, pas l'écart lui-même.
 - Préférer une approche flexible (s'autoriser des exceptions planifiées) à une approche rigide (interdits stricts, comptage obsessionnel) : la recherche montre un effet inverse net entre les deux sur le risque de compulsions alimentaires.
 - Retenir le fil qui relie les trois sections de ce chapitre : la planification aide à tenir un cap, le budget bien géré rend ce cap accessible financièrement, et la souplesse face aux écarts est ce qui permet de le tenir dans la durée sans basculer dans un cycle de restriction et de compulsion.
+
+![Cycle en quatre nœuds : régime rigide, écart perçu, effet de violation de l'abstinence, suralimentation, puis retour à la restriction.](<../../assets/schemas/alimentation-14-cercle-restriction.svg> "La pensée tout ou rien entretient des cycles de restriction et de suralimentation.")
 
 ## Sources vérifiables
 

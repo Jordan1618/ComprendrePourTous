@@ -41,6 +41,8 @@ L'entourage d'une personne veuve qui recommence à sortir se sent souvent partag
 
 [L'animatrice Amanda Kloots, veuve à 39 ans, décrit ses premiers rendez-vous après le décès de son mari comme « terrifiants » : elle n'avait alors eu que trois rendez-vous « super-décontractés », et raconte que sortir de nouveau à cet âge « est vraiment hors de sa zone de confort, et c'est difficile »](https://news.yahoo.com/amanda-kloots-dating-again-heres-100124604.html) (Amanda Kloots, cité par Yahoo News ; vérification du 25 septembre 2026). Un autre témoignage, celui d'un coach spécialisé, complète cette cicatrice vue de l'intérieur. [Abel Keogh, lui-même veuf remarié plus d'un an après le décès de sa femme, explique que recommencer à sortir ne signifie pas être « guéri » ou avoir fini son deuil, mais plutôt garder le défunt « dans une place particulière du cœur » tout en avançant vers un nouveau chapitre](https://news.yahoo.com/amanda-kloots-dating-again-heres-100124604.html) (Abel Keogh, cité par Yahoo News ; vérification du 25 septembre 2026).
 
+![Graphique en barres : dix-huit mois après le décès du conjoint, 37 % des hommes et 15 % des femmes de 65 ans et plus se disent intéressés par une nouvelle relation.](<../../assets/schemas/rencontre-13-veuvage-interet.svg> "Chez les hommes, l'intérêt dépend fortement du soutien des amis.")
+
 ### 13.4 Rencontres tardives au-delà de 50 ans : un terrain différent, pas un terrain diminué
 
 Les rencontres après 50 ans se distinguent des rencontres plus jeunes sur plusieurs points concrets : les enjeux d'engagement (enfants déjà adultes, patrimoine déjà constitué, habitudes de vie déjà fixées) changent la nature des négociations, sans pour autant réduire l'intensité affective possible. [Une étude portant sur un large échantillon national d'adultes plus âgés montre que les relations amoureuses tardives existent, se construisent différemment des relations jeunes, avec des attentes souvent plus centrées sur la compagnie et le respect mutuel que sur la construction d'un projet de vie commun au sens classique](https://pmc.ncbi.nlm.nih.gov/articles/PMC3848887/) (Brown & Shinohara, « Dating Relationships in Older Adulthood: A National Portrait », *Journal of Marriage and Family*, 2013 ; vérification du 18 septembre 2026).
@@ -49,6 +51,8 @@ Les rencontres après 50 ans se distinguent des rencontres plus jeunes sur plusi
 
 - Nommez explicitement, avant que la relation ne s'installe, les questions concrètes que l'âge rend plus pressantes : cohabitation ou non, gestion du patrimoine, place des enfants adultes de chacun. Le flou sur ces sujets pèse plus lourd à 55 ans qu'à 25.
 - Ne présumez pas que l'intensité affective serait moindre parce que la relation démarre plus tard : les données ne montrent aucune baisse mécanique de l'attachement ou du désir liée au seul âge du début de la relation.
+
+![Schéma en arbre : rencontrer avec une histoire derrière soi, trois cas, après une longue rupture, après un deuil du conjoint, après 50 ans.](<../../assets/schemas/rencontre-13-trois-trajectoires.svg> "Trois contextes qui partagent une rencontre non partie d'une page blanche.")
 
 ### 13.5 Géographie de la rencontre : ville, campagne et distance
 

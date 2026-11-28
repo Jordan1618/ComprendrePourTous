@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "La rencontre"
 sujet: "commun"
 chapitres: 28
-mots: 47922
+mots: 49880
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/La rencontre"
@@ -77,6 +77,8 @@ Ce résultat mérite d'être lu correctement, parce qu'il est souvent déformé.
 
 Concrètement : votre impression sur quelqu'un est en grande partie formée avant le premier mot échangé. Tout ce qui suit — la conversation, l'humour, ce que la personne raconte de sa vie — vient se poser sur une base déjà installée, et sert souvent à la confirmer plutôt qu'à la corriger.
 
+![Quatre étapes de gauche à droite : rencontre, jugement en un dixième de seconde, impression installée, justification par le raisonnement conscient.](<../assets/schemas/rencontre-01-portier.svg> "L'ordre réel des opérations : la réaction vient avant l'explication.")
+
 ### 1.3 Ce que le corps fabrique : trois systèmes, pas un seul
 
 L'erreur la plus répandue consiste à traiter « l'attirance » comme une chose unique, qui serait présente ou absente. [Les travaux d'Helen Fisher, anthropologue à l'université Rutgers, distinguent trois systèmes cérébraux qui fonctionnent de façon partiellement indépendante](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, *Journal of Comparative Neurology*, 2005 ; vérification du 6 août 2026) :
@@ -88,6 +90,8 @@ L'erreur la plus répandue consiste à traiter « l'attirance » comme une chose
 Ces trois systèmes ne s'allument pas forcément ensemble, ni dans l'ordre. On peut désirer sans être attaché, être attaché sans désirer, être obsédé par quelqu'un sans que ce soit ni du désir ni de l'attachement.
 
 Ce découpage a une conséquence pratique immédiate : **« j'ai un coup de foudre » n'est pas une information sur la personne en face, c'est une information sur l'état de votre système dopaminergique.** L'intensité ressentie ne dit rien de la compatibilité à deux ans. Ce sont deux mesures différentes, souvent confondues.
+
+![Schéma en étoile : l'attirance au centre, reliée à trois systèmes cérébraux, le désir sexuel, l'attirance romantique et l'attachement.](<../assets/schemas/rencontre-01-trois-systemes.svg> "Trois systèmes partiellement indépendants, qui ne s'allument pas forcément ensemble.")
 
 ### 1.4 Pourquoi la dopamine ment sur la durée
 
@@ -164,6 +168,8 @@ Va bien tant que la relation reste légère, se raidit quand elle se définit. T
 **Désorganisé / craintif** (les deux axes élevés).
 Veut la proximité et la craint en même temps. Alterne rapprochement intense et retrait brutal, ce qui est très déroutant pour l'autre — et pour la personne elle-même. Cette configuration est plus fréquente chez les personnes ayant vécu un trauma relationnel précoce, sujet traité dans le guide [Pour Nous](<../1 - Guides/Pour Nous/README.md>). [Ces configurations reprennent la classification établie par Mary Ainsworth à partir de l'observation expérimentale du comportement d'enfants séparés puis réunis à leur parent](https://search.worldcat.org/title/4194069) (Ainsworth et coll., *Patterns of Attachment*, Erlbaum, 1978 ; vérification du 7 août 2026).
 
+![Schéma en arbre : à partir des premières semaines d'une rencontre, quatre branches, sécure, anxieux, évitant et désorganisé, avec leur comportement typique.](<../assets/schemas/rencontre-02-quatre-configurations.svg> "Ce que chaque configuration fait concrètement, plutôt que des étiquettes.")
+
 ### 2.4 Le piège anxieux-évitant : pourquoi cette combinaison accroche autant
 
 C'est le mécanisme le plus utile à comprendre de tout ce chapitre.
@@ -183,6 +189,8 @@ Aucun témoignage réel, nommé et vérifiable, décrivant ce cycle depuis l'int
 Ce schéma ne condamne pas une relation. Deux personnes qui identifient le cycle et le nomment ensemble peuvent en sortir — c'est même un des motifs de consultation les plus fréquents en thérapie de couple, et un des mieux traités. Ce qui le rend destructeur, c'est de l'interpréter en termes de personnes (« il est froid », « elle est étouffante ») plutôt qu'en termes de **boucle** : deux réglages qui s'activent mutuellement.
 
 La formulation qui change le plus de choses : **« quand tu prends de la distance, je panique, et plus je panique plus tu t'éloignes. On est tous les deux dans la boucle. »** Cela déplace le problème du camp de l'autre vers l'espace entre les deux.
+
+![Cycle de six étapes : l'évitant s'éloigne, l'anxieux réclame, l'évitant s'éloigne davantage, l'anxieux intensifie, l'évitant revient, soulagement, puis la boucle recommence.](<../assets/schemas/rencontre-02-boucle-anxieux-evitant.svg> "Un système d'alarme qui s'allume et s'éteint en boucle.")
 
 ### 2.5 Ce que ça change au moment de choisir
 
@@ -222,6 +230,8 @@ Choisir quelqu'un fonctionne pareil. Vous n'évaluez pas une personne : vous év
 
 Ce chapitre liste les biais dont l'effet est le plus documenté et le plus coûteux en matière de rencontre. L'objectif n'est pas de les éliminer — c'est hors de portée — mais de savoir où ils frappent, pour ajouter une vérification là où elle compte. [Amos Tversky et Daniel Kahneman ont montré que le jugement en situation d'incertitude s'appuie sur des raccourcis systématiques plutôt que sur une analyse exhaustive](https://www.jstor.org/stable/1738360) (Tversky & Kahneman, « Judgment under uncertainty: heuristics and biases », *Science*, 1974 ; vérification du 7 août 2026).
 
+![Schéma en étoile : au centre, ce que l'attention éclaire, relié à six biais : halo, confirmation, sur-confiance, coût engagé, idéalisation à distance et disponibilité.](<../assets/schemas/rencontre-03-six-biais.svg> "Les six biais les plus coûteux en matière de rencontre.")
+
 ### 3.2 L'effet de halo : une qualité qui contamine tout le reste
 
 C'est le biais le mieux établi en psychologie sociale, décrit par Edward Thorndike dès 1920. Une caractéristique positive saillante déteint sur l'évaluation de caractéristiques qui n'ont rien à voir.
@@ -241,6 +251,8 @@ Exemple typique. Vous avez décidé que la personne est bienveillante. Elle est 
 Le même comportement reçoit deux lectures opposées selon l'hypothèse de départ. Et comme l'hypothèse de départ a été formée en une fraction de seconde sur des données minimales, tout l'édifice repose sur presque rien.
 
 **Le correctif concret** : cherchez activement l'information contraire. Pas en doutant de tout, mais en posant une question précise : **« qu'est-ce que j'ai vu qui ne colle pas avec ce que je pense de cette personne ? »** Si vous ne trouvez rien du tout après plusieurs rencontres, ce n'est pas qu'il n'y a rien : c'est que vous ne regardez pas. [Raymond Nickerson a passé en revue plusieurs décennies de recherche sur le biais de confirmation et montré son caractère quasi systématique dans le jugement humain](https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf) (Nickerson, « Confirmation bias: a ubiquitous phenomenon in many guises », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
+
+![Schéma en arbre : un même comportement, être sec avec un serveur, reçoit deux lectures opposées selon l'hypothèse de départ.](<../assets/schemas/rencontre-03-meme-comportement.svg> "Le biais de confirmation lit le même fait dans deux sens.")
 
 ### 3.4 La sur-confiance dans ses propres critères
 
@@ -310,6 +322,8 @@ Deux précautions de lecture, importantes.
 
 **Le déclin des amis communs a une conséquence sous-estimée.** Une rencontre par un ami passe par un filtre : quelqu'un qui vous connaît tous les deux a jugé l'idée raisonnable, et cette personne reste un témoin. Une rencontre en ligne se fait sans ce filtre et sans ce témoin. Ce n'est ni mieux ni pire — c'est un environnement d'information et de sécurité différent, ce qui justifie les chapitres 7 et 8.
 
+![Schéma en arbre : la rencontre des couples américains se divise en canaux traditionnels en déclin, rencontre en ligne devenue dominante, et bascule plus précoce chez les couples de même sexe.](<../assets/schemas/rencontre-04-canaux.svg> "Les canaux traditionnels reculent pendant que la rencontre en ligne domine.")
+
 ### 4.3 L'homogamie : on choisit beaucoup plus semblable qu'on ne le croit
 
 C'est le résultat le plus stable et le plus contre-intuitif de la sociologie du couple. La croyance dominante veut que les contraires s'attirent. Les données montrent l'inverse, massivement : on s'apparie avec des personnes proches de soi en niveau de diplôme, en origine sociale, en âge, en zone géographique, en pratiques culturelles.
@@ -319,6 +333,8 @@ En France, les travaux de l'Ined et de l'Insee documentent cette homogamie de fa
 Ce qui est intéressant n'est pas le constat, mais **son mécanisme**. L'homogamie ne résulte pas principalement d'un choix conscient de sélectionner un semblable. Elle résulte du fait que les lieux où l'on passe sa vie — études, travail, quartier, loisirs — sont déjà socialement triés. Vous ne rejetez pas les personnes différentes : vous ne les croisez pas.
 
 C'est ce qui rend l'analyse actionnable. Un tri qui se produit **en amont**, par la structure du bassin, se corrige en changeant de bassin. Un tri qui se produirait dans les préférences profondes serait bien plus difficile à déplacer. [Matthijs Kalmijn a montré, à travers plusieurs pays, que l'appariement par diplôme, origine sociale et proximité géographique reste la règle dominante de la formation des couples](https://www.annualreviews.org/content/journals/10.1146/annurev.soc.24.1.395) (Kalmijn, « Intermarriage and Homogamy: Causes, Patterns, Trends », *Annual Review of Sociology*, 1998 ; vérification du 7 août 2026).
+
+![Quatre étapes de gauche à droite : lieux de vie, tri social préalable, rencontre de semblables, couples homogames.](<../assets/schemas/rencontre-04-origine-homogamie.svg> "Le tri se fait en amont, ce qui permet de le corriger en changeant de bassin.")
 
 ### 4.4 Ce que change réellement le fait de sortir de son bassin
 
@@ -367,6 +383,8 @@ Quatre effets, indépendants de toute mauvaise intention des concepteurs.
 
 Ces deux expériences ne se croisent presque jamais, chacune restant persuadée que l'autre a la vie plus facile. Côté afflux, la lassitude de trier des dizaines de profils par jour se transforme vite en un mode de sélection expéditif et cynique, sans que la personne s'en rende toujours compte elle-même. Côté silence, l'absence de réponse répétée s'interprète en rejet personnel répété, alors qu'elle tient souvent, justement, à cette lassitude de l'autre camp. Les deux versants du même produit se nourrissent l'un l'autre sans jamais se voir.
 
+![Schéma en arbre : le modèle économique des applications produit quatre effets, choix abondant, évaluation par photo, récompense variable et flux déséquilibrés.](<../assets/schemas/rencontre-05-logique-produit.svg> "Quatre effets indépendants de toute mauvaise intention des concepteurs.")
+
 ### 5.3 Ce que les applications font bien
 
 Il serait malhonnête de s'arrêter là. Elles font trois choses qu'aucun autre canal ne fait aussi bien.
@@ -391,6 +409,8 @@ Ce qui ressort de façon robuste : **la durée de la phase écrite est inverseme
 - Utilisez le levier du menu fermé pour proposer une rencontre : **« jeudi soir ou samedi après-midi ? »** aboutit bien plus souvent que « on se voit quand ? », qui demande à l'autre de faire tout le travail.
 - Si vous constatez que vous ouvrez l'application par réflexe, sans intention, désinstallez-la une semaine. Le manque ressenti vous dira si vous cherchiez quelqu'un ou une stimulation.
 
+![Cinq étapes de gauche à droite : une fenêtre d'usage, un message précis, le passage à la voix, l'intention explicite, une proposition à menu fermé.](<../assets/schemas/rencontre-05-usage-raisonne.svg> "Du premier message à la proposition de rendez-vous.")
+
 ### 5.5 Une précision sur les données personnelles
 
 Les applications de rencontre collectent des informations d'une sensibilité particulière : orientation sexuelle, géolocalisation précise, photos, parfois statut sérologique. Plusieurs plateformes majeures ont été sanctionnées ou épinglées en Europe pour leurs pratiques de partage de données avec des tiers publicitaires.
@@ -408,6 +428,8 @@ Une conversation qui crée du lien fonctionne comme un escalier de dévoilement.
 Deux façons de tomber. Monter quatre marches d'un coup : raconter son divorce ou sa dépression au bout de dix minutes met l'autre en position de témoin, pas de partenaire d'échange. Ne jamais monter : rester sur les rails du travail, de la météo et des séries, ce qui produit une conversation agréable dont personne ne ressort avec le sentiment d'avoir rencontré quelqu'un.
 
 Ce qui crée du lien, c'est **la réciprocité progressive**, pas l'intensité de ce qui est dit. [Cette progression correspond à la théorie de la pénétration sociale d'Irwin Altman et Dalmas Taylor, selon laquelle l'intimité se construit par un dévoilement de soi progressif et réciproque](https://archive.org/details/socialpenetratio00altm) (Altman & Taylor, *Social Penetration: The Development of Interpersonal Relationships*, Holt, Rinehart and Winston, 1973 ; vérification du 7 août 2026).
+
+![Schéma en arbre : trois façons de se dévoiler, quatre marches d'un coup, ne jamais monter, ou la réciprocité progressive qui crée du lien.](<../assets/schemas/rencontre-06-escalier.svg> "Le rythme compte autant que le contenu.")
 
 ### 6.2 Le résultat le plus solide sur la question
 
@@ -438,6 +460,8 @@ Cinq reformulations rendent presque n'importe quelle question exploitable.
 **Poser la deuxième question.** La plupart des conversations changent de sujet après une réponse. Rester une question de plus sur le même sujet est ce qui distingue une conversation d'un échange d'informations.
 
 **Se souvenir et revenir.** Mentionner à la rencontre suivante quelque chose de mineur dit la fois d'avant produit un effet considérable, parce que c'est une preuve d'attention non simulable. [La réactivité perçue — le fait de se sentir compris, validé et pris en compte — est un facteur central de la construction de l'intimité dans les échanges](https://www.researchgate.net/publication/347687013_Intimacy_as_an_interpersonal_process) (Reis & Shaver, « Intimacy as an interpersonal process », dans *Handbook of Personal Relationships*, Wiley, 1988 ; vérification du 7 août 2026).
+
+![Trois gestes d'écoute de gauche à droite : reprendre le mot exact, poser la deuxième question, se souvenir et revenir.](<../assets/schemas/rencontre-06-trois-gestes.svg> "Écouter est une action observable, pas une attitude.")
 
 ### 6.5 Les signaux non verbaux, sans surinterprétation
 
@@ -497,6 +521,8 @@ Regroupés par mécanisme plutôt que par gravité apparente.
 
 **Le traitement des tiers.** Comment la personne parle aux serveurs, aux chauffeurs, aux gens qui ne lui servent à rien. C'est un indicateur classique et robuste : la façon de traiter ceux dont on n'a pas besoin dit le rapport au pouvoir, pas la politesse. [Michael Johnson a distingué, à partir de données de terrain, le contrôle coercitif d'une violence situationnelle plus ponctuelle et symétrique entre partenaires](https://pubmed.ncbi.nlm.nih.gov/17043363/) (Johnson, « Conflict and control: gender symmetry and asymmetry in domestic violence », *Violence Against Women*, 2006 ; vérification du 7 août 2026).
 
+![Schéma en étoile : les signaux d'alerte au centre, reliés à six signaux : accélération, isolement, refus mineurs ignorés, inversion de responsabilité, décalage entre mots et actes, traitement des tiers.](<../assets/schemas/rencontre-07-six-signaux.svg> "Regroupés par mécanisme plutôt que par gravité apparente.")
+
 ### 7.4 Le test décisif : nommer, puis observer
 
 Voici l'outil le plus utile de ce chapitre, et il ne demande aucune expertise.
@@ -510,6 +536,8 @@ Trois réponses possibles, et elles sont très inégalement informatives.
 - **La personne retourne la situation contre vous.** Vous finissez par vous excuser. Vous avez signalé un inconfort et vous repartez coupable. **C'est le signal le plus fiable de tous** — celui qui indique que ce qui vous gêne ne sera jamais négociable.
 
 Ce test est précieux parce qu'il ne demande pas d'interpréter une personne. Il observe une réponse à un comportement. [La réaction de l'autre à un inconfort exprimé est l'un des marqueurs cliniques utilisés pour repérer un fonctionnement de contrôle plutôt que ponctuel](https://archive.org/details/coercivecontrole0000star) (Stark, *Coercive Control: How Men Entrap Women in Personal Life*, Oxford University Press, 2007 ; vérification du 7 août 2026).
+
+![Schéma en arbre : après avoir nommé un inconfort, trois réponses possibles, écouter et ajuster, se défendre ou minimiser, retourner la situation contre vous.](<../assets/schemas/rencontre-07-test-nommer.svg> "Trois réponses, très inégalement informatives.")
 
 ### 7.5 Ce que ce chapitre ne dit pas
 
@@ -573,6 +601,8 @@ Cette checklist n'a pas le même poids ni la même urgence selon qui la déroule
 
 **Gardez vos moyens de rentrer.** Téléphone chargé, de quoi payer un trajet. Un moyen de partir seul est ce qui transforme une situation inconfortable en simple mauvaise soirée. [La soumission chimique ne se détecte ni au goût ni à l'odeur, ce que documente la littérature de médecine légale sur les agressions facilitées par des substances](https://pubmed.ncbi.nlm.nih.gov/19255075/) (Hall & Moore, « Drug facilitated sexual assault — a review », *Journal of Forensic and Legal Medicine*, 2008 ; vérification du 7 août 2026).
 
+![Frise de six jalons : trois vérifications avant le rendez-vous, existence, recherche inversée d'image, appel, puis trois règles pendant, lieu public, proche prévenu, verre et retour maîtrisés.](<../assets/schemas/rencontre-08-checklist.svg> "Des gestes de quelques minutes qui éliminent les risques évitables.")
+
 ### 8.4 Le cadre légal, en clair
 
 Trois notions utiles, sans jargon. Les références sont données pour que vous puissiez les vérifier vous-même.
@@ -584,6 +614,8 @@ Trois notions utiles, sans jargon. Les références sont données pour que vous 
 **Le harcèlement, y compris numérique, est réprimé.** Appels et messages répétés, surveillance, création de faux comptes : ce sont des infractions, pas des désagréments à supporter.
 
 **Trois ressources concrètes.** La plateforme *Pharos* pour signaler un contenu illicite en ligne. Le *3018*, numéro national contre les violences numériques, notamment pour les cas de chantage à l'image. Le *17* et le *114 par SMS* en cas de danger immédiat. [Le cadre légal du consentement a été précisé récemment en droit français](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533258) (loi n° 2025-1057 du 6 novembre 2025 modifiant la définition pénale du viol et des agressions sexuelles ; vérification du 7 août 2026).
+
+![Schéma en arbre : le droit français repose ici sur trois notions, le consentement libre et révocable, la diffusion d'images intimes sans accord, et le harcèlement numérique.](<../assets/schemas/rencontre-08-cadre-legal.svg> "Trois notions, avec des ressources : Pharos, 3018, 17 et 114 par SMS.")
 
 ### 8.5 Les arnaques sentimentales
 
@@ -632,6 +664,8 @@ Si vous ne deviez retenir qu'une chose de ce guide, ce serait ce classement. Il 
 
 Ce qui prédit **mal**, malgré la place que ça occupe : l'intensité du début, les goûts communs, la ressemblance des personnalités, et les critères déclarés — dont on sait qu'ils prédisent peu les attirances réelles (Eastwick & Finkel, 2008). Pour établir ce classement, John Gottman et Robert Levenson n'ont pas interrogé les couples sur leurs intentions : ils ont filmé des centaines de couples en train de discuter d'un désaccord réel, codé image par image les micro-expressions et le ton employés, puis suivi ces mêmes couples pendant plusieurs années pour voir lesquels se séparaient. [La façon dont un désaccord est traité est l'un des meilleurs prédicteurs observés de la stabilité d'une relation](https://www.johngottman.net/wp-content/uploads/2011/05/Marital-processes-predictive-of-later-dissolution-behavior-physiology-and-health.pdf) (Gottman & Levenson, « Marital processes predictive of later dissolution », *Journal of Personality and Social Psychology*, 1992 ; vérification du 7 août 2026) — l'intérêt de cette méthode est qu'elle mesure un comportement filmé au moment du conflit, pas un souvenir reconstruit après coup par les couples eux-mêmes.
 
+![Cinq niveaux superposés, du plus prédictif au moins prédictif : traitement du désaccord, cohérence entre mots et actes, réaction à un inconfort exprimé, calme ressenti, traitement des tiers.](<../assets/schemas/rencontre-09-classement-predictif.svg> "Classement par valeur prédictive décroissante.")
+
 ### 9.3 Le calendrier : quoi observer, et quand
 
 **Semaines 1 à 2.** Ne concluez rien. Tout le monde est présentable. Une seule chose à faire : passer à la voix et au réel vite, pour éviter l'idéalisation ([3.6](<../1 - Guides/La rencontre/03 - Les biais qui font choisir de travers.md#3-6-l-idealisation-a-distance-plus-on-ecrit-plus-on-invente>)).
@@ -641,6 +675,8 @@ Ce qui prédit **mal**, malgré la place que ça occupe : l'intensité du début
 **Mois 2 à 4.** Le style d'attachement devient lisible (chapitre 2), et l'écart éventuel entre les mots et les actes est devenu mesurable. C'est aussi le moment où le système dopaminergique redescend : ne confondez pas cette redescente normale avec un signe d'échec.
 
 **Mois 4 à 6.** La question devient différente : non plus « est-ce que cette personne me plaît » mais **« est-ce que j'aime qui je suis quand je suis avec elle »**. C'est probablement la meilleure question de tout ce guide, parce qu'elle porte sur la seule chose que vous puissiez observer directement. [Le calendrier proposé s'appuie sur la trajectoire connue du système dopaminergique de l'attirance romantique, décrite comme transitoire par nature](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, « Romantic love: an fMRI study of a neural mechanism for mate choice », *Journal of Comparative Neurology*, 2005 ; vérification du 7 août 2026).
+
+![Frise de quatre jalons : semaines 1 à 2, semaines 3 à 6, mois 2 à 4, mois 4 à 6, avec ce qu'il faut observer à chaque période.](<../assets/schemas/rencontre-09-calendrier.svg> "Chaque période a sa question.")
 
 ### 9.4 Les six questions à se poser à soi-même
 
@@ -703,6 +739,8 @@ Appliqué à la rencontre, ce mécanisme explique une partie de la puissance de 
 - Si une attirance naît pour quelqu'un que vous croisez très souvent, posez-vous la question inverse de celle qu'on pose d'habitude : « est-ce que je l'apprécierais autant si je le croisais une seule fois ? » La familiarité gonfle l'appréciation sans forcément la justifier.
 - Ne confondez pas « je le connais bien » et « je le connais mieux que quelqu'un que je viens de rencontrer ». La première phrase est souvent vraie seulement en fréquence, pas en profondeur.
 
+![Quatre étapes de gauche à droite : filtres de vie, champ des possibles réduit, exposition répétée, appréciation accrue par simple familiarité.](<../assets/schemas/rencontre-10-filtres-exposition.svg> "L'homogamie combine un tri en amont et l'effet de simple exposition.")
+
 ### 10.3 Le réseau d'amis communs : un filtre de confiance avant d'être un filtre de goût
 
 Historiquement, la rencontre passait très majoritairement par l'entourage : la famille, les amis, les voisins jouaient le rôle d'intermédiaires. [Les données de l'enquête américaine « How Couples Meet and Stay Together » montrent qu'en 1995, 33 % des couples s'étaient rencontrés par des amis communs et 15 % par la famille ; en 2017, ces chiffres étaient tombés respectivement à 20 % et 7 %](https://web.stanford.edu/~mrosenfe/Rosenfeld_et_al_disintermediating_appendices.pdf) (Rosenfeld, Thomas & Hausen, « Disintermediating your Friends », *PNAS*, 2019 ; vérification du 18 septembre 2026).
@@ -712,6 +750,8 @@ Le réseau d'amis communs ne fait pas que présenter des personnes : il présél
 💑 **Dans le couple**
 
 Les couples formés par des amis communs bénéficient souvent d'un filet de sécurité relationnel que les autres modes de rencontre n'offrent pas de la même façon : un tiers de confiance qui connaît les deux partenaires, qui peut objectiver un conflit, qui incarne une mémoire commune avant même que le couple existe. Ce n'est pas une garantie de réussite, mais c'est une ressource relationnelle réelle, à ne pas sous-estimer quand elle existe.
+
+![Graphique en barres : les couples formés par des amis communs passent de 33 % en 1995 à 20 % en 2017, ceux formés par la famille de 15 % à 7 %.](<../assets/schemas/rencontre-10-amis-famille.svg> "L'intermédiation par l'entourage a nettement reculé en vingt-deux ans.")
 
 ### 10.4 Le désamour de la sérendipité : pourquoi on rencontre de moins en moins par hasard
 
@@ -789,6 +829,8 @@ L'humour figure systématiquement en tête des qualités recherchées chez un pa
 
 Un décalage revient souvent dans les études sur ce sujet : la recherche suggère qu'hommes et femmes, en moyenne, n'attendent pas exactement la même chose derrière « avoir le sens de l'humour ». Une partie de la recherche indique une tendance statistique où l'un valorise davantage la capacité à apprécier l'humour de l'autre, quand l'autre valorise davantage la capacité à en produire soi-même. Ce n'est ni universel ni figé, mais ça change concrètement ce qu'on essaie de faire au premier rendez-vous : « faire rire » et « rire aux blagues de l'autre » ne sont pas le même pas de danse, et le partenaire en face joue peut-être une chorégraphie différente de la vôtre sans que ni l'un ni l'autre ne le sache.
 
+![Frise de quatre jalons : synchronie du corps, évaluation de la sécurité par l'attachement, calcul d'échange social, humour comme signal de créativité.](<../assets/schemas/rencontre-11-quatre-pas.svg> "Ce qui se joue en silence avant que la conversation ne dise grand-chose.")
+
 ### 11.5 Le rythme qui compte : similarité, pas complémentarité
 
 Une idée reçue tenace veut que « les opposés s'attirent », comme si deux danseurs à des tempos opposés faisaient la meilleure paire. La recherche en psychologie sociale a largement tranché ce débat en faveur du camp inverse. La similarité perçue, sur les valeurs, les attitudes et le mode de vie, prédit beaucoup mieux l'attirance et la satisfaction à long terme que la complémentarité des traits de personnalité. [Les données révélées de préférences en ligne confirment que les utilisateurs recherchent activement des partenaires similaires à eux sur de nombreux attributs, plutôt que des profils complémentaires ou opposés](https://link.springer.com/article/10.1007/s11129-010-9088-6) (Hitsch, Hortaçsu & Ariely, *Quantitative Marketing and Economics*, 2010 ; vérification du 25 septembre 2026).
@@ -805,6 +847,8 @@ Un même mot recouvre deux réalités très différentes. Partager les mêmes go
 
 - Utilisez les goûts culturels comme point d'entrée de conversation plutôt que comme test de compatibilité définitif : ce qu'une personne écoute dit quelque chose d'elle, ce n'est pas tout ce qu'elle est.
 - Cherchez la similarité sur les valeurs de fond (rapport à l'argent, à la famille, au temps libre) plutôt que sur les goûts de surface : c'est la première qui prédit la durée, pas la seconde.
+
+![Diagramme de Venn à deux ensembles : similarité de surface, goûts culturels, et similarité de fond, valeurs, qui partagent le seul mot similarité.](<../assets/schemas/rencontre-11-similarite.svg> "Un raccourci utile n'est pas un test de compatibilité.")
 
 ### 11.6 La piste de danse elle-même : ce que le lieu du premier rendez-vous change
 
@@ -851,6 +895,8 @@ Une application de rencontre gratuite ou freemium ne vend pas des rencontres ré
 
 Une rencontre réussie qui débouche sur un couple stable est, du point de vue strictement économique de la plateforme, la perte d'un utilisateur payant. Cette tension structurelle ne signifie pas que les applications cherchent délibérément à saboter les rencontres, mais elle explique pourquoi les mécaniques de gamification (notifications, likes limités, boost payant) ressemblent tant à celles des réseaux sociaux, développées plus en détail dans le guide [Réseaux sociaux](<../1 - Guides/Reseaux sociaux/README.md>). [Une recherche combinant entretiens et analyse systématique de trente applications sérieuses documente des utilisateurs qui décrivent une expérience manipulatrice et épuisante émotionnellement, proche de l'addiction ressentie sur les réseaux sociaux classiques](https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/5_3_2/189) (Weizenbaum Journal of the Digital Society, « Dark Patterns and Addictive Designs », 2023 ; vérification du 18 septembre 2026).
 
+![Trois étapes de gauche à droite : application gratuite ou freemium, vente d'attention et d'abonnements, un couple stable signifie un utilisateur payant perdu.](<../assets/schemas/rencontre-12-economie-attention.svg> "Une tension structurelle entre rencontre réussie et modèle économique.")
+
 ### 12.3 La surcharge cognitive du swipe : décider en une fraction de seconde, encore et encore
 
 Le geste du swipe transforme une décision normalement lente et multicritère (est-ce que cette personne me correspond) en une décision binaire et quasi instantanée, répétée des dizaines voire des centaines de fois par session. Ce format a une conséquence directe sur ce qui est réellement évalué : en l'absence de temps pour traiter une information complexe, le cerveau retombe sur les heuristiques les plus rapides, essentiellement visuelles.
@@ -876,6 +922,8 @@ Ce résultat a une portée pratique directe : aucun algorithme, aussi sophistiqu
 👁️ **Vu de l'autre côté**
 
 Beaucoup d'utilisateurs vivent l'échec d'un match qui semblait pourtant parfait sur le papier comme une preuve que l'application les a mal évalués, ou pire, comme une preuve qu'il y aurait un problème chez eux. La recherche dit autre chose : ce n'est l'échec de personne, c'est la limite structurelle de toute prédiction de désir avant contact réel. On continue de chercher une explication rationnelle à un échec qui n'a, en réalité, jamais été prévisible dès le départ.
+
+![Schéma en arbre : à partir de plus de cent traits déclarés, l'apprentissage automatique prédit modestement les tendances générales mais pas l'attirance pour une personne précise.](<../assets/schemas/rencontre-12-limite-algorithme.svg> "Le matching réduit le bassin, il ne remplace pas la rencontre.")
 
 ### 12.6 Le plat mystère de la carte : phéromones et mythe scientifique
 
@@ -942,6 +990,8 @@ L'entourage d'une personne veuve qui recommence à sortir se sent souvent partag
 
 [L'animatrice Amanda Kloots, veuve à 39 ans, décrit ses premiers rendez-vous après le décès de son mari comme « terrifiants » : elle n'avait alors eu que trois rendez-vous « super-décontractés », et raconte que sortir de nouveau à cet âge « est vraiment hors de sa zone de confort, et c'est difficile »](https://news.yahoo.com/amanda-kloots-dating-again-heres-100124604.html) (Amanda Kloots, cité par Yahoo News ; vérification du 25 septembre 2026). Un autre témoignage, celui d'un coach spécialisé, complète cette cicatrice vue de l'intérieur. [Abel Keogh, lui-même veuf remarié plus d'un an après le décès de sa femme, explique que recommencer à sortir ne signifie pas être « guéri » ou avoir fini son deuil, mais plutôt garder le défunt « dans une place particulière du cœur » tout en avançant vers un nouveau chapitre](https://news.yahoo.com/amanda-kloots-dating-again-heres-100124604.html) (Abel Keogh, cité par Yahoo News ; vérification du 25 septembre 2026).
 
+![Graphique en barres : dix-huit mois après le décès du conjoint, 37 % des hommes et 15 % des femmes de 65 ans et plus se disent intéressés par une nouvelle relation.](<../assets/schemas/rencontre-13-veuvage-interet.svg> "Chez les hommes, l'intérêt dépend fortement du soutien des amis.")
+
 ### 13.4 Rencontres tardives au-delà de 50 ans : un terrain différent, pas un terrain diminué
 
 Les rencontres après 50 ans se distinguent des rencontres plus jeunes sur plusieurs points concrets : les enjeux d'engagement (enfants déjà adultes, patrimoine déjà constitué, habitudes de vie déjà fixées) changent la nature des négociations, sans pour autant réduire l'intensité affective possible. [Une étude portant sur un large échantillon national d'adultes plus âgés montre que les relations amoureuses tardives existent, se construisent différemment des relations jeunes, avec des attentes souvent plus centrées sur la compagnie et le respect mutuel que sur la construction d'un projet de vie commun au sens classique](https://pmc.ncbi.nlm.nih.gov/articles/PMC3848887/) (Brown & Shinohara, « Dating Relationships in Older Adulthood: A National Portrait », *Journal of Marriage and Family*, 2013 ; vérification du 18 septembre 2026).
@@ -950,6 +1000,8 @@ Les rencontres après 50 ans se distinguent des rencontres plus jeunes sur plusi
 
 - Nommez explicitement, avant que la relation ne s'installe, les questions concrètes que l'âge rend plus pressantes : cohabitation ou non, gestion du patrimoine, place des enfants adultes de chacun. Le flou sur ces sujets pèse plus lourd à 55 ans qu'à 25.
 - Ne présumez pas que l'intensité affective serait moindre parce que la relation démarre plus tard : les données ne montrent aucune baisse mécanique de l'attachement ou du désir liée au seul âge du début de la relation.
+
+![Schéma en arbre : rencontrer avec une histoire derrière soi, trois cas, après une longue rupture, après un deuil du conjoint, après 50 ans.](<../assets/schemas/rencontre-13-trois-trajectoires.svg> "Trois contextes qui partagent une rencontre non partie d'une page blanche.")
 
 ### 13.5 Géographie de la rencontre : ville, campagne et distance
 
@@ -1013,6 +1065,8 @@ Ce dernier chiffre est révélateur : la dissimulation n'est pas systématiqueme
 - Entre collègues de statut hiérarchique équivalent, la question du consentement libre se pose normalement, comme dans n'importe quelle autre rencontre : le facteur de risque spécifique au travail est ailleurs, dans la gestion du quotidien partagé en cas de rupture, pas dans le consentement initial.
 - Renseignez-vous sur la politique de l'entreprise avant de vous engager dans une relation avec un collègue : de nombreuses organisations demandent une déclaration, surtout en cas de lien hiérarchique, précisément pour protéger les deux personnes en cas de conflit ultérieur.
 
+![Graphique en barres : parmi les personnes ayant vécu une romance au travail, 57 % citent l'amour comme motivation et 56 % ont caché une relation à leur équipe.](<../assets/schemas/rencontre-14-romance-travail.svg> "La dissimulation traduit une conscience du risque spécifique du lieu de travail.")
+
 ### 14.3 Le déséquilibre hiérarchique : où le consentement devient structurellement fragile
 
 Le cas change de nature dès qu'un lien de subordination existe entre les deux personnes : manageur et subordonné, professeur et étudiant, soignant et patient. Dans ces configurations, le consentement, même exprimé librement et sincèrement dans l'instant, s'inscrit dans un rapport de pouvoir qui peut en altérer la liberté réelle, sans que la personne en position basse en ait toujours pleinement conscience sur le moment.
@@ -1022,6 +1076,8 @@ Ce n'est pas une question théorique : de nombreux cadres professionnels et déo
 👁️ **Vu de l'autre côté**
 
 La personne en position de pouvoir minimise souvent, sincèrement, l'effet de sa propre position : « je ne l'ai jamais mise sous pression, c'est elle qui est venue vers moi ». C'est souvent vrai dans l'instant, et ça ne change rien au fait que la dépendance structurelle reste là en arrière-plan, invisible pour celui qui la détient, omniprésente pour celui qui la subit. Reconnaître cet aveuglement de position, plutôt que le nier, est le premier geste de prudence réelle.
+
+![Schéma en arbre : une même invitation à prendre un café, sur un terrain plat entre personnes de statut égal elle se refuse librement, sur une pente de dépendance elle pèse davantage.](<../assets/schemas/rencontre-14-pente-terrain-plat.svg> "Le poids du geste dépend du rapport de pouvoir.")
 
 ### 14.4 Rencontrer en contexte de vulnérabilité : isolement, sortie de rupture, fragilité
 
@@ -1100,6 +1156,8 @@ Les victimes d'arnaques sentimentales se heurtent fréquemment à un jugement im
 
 [Nathalie, 51 ans, a raconté à France 3 avoir versé plus de 20 000 euros à un homme rencontré en ligne, qui se présentait sous une fausse identité militaire et invoquait des missions à l'étranger pour justifier l'impossibilité de toute rencontre physique](https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente/angouleme/temoignages-toutes-les-semaines-des-gens-se-font-voler-plus-de-100-000-euros-le-piege-des-brouteurs-cyberescrocs-de-l-amour-2900183.html) (France 3 Nouvelle-Aquitaine, reportage sur les « brouteurs », cyberescrocs de l'amour ; vérification du 18 septembre 2026). [Myriam, dont le témoignage a été recueilli par Europe 1, décrit avoir versé 6 000 euros présentés comme une caution urgente à quelqu'un qu'elle n'avait jamais rencontré, et raconte la honte ressentie après avoir compris s'être fait piéger](https://www.europe1.fr/societe/myriam-a-ete-victime-dune-arnaque-aux-sentiments-jai-honte-de-metre-fait-avoir-4027792) (Europe 1, « Myriam a été victime d'une arnaque aux sentiments », 2023 ; vérification du 18 septembre 2026). Ces deux récits illustrent, à des échelles différentes, le même schéma décrit plus haut : patience, distance imposée, puis demande financière présentée comme exceptionnelle et urgente.
 
+![Quatre étapes de gauche à droite : confiance installée, isolement progressif, demande d'argent urgente, demandes répétées sous des prétextes croissants.](<../assets/schemas/rencontre-15-scenario-arnaque.svg> "Le pêcheur patient : la demande financière vient en dernier.")
+
 ### 15.4 Les signaux qui reviennent le plus souvent
 
 **La distance imposée.** La personne évoque systématiquement des empêchements géographiques ou professionnels (mission à l'étranger, plateforme pétrolière, mission humanitaire) qui rendent toute rencontre physique impossible pendant des mois, tout en maintenant une intensité relationnelle élevée à distance.
@@ -1109,6 +1167,8 @@ Les victimes d'arnaques sentimentales se heurtent fréquemment à un jugement im
 **La demande financière progressive.** Elle commence rarement par un montant important : un petit service, un cadeau, une avance remboursable rapidement. Chaque paiement accepté rend le suivant plus facile à demander et plus difficile à refuser, un mécanisme d'engagement croissant bien documenté en psychologie sociale de l'influence.
 
 **Le refus systématique de la visioconférence.** Un profil qui refuse, sous des prétextes variés et répétés, tout appel vidéo en direct, alors qu'il communique abondamment par messages et parfois par appels vocaux préenregistrés ou déformés.
+
+![Schéma en étoile : l'arnaque sentimentale au centre, reliée à quatre signaux, distance imposée, accélération verbale, demande financière progressive et refus de la visioconférence.](<../assets/schemas/rencontre-15-quatre-signaux.svg> "Les signaux qui reviennent le plus souvent.")
 
 ### 15.5 Vérification et sécurité avant un rendez-vous
 
@@ -1172,6 +1232,8 @@ Ce que cette même recherche documente aussi, ce sont les obstacles spécifiques
 
 Une personne neurotypique qui rencontre une personne autiste peut interpréter, à tort, une difficulté de contact visuel prolongé ou une réponse très littérale à une question comme un désintérêt. C'est souvent l'inverse : l'engagement dans la conversation peut être total, simplement exprimé par des canaux différents de ceux attendus par défaut. Nommer directement la question plutôt que de deviner à partir de signaux non fiables évite un malentendu fréquent et évitable.
 
+![Graphique en barres : sur 229 adultes autistes, 73 % ont déjà eu une relation amoureuse et 7 % déclarent n'avoir aucun désir d'en avoir une.](<../assets/schemas/rencontre-16-desir-autisme.svg> "Le désir de relation est bien présent, les obstacles portent sur le décodage social.")
+
 ### 16.3 Ce que les applications changent pour les personnes autistes
 
 [Une recherche récente sur les jeunes adultes autistes qui utilisent des applications de rencontre décrit ces plateformes comme un « intermédiaire » facilitant, où le format écrit et asynchrone réduit la charge cognitive du décodage en temps réel des signaux sociaux non verbaux, tout en introduisant ses propres défis, notamment l'ambiguïté du ton à l'écrit et la difficulté à interpréter les silences ou délais de réponse](https://link.springer.com/article/10.1007/s10803-026-07528-5) (« Online Dating as a Middleman: Autistic Young Adults' Pursuit of Romantic Connection », *Journal of Autism and Developmental Disorders*, 2026 ; vérification du 18 septembre 2026).
@@ -1198,6 +1260,8 @@ Une fois la relation formée, l'anxiété sociale ne s'efface pas d'un coup avec
 - Fixez-vous un nombre limité de conversations actives à la fois plutôt que d'en multiplier les fronts : l'anxiété sociale se nourrit de la charge cumulée, pas seulement de chaque interaction individuelle.
 - Si un rejet ou un ghosting sur l'application déclenche systématiquement une spirale d'évitement des jours suivants, c'est un signal à prendre au sérieux, éventuellement à discuter avec un professionnel plutôt qu'à minimiser : l'outil censé faciliter la rencontre est alors en train de produire l'effet inverse.
 - Ne faites pas de l'application le seul terrain d'entraînement social : alterner avec des contextes en présentiel à plus faible enjeu (activité de groupe, cours) répartit la charge et réduit le risque de dépendance à un seul canal.
+
+![Schéma en arbre : l'anxiété sociale face aux applications de rencontre peut mener à un entraînement progressif ou à un renforcement de l'évitement.](<../assets/schemas/rencontre-16-paradoxe-anxiete.svg> "Le même outil peut aider ou enfermer.")
 
 ### 16.5 Le rôle des applications spécialisées : religion, orientation, niche
 
@@ -1255,6 +1319,8 @@ Le point commun de ces systèmes contemporains n'est plus, dans la plupart des c
 
 Le consentement dans un mariage arrangé contemporain ne se vit pas de la même façon selon la personne concernée, même au sein d'une même famille. Un des deux enfants peut vivre l'entremise familiale comme un soutien bienvenu, une façon de déléguer une recherche jugée fastidieuse à des personnes de confiance, quand l'autre la vit comme une pression difficile à refuser sans abîmer un lien familial auquel il ou elle tient. La même pratique, décrite de l'extérieur en une phrase, recouvre des vécus intérieurs radicalement différents selon qui la raconte.
 
+![Graphique en barres : environ 90 % des mariages restent arrangés en Inde, environ 5,5 % des mariages passaient par le miai au Japon en 2020.](<../assets/schemas/rencontre-17-mariage-arrange.svg> "La prévalence du mariage arrangé varie très fortement selon les régions.")
+
 ### 17.4 Sociologie des petites annonces avant Internet
 
 Avant l'application, il y a eu la petite annonce imprimée. Les rubriques de « petites annonces matrimoniales » apparues dans la presse européenne dès le XIXe siècle remplissaient une fonction que l'on redécouvre aujourd'hui : élargir le bassin de rencontre au-delà du seul cercle géographique et social immédiat, pour des personnes que la structure sociale de proximité, décrite au chapitre 10, ne suffisait pas à mettre en relation, notamment en zone rurale isolée ou après un veuvage.
@@ -1282,6 +1348,8 @@ Les couples formés dans un lieu de culte partagent souvent, dès le départ, un
 L'idée d'un événement dédié à la rencontre en vue du mariage n'est pas née avec le speed dating contemporain, traité au chapitre 19 de ce guide. Les bals de mariage et salons matrimoniaux, organisés dès le XIXe siècle dans plusieurs grandes villes européennes, réunissaient des candidats au mariage dans un cadre explicitement dédié à cette fin, parfois avec l'appui de matrimoniales, des intermédiaires professionnels rémunérés pour organiser des présentations, ancêtres directs des agences matrimoniales et, plus loin encore, des applications actuelles.
 
 Ce format assumait une chose que beaucoup d'utilisateurs d'applications modernes redécouvrent aujourd'hui, parfois avec un sentiment de nouveauté : rendre explicite l'objectif de rencontre, plutôt que de le dissimuler derrière une autre activité, réduit une partie de l'ambiguïté et de l'anxiété liées à l'interprétation des intentions de l'autre.
+
+![Frise de cinq jalons : alliance entre familles, bascule vers le mariage d'amour au XVIIIe siècle, petites annonces et matrimoniales au XIXe, bal de village jusqu'au milieu du XXe, swipe aujourd'hui.](<../assets/schemas/rencontre-17-frise-intermediaires.svg> "L'intermédiaire n'a jamais disparu, il a changé de forme.")
 
 ### 17.8 Ce que cette histoire enseigne pour aujourd'hui
 
@@ -1322,6 +1390,8 @@ Un marché matrimonial fonctionne, au sens strictement économique du terme, com
 
 [Les données de l'Insee sur la nuptialité montrent qu'en France, environ 247 000 mariages ont été célébrés en 2024, un chiffre en légère hausse par rapport à 2023 (242 000), tandis que le nombre de Pacs conclus reste élevé, autour de 204 000 en 2023, signe d'une diversification durable des formes d'union plutôt que d'un recul du désir de vie à deux](https://www.insee.fr/fr/statistiques/8327319) (Insee, *Bilan démographique 2024*, 2025 ; vérification du 18 septembre 2026). Le nombre de mariages a été divisé par plus de deux depuis le pic des années 1970, une évolution qui reflète moins un recul du couple lui-même qu'un déplacement vers des formes d'union non maritales, le Pacs en tête, et un allongement de l'âge moyen au premier mariage.
 
+![Graphique en barres : 242 000 mariages en 2023, 247 000 en 2024, et environ 204 000 Pacs conclus en 2023 en France.](<../assets/schemas/rencontre-18-unions-france.svg> "Le Pacs complète le mariage plus qu'il ne signale un recul de la vie à deux.")
+
 ### 18.4 L'industrie du mariage international et ses dérives
 
 Le marché matrimonial international, qui met en relation des personnes de pays différents à travers des agences spécialisées, concentre des risques documentés spécifiques, en particulier quand un déséquilibre économique important existe entre les deux pays d'origine. Ce type d'intermédiation professionnelle peut recouvrir des situations très différentes : des rencontres sincères facilitées par un intermédiaire légitime, jusqu'à des situations de traite ou d'exploitation où la promesse de mariage sert de façade à un projet d'exploitation économique ou sexuelle. Les autorités françaises et européennes de lutte contre la traite des êtres humains identifient ce type de mise en relation internationale comme un facteur de vulnérabilité accru, notamment quand elle s'accompagne d'un isolement rapide de la personne arrivée dans le nouveau pays, un mécanisme proche du contrôle coercitif documenté au chapitre 7 de ce guide.
@@ -1347,6 +1417,8 @@ Le cadre juridique de l'union varie fortement d'un pays à l'autre, un point par
 
 - Ne présumez jamais qu'une longue vie commune sans mariage ni Pacs ouvre automatiquement des droits comparables à ceux du mariage : ce n'est pas le cas en droit français, contrairement à une idée reçue répandue.
 - En cas de relation impliquant deux nationalités différentes, renseignez-vous tôt sur le droit applicable en matière de mariage, de garde d'enfants et de succession : les règles varient énormément et un défaut d'anticipation peut avoir des conséquences lourdes en cas de séparation.
+
+![Trois niveaux superposés, du plus protecteur au moins protecteur : mariage, Pacs, union libre.](<../assets/schemas/rencontre-18-trois-statuts.svg> "Les droits varient fortement selon le statut choisi.")
 
 ### 18.7 Droit à l'image et RGPD sur les applications
 
@@ -1432,11 +1504,15 @@ Les communautés organisées autour d'une passion commune, qu'elle soit littéra
 
 Ce type de rencontre bénéficie aussi d'un avantage structurel sur le plan de l'échange social décrit au chapitre 11 : le sujet de conversation initial est déjà donné, ce qui réduit la charge de la première prise de contact et le risque de silence gênant qui pèse sur beaucoup de premiers rendez-vous classiques.
 
+![Schéma en arbre : un terrain neutre réduit la pression, avec quatre contextes, speed dating, jeux vidéo en ligne, communautés de passion et ateliers créatifs.](<../assets/schemas/rencontre-19-contextes-niche.svg> "Quatre contextes de niche où la rencontre n'est pas le seul objectif.")
+
 ### 19.6 Rencontres en contexte religieux organisé : shidduch et au-delà
 
 Au-delà des applications de niche religieuses décrites au chapitre 16, certaines communautés maintiennent des systèmes de mise en relation entièrement organisés et structurés. [Le shidduch, pratiqué dans les communautés juives orthodoxes, repose sur un intermédiaire, le shadchan, qui propose des rencontres construites autour d'un objectif de mariage rapide, avec des règles précises encadrant la fréquentation avant l'union](https://en.wikipedia.org/wiki/Shidduch) (« Shidduch », vérification du 18 septembre 2026). Les rendez-vous s'y déroulent le plus souvent dans des lieux publics, avec des règles explicites sur le contact physique avant le mariage, et le processus n'implique aucune obligation de mariage avec la personne présentée si le courant ne passe pas.
 
 Les données disponibles sur ce système, bien que difficiles à comparer directement avec la population générale faute de méthodologie commune, indiquent des taux de divorce nettement inférieurs à la moyenne dans certaines communautés observant strictement ce système. Cette donnée doit être lue avec prudence : elle reflète autant un cadre communautaire et religieux global, avec ses propres normes de maintien du mariage, qu'un effet propre au mode de rencontre lui-même.
+
+![Quatre étapes de gauche à droite : le shadchan propose, rendez-vous dans un lieu public, règles de contact explicites, aucune obligation de mariage.](<../assets/schemas/rencontre-19-shidduch.svg> "Un système de mise en relation entièrement structuré.")
 
 ### 19.7 Rencontres via l'art et les ateliers créatifs
 
@@ -1497,6 +1573,8 @@ Une personne qui a suivi une formation de coach en séduction croit souvent sinc
 - Si une technique de conversation ou de séduction repose explicitement sur le fait de déstabiliser l'estime de soi de l'autre avant de la restaurer, considérez-la comme un signal d'alerte en soi, indépendamment de son efficacité apparente à court terme.
 - Face à une remarque qui vous met mal à l'aise dès les premières minutes d'une rencontre, faites confiance à ce malaise plutôt que de chercher une explication qui l'excuse : c'est un des signaux les plus précoces et les plus fiables décrits au chapitre 7 de ce guide.
 
+![Quatre étapes de gauche à droite : remarque dévalorisante, personne déstabilisée, quête de validation auprès de l'auteur, déséquilibre de pouvoir installé.](<../assets/schemas/rencontre-20-negation.svg> "Un mécanisme qui fonctionne, mais en manipulant l'estime de soi.")
+
 ### 20.4 Humour et mèmes comme culture commune de la génération des applications
 
 La génération qui a grandi avec les applications de rencontre a développé un registre commun d'humour et de références, largement diffusé sous forme de mèmes, qui fonctionne comme un langage partagé sur l'expérience du swipe, du ghosting ou du rendez-vous raté. Ce registre culturel a une fonction sociale documentée : il transforme une expérience individuelle souvent frustrante, décrite au chapitre 12 de ce guide sur la surcharge de choix et au chapitre 15 sur le ghosting, en une expérience collective et normalisée, ce qui réduit l'isolement ressenti face à un échec de rencontre.
@@ -1522,6 +1600,8 @@ Un autre mythe récurrent, celui de la persévérance héroïque face à un refu
 
 - Reconnaissez la fiction romantique pour ce qu'elle est, un genre narratif qui a besoin de résolution rapide et spectaculaire, pas un guide de comportement relationnel fiable.
 - Face à un refus, respectez-le la première fois : la persévérance qui « finit par payer » dans les films n'a pas d'équivalent documenté comme stratégie relationnelle saine dans la recherche en psychologie sociale.
+
+![Schéma en arbre : la fiction romantique véhicule deux mythes, le coup de foudre, qui est en réalité un signal dopaminergique, et l'insistance après un refus, qui est un schéma à risque.](<../assets/schemas/rencontre-20-mythes-fiction.svg> "Ce que la fiction présente comme une preuve d'amour.")
 
 ### 20.7 Ce que ce chapitre ne dit pas
 
@@ -1556,6 +1636,8 @@ Le contexte de mobilité crée une pression temporelle particulière : la durée
 - Nommez explicitement, dans une relation née en contexte de mobilité, la question de l'après séjour dès que la relation devient sérieuse plutôt que de la repousser : l'incertitude sur la suite pèse plus lourd dans ce contexte que dans une relation à durée non limitée par construction.
 - Ne confondez pas l'intensité liée à la contrainte de temps avec une compatibilité plus forte que la moyenne : le mécanisme dopaminergique décrit au chapitre 1 de ce guide s'applique aussi à la rareté temporelle perçue.
 
+![Graphique en barres : environ 40 % des anciens Erasmus forment une relation la première année, et environ 30 % de ces relations se poursuivent après le retour.](<../assets/schemas/rencontre-21-erasmus.svg> "La durée limitée du séjour accélère l'engagement.")
+
 ### 21.3 Tourisme amoureux et zones grises légales
 
 Le tourisme amoureux, la pratique de voyager spécifiquement dans l'intention de rencontrer des partenaires dans un pays où le rapport économique ou de statut social diffère fortement du pays d'origine, recoupe une partie des enjeux documentés au chapitre 18 de ce guide sur le marché matrimonial international. La zone grise légale tient au fait que ces relations peuvent aller d'une rencontre parfaitement sincère à une transaction déguisée où l'échange économique reste implicite mais structurant, sans que le droit ne tranche clairement entre ces situations tant qu'aucune contrepartie financière directe n'est formalisée.
@@ -1589,6 +1671,8 @@ Pour les personnes de plus de 50 ou 60 ans, les clubs et associations restent un
 
 - Privilégiez, pour une rencontre après 60 ans, un engagement associatif régulier plutôt qu'une seule application, pour recréer les conditions d'exposition répétée qui favorisent historiquement la rencontre à cet âge.
 - Ne réduisez pas la recherche de lien social à la seule recherche d'un partenaire amoureux : le tissu associatif reconstruit, à cet âge, une richesse relationnelle qui a une valeur en soi, indépendamment de son issue amoureuse.
+
+![Schéma en arbre : dans un contexte instable ou rétréci, trois dynamiques, la mobilité accélère l'engagement, la crise pousse à l'échange à distance, les clubs recréent l'exposition répétée.](<../assets/schemas/rencontre-21-decor-instable.svg> "Le contexte façonne la nature de l'accélération et du consentement.")
 
 ### 21.6 Ce qui reste après la crise ou le retour
 
@@ -1635,6 +1719,8 @@ L'étude la plus large et la plus citée sur ce sujet reste celle dirigée par J
 
 Ce résultat a suscité un débat méthodologique important dans les années qui ont suivi, notamment sur le financement partiel de l'étude par une plateforme de rencontre et sur les biais de sélection possibles (les personnes qui se rencontrent en ligne ne sont pas nécessairement représentatives de la population générale). Malgré ces réserves légitimes, la direction générale du résultat, l'absence de désavantage marqué pour les couples formés en ligne, a été largement confirmée par des travaux indépendants ultérieurs.
 
+![Graphique en barres : taux de rupture d'environ 6 % pour les couples formés en ligne contre 7,6 % hors ligne, dans une étude de plus de 19 000 personnes.](<../assets/schemas/rencontre-22-ruptures-cacioppo.svg> "Un écart modeste, avec des réserves méthodologiques.")
+
 ### 22.3 Ce que les cohortes plus récentes nuancent
 
 Des travaux menés sur le panel familial allemand Pairfam, indépendant du financement commercial pointé plus haut, ont examiné la question sous un angle plus large que la seule satisfaction déclarée, en suivant plus de 8 000 personnes réparties sur trois cohortes de naissance entre 2009 et 2016. [Cette recherche apporte une nuance importante par rapport à l'étude de Cacioppo : la rencontre en ligne est associée à une probabilité de séparation plus élevée dans la cohorte la plus jeune, et à une transition plus rapide vers la parentalité dans la cohorte la plus âgée, ce qui suggère que l'effet du canal de rencontre varie selon l'âge et la génération plutôt que de produire un résultat uniforme](https://www.tandfonline.com/doi/full/10.1080/13229400.2020.1835694) (« Meeting online and family-related outcomes: evidence from three German cohorts », *Journal of Family Studies*, 2020 ; vérification du 18 septembre 2026).
@@ -1654,6 +1740,8 @@ Trois mécanismes, chacun déjà développé dans ce guide, contribuent probable
 👁️ **Vu de l'autre côté**
 
 Une partie des personnes formées en couple hors ligne, par des amis ou par hasard, continue de percevoir les couples formés en ligne comme moins « authentiques » ou moins susceptibles de durer, une perception qui a longtemps été partagée à parts égales par les deux camps au tout début de la rencontre numérique. Les données de ce chapitre ne soutiennent plus ce jugement de valeur. Ce qui reste vrai, en revanche, c'est que les deux parcours de rencontre restent vécus différemment : celui qui a rencontré en ligne a souvent dû filtrer, comparer et essuyer plus de refus ou de silences avant d'arriver à une relation stable, une expérience que celui qui a rencontré par hasard ou par des amis n'a généralement pas eu à traverser de la même façon.
+
+![Schéma en étoile : l'écart favorable au centre, relié à trois explications, similarité renforcée, bassin élargi, attentes explicites.](<../assets/schemas/rencontre-22-trois-explications.svg> "Trois mécanismes probables, développés ailleurs dans le guide.")
 
 ### 22.5 Ce que ces données ne disent pas
 
@@ -1735,6 +1823,8 @@ Un point souvent négligé : testostérone et ocytocine ne s'opposent pas simple
 
 La baisse de testostérone associée à la mise en couple n'est pas un problème à corriger, c'est une adaptation documentée dans plusieurs espèces, cohérente avec un investissement accru dans la relation plutôt que dans la recherche de nouveaux partenaires. Ce mécanisme rejoint ce qui est développé sur le basculement dopamine/ocytocine dans le chapitre [Ce que le cerveau décide avant vous](<../1 - Guides/La rencontre/01 - Ce que le cerveau decide avant vous.md>).
 
+![Trois niveaux superposés du plus au moins établi : hormones aux rôles documentés, odeur et complexe d'histocompatibilité comme piste débattue, phéromones humaines sans preuve solide.](<../assets/schemas/rencontre-23-niveaux-de-preuve.svg> "Un domaine où la nuance protège contre les raccourcis commerciaux.")
+
 ### 23.5 Le signal le plus souvent mal interprété : l'angle évolutionniste
 
 [L'étude de référence menée par David Buss sur 37 cultures et plus de 10 000 participants a documenté des régularités interculturelles : dans la grande majorité des échantillons, les femmes valorisaient davantage les ressources financières potentielles d'un partenaire, tandis que les hommes valorisaient davantage la jeunesse et des indices de fertilité perçus](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/sex-differences-in-human-mate-preferences-evolutionary-hypotheses-tested-in-37-cultures/0E112ACEB2E7BC877805E3AC11ABC889) (Buss, « Sex differences in human mate preferences », *Behavioral and Brain Sciences*, 1989 ; vérification du 25 septembre 2026). Cette étude, déjà citée au chapitre 1 pour son constat général, mérite ici un complément important, souvent absent des résumés qui circulent, un débat scientifique à part entière qui mérite d'être posé comme tel plutôt que résumé en une phrase.
@@ -1758,6 +1848,8 @@ Une autre observation, moins commentée, concerne le contexte de la première re
 - Fixer une limite personnelle avant la soirée, pas pendant : une fois la myopie alcoolique installée, c'est justement la capacité à évaluer le risque qui se réduit en premier.
 - Prévenir un proche de l'endroit et de l'heure prévue d'un rendez-vous accompagné d'alcool, indépendamment de la confiance ressentie envers la personne rencontrée, en cohérence avec les réflexes de sécurité détaillés au chapitre [Sécurité et cadre légal](<../1 - Guides/La rencontre/08 - Securite et cadre legal.md>).
 - Se rappeler que le consentement donné sous myopie alcoolique reste un sujet juridiquement et éthiquement complexe : en cas de doute sur la capacité de l'autre à consentir pleinement, s'abstenir est le seul réflexe défendable.
+
+![Quatre étapes de gauche à droite : alcool, fenêtre d'attention rétrécie, risque différé ignoré, décision facilitée par le contexte.](<../assets/schemas/rencontre-23-myopie-alcoolique.svg> "Fixer sa limite avant la soirée, pas pendant.")
 
 ### 23.7 Un dernier réglage : la chronobiologie du désir
 
@@ -1796,6 +1888,8 @@ Ce qui est en revanche observable empiriquement, ce n'est pas la nature métaphy
 
 - Se rappeler qu'une rencontre qui « semble écrite » l'est souvent parce que vos trajectoires se croisent structurellement, pas parce qu'une force extérieure l'a organisée : cette lucidité n'enlève rien à l'émotion vécue.
 - Face à l'expression fréquente « ça arrive quand on ne le cherche plus », garder en tête qu'elle décrit un biais de mémoire courant, on retient les rencontres qui confirment cette idée et on oublie celles qui la contredisent, plutôt qu'une loi psychologique démontrée.
+
+![Diagramme de Venn à deux ensembles : la part du hasard, qui croise votre route, et la part qui vous appartient, comment vous vous présentez, choisissez et réagissez, qui se recouvrent dans la rencontre.](<../assets/schemas/rencontre-24-de-et-joueur.svg> "Une immense part de hasard, et une part entièrement à soi.")
 
 ### 24.3 L'éthique du choix face à l'abondance de partenaires potentiels
 
@@ -1838,6 +1932,8 @@ Cette distinction change concrètement le rapport au rejet. Un rejet n'est pas l
 - Après un rejet, séparer explicitement les deux catégories : ce que vous avez contrôlé, votre présentation, votre honnêteté, et ce que vous n'avez jamais contrôlé, la réponse de l'autre. Ruminer la seconde catégorie ne change rien et coûte de l'énergie inutilement.
 - Ne pas confondre stoïcisme et indifférence : l'école stoïcienne ne recommande pas de ne rien ressentir, elle recommande de ne pas fonder son équilibre sur ce qui échappe à sa volonté.
 
+![Schéma en arbre : face à l'attente et au rejet, ce qui dépend de soi, honnêteté, effort, comportement, et ce qui n'en dépend pas, la réponse et le choix de l'autre.](<../assets/schemas/rencontre-24-dichotomie-controle.svg> "Ruminer ce qu'on ne contrôle pas coûte de l'énergie pour rien.")
+
 ### 24.6 Existentialisme : la rencontre comme choix qui engage
 
 Un dernier repère, issu cette fois de la philosophie existentialiste du vingtième siècle, éclaire un aspect souvent négligé de la rencontre : le moment où elle cesse d'être un événement qui vous arrive pour devenir un choix qui vous engage.
@@ -1877,6 +1973,8 @@ Ce décalage documenté entre l'intensité perçue d'un signal et l'intention r�
 - Ne jamais s'appuyer uniquement sur l'interprétation d'un signal corporel pour une question de consentement : le langage du corps oriente, il ne remplace jamais une parole claire, en particulier sur tout ce qui touche à l'intimité physique.
 - Nommer un intérêt explicitement plutôt que de multiplier des signaux qu'on espère lisibles : le levier du menu fermé fonctionne bien ici, « ça te dirait qu'on se revoie ? » informe plus sûrement qu'un regard prolongé.
 
+![Quatre étapes de gauche à droite : un signal corporel, lu avec le référentiel de chacun, décalage de perception, la parole explicite tranche.](<../assets/schemas/rencontre-25-signal-corporel.svg> "Un langage sans grammaire fixe, qui ne remplace jamais une parole claire.")
+
 ### 25.3 La voix : un canal d'attraction sous-estimé
 
 La voix reste l'un des supports d'attraction les moins discutés dans les conseils courants sur la rencontre, alors que la recherche s'y intéresse depuis longtemps.
@@ -1913,6 +2011,8 @@ Le rôle de la nutrition, du sommeil et de l'hygiène de vie générale sur la l
 
 Cette distinction entre désir spontané et désir réactif reste utile bien après la phase de rencontre, notamment quand l'un des deux partenaires constate, dans la plupart des relations installées, un rythme de désir différent de celui de son partenaire. Ce sujet, central dans la vie sexuelle à deux, est développé plus en détail dans le guide [L'amour](<../1 - Guides/L amour/README.md>).
 
+![Schéma en arbre : le désir dans les premiers échanges peut être spontané, ressenti avant tout contact, ou réactif, déclenché par un contexte déjà engagé.](<../assets/schemas/rencontre-25-desir-spontane-reactif.svg> "Deux personnes intéressées peuvent ressentir le désir à des moments différents.")
+
 ### 25.6 Neutralité de genre et diversité des rythmes
 
 Un point transversal à l'ensemble de ce chapitre : les régularités statistiques présentées ici, sur la voix, le langage corporel ou le désir, sont mesurées en moyenne sur des échantillons hétérosexuels dans la majorité des études disponibles, ce qui limite leur portée. La recherche sur les signaux de flirt et de désir dans les couples de même sexe est nettement moins développée, un manque documenté par plusieurs chercheurs du champ, et il serait malhonnête de faire comme si les régularités moyennes mesurées ailleurs s'appliquaient telles quelles à toutes les configurations. Dans la plupart des cas, quel que soit le genre des personnes concernées, la règle la plus fiable reste la même : observer la personne réelle en face de soi plutôt qu'une moyenne statistique.
@@ -1947,6 +2047,8 @@ Cette théorie a une conséquence directe et rarement nommée sur le choix d'un 
 - Privilégier un lieu où l'on peut parler sans élever la voix, ce critère simple élimine à lui seul une grande partie des mauvais choix de premier rendez-vous.
 - Repérer, dans son propre quartier, deux ou trois vrais troisièmes lieux au sens d'Oldenburg, accessibles, calmes, propices à la conversation, plutôt que de se rabattre systématiquement sur le même bar générique faute d'alternative identifiée.
 
+![Schéma en étoile : le troisième lieu au centre, relié à six de ses huit caractéristiques, terrain neutre, nivellement social, conversation, accessibilité, habitués accueillants, ambiance ludique.](<../assets/schemas/rencontre-26-troisieme-lieu.svg> "Un café de quartier en remplit les critères, un bar bruyant non.")
+
 ### 26.3 Rencontrer en milieu rural face au milieu urbain : une différence de structure, pas seulement de nombre
 
 L'écart entre rencontre en ville et rencontre à la campagne dépasse la simple question du nombre de personnes disponibles ; les économistes qui étudient les marchés du mariage utilisent une distinction précise pour le décrire.
@@ -1958,6 +2060,8 @@ Cette différence de densité change concrètement les comportements observés. 
 👁️ **Vu de l'autre côté**
 
 Une personne venue d'un territoire dense qui s'installe en zone rurale, ou l'inverse, vit souvent un choc d'attentes non nommé : l'une trouve l'autre trop pressée de passer à autre chose au moindre désaccord, l'autre trouve la première étrangement patiente avec des débuts de relation qu'elle aurait, ailleurs, abandonnés depuis longtemps. Aucun des deux comportements n'est faux ; chacun est cohérent avec la structure du marché où il s'est formé.
+
+![Schéma en arbre : selon la densité du territoire, un utilisateur au centre de Londres accède à 200 000 à 500 000 profils dans seize kilomètres, contre 50 à 200 en zone rurale écossaise.](<../assets/schemas/rencontre-26-marche-epais-mince.svg> "En zone rurale, la rareté change les comportements observés.")
 
 ### 26.4 Le sport et les clubs comme lieu de rencontre : la force du contexte partagé
 
@@ -2026,6 +2130,8 @@ Une limite méthodologique importante s'applique à l'ensemble de ces travaux : 
 - Retenir le facteur de risque le mieux documenté, l'intensité d'usage et le partage d'informations personnelles, plutôt qu'un chiffre de prévalence globale qui n'est, à ce jour, pas établi de façon fiable.
 - Signaler tout incident, même mineur, aux services compétents et à la plateforme concernée : les écarts de traitement documentés selon le profil de la victime rendent le signalement systématique d'autant plus utile pour objectiver la réalité du phénomène.
 
+![Graphique en barres : environ 70 % des signalements des hommes hétérosexuels et des personnes homosexuelles ou bisexuelles donnent lieu à une enquête, contre 57 % pour les femmes hétérosexuelles.](<../assets/schemas/rencontre-27-signalement-police.svg> "Un écart de treize points selon le profil de la victime.")
+
 ### 27.3 Épidémiologie des infections sexuellement transmissibles et première rencontre
 
 L'angle épidémiologique concerne un moment très concret : le passage d'une rencontre à une première relation sexuelle avec un nouveau partenaire, moment où le risque de transmission d'une infection sexuellement transmissible (IST) est statistiquement le plus élevé, faute de connaissance mutuelle du statut sérologique.
@@ -2051,6 +2157,8 @@ Ces dispositifs constituent une avancée normative réelle, à nuancer sur un po
 
 - Activer systématiquement les fonctionnalités de sécurité disponibles sur l'application utilisée, bouton d'alerte, partage de trajet, plutôt que de les découvrir après un incident.
 - Ne jamais confondre un profil vérifié avec un profil sans risque : la vérification d'identité et la sécurité comportementale sont deux garanties distinctes, l'une ne remplace pas l'autre.
+
+![Diagramme de Venn : l'identité vérifiée et la sécurité comportementale sont deux garanties distinctes qui ne se remplacent pas.](<../assets/schemas/rencontre-27-verifie-pas-sur.svg> "La vérification confirme qui est la personne, pas ce qu'elle fera.")
 
 ### 27.5 Résilience après une mauvaise expérience de rencontre
 
@@ -2115,6 +2223,8 @@ Ces deux résultats mathématiques restent des jeux d'esprit stimulants, pas des
 - Retenir l'intuition générale plutôt que le chiffre précis : passer du temps à observer et comparer avant de s'engager pleinement n'est pas de l'indécision, c'est une stratégie mathématiquement défendable, dans une certaine mesure.
 - Ne jamais utiliser ce type de modèle pour justifier de traiter une personne réelle comme un simple candidat numéroté dans une liste : le modèle est un outil de réflexion, pas une méthode à annoncer ou à appliquer littéralement à quelqu'un.
 
+![Trois étapes de gauche à droite : observer sans choisir les premiers 37 % des candidats, choisir le premier qui surpasse les précédents, environ 37 % de chances de choisir le meilleur.](<../assets/schemas/rencontre-28-regle-37.svg> "Le problème de la secrétaire, formalisé comme problème d'arrêt optimal.")
+
 ### 28.5 Humour et autodérision dans le dating
 
 L'humour occupe une place particulière dans la culture de la rencontre contemporaine, des profils d'applications aux comédies romantiques, et la recherche a exploré spécifiquement l'effet de l'autodérision, forme d'humour particulièrement fréquente dans les échanges de rencontre.
@@ -2127,6 +2237,8 @@ Une seconde étude nuance ce résultat de façon utile : [les hommes physiquemen
 
 - Utiliser l'autodérision avec parcimonie sur des points réellement mineurs, jamais sur ce qui touche à des insécurités profondes : l'effet documenté repose sur une perception de confiance, pas sur une vraie dévalorisation de soi qui produirait l'effet inverse.
 - Ne pas confondre l'humour qui se moque de soi avec l'humour qui rabaisse l'autre : les mêmes recherches distinguent nettement ces deux registres, et seul le premier est associé à un effet positif documenté sur l'attractivité à long terme.
+
+![Schéma en arbre : l'humour autodérisoire augmente l'attractivité à long terme quand le statut perçu est élevé, et n'a pas cet effet quand il est bas.](<../assets/schemas/rencontre-28-autoderision.svg> "L'autodérision amplifie une confiance déjà perçue.")
 
 ### 28.6 Vêtements, gastronomie et petits rituels culturels du rendez-vous
 

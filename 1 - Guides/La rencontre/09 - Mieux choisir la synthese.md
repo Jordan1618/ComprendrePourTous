@@ -36,6 +36,8 @@ Si vous ne deviez retenir qu'une chose de ce guide, ce serait ce classement. Il 
 
 Ce qui prédit **mal**, malgré la place que ça occupe : l'intensité du début, les goûts communs, la ressemblance des personnalités, et les critères déclarés — dont on sait qu'ils prédisent peu les attirances réelles (Eastwick & Finkel, 2008). Pour établir ce classement, John Gottman et Robert Levenson n'ont pas interrogé les couples sur leurs intentions : ils ont filmé des centaines de couples en train de discuter d'un désaccord réel, codé image par image les micro-expressions et le ton employés, puis suivi ces mêmes couples pendant plusieurs années pour voir lesquels se séparaient. [La façon dont un désaccord est traité est l'un des meilleurs prédicteurs observés de la stabilité d'une relation](https://www.johngottman.net/wp-content/uploads/2011/05/Marital-processes-predictive-of-later-dissolution-behavior-physiology-and-health.pdf) (Gottman & Levenson, « Marital processes predictive of later dissolution », *Journal of Personality and Social Psychology*, 1992 ; vérification du 7 août 2026) — l'intérêt de cette méthode est qu'elle mesure un comportement filmé au moment du conflit, pas un souvenir reconstruit après coup par les couples eux-mêmes.
 
+![Cinq niveaux superposés, du plus prédictif au moins prédictif : traitement du désaccord, cohérence entre mots et actes, réaction à un inconfort exprimé, calme ressenti, traitement des tiers.](<../../assets/schemas/rencontre-09-classement-predictif.svg> "Classement par valeur prédictive décroissante.")
+
 ### 9.3 Le calendrier : quoi observer, et quand
 
 **Semaines 1 à 2.** Ne concluez rien. Tout le monde est présentable. Une seule chose à faire : passer à la voix et au réel vite, pour éviter l'idéalisation ([3.6](<03 - Les biais qui font choisir de travers.md#3-6-l-idealisation-a-distance-plus-on-ecrit-plus-on-invente>)).
@@ -45,6 +47,8 @@ Ce qui prédit **mal**, malgré la place que ça occupe : l'intensité du début
 **Mois 2 à 4.** Le style d'attachement devient lisible (chapitre 2), et l'écart éventuel entre les mots et les actes est devenu mesurable. C'est aussi le moment où le système dopaminergique redescend : ne confondez pas cette redescente normale avec un signe d'échec.
 
 **Mois 4 à 6.** La question devient différente : non plus « est-ce que cette personne me plaît » mais **« est-ce que j'aime qui je suis quand je suis avec elle »**. C'est probablement la meilleure question de tout ce guide, parce qu'elle porte sur la seule chose que vous puissiez observer directement. [Le calendrier proposé s'appuie sur la trajectoire connue du système dopaminergique de l'attirance romantique, décrite comme transitoire par nature](https://pubmed.ncbi.nlm.nih.gov/16255001/) (Fisher, Aron & Brown, « Romantic love: an fMRI study of a neural mechanism for mate choice », *Journal of Comparative Neurology*, 2005 ; vérification du 7 août 2026).
+
+![Frise de quatre jalons : semaines 1 à 2, semaines 3 à 6, mois 2 à 4, mois 4 à 6, avec ce qu'il faut observer à chaque période.](<../../assets/schemas/rencontre-09-calendrier.svg> "Chaque période a sa question.")
 
 ### 9.4 Les six questions à se poser à soi-même
 

@@ -22,6 +22,8 @@ Le chiffre le plus répété (« un mariage sur deux se termine en divorce ») e
 
 Sur la satisfaction conjugale au long cours, [un modèle intégrant plusieurs études longitudinales montre que la satisfaction tend à décliner après les premières années puis, dans certains parcours, à remonter aux étapes ultérieures du cycle de vie, les couples durablement insatisfaits étant progressivement sortis de l'échantillon par la séparation](https://dx.doi.org/10.1177/00332941211000651) (Abreu-Afonso et coll., « How Couple's Relationship Lasts Over Time? A Model for Marital Satisfaction », *Psychological Reports*, 2022 ; vérification du 21 septembre 2026), un biais statistique connu sous le nom de biais de survie qui explique en partie pourquoi les couples âgés interrogés paraissent, en moyenne, plus satisfaits.
 
+![Schéma en trois étapes : la satisfaction décline, les couples insatisfaits se séparent, les couples restants paraissent plus satisfaits en moyenne.](<../../assets/schemas/amour-28-biais-survie.svg> "Ne jamais lire un chiffre de divorce isolé comme un pronostic individuel.")
+
 ### 28.3 La dimension épidémiologique : un renvoi plutôt qu'une redite
 
 La vie sentimentale a une dimension épidémiologique réelle, à travers la transmission des infections sexuellement transmissibles, mais ce sujet est déjà traité en profondeur, infection par infection, dans le guide dédié [IST, dépistage et prévention](<../IST, depistage et prevention/README.md>), qui couvre le panorama de la transmission, le dépistage en pratique, la manière d'en parler en couple et la sociologie de la stigmatisation associée. Le répéter ici ferait doublon.
@@ -47,6 +49,8 @@ Ce constat rejoint directement la notion de contrôle coercitif : la sortie d'un
 👁️ **Vu de l'autre côté**
 
 La personne qui multiplie les messages après une rupture ne se perçoit, dans la plupart des cas, pas comme menaçante : elle vit son propre geste comme une tentative de compréhension ou de réconciliation légitime. La personne qui les reçoit vit une réalité entièrement différente, celle d'une vigilance permanente qui ne s'arrête jamais vraiment. Vécu à la première personne : *chaque notification me faisait sursauter, même des semaines après, même pour un message anodin ; ce n'était plus lui que je craignais, c'était le téléphone lui-même.* Cet écart de perception explique en partie pourquoi tant de comportements de harcèlement post-rupture ne sont pas reconnus comme tels par leurs propres auteurs.
+
+![Deux barres issues d'études auprès d'étudiants : environ 40 % ont eu au moins un comportement de harcèlement après la rupture, 8 à 11 % une forme sévère.](<../../assets/schemas/amour-28-harcelement-post-rupture.svg> "La fin d'une relation d'emprise n'est pas la fin immédiate du danger.")
 
 ### 28.5 La sécurité numérique de la vie amoureuse
 

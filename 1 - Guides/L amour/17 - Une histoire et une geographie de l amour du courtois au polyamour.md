@@ -34,6 +34,8 @@ Cette bascule reste, aujourd'hui encore, une exception à l'échelle mondiale pl
 
 Ce qui recouvre les trois : c'est le degré de consentement des deux personnes concernées qui distingue un mariage arrangé légitime d'un mariage forcé, pas le fait que la famille ait initié la rencontre.
 
+![Frise en quatre jalons : amour courtois au XIIe siècle, début du mariage d'amour à la fin du XVIIIe, bascule au début du XIXe, coexistence des modèles aujourd'hui.](<../../assets/schemas/amour-17-courtois-au-mariage.svg> "Aucune de ces conceptions n'a de statut intemporel.")
+
 ### 17.4 Individualisme, collectivisme : deux cadres différents pour aimer
 
 [L'individualisme et le collectivisme expliquent une bonne part des différences culturelles observées autour de l'amour romantique et de l'importance accordée à l'intimité émotionnelle dans le mariage](https://spssi.onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-4560.1993.tb01168.x) (Dion & Dion, *Journal of Social Issues*, 1993 ; vérification du 21 septembre 2026). Dans les sociétés individualistes, l'amour est généralement considéré comme une base légitime et même nécessaire au mariage. Dans les sociétés plus collectivistes, l'amour ressenti avant le mariage peut au contraire être perçu comme un élément perturbateur, motivé par un intérêt égoïste susceptible de nuire à la loyauté due à la famille élargie.
@@ -53,6 +55,8 @@ Dans un couple où l'un vient d'un cadre plus individualiste et l'autre d'un cad
 [Une enquête nationale menée aux États-Unis a trouvé qu'environ une personne sur six, 16,8 %, exprime un désir d'engagement dans une relation polyamoureuse, et qu'environ une sur neuf, 10,7 %, en a fait l'expérience concrète à un moment de sa vie](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023325/) (étude nationale sur le désir, la familiarité et l'engagement polyamoureux, *Journal of Sex Research*, 2021 ; vérification du 21 septembre 2026). Cette pratique reste plus fréquente chez les jeunes générations, les personnes non hétérosexuelles et les personnes vivant en zone urbaine, sans différence significative selon l'affiliation politique, le revenu ou l'origine ethnique dans les études les plus larges.
 
 Le polyamour n'est pas une invention contemporaine : des formes de relations multiples consenties ont existé dans diverses sociétés à travers l'histoire, sous des formes culturellement très variées ; ce qui est plus récent est sa reconnaissance comme identité relationnelle revendiquée et étudiée pour elle-même. Le polyamour ne recoupe pas l'infidélité : la distinction centrale, documentée dans l'ensemble de cette littérature, tient au consentement informé de toutes les parties impliquées, condition qui n'a rien d'accessoire dans la définition même de la pratique.
+
+![Deux barres issues d'une enquête américaine : 16,8 % expriment un désir de relation polyamoureuse et 10,7 % en ont fait l'expérience.](<../../assets/schemas/amour-17-polyamour-mesure.svg> "Le polyamour se distingue de l'infidélité par le consentement informé de tous.")
 
 ### 17.6 Ce que l'histoire longue montre sur l'évolution du sentiment lui-même
 
