@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Pour Lui"
 sujet: "corps masculin"
 chapitres: 38
-mots: 76281
+mots: 76429
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Pour Lui"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Pour Lui
@@ -1612,6 +1612,8 @@ Le paradoxe qui traverse tout ce chapitre, une fois qu'on prend le temps de le v
 
 Ce que recouvrent ces deux confusions : juger un mode de lien masculin à l'aune d'un modèle qui n'est pas le sien.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur la solitude, la valeur des amis et les amitiés masculines, notamment dans [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>), [La valeur des gens : qui est là quand ça va mal](<../1 - Guides/L amitie/21 - La valeur des gens.md>), [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>).
+
 ## Sources vérifiables
 
 - Wright, P. (1982), [Men's friendships, women's friendships and the alleged inferiority of the former](https://link.springer.com/article/10.1007/BF00287670), *Sex Roles* ; vérification du 7 août 2026.
@@ -1723,6 +1725,8 @@ Deux corrections importantes :
 - **Non, ils ne se confient pas les uns aux autres comme tu te confies à tes amies.** Une amitié masculine de quinze ans peut ne contenir aucune conversation approfondie sur la vie intérieure de l'un ou de l'autre. Ce n'est pas de la superficialité, c'est un autre format, décrit en 4.7 et 14.2. Mais c'est un format qui protège mal en cas de coup dur, et c'est tout le problème du chapitre 14. [Le contenu réel des échanges entre hommes, souvent sous-estimé, est documenté dans la littérature sur les amitiés masculines](https://link.springer.com/article/10.1007/BF00287670) (Wright, « Men's friendships, women's friendships and the alleged inferiority of the former », *Sex Roles*, 1982 ; vérification du 7 août 2026).
 
 Comprendre ce format, plutôt que de le juger à l'aune d'un autre, change la lecture qu'on en fait : ce n'est pas un déficit de proximité, c'est une proximité qui se construit et se prouve autrement, par la présence répétée plutôt que par la parole. Les deux formats ont leur utilité propre, et le mieux qui puisse arriver à un homme est d'avoir accès aux deux à la fois, plutôt que d'en être réduit à un seul.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les amitiés d'hommes et sur la trahison entre amis, notamment dans [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>), [Trahisons et jalousies](<../1 - Guides/L amitie/18 - Trahisons et jalousies.md>).
 
 ---
 
@@ -2174,6 +2178,8 @@ Ce chapitre a surtout parlé de charge, de déséquilibre et de limites à poser
 - Comprendre un mécanisme n'est pas excuser un comportement : l'un sert à choisir la bonne approche et à continuer de demander un changement, l'autre glisse en tolérance indéfinie de quelque chose qui n'a jamais été traité, et les deux se ressentent très différemment de l'intérieur alors qu'ils partent de la même compréhension.
 
 Ce que recouvre cette confusion : utiliser la connaissance d'une cause pour justifier de ne rien changer, plutôt que pour ajuster ce qu'on fait ensuite.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les limites et les codes entre amis, notamment dans [Groupes, codes, réciprocité et limites](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>), [L'ami toxique et la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>).
 
 ## Sources vérifiables
 

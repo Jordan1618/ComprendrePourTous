@@ -1,7 +1,7 @@
 ---
 type: "index"
 axe: "sujet"
-mis_a_jour_le: 2026-10-01
+mis_a_jour_le: 2026-11-28
 licence: "CC BY 4.0"
 ---
 
@@ -475,6 +475,33 @@ Ce qui ne dépend ni du sexe ni du genre : la rencontre, l'amour, la vie à deux
 - [Réseaux sociaux et polarisation des personnalités affichées](<../1 - Guides/Psychologie de la personnalite/30 - Reseaux sociaux et polarisation des personnalites.md>)  `société`
 - [L'authenticité : valeur culturelle récente](<../1 - Guides/Psychologie de la personnalite/31 - L authenticite valeur culturelle recente.md>)  `société`
 - [S'accepter, accepter l'autre](<../1 - Guides/Psychologie de la personnalite/32 - S accepter accepter l autre.md>)  `psychologie`
+**L'amitié**
+
+- [Ce qu'est un ami](<../1 - Guides/L amitie/01 - Ce qu est un ami.md>)  `repères`
+- [Le lien dans le cerveau et dans l'évolution](<../1 - Guides/L amitie/02 - Le lien dans le cerveau et l evolution.md>)  `physiologie`
+- [Une histoire de l'amitié et ce qu'en ont dit les philosophes](<../1 - Guides/L amitie/03 - Une histoire de l amitie.md>)  `repères`
+- [Ce que l'amitié fait à la santé](<../1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md>)  `prévention`
+- [Plaire : pourquoi, jusqu'où, vers quoi](<../1 - Guides/L amitie/05 - Plaire pourquoi jusqu ou vers quoi.md>)  `psychologie`
+- [L'enfance : jouer ensemble](<../1 - Guides/L amitie/06 - L enfance jouer ensemble.md>)  `psychologie`
+- [L'adolescence : bande, appartenance, exclusion](<../1 - Guides/L amitie/07 - L adolescence bande appartenance exclusion.md>)  `psychologie`
+- [Après les études : se perdre de vue](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>)  `société`
+- [Se faire des amis à l'âge adulte](<../1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md>)  `pratique`
+- [Vieillir : perdre des amis](<../1 - Guides/L amitie/10 - Vieillir perdre des amis.md>)  `société`
+- [Qui devient ami : proximité, ressemblance, personnalité](<../1 - Guides/L amitie/11 - Qui devient ami.md>)  `psychologie`
+- [Amitié et attachement](<../1 - Guides/L amitie/12 - Amitie et attachement.md>)  `psychologie`
+- [Groupes, codes, réciprocité et limites](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>)  `relation`
+- [Conformisme, statut et hiérarchies](<../1 - Guides/L amitie/14 - Conformisme statut et hierarchies.md>)  `psychologie`
+- [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>)  `société`
+- [Genre, classe, âge : la sociologie de l'amitié](<../1 - Guides/L amitie/16 - Genre classe age la sociologie de l amitie.md>)  `société`
+- [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>)  `relation`
+- [Trahisons et jalousies](<../1 - Guides/L amitie/18 - Trahisons et jalousies.md>)  `psychologie`
+- [L'ami toxique et la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>)  `relation`
+- [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>)  `psychologie`
+- [La valeur des gens : qui est là quand ça va mal](<../1 - Guides/L amitie/21 - La valeur des gens.md>)  `pratique`
+- [Amis et travail](<../1 - Guides/L amitie/22 - Amis et travail.md>)  `relation`
+- [Écrans, distance et communautés en ligne](<../1 - Guides/L amitie/23 - Ecrans distance et communautes en ligne.md>)  `relation`
+- [Quand la vie bouscule le réseau](<../1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md>)  `relation`
+- [Construire ses amitiés : phrases et gestes](<../1 - Guides/L amitie/25 - Construire ses amities.md>)  `pratique`
 
 ## Comment cet index est tenu
 

@@ -48,6 +48,8 @@ Le regard social porté sur le célibat choisi reste, dans la plupart des cas, p
 - Face à un proche célibataire qu'on soupçonne malheureux, posez la question directement plutôt que de présumer une réponse selon son genre ou son âge : « est-ce une situation que tu as choisie ou qui te pèse » donne une information bien plus fiable que n'importe quelle supposition extérieure.
 - Pour évaluer votre propre rapport à la solitude, distinguez le compteur d'heures passées seul du sentiment d'écart entre le lien voulu et le lien obtenu : c'est ce second indicateur, jamais le premier, qui prédit réellement le bien-être.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur la solitude, l'isolement et leurs effets sur la santé, notamment dans [Solitude, retrait et isolement](<../L amitie/20 - Solitude retrait et isolement.md>), [Ce que l'amitié fait à la santé](<../L amitie/04 - Ce que l amitie fait a la sante.md>).
+
 ## Sources vérifiables
 
 - [Loneliness or Solitude: How Are They Different?](https://www.lidsen.com/journals/neurobiology/neurobiology-09-03-297), *OBM Neurobiology* ; vérification du 23 septembre 2026.

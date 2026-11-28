@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Questions et communication"
 sujet: "commun"
 chapitres: 46
-mots: 81194
+mots: 81249
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Questions et communication"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Questions et communication
@@ -2097,6 +2097,8 @@ La plaie laissée ouverte n'est jamais moins douloureuse que la coupure nette, e
 - **Le stonewalling n'est pas toujours un choix froid de punir l'autre par le silence.** C'est souvent, d'abord, un corps qui a atteint son seuil et qui se ferme pour survivre à la tension (28.2).
 - **Le ghosting n'est pas une façon plus douce de rompre.** C'est une façon différente de faire du mal, souvent plus longue à digérer qu'un refus direct (28.1).
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur la rupture amicale, notamment dans [L'ami toxique et la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>).
+
 ## Sources vérifiables
 
 - Le ghosting comme forme d'ostracisme menaçant les besoins psychologiques fondamentaux : recherche sur les stratégies de rupture relationnelle, *Cyberpsychology: Journal of Psychosocial Research on Cyberspace*. https://cyberpsychology.eu/article/view/14691 (vérification du 17 septembre 2026).
@@ -2388,6 +2390,8 @@ La négociation salariale reste l'un des exemples les mieux documentés de commu
 - **Un manager qui écoute n'est pas moins autoritaire pour autant.** L'écoute réelle d'une équipe n'est pas l'antithèse de l'autorité, c'est ce qui rend l'influence managériale plus efficace (33.2).
 - **"Abrasive" ou "trop d'opinions" ne décrit pas un vrai défaut de caractère.** C'est un biais de langage appris, qui associe l'affirmation de soi féminine à un défaut et la même affirmation masculine à une qualité (33.3).
 - **Le déficit d'affirmation individuelle n'explique pas tout l'écart salarial.** Chez les jeunes diplômées de haut niveau, les femmes négocient aujourd'hui autant que les hommes, sans que l'écart se referme, ce qui pointe vers des mécanismes plus structurels (33.5).
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié au travail, notamment dans [Amis et travail](<../1 - Guides/L amitie/22 - Amis et travail.md>).
 
 ## Sources vérifiables
 

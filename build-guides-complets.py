@@ -25,6 +25,7 @@ DOSSIERS = [
     "Les emotions",
     "La rencontre",
     "L amour",
+    "L amitie",
     "Pour Nous",
     "Les nouvelles compositions familiales",
     "Reseaux sociaux",

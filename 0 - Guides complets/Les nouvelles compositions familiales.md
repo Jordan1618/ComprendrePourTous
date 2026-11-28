@@ -7,7 +7,7 @@ mots: 62052
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Les nouvelles compositions familiales"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Les nouvelles compositions familiales

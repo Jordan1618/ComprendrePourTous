@@ -98,6 +98,8 @@ Ce chapitre a surtout parlé de charge, de déséquilibre et de limites à poser
 
 Ce que recouvre cette confusion : utiliser la connaissance d'une cause pour justifier de ne rien changer, plutôt que pour ajuster ce qu'on fait ensuite.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur les limites et les codes entre amis, notamment dans [Groupes, codes, réciprocité et limites](<../L amitie/13 - Groupes codes reciprocite et limites.md>), [L'ami toxique et la rupture amicale](<../L amitie/19 - L ami toxique et la rupture amicale.md>).
+
 ## Sources vérifiables
 
 - Johnson, S. (2004), [The Practice of Emotionally Focused Couple Therapy](https://archive.org/details/practiceofemotio0000john), Routledge ; vérification du 7 août 2026.

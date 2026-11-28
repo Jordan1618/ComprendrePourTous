@@ -61,6 +61,8 @@ Ce mécanisme n'est pas propre aux situations de rupture : il s'étend à l'ense
 
 L'invité fantôme de ce chapitre a une limite qu'il faut nommer : contrairement à un vrai invité, il ne repart jamais de lui-même. C'est toujours l'un des deux membres du couple qui doit, activement, décider de le renvoyer, ce qui suppose d'abord de reconnaître qu'il est là.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié en ligne et à distance, notamment dans [Écrans, distance et communautés en ligne](<../L amitie/23 - Ecrans distance et communautes en ligne.md>).
+
 ## Sources vérifiables
 
 - Roberts, J. A. & David, M. E. (2016), [My Life Has Become a Major Distraction From My Cell Phone](https://kellercenter.hankamer.baylor.edu/news/story/2017/partner-phubbing-how-cell-phones-impact-romantic-partnerships), *Computers in Human Behavior* — phubbing et satisfaction conjugale ; vérification du 13 août 2026.

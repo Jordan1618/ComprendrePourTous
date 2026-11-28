@@ -39,6 +39,8 @@ Le tamis de ce chapitre a une limite qu'il faut nommer : contrairement à un vra
 - Ne présumez jamais qu'une personne en couple ou entourée de sa famille est protégée de la solitude : les facteurs identifiés ici (stigmatisation, deuil, image corporelle, sentiment d'appartenance) peuvent tous coexister avec une présence physique de l'entourage, sans que celle-ci suffise à les neutraliser.
 - Reliez ce chapitre au chapitre 4 sur les maladies invisibles et au chapitre 1 sur l'errance diagnostique : dans les trois cas, le manque de crédit accordé à la souffrance de la personne malade en constitue le moteur principal.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié quand la vie bouscule le réseau et sur l'isolement, notamment dans [Quand la vie bouscule le réseau](<../L amitie/24 - Quand la vie bouscule le reseau.md>), [Solitude, retrait et isolement](<../L amitie/20 - Solitude retrait et isolement.md>).
+
 ## Sources vérifiables
 
 - URevolution, [Why Friends Abandon You During Illness](https://www.urevolution.com/blogs/magazine/chronic-illness-and-friendships) ; vérification du 22 septembre 2026.

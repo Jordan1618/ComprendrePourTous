@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Pour Elle"
 sujet: "corps féminin"
 chapitres: 39
-mots: 84007
+mots: 84154
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Pour Elle"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Pour Elle
@@ -2045,6 +2045,8 @@ Ce n'est jamais une question de volonté personnelle insuffisante à demander de
 
 Ce chapitre a volontairement pris le contre-pied de son équivalent masculin, parce que le mécanisme réel l'exige : là où l'homme du chapitre miroir manque de réseau au sens le plus direct, la femme décrite ici en manque rarement — elle en est le pilier constant, ce qui rend son propre isolement à la fois plus difficile à repérer et plus facile à ignorer, y compris par elle-même. Reconnaître cette différence de mécanisme, plutôt que de plaquer un même diagnostic sur les deux situations, est la condition pour proposer une aide qui corresponde réellement à ce qui manque.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur la solitude, la valeur des amies et les amitiés féminines, notamment dans [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>), [La valeur des gens : qui est là quand ça va mal](<../1 - Guides/L amitie/21 - La valeur des gens.md>), [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>).
+
 ## Sources vérifiables
 
 - [Kinkeeping](https://en.wikipedia.org/wiki/Kinkeeping), concept sociologique développé par Carolyn Rosenthal, 1985 ; vérification du 10 août 2026.
@@ -2244,6 +2246,8 @@ Dernier point, et il compte. Porter en continu le rôle de conciliante, de donne
 Un couple où une personne est en permanence l'aidante et l'autre l'aidé n'est pas un couple, c'est un service — une relation, quelle que soit sa forme, suppose un mouvement dans les deux sens, même s'il ne prend pas la même forme des deux côtés. La réciprocité n'a pas besoin d'être symétrique dans la forme, elle a besoin d'exister. [Préserver sa propre santé émotionnelle est un facteur protecteur documenté chez les proches aidants](https://academic.oup.com/gerontologist/article/30/5/583/564941), et le principe se transpose directement à n'importe quel rôle de soin relationnel prolongé.
 
 Ce dernier point rejoint directement ce qui a été établi au 25.4 ter : une personne qui prend soin de ses propres besoins n'est pas égoïste, elle entretient la seule ressource qui lui permettra de continuer à être présente pour les autres sur la durée, sans s'épuiser complètement au point de ne plus rien pouvoir offrir du tout, à personne. Ce n'est jamais un renoncement à la relation ou à la famille qu'on tient à cœur, ni un manque d'engagement envers elles, c'est une condition concrète de leur tenue dans le temps — et c'est précisément ce que ce chapitre entier a cherché à établir, section après section, mécanisme après mécanisme, du début jusqu'à cette toute dernière ligne.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les limites et les codes entre amies, notamment dans [Groupes, codes, réciprocité et limites](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>), [L'ami toxique et la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>).
 
 ## Sources vérifiables
 
@@ -3316,6 +3320,8 @@ Le silence, l'exclusion et la comparaison de statut ne sont donc pas le signe d'
 Ce que recouvrent ces deux malentendus : confondre la forme particulière que prend un conflit entre femmes avec une hostilité plus grande que celle qui existe ailleurs, sous d'autres formes.
 
 Un dernier repère mérite d'être gardé en tête à travers tout ce chapitre : il permet aussi de mieux reconnaître quand un conflit dépasse ce registre ordinaire pour devenir un vrai comportement de contrôle ou de harcèlement, qui relève alors de la notion [contrôle coercitif](<../2 - Notions/Contrôle coercitif.md>) et de la page [signaux d'alerte](<../3 - Transversal/Signaux d'alerte.md>), pas d'un simple désaccord entre femmes.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les amitiés féminines, la jalousie et la trahison, notamment dans [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>), [Trahisons et jalousies](<../1 - Guides/L amitie/18 - Trahisons et jalousies.md>).
 
 ## Sources vérifiables
 

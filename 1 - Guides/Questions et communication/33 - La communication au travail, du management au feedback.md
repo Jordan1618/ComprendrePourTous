@@ -52,6 +52,8 @@ La négociation salariale reste l'un des exemples les mieux documentés de commu
 - **"Abrasive" ou "trop d'opinions" ne décrit pas un vrai défaut de caractère.** C'est un biais de langage appris, qui associe l'affirmation de soi féminine à un défaut et la même affirmation masculine à une qualité (33.3).
 - **Le déficit d'affirmation individuelle n'explique pas tout l'écart salarial.** Chez les jeunes diplômées de haut niveau, les femmes négocient aujourd'hui autant que les hommes, sans que l'écart se referme, ce qui pointe vers des mécanismes plus structurels (33.5).
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié au travail, notamment dans [Amis et travail](<../L amitie/22 - Amis et travail.md>).
+
 ## Sources vérifiables
 
 - Abandon massif de l'évaluation annuelle au profit du feedback continu : Cappelli & Tavis, « The Performance Management Revolution », *Harvard Business Review*, 2016. https://hbr.org/2016/10/the-performance-management-revolution (vérification du 17 septembre 2026).

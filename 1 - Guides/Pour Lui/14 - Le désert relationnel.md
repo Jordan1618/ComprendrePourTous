@@ -74,6 +74,8 @@ Le paradoxe qui traverse tout ce chapitre, une fois qu'on prend le temps de le v
 
 Ce que recouvrent ces deux confusions : juger un mode de lien masculin à l'aune d'un modèle qui n'est pas le sien.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur la solitude, la valeur des amis et les amitiés masculines, notamment dans [Solitude, retrait et isolement](<../L amitie/20 - Solitude retrait et isolement.md>), [La valeur des gens : qui est là quand ça va mal](<../L amitie/21 - La valeur des gens.md>), [Hommes, femmes et amitié](<../L amitie/15 - Hommes femmes et amitie.md>).
+
 ## Sources vérifiables
 
 - Wright, P. (1982), [Men's friendships, women's friendships and the alleged inferiority of the former](https://link.springer.com/article/10.1007/BF00287670), *Sex Roles* ; vérification du 7 août 2026.

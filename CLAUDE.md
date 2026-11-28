@@ -66,6 +66,16 @@ Pour une tâche volumineuse et indépendante (nouveau guide, passe de nuance sur
 
 - **L'utilisateur n'a pas facilement accès aux fichiers `.md`.** À la fin de chaque génération ou de chaque discussion de travail, **recopier dans la conversation** ce qui a été consigné dans les `.md` : état d'avancement, ce qui reste à faire, décisions prises. Ne jamais renvoyer simplement vers un fichier.
 - **Points d'étape réguliers pendant un chantier long** (écriture d'un guide) : un court message dans la conversation environ toutes les 5 à 10 minutes de travail, ou à chaque étape franchie (chapitre terminé, build, commit). Dire où on en est, ce qui reste, et où on peut s'arrêter. Raison : l'utilisateur n'a pas des tokens illimités et veut décider où s'arrêter.
-- **Guide par guide**, jamais plusieurs en même temps, dans l'ordre de `Ce qu'il faut faire.md` section 7.
-- **Visuels** : chaque guide prévoit des schémas stylisés (SVG, teintes douces, jamais flashy), avec texte alternatif. Détail dans `Redaction2Chapitre`.
+- **Guide par guide**, jamais plusieurs en même temps, dans l'ordre de `Ce qu'il faut faire.md` section 7, **en commençant par L'amitié** (choix de l'utilisateur du 28/11/2026).
+- **Visuels** : chaque guide prévoit des schémas informatifs (SVG, fond sombre, styles variés selon le propos, jamais pastel ni enfantin), avec texte alternatif. Détail dans `Redaction2Chapitre`.
 - **Détails fournis en conversation** : les consigner immédiatement dans le fichier `Chantier - ...` du chantier concerné, pour qu'ils survivent à la compaction de la conversation.
+
+## Régulation des tokens (règle du 28/11/2026)
+
+L'utilisateur n'a pas des tokens illimités : choisir le moyen le moins coûteux qui fait le travail.
+
+- **Script Python d'abord** (comptage de mots, réciprocité des sources, index, liens cassés, build) : aucun modèle.
+- **Haiku** pour les tâches mécaniques courtes ou le formatage ; **Sonnet** pour la recherche de sources et la rédaction (4 à 5 chapitres par agent) ; **Opus** seulement pour un arbitrage sensible, sur accord de l'utilisateur.
+- **Petite tâche = session principale**, sans sous-agent : un agent démarre à froid et relit tout le contexte.
+- **Au plus 3 agents en parallèle**, par vagues, avec un point d'étape à l'utilisateur après chaque vague. Aucun agent ne lance le build, ne commite, ni ne touche à `4 - Sources/`, `2 - Notions/`, aux README ou à `build.py` : la consolidation est centrale.
+- Détail et exemple dans `5 - Notes Internes/Chantier - L amitie.md`.

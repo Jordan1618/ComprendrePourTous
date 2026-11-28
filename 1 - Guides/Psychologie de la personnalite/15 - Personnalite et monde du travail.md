@@ -41,6 +41,8 @@ Le résultat coréen sur l'ouverture n'est pas une anomalie isolée à mettre de
 - Adapter l'environnement de travail plutôt que d'exiger un changement de personnalité : un cadre offrant soutien émotionnel et flexibilité aide les profils fortement névrosés à mieux gérer le stress, tandis qu'une culture valorisant la qualité du travail sans en exiger la perfection allège la pression chez les profils perfectionnistes.
 - Avant de juger un trait « inadapté » chez un collègue, demandez-vous d'abord si c'est le trait ou le poste qui pose problème : un même trait qui nuit dans un contexte peut devenir un atout net une fois la personne repositionnée sur une mission différente.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié entre collègues, notamment dans [Amis et travail](<../L amitie/22 - Amis et travail.md>).
+
 ## Sources vérifiables
 
 - [Big five model personality traits and job burnout: a systematic literature review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9938997/), *BMC Psychology* ; vérification du 23 septembre 2026.

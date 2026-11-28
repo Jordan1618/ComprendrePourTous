@@ -98,6 +98,8 @@ La conversation qui déplace vraiment quelque chose, à froid, tient en deux tem
 
 Il ne dit pas non plus que ces catégories seraient des faits de nature. Ce sont des **outils de langage**. Leur seule vertu est de rendre discutable ce qui, faute de mots, restait un bloc indistinct sur lequel on ne pouvait que trancher par oui ou par non. [Cette réserve méthodologique rejoint la mise en garde des chercheurs en lexicologie comparée contre une hiérarchisation implicite des formes d'amour selon les cultures](https://onlinelibrary.wiley.com/doi/10.1111/jtsb.12158) (Lomas, *Journal for the Theory of Social Behaviour*, 2018 ; vérification du 7 août 2026).
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur ce qu'est un ami et l'histoire de l'amitié, notamment dans [Ce qu'est un ami](<../L amitie/01 - Ce qu est un ami.md>), [Une histoire de l'amitié et ce qu'en ont dit les philosophes](<../L amitie/03 - Une histoire de l amitie.md>).
+
 ## Sources vérifiables
 
 - Lomas, T. (2018), [The Flavours of Love: A Cross-Cultural Lexical Analysis](https://onlinelibrary.wiley.com/doi/10.1111/jtsb.12158), *Journal for the Theory of Social Behaviour* — diversité lexicale de l'amour selon les langues ; vérification du 7 août 2026.

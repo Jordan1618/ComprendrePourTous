@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Psychologie de la personnalité"
 sujet: "commun"
 chapitres: 32
-mots: 49853
+mots: 49965
 verifie_le: 2026-09-28
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Psychologie de la personnalite"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Psychologie de la personnalité
@@ -661,6 +661,8 @@ Le regard social porté sur le célibat choisi reste, dans la plupart des cas, p
 - Face à un proche célibataire qu'on soupçonne malheureux, posez la question directement plutôt que de présumer une réponse selon son genre ou son âge : « est-ce une situation que tu as choisie ou qui te pèse » donne une information bien plus fiable que n'importe quelle supposition extérieure.
 - Pour évaluer votre propre rapport à la solitude, distinguez le compteur d'heures passées seul du sentiment d'écart entre le lien voulu et le lien obtenu : c'est ce second indicateur, jamais le premier, qui prédit réellement le bien-être.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur la solitude, l'isolement et leurs effets sur la santé, notamment dans [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>), [Ce que l'amitié fait à la santé](<../1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md>).
+
 ## Sources vérifiables
 
 - [Loneliness or Solitude: How Are They Different?](https://www.lidsen.com/journals/neurobiology/neurobiology-09-03-297), *OBM Neurobiology* ; vérification du 23 septembre 2026.
@@ -747,6 +749,8 @@ Le résultat coréen sur l'ouverture n'est pas une anomalie isolée à mettre de
 - Pour quelqu'un en position de responsable, retenir que l'extraversion aide à créer du lien, mais que c'est la qualité réelle de la relation d'accompagnement, pas le trait de personnalité en lui-même, qui détermine l'effet sur la satisfaction et la performance de l'équipe.
 - Adapter l'environnement de travail plutôt que d'exiger un changement de personnalité : un cadre offrant soutien émotionnel et flexibilité aide les profils fortement névrosés à mieux gérer le stress, tandis qu'une culture valorisant la qualité du travail sans en exiger la perfection allège la pression chez les profils perfectionnistes.
 - Avant de juger un trait « inadapté » chez un collègue, demandez-vous d'abord si c'est le trait ou le poste qui pose problème : un même trait qui nuit dans un contexte peut devenir un atout net une fois la personne repositionnée sur une mission différente.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié entre collègues, notamment dans [Amis et travail](<../1 - Guides/L amitie/22 - Amis et travail.md>).
 
 ## Sources vérifiables
 
@@ -1015,6 +1019,8 @@ Un écart documenté et, dans la plupart des cas, asymétrique entre hommes et f
 - Dans une amitié entre un homme et une femme, garder à l'esprit, dans la plupart des cas et sans généraliser à toute situation individuelle, une asymétrie documentée de l'attirance ressentie, plus fréquemment rapportée du côté masculin : la nommer ouvertement évite les malentendus plutôt que de laisser l'ambiguïté s'installer.
 - Avant de renoncer à une amitié mixte par crainte de l'ambiguïté, comparer les deux chiffres : 6 % y trouvent un bénéfice contre 32 % un coût, mais ça laisse tout de même la majorité des personnes concernées sans problème particulier à signaler.
 - Face à une amitié qui semble reposer sur une ressemblance totale, cherchez plutôt sur quels traits précis elle repose réellement : dans la plupart des cas, c'est l'extraversion ou l'ouverture qui a créé le lien, pas une similarité de fond sur l'ensemble de la personnalité.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur qui devient ami et sur l'attachement, notamment dans [Qui devient ami : proximité, ressemblance, personnalité](<../1 - Guides/L amitie/11 - Qui devient ami.md>), [Amitié et attachement](<../1 - Guides/L amitie/12 - Amitie et attachement.md>).
 
 ## Sources vérifiables
 

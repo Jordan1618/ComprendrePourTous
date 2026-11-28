@@ -74,6 +74,8 @@ Ce n'est jamais une question de volonté personnelle insuffisante à demander de
 
 Ce chapitre a volontairement pris le contre-pied de son équivalent masculin, parce que le mécanisme réel l'exige : là où l'homme du chapitre miroir manque de réseau au sens le plus direct, la femme décrite ici en manque rarement — elle en est le pilier constant, ce qui rend son propre isolement à la fois plus difficile à repérer et plus facile à ignorer, y compris par elle-même. Reconnaître cette différence de mécanisme, plutôt que de plaquer un même diagnostic sur les deux situations, est la condition pour proposer une aide qui corresponde réellement à ce qui manque.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur la solitude, la valeur des amies et les amitiés féminines, notamment dans [Solitude, retrait et isolement](<../L amitie/20 - Solitude retrait et isolement.md>), [La valeur des gens : qui est là quand ça va mal](<../L amitie/21 - La valeur des gens.md>), [Hommes, femmes et amitié](<../L amitie/15 - Hommes femmes et amitie.md>).
+
 ## Sources vérifiables
 
 - [Kinkeeping](https://en.wikipedia.org/wiki/Kinkeeping), concept sociologique développé par Carolyn Rosenthal, 1985 ; vérification du 10 août 2026.

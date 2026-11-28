@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Maladie grave et handicap"
 sujet: "commun"
 chapitres: 32
-mots: 34247
+mots: 34294
 verifie_le: 2026-09-22
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Maladie grave et handicap"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Maladie grave et handicap
@@ -680,6 +680,8 @@ Le tamis de ce chapitre a une limite qu'il faut nommer : contrairement à un vra
 - Traitez la solitude d'une personne malade chronique comme un enjeu de santé à part entière, au même titre que sa condition médicale primaire, et pas comme une simple tristesse annexe : la comparaison au tabagisme donne une mesure concrète de l'enjeu.
 - Ne présumez jamais qu'une personne en couple ou entourée de sa famille est protégée de la solitude : les facteurs identifiés ici (stigmatisation, deuil, image corporelle, sentiment d'appartenance) peuvent tous coexister avec une présence physique de l'entourage, sans que celle-ci suffise à les neutraliser.
 - Reliez ce chapitre au chapitre 4 sur les maladies invisibles et au chapitre 1 sur l'errance diagnostique : dans les trois cas, le manque de crédit accordé à la souffrance de la personne malade en constitue le moteur principal.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié quand la vie bouscule le réseau et sur l'isolement, notamment dans [Quand la vie bouscule le réseau](<../1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md>), [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>).
 
 ## Sources vérifiables
 

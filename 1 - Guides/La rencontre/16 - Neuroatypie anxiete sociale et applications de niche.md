@@ -72,6 +72,8 @@ Il ne dit pas que la neuroatypie ou l'anxiété sociale sont des obstacles à su
 
 Les styles d'attachement, qui interagissent avec l'anxiété sociale sans s'y réduire, sont développés au chapitre 2 de ce guide. La question plus large de la santé mentale et des usages détournés du numérique est traitée dans [Usages détournés : deuil, santé mentale, mouvements sociaux](<../Reseaux sociaux/19 - Usages detournes deuil sante mentale mouvements sociaux.md>) du guide Réseaux sociaux.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur la neurodivergence et l'amitié, notamment dans [Quand la vie bouscule le réseau](<../L amitie/24 - Quand la vie bouscule le reseau.md>).
+
 ## Sources vérifiables
 
 - Strunz, S. et coll. (2017), [Romantic Relationships and Relationship Satisfaction Among Adults With Asperger Syndrome and High-Functioning Autism](https://onlinelibrary.wiley.com/doi/abs/10.1002/jclp.22319), *Journal of Clinical Psychology* (vérification du 18 septembre 2026).

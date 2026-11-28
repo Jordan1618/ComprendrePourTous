@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Pour Nous"
 sujet: "commun"
 chapitres: 25
-mots: 44619
+mots: 44695
 verifie_le: 2026-09-28
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Pour Nous"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Pour Nous
@@ -920,6 +920,8 @@ La question qui suit : **« lesquelles de ces règles est-ce qu'on garde parce q
 - Ne remplacez pas une norme par une autre. Le fait que d'autres sociétés fassent autrement n'indique pas ce que vous devez faire.
 - Rendez explicites les règles que vous gardez. Une règle choisie et dite protège ; une règle supposée se découvre en conflit.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié et l'amour, et sur le grand âge, notamment dans [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>), [Vieillir : perdre des amis](<../1 - Guides/L amitie/10 - Vieillir perdre des amis.md>).
+
 ---
 
 ## 12. Le corps du lien : neurobiologie et hormones du couple dans la durée
@@ -1567,6 +1569,8 @@ La membrane de ce chapitre a une limite qu'il faut nommer : contrairement à une
 - Intégrez régulièrement une expérience nouvelle partagée, un voyage, une activité inédite, dans la vie du couple : l'effet sur la satisfaction et le désir est documenté, pas seulement anecdotique.
 - Cultivez consciemment un cercle social partagé, sans pour autant renoncer aux amitiés individuelles de chacun, et n'attendez jamais des amitiés extérieures qu'elles comblent un manque réel dans la relation de couple elle-même.
 - En télétravail à deux, délimitez des frontières explicites entre le temps de travail et le temps de couple, plutôt que de laisser les sollicitations professionnelles s'infiltrer en continu dans l'espace commun.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les amis du couple et la jalousie, notamment dans [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>).
 
 ## Sources vérifiables
 

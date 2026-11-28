@@ -82,6 +82,8 @@ La cicatrice de ce chapitre a une limite qu'il faut nommer en le refermant : con
 
 Le deuil en tant que tel, indépendamment de la question de la rencontre ultérieure, est développé dans [Le deuil](<../Pour Nous/10 - Le deuil.md>) du guide Pour Nous. La question du couple à travers les âges de la vie, au-delà de la seule phase de rencontre, est traitée dans [Le couple à travers les âges](<../Pour Nous/11 - Le couple a travers les ages.md>) du même guide.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur les amitiés qui se perdent et le grand âge, notamment dans [Après les études : se perdre de vue](<../L amitie/08 - Apres les etudes se perdre de vue.md>), [Vieillir : perdre des amis](<../L amitie/10 - Vieillir perdre des amis.md>).
+
 ## Sources vérifiables
 
 - Insee (2023), [Bilan démographique, nuptialité](https://www.insee.fr/fr/statistiques/7746162?sommaire=7746197) (vérification du 18 septembre 2026).

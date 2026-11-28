@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Réseaux sociaux"
 sujet: "commun"
 chapitres: 20
-mots: 30315
+mots: 30348
 verifie_le: 2026-09-17
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Reseaux sociaux"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Réseaux sociaux
@@ -395,6 +395,8 @@ Ce mécanisme n'est pas propre aux situations de rupture : il s'étend à l'ense
 - En cas de phubbing répété subi, le nommer factuellement plutôt que de laisser le ressentiment s'accumuler : "quand tu regardes ton téléphone pendant qu'on se parle, je me sens moins important pour toi à cet instant" plutôt qu'un reproche global.
 
 L'invité fantôme de ce chapitre a une limite qu'il faut nommer : contrairement à un vrai invité, il ne repart jamais de lui-même. C'est toujours l'un des deux membres du couple qui doit, activement, décider de le renvoyer, ce qui suppose d'abord de reconnaître qu'il est là.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié en ligne et à distance, notamment dans [Écrans, distance et communautés en ligne](<../1 - Guides/L amitie/23 - Ecrans distance et communautes en ligne.md>).
 
 ## Sources vérifiables
 

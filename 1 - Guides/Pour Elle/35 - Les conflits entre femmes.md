@@ -86,6 +86,8 @@ Ce que recouvrent ces deux malentendus : confondre la forme particulière que pr
 
 Un dernier repère mérite d'être gardé en tête à travers tout ce chapitre : il permet aussi de mieux reconnaître quand un conflit dépasse ce registre ordinaire pour devenir un vrai comportement de contrôle ou de harcèlement, qui relève alors de la notion [contrôle coercitif](<../../2 - Notions/Contrôle coercitif.md>) et de la page [signaux d'alerte](<../../3 - Transversal/Signaux d'alerte.md>), pas d'un simple désaccord entre femmes.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur les amitiés féminines, la jalousie et la trahison, notamment dans [Hommes, femmes et amitié](<../L amitie/15 - Hommes femmes et amitie.md>), [Trahisons et jalousies](<../L amitie/18 - Trahisons et jalousies.md>).
+
 ## Sources vérifiables
 
 - Crick, N. & Grotpeter, J. (1995), [Relational Aggression, Gender, and Social-Psychological Adjustment](https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8624.1995.tb00900.x), *Child Development* ; vérification du 16 septembre 2026.

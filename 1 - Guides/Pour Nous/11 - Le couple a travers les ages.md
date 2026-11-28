@@ -82,3 +82,6 @@ La question qui suit : **« lesquelles de ces règles est-ce qu'on garde parce q
 - Écrivez vos normes séparément avant de les comparer. À l'oral, on s'aligne sans s'en rendre compte.
 - Ne remplacez pas une norme par une autre. Le fait que d'autres sociétés fassent autrement n'indique pas ce que vous devez faire.
 - Rendez explicites les règles que vous gardez. Une règle choisie et dite protège ; une règle supposée se découvre en conflit.
+
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié et l'amour, et sur le grand âge, notamment dans [Amitié et amour : continuité et frontières](<../L amitie/17 - Amitie et amour.md>), [Vieillir : perdre des amis](<../L amitie/10 - Vieillir perdre des amis.md>).
+

@@ -74,6 +74,8 @@ La formulation qui aide à ne pas transformer ça en reproche : **« est-ce que 
 - Ne minimisez pas le bore-out sous prétexte qu'il ressemble à un problème de riche : l'ennui chronique et la perte de sens ont un coût psychologique réel, documenté, comparable à celui de la surcharge.
 - Cherchez activement à nommer le travail émotionnel invisible d'un proche ou d'un collègue plutôt que d'attendre qu'il ou elle s'en plaigne : la reconnaissance explicite en atténue directement le coût.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur l'amitié au travail et la réciprocité, notamment dans [Amis et travail](<../L amitie/22 - Amis et travail.md>), [Groupes, codes, réciprocité et limites](<../L amitie/13 - Groupes codes reciprocite et limites.md>).
+
 ## Sources vérifiables
 
 - [Hochschild, *The Managed Heart: Commercialization of Human Feeling*, University of California Press, 1983](https://archive.org/details/managedheart00arli) — définition et coût du travail émotionnel (vérification du 14 août 2026).

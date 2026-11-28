@@ -67,3 +67,6 @@ Le collectif de patients et de proches réuni autour de la question de la dépen
 - Face à une jalousie qui pousse à vérifier, contrôler ou surveiller, distinguer le ressenti, légitime à exprimer, du comportement, qui ne l'est pas systématiquement : voir la notion [Désir spontané et désir réactif](<../../2 - Notions/Désir spontané et désir réactif.md>) pour un exemple voisin de distinction entre ce qu'on ressent et ce qu'on décide d'en faire.
 - Une intensité amoureuse qui empêche de fonctionner (travail, sommeil, autres relations) mérite un avis professionnel, pas seulement de la patience.
 - Ne pas chercher à guérir un attachement désorganisé ou évitant chez l'autre en se rendant indispensable ou en redoublant de preuves d'amour : ce sont des schémas construits sur des années, qui se retravaillent le plus souvent en thérapie, pas par le dévouement d'un partenaire, aussi sincère soit-il.
+
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur la jalousie entre amis et l'attachement, notamment dans [Trahisons et jalousies](<../L amitie/18 - Trahisons et jalousies.md>), [Amitié et attachement](<../L amitie/12 - Amitie et attachement.md>).
+

@@ -7,7 +7,7 @@ mots: 24836
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Le sommeil"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Le sommeil

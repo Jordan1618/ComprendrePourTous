@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "La rencontre"
 sujet: "commun"
 chapitres: 28
-mots: 47790
+mots: 47922
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/La rencontre"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # La rencontre
@@ -747,6 +747,8 @@ Le filtre à café de ce chapitre a une limite qu'il faut nommer avant de le ref
 
 Le rôle du réseau social numérique dans la formation et la dissolution des liens amoureux est développé plus en détail dans le chapitre [Ce que ça change dans le couple et les liens réels](<../1 - Guides/Reseaux sociaux/06 - Ce que ca change dans le couple et les liens reels.md>) du guide Réseaux sociaux. La construction de la proximité au sein du couple une fois formé, au-delà de la seule homogamie initiale, est traitée dans [Décider et construire ensemble](<../1 - Guides/Pour Nous/05 - Decider et construire ensemble.md>) du guide Pour Nous.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur se faire des amis adulte et sur la ressemblance, notamment dans [Se faire des amis à l'âge adulte](<../1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md>), [Qui devient ami : proximité, ressemblance, personnalité](<../1 - Guides/L amitie/11 - Qui devient ami.md>).
+
 ## Sources vérifiables
 
 - Kalmijn, M. (1998), [Intermarriage and Homogamy: Causes, Patterns, Trends](https://www.annualreviews.org/content/journals/10.1146/annurev.soc.24.1.395), *Annual Review of Sociology* (vérification du 18 septembre 2026).
@@ -981,6 +983,8 @@ La cicatrice de ce chapitre a une limite qu'il faut nommer en le refermant : con
 
 Le deuil en tant que tel, indépendamment de la question de la rencontre ultérieure, est développé dans [Le deuil](<../1 - Guides/Pour Nous/10 - Le deuil.md>) du guide Pour Nous. La question du couple à travers les âges de la vie, au-delà de la seule phase de rencontre, est traitée dans [Le couple à travers les âges](<../1 - Guides/Pour Nous/11 - Le couple a travers les ages.md>) du même guide.
 
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur les amitiés qui se perdent et le grand âge, notamment dans [Après les études : se perdre de vue](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>), [Vieillir : perdre des amis](<../1 - Guides/L amitie/10 - Vieillir perdre des amis.md>).
+
 ## Sources vérifiables
 
 - Insee (2023), [Bilan démographique, nuptialité](https://www.insee.fr/fr/statistiques/7746162?sommaire=7746197) (vérification du 18 septembre 2026).
@@ -1213,6 +1217,8 @@ Il ne dit pas que la neuroatypie ou l'anxiété sociale sont des obstacles à su
 ### 16.7 Renvois croisés
 
 Les styles d'attachement, qui interagissent avec l'anxiété sociale sans s'y réduire, sont développés au chapitre 2 de ce guide. La question plus large de la santé mentale et des usages détournés du numérique est traitée dans [Usages détournés : deuil, santé mentale, mouvements sociaux](<../1 - Guides/Reseaux sociaux/19 - Usages detournes deuil sante mentale mouvements sociaux.md>) du guide Réseaux sociaux.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur la neurodivergence et l'amitié, notamment dans [Quand la vie bouscule le réseau](<../1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md>).
 
 ## Sources vérifiables
 

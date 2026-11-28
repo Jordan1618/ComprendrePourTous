@@ -63,6 +63,8 @@ La membrane de ce chapitre a une limite qu'il faut nommer : contrairement à une
 - Cultivez consciemment un cercle social partagé, sans pour autant renoncer aux amitiés individuelles de chacun, et n'attendez jamais des amitiés extérieures qu'elles comblent un manque réel dans la relation de couple elle-même.
 - En télétravail à deux, délimitez des frontières explicites entre le temps de travail et le temps de couple, plutôt que de laisser les sollicitations professionnelles s'infiltrer en continu dans l'espace commun.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur les amis du couple et la jalousie, notamment dans [Amitié et amour : continuité et frontières](<../L amitie/17 - Amitie et amour.md>).
+
 ## Sources vérifiables
 
 - [How Social Media is Perceived to Affect Romantic Relationships](https://digitalcommons.lindenwood.edu/cgi/viewcontent.cgi?article=1026&context=psych_journals) ; vérification du 28 septembre 2026.

@@ -43,6 +43,8 @@ Un écart documenté et, dans la plupart des cas, asymétrique entre hommes et f
 - Avant de renoncer à une amitié mixte par crainte de l'ambiguïté, comparer les deux chiffres : 6 % y trouvent un bénéfice contre 32 % un coût, mais ça laisse tout de même la majorité des personnes concernées sans problème particulier à signaler.
 - Face à une amitié qui semble reposer sur une ressemblance totale, cherchez plutôt sur quels traits précis elle repose réellement : dans la plupart des cas, c'est l'extraversion ou l'ouverture qui a créé le lien, pas une similarité de fond sur l'ensemble de la personnalité.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur qui devient ami et sur l'attachement, notamment dans [Qui devient ami : proximité, ressemblance, personnalité](<../L amitie/11 - Qui devient ami.md>), [Amitié et attachement](<../L amitie/12 - Amitie et attachement.md>).
+
 ## Sources vérifiables
 
 - [Similar neural responses predict friendship](https://pmc.ncbi.nlm.nih.gov/articles/PMC5790806/), *PMC* ; vérification du 23 septembre 2026.

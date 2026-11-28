@@ -1,7 +1,7 @@
 ---
 type: "index"
 axe: "angle"
-mis_a_jour_le: 2026-10-01
+mis_a_jour_le: 2026-11-28
 licence: "CC BY 4.0"
 ---
 
@@ -65,6 +65,7 @@ Comment le corps fonctionne concrètement, mécanisme par mécanisme.
 - [Personnalité, santé physique et longévité](<../1 - Guides/Psychologie de la personnalite/14 - Personnalite sante physique et longevite.md>)  `commun` · Psychologie de la personnalité
 - [Transmission familiale des traits, rôle de la fratrie](<../1 - Guides/Psychologie de la personnalite/23 - Transmission familiale et fratrie.md>)  `famille` · Psychologie de la personnalité
 - [Famille, enfants et tempérament](<../1 - Guides/Psychologie de la personnalite/24 - Famille enfants et temperament.md>)  `famille` · Psychologie de la personnalité
+- [Le lien dans le cerveau et dans l'évolution](<../1 - Guides/L amitie/02 - Le lien dans le cerveau et l evolution.md>)  `commun` · L'amitié
 
 ## Psychologie
 
@@ -142,6 +143,14 @@ Comment le fonctionnement mental se construit, et ce qui le fait dérailler.
 - [Le changement de personnalité à l'âge adulte](<../1 - Guides/Psychologie de la personnalite/26 - Le changement de personnalite a l age adulte.md>)  `commun` · Psychologie de la personnalité
 - [Le masque social : la persona](<../1 - Guides/Psychologie de la personnalite/28 - Le masque social la persona.md>)  `commun` · Psychologie de la personnalité
 - [S'accepter, accepter l'autre](<../1 - Guides/Psychologie de la personnalite/32 - S accepter accepter l autre.md>)  `commun` · Psychologie de la personnalité
+- [Plaire : pourquoi, jusqu'où, vers quoi](<../1 - Guides/L amitie/05 - Plaire pourquoi jusqu ou vers quoi.md>)  `commun` · L'amitié
+- [L'enfance : jouer ensemble](<../1 - Guides/L amitie/06 - L enfance jouer ensemble.md>)  `commun` · L'amitié
+- [L'adolescence : bande, appartenance, exclusion](<../1 - Guides/L amitie/07 - L adolescence bande appartenance exclusion.md>)  `commun` · L'amitié
+- [Qui devient ami : proximité, ressemblance, personnalité](<../1 - Guides/L amitie/11 - Qui devient ami.md>)  `commun` · L'amitié
+- [Amitié et attachement](<../1 - Guides/L amitie/12 - Amitie et attachement.md>)  `commun` · L'amitié
+- [Conformisme, statut et hiérarchies](<../1 - Guides/L amitie/14 - Conformisme statut et hierarchies.md>)  `commun` · L'amitié
+- [Trahisons et jalousies](<../1 - Guides/L amitie/18 - Trahisons et jalousies.md>)  `commun` · L'amitié
+- [Solitude, retrait et isolement](<../1 - Guides/L amitie/20 - Solitude retrait et isolement.md>)  `commun` · L'amitié
 
 ## Prévention
 
@@ -197,6 +206,7 @@ Dépistage, protection, risque réel contre risque perçu.
 - [Soins palliatifs et fin de vie](<../1 - Guides/Maladie grave et handicap/24 - Soins palliatifs et fin de vie.md>)  `commun` · Maladie grave et handicap
 - [Les tests populaires passés au crible : MBTI et autres](<../1 - Guides/Psychologie de la personnalite/04 - Les tests populaires passes au crible.md>)  `commun` · Psychologie de la personnalité
 - [Les tests de personnalité en entreprise : validité et éthique](<../1 - Guides/Psychologie de la personnalite/16 - Les tests de personnalite en entreprise.md>)  `commun` · Psychologie de la personnalité
+- [Ce que l'amitié fait à la santé](<../1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md>)  `commun` · L'amitié
 
 ## Relation
 
@@ -273,6 +283,12 @@ Ce que ça change concrètement quand on est deux.
 - [Personnalité et couple : compatibilité, complémentarité](<../1 - Guides/Psychologie de la personnalite/20 - Personnalite et couple.md>)  `couple` · Psychologie de la personnalité
 - [Personnalité et amitié, y compris amitiés hommes-femmes](<../1 - Guides/Psychologie de la personnalite/21 - Personnalite et amitie.md>)  `commun` · Psychologie de la personnalité
 - [Personnalité et séduction : perçue vs réelle](<../1 - Guides/Psychologie de la personnalite/22 - Personnalite et seduction.md>)  `commun` · Psychologie de la personnalité
+- [Groupes, codes, réciprocité et limites](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>)  `commun` · L'amitié
+- [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>)  `commun` · L'amitié
+- [L'ami toxique et la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>)  `commun` · L'amitié
+- [Amis et travail](<../1 - Guides/L amitie/22 - Amis et travail.md>)  `commun` · L'amitié
+- [Écrans, distance et communautés en ligne](<../1 - Guides/L amitie/23 - Ecrans distance et communautes en ligne.md>)  `commun` · L'amitié
+- [Quand la vie bouscule le réseau](<../1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md>)  `commun` · L'amitié
 
 ## Pratique
 
@@ -342,6 +358,9 @@ Quoi faire, concrètement, avec des formulations et des gestes précis.
 - [Fatigue chronique et gestion de l'énergie](<../1 - Guides/Maladie grave et handicap/21 - Fatigue chronique et gestion de l energie.md>)  `commun` · Maladie grave et handicap
 - [Sport adapté, voyager et loisirs accessibles](<../1 - Guides/Maladie grave et handicap/31 - Sport adapte voyager et loisirs accessibles.md>)  `commun` · Maladie grave et handicap
 - [Personnalité et monde du travail : profils, burn-out, leadership](<../1 - Guides/Psychologie de la personnalite/15 - Personnalite et monde du travail.md>)  `commun` · Psychologie de la personnalité
+- [Se faire des amis à l'âge adulte](<../1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md>)  `commun` · L'amitié
+- [La valeur des gens : qui est là quand ça va mal](<../1 - Guides/L amitie/21 - La valeur des gens.md>)  `commun` · L'amitié
+- [Construire ses amitiés : phrases et gestes](<../1 - Guides/L amitie/25 - Construire ses amities.md>)  `commun` · L'amitié
 
 ## Repères
 
@@ -422,6 +441,8 @@ Chiffres, glossaires, sources, ressources : de quoi vérifier et aller plus loin
 - [Histoire et représentation culturelle du handicap](<../1 - Guides/Maladie grave et handicap/11 - Histoire et representation culturelle du handicap.md>)  `commun` · Maladie grave et handicap
 - [Droits, luttes et associations de patients](<../1 - Guides/Maladie grave et handicap/28 - Droits luttes et associations de patients.md>)  `commun` · Maladie grave et handicap
 - [Histoire des typologies : des humeurs d'Hippocrate aux pseudosciences modernes](<../1 - Guides/Psychologie de la personnalite/02 - Histoire des typologies.md>)  `commun` · Psychologie de la personnalité
+- [Ce qu'est un ami](<../1 - Guides/L amitie/01 - Ce qu est un ami.md>)  `commun` · L'amitié
+- [Une histoire de l'amitié et ce qu'en ont dit les philosophes](<../1 - Guides/L amitie/03 - Une histoire de l amitie.md>)  `commun` · L'amitié
 
 ## Angles non répertoriés
 
@@ -470,5 +491,9 @@ Ces chapitres portent un angle absent de la liste officielle. Soit l'angle est �
 - [Personnalité dans la fiction et la culture populaire](<../1 - Guides/Psychologie de la personnalite/29 - Personnalite dans la fiction et la culture populaire.md>)  `société` · Psychologie de la personnalité
 - [Réseaux sociaux et polarisation des personnalités affichées](<../1 - Guides/Psychologie de la personnalite/30 - Reseaux sociaux et polarisation des personnalites.md>)  `société` · Psychologie de la personnalité
 - [L'authenticité : valeur culturelle récente](<../1 - Guides/Psychologie de la personnalite/31 - L authenticite valeur culturelle recente.md>)  `société` · Psychologie de la personnalité
+- [Après les études : se perdre de vue](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>)  `société` · L'amitié
+- [Vieillir : perdre des amis](<../1 - Guides/L amitie/10 - Vieillir perdre des amis.md>)  `société` · L'amitié
+- [Hommes, femmes et amitié](<../1 - Guides/L amitie/15 - Hommes femmes et amitie.md>)  `société` · L'amitié
+- [Genre, classe, âge : la sociologie de l'amitié](<../1 - Guides/L amitie/16 - Genre classe age la sociologie de l amitie.md>)  `société` · L'amitié
 
 Retour à [l'accueil de Comprendre pour tous](<../README.md>).

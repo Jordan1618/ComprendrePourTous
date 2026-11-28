@@ -91,6 +91,8 @@ Un couple où une personne est en permanence l'aidante et l'autre l'aidé n'est 
 
 Ce dernier point rejoint directement ce qui a été établi au 25.4 ter : une personne qui prend soin de ses propres besoins n'est pas égoïste, elle entretient la seule ressource qui lui permettra de continuer à être présente pour les autres sur la durée, sans s'épuiser complètement au point de ne plus rien pouvoir offrir du tout, à personne. Ce n'est jamais un renoncement à la relation ou à la famille qu'on tient à cœur, ni un manque d'engagement envers elles, c'est une condition concrète de leur tenue dans le temps — et c'est précisément ce que ce chapitre entier a cherché à établir, section après section, mécanisme après mécanisme, du début jusqu'à cette toute dernière ligne.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur les limites et les codes entre amies, notamment dans [Groupes, codes, réciprocité et limites](<../L amitie/13 - Groupes codes reciprocite et limites.md>), [L'ami toxique et la rupture amicale](<../L amitie/19 - L ami toxique et la rupture amicale.md>).
+
 ## Sources vérifiables
 
 - Johnson, [*The Practice of Emotionally Focused Couple Therapy: Creating Connection*](https://www.routledge.com/The-Practice-of-Emotionally-Focused-Couple-Therapy-Creating-Connection/Johnson/p/book/9780815348016), Routledge, 2004 ; vérification du 10 août 2026.

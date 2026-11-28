@@ -75,7 +75,7 @@ Fait le 18/09/2026 : guide passé de 11 à 25 chapitres (12 296 → 31 686 mots)
 
 ## 7. Dix nouveaux guides validés (27/11/2026)
 
-Issus de `Liste2Guides` puis du brief de l'utilisateur ; le détail complet (exemples, nuances, contraintes) est dans `Chantier - Nouveaux guides (brief du 27-11-2026).md`. Chaque guide passe par l'élicitation de `Faiseur2Guide`, un guide à la fois, avec un point d'étape régulier. Plan validé par l'utilisateur le 27/11/2026.
+Issus de `Liste2Guides` puis du brief de l'utilisateur ; le détail complet (exemples, nuances, contraintes) est dans `Chantier - Nouveaux guides (brief du 27-11-2026).md`. Chaque guide passe par l'élicitation de `Faiseur2Guide`, un guide à la fois, avec un point d'étape régulier. Plan validé par l'utilisateur le 27/11/2026. **Ordre modifié le 28/11/2026 : l'utilisateur veut commencer par le guide 7 (L'amitié), jugé le plus intéressant ; les autres suivent dans l'ordre du tableau.**
 
 | # | Guide | Statut | Famille | Renvois à poser | Sources |
 |---|---|---|---|---|---|

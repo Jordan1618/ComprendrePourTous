@@ -83,6 +83,7 @@ GUIDE_ORDER = [
     "Les emotions",
     "La rencontre",
     "L amour",
+    "L amitie",
     "Pour Nous",
     "Les nouvelles compositions familiales",
     "Reseaux sociaux",
@@ -103,6 +104,7 @@ FULL_GUIDE_ORDER = [
     "Les émotions",
     "La rencontre",
     "L'amour",
+    "L'amitié",
     "Pour Nous",
     "Les nouvelles compositions familiales",
     "Réseaux sociaux",
@@ -141,7 +143,7 @@ SECTION_HUE = {
 # sourdes. Ajouter un guide = l'ajouter a la liste de sa famille.
 FAMILIES = [
     ("couple", "Couple et rencontre", 14,
-     ["pour-elle", "pour-lui", "pour-nous", "l-amour", "la-rencontre"]),
+     ["pour-elle", "pour-lui", "pour-nous", "l-amour", "la-rencontre", "l-amitie"]),
     ("esprit", "Paroles, émotions et esprit", 238,
      ["questions-et-communication", "les-emotions", "psychologie-de-la-personnalite"]),
     ("corps", "Corps et santé", 188,

@@ -3,11 +3,11 @@ type: "guide-complet"
 guide: "Les émotions"
 sujet: "commun"
 chapitres: 20
-mots: 47490
+mots: 47529
 verifie_le: 2026-09-15
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Les emotions"
-genere_le: 2026-10-01
+genere_le: 2026-11-28
 ---
 
 # Les émotions
@@ -1404,6 +1404,8 @@ La formulation qui aide à ne pas transformer ça en reproche : **« est-ce que 
 - Ne confondez pas burn-out et simple fatigue : le premier touche trois dimensions distinctes — épuisement, cynisme, perte d'accomplissement — et demande un accompagnement adapté, pas seulement du repos.
 - Ne minimisez pas le bore-out sous prétexte qu'il ressemble à un problème de riche : l'ennui chronique et la perte de sens ont un coût psychologique réel, documenté, comparable à celui de la surcharge.
 - Cherchez activement à nommer le travail émotionnel invisible d'un proche ou d'un collègue plutôt que d'attendre qu'il ou elle s'en plaigne : la reconnaissance explicite en atténue directement le coût.
+
+**Pour aller plus loin** : le guide [L'amitié](<../1 - Guides/L amitie/README.md>) revient sur l'amitié au travail et la réciprocité, notamment dans [Amis et travail](<../1 - Guides/L amitie/22 - Amis et travail.md>), [Groupes, codes, réciprocité et limites](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>).
 
 ## Sources vérifiables
 

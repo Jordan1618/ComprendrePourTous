@@ -73,6 +73,8 @@ Le filtre à café de ce chapitre a une limite qu'il faut nommer avant de le ref
 
 Le rôle du réseau social numérique dans la formation et la dissolution des liens amoureux est développé plus en détail dans le chapitre [Ce que ça change dans le couple et les liens réels](<../Reseaux sociaux/06 - Ce que ca change dans le couple et les liens reels.md>) du guide Réseaux sociaux. La construction de la proximité au sein du couple une fois formé, au-delà de la seule homogamie initiale, est traitée dans [Décider et construire ensemble](<../Pour Nous/05 - Decider et construire ensemble.md>) du guide Pour Nous.
 
+**Pour aller plus loin** : le guide [L'amitié](<../L amitie/README.md>) revient sur se faire des amis adulte et sur la ressemblance, notamment dans [Se faire des amis à l'âge adulte](<../L amitie/09 - Se faire des amis a l age adulte.md>), [Qui devient ami : proximité, ressemblance, personnalité](<../L amitie/11 - Qui devient ami.md>).
+
 ## Sources vérifiables
 
 - Kalmijn, M. (1998), [Intermarriage and Homogamy: Causes, Patterns, Trends](https://www.annualreviews.org/content/journals/10.1146/annurev.soc.24.1.395), *Annual Review of Sociology* (vérification du 18 septembre 2026).
