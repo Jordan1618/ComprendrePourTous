@@ -10,6 +10,8 @@ licence: "CC BY 4.0"
 
 # Syphilis : la grande oubliée qui revient en force
 
+![Frise en trois étapes : syphilis primaire avec chancre, secondaire avec éruption cutanée, tertiaire avec atteintes cardiovasculaire et neurologique.](<../../assets/schemas/ist-03-trois-stades.svg> "Le chancre qui disparaît n'est pas une guérison : la maladie passe au stade suivant.")
+
 ### 3.1 Une infection en trois actes
 
 La syphilis ("Treponema pallidum") évolue en stades bien définis si elle n'est pas traitée :
@@ -20,6 +22,8 @@ La syphilis ("Treponema pallidum") évolue en stades bien définis si elle n'est
 [Cette évolution en trois stades, avec des phases de latence entre chacun, est la description clinique de référence de la maladie](https://pubmed.ncbi.nlm.nih.gov/29022569/) (Peeling et coll., *Nature Reviews Disease Primers*, 2017 ; vérification du 8 août 2026).
 
 Imagine la syphilis comme un signal d'alarme qui sonne une fois puis s'éteint tout seul, alors que le feu couve toujours derrière, le chancre qui disparaît n'est pas une guérison, c'est juste que le corps est passé à la phase suivante.
+
+![Deux barres : le taux de notification de la syphilis en Europe a augmenté de 34 % entre 2021 et 2022, et de 41 % depuis 2018.](<../../assets/schemas/ist-03-hausse-europe.svg> "Le taux de notification de la syphilis grimpe en Europe.")
 
 ### 3.2 Pourquoi elle revient
 

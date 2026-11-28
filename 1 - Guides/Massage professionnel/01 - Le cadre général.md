@@ -36,6 +36,8 @@ Le drapage mérite un mot à part, parce qu'il est souvent réduit à une simple
 
 Le chapitre 20 approfondit ce sujet du consentement dans le cadre spécifiquement professionnel, au-delà des principes de base posés ici : comment le vérifier tout au long d'une séance, et comment réagir face à une situation où il semble se déliter.
 
+![Un tronc se divise en trois branches : massage thérapeutique réservé aux masseurs-kinésithérapeutes, massage bien-être encadré par des chartes, geste personnel entre proches.](<../../assets/schemas/massage-01-cadres.svg> "Ce qu'on a le droit de faire dépend du cadre, pas seulement du geste.")
+
 ### 1.3 Le cadre légal en France, en bref
 
 À date du 21 juillet 2026, la distinction légale est claire et vaut la peine d'être connue :
@@ -44,6 +46,8 @@ Le chapitre 20 approfondit ce sujet du consentement dans le cadre spécifiquemen
 - Ce que tu feras chez toi, entre proches ou avec ta partenaire, relève du geste personnel et affectif, pas d'un acte professionnel réglementé. Mais les principes de sécurité (chapitre 9) restent valables, peu importe le cadre.
 
 Le chapitre 16 détaille ce cadre légal bien au-delà de ce résumé : le statut réel de la profession non réglementée, et surtout la ligne précise, souvent mal connue, entre massage bien-être et prestation à caractère sexuel.
+
+![Quatre cercles emboîtés, du plus large au plus petit : avant le rendez-vous, l'installation, le consentement, le geste technique.](<../../assets/schemas/massage-01-cercles.svg> "Le geste technique est le cœur d'un ensemble que le cadre entoure.")
 
 ### 1.4 Pourquoi l'installation compte autant que la technique
 

@@ -50,6 +50,8 @@ C'est là que l'image du chantier reprend tout son sens : deux équipes qui camp
 
 **La question qui fait passer des positions aux intérêts** : « qu'est-ce que tu protèges, exactement, en demandant ça ? » [C'est l'apport central de la méthode de négociation développée au Harvard Negotiation Project](https://www2.hawaii.edu/~barkai/HO/GTY.pdf) (Fisher & Ury, *Getting to Yes*, Houghton Mifflin, 1981 ; vérification du 7 août 2026).
 
+![Deux positions opposées sur le logement, dont les intérêts se rejoignent dans un logement commun avec une pièce individuelle.](<../../assets/schemas/pournous-05-positions.svg> "Les intérêts sont conciliables même quand les positions s'opposent.")
+
 ### 5.4 Décider quand l'un des deux a peur
 
 Une appréhension n'est pas un veto, et elle n'est pas non plus un détail à surmonter. Trois principes utiles.
@@ -61,6 +63,8 @@ Une appréhension n'est pas un veto, et elle n'est pas non plus un détail à su
 **Le point de contrôle daté.** Décider maintenant qu'on refera le point à une date précise évite les deux écueils symétriques : décider dans l'urgence, ou repousser indéfiniment. [Prévoir explicitement les conditions de sortie d'une décision est documenté comme un facteur qui réduit l'anxiété décisionnelle](https://www.prospectivepsych.org/sites/default/files/pictures/Gollwitzer_Implementation-intentions-1999.pdf) (Gollwitzer, « Implementation intentions: strong effects of simple plans », *American Psychologist*, 1999 ; vérification du 7 août 2026).
 
 Ces trois principes se combinent dans la pratique plus qu'ils ne s'appliquent séparément. Un couple qui hésite à emménager peut, par exemple, décider d'un essai de trois mois (fractionnement), avec la clause explicite que chacun garde son bail en cours pendant cette période (réversibilité), et une discussion fixée dans le calendrier au terme des trois mois plutôt qu'attendue au hasard d'un désaccord (point de contrôle daté). Aucun de ces trois éléments seuls ne suffit à désamorcer une peur ; ensemble, ils transforment une décision qui semblait être un saut dans le vide en une suite d'étapes dont chacune reste petite.
+
+![Frise en trois jalons : un essai de trois mois, chacun garde son bail, une discussion datée au terme.](<../../assets/schemas/pournous-05-essai.svg> "Trois principes combinés transforment un saut dans le vide en étapes.")
 
 ### 5.5 Écrire, même entre personnes qui s'aiment
 

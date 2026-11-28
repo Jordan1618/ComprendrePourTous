@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Comprendre pourquoi les IST restent aujourd'hui plus taboues que d'autres maladies chroniques demande de remonter le fil de leur histoire : la honte qui les entoure n'est pas une réaction spontanée, elle s'est construite, épisode après épisode.
 
+![Frise en six jalons : 1495 épidémie de Naples, 1910 Salvarsan, 1940 pénicilline, 1987 Act Up, 1996 trithérapie, 2017 film 120 battements par minute.](<../../assets/schemas/ist-15-reperes.svg> "Six repères de l'histoire de la syphilis et du sida.")
+
 ### 15.1 La grande vérole : une épidémie qu'on a nommée d'après l'ennemi du moment
 
 La syphilis offre le premier exemple documenté d'un réflexe qui allait se répéter pendant des siècles : attribuer une maladie honteuse à l'étranger plutôt qu'à soi-même. [Lorsqu'une épidémie de cette nouvelle et terrible maladie éclate en 1495 parmi les soldats de Charles VIII lors de l'invasion de Naples, les Français l'appellent "la maladie napolitaine", tandis que les Anglais et les Italiens la nomment "la maladie française" ou "la vérole française", chaque nation la baptisant du nom d'un pays voisin plutôt que du sien](https://jmvh.org/article/syphilis-its-early-history-and-treatment-until-penicillin-and-the-debate-on-its-origins/) (histoire de la syphilis et de son traitement jusqu'à la pénicilline, *Journal of Military and Veterans' Health* ; vérification du 16 septembre 2026).
@@ -29,6 +31,8 @@ C'est dans ce contexte de silence institutionnel que naît, en 1987 à New York,
 En France, le mouvement équivalent, Act Up-Paris, mène le même combat dans les années 1990. [Le film "120 battements par minute", réalisé par Robin Campillo et sorti en 2017, retrace l'action d'Act Up-Paris au début des années 1990 pour combattre l'indifférence générale face à l'épidémie de sida, alors que le VIH ravage la communauté homosexuelle ; le film obtient le Grand Prix du jury et le prix FIPRESCI au Festival de Cannes 2017, six César en 2018, et dépasse 850 000 entrées en France](https://fr.wikipedia.org/wiki/120_Battements_par_minute) (Wikipédia, fiche du film ; vérification du 16 septembre 2026). Le titre du film, qui fait référence à un tempo de musique house plutôt qu'à un rythme cardiaque, évoque volontairement une époque à la fois festive et anxieuse, exactement à l'image de ce que vivait la communauté concernée.
 
 👁️ **Vu de l'autre côté** Une génération née après la trithérapie efficace, disponible depuis 1996, perçoit souvent le sida comme un chapitre historique clos, une crise réglée depuis longtemps. Ce que les survivants de cette période, et les militants qui l'ont traversée, ne disent pas toujours à voix haute face à cette lecture : la maladie a été vaincue médicalement bien avant que la honte qui l'accompagnait ne le soit socialement, et cette dette-là n'a jamais été soldée, seulement recouverte par le temps.
+
+![Diagramme de Venn : la syphilis et le sida ont en commun d'avoir été traités comme un marqueur moral avant d'être traités comme une maladie.](<../../assets/schemas/ist-15-syphilis-sida.svg> "Dans les deux cas, la morale a précédé la médecine.")
 
 ### 15.3 Ce que cette histoire explique encore aujourd'hui
 

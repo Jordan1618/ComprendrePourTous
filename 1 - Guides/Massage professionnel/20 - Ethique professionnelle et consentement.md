@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un garde-frontière ne décide jamais, une fois pour toutes au premier contrôle, que tel voyageur peut désormais franchir n'importe quel poste sans nouvelle vérification : chaque passage se recontrôle, même pour quelqu'un de déjà connu. Le consentement en cadre professionnel fonctionne sur ce même principe de poste-frontière répété : rien ne se vérifie une fois pour toutes, tout se revérifie à chaque geste, à chaque séance. Le chapitre 11 traite du consentement dans le cadre du couple. Celui-ci traite d'un cadre différent, tout aussi central : la relation professionnelle entre un praticien et un client, où le consentement se construit et se vérifie autrement.
 
+![Cycle de quatre étapes : annoncer la zone, toucher, vérifier le ressenti, revérifier au geste suivant.](<../../assets/schemas/massage-20-poste.svg> "Rien ne se vérifie une fois pour toutes.")
+
 ### 20.1 Le consentement en cadre professionnel n'est jamais acquis une fois pour toutes
 
 Un client qui a réservé et payé une séance n'a pas, de ce seul fait, donné un consentement global et permanent à tout ce que la séance pourrait comporter. Le consentement professionnel se vérifie au fil de la séance, zone par zone, geste par geste, exactement comme le principe déjà posé au chapitre 11 pour le cadre du couple, mais avec une dimension supplémentaire propre au cadre professionnel : l'asymétrie de position entre le praticien, en position d'autorité technique, et le client, souvent allongé, dévêtu, en position de vulnérabilité.
@@ -28,6 +30,8 @@ Le chapitre 16.2 a posé la ligne légale entre massage bien-être et prestation
 - Nommer le cadre clairement et calmement dès le premier signal ambigu ("cette séance reste un massage bien-être, je m'arrête là"), plutôt que d'ignorer la situation en espérant qu'elle se résolve d'elle-même.
 - Mettre fin à une séance en cas d'insistance après un cadrage clair, sans culpabilité : protéger son propre cadre professionnel n'est jamais un manque de professionnalisme, c'en est au contraire une composante essentielle.
 - Consigner par écrit un incident significatif, utile en cas de récidive du même client ou de besoin ultérieur de justifier une décision (refus d'un futur rendez-vous, par exemple).
+
+![Trois étapes : nommer le cadre calmement, mettre fin à la séance en cas d'insistance, consigner l'incident.](<../../assets/schemas/massage-20-ambigu.svg> "Protéger son cadre est une composante du professionnalisme.")
 
 ### 20.3 La charge émotionnelle propre aux métiers du contact physique répété
 

@@ -20,6 +20,8 @@ Elles sont **peu réversibles** — un enfant ne se défait pas, un déménageme
 
 D'où une règle qui traverse ce chapitre : sur ces sujets, **l'absence de décision est une décision**, celle de rester sur le quai, et elle est prise par défaut au détriment de celui pour qui le train part le premier. [Le caractère peu réversible de ces décisions et leur sensibilité au facteur temps sont bien documentés en psychologie de la décision, notamment sur les choix à fenêtre limitée](https://gwern.net/doc/psychology/2002-gilbert.pdf) (Gilbert & Ebert, « Decisions and revisions: the affective forecasting of changeable outcomes », *Journal of Personality and Social Psychology*, 2002 ; vérification du 7 août 2026).
 
+![Trois satellites autour des projets de vie : peu réversibles, asymétriques, datés.](<../../assets/schemas/pournous-08-caracteres.svg> "Ne pas décider, c'est décider de rester sur le quai.")
+
 ### 8.2 L'enfant : le train qui a l'horaire le plus strict
 
 Elle est souvent réduite à une question binaire — tu en veux ou pas — posée trop tard et trop frontalement.
@@ -39,6 +41,8 @@ Elle est souvent réduite à une question binaire — tu en veux ou pas — pos�
 **Ne pas décider n'est pas rester neutre.** Sur ces trois sujets à fenêtre limitée, laisser filer le temps sans choisir revient à choisir par défaut, généralement au détriment de celui des deux pour qui l'horloge tourne le plus vite. Le silence n'est jamais une option sans coût ici.
 
 **Un accord immédiat n'est pas toujours un vrai accord.** Sur une décision de cette ampleur, un oui donné en quelques secondes cache souvent un renoncement plutôt qu'une adhésion réelle, ce que développe la fin de ce chapitre.
+
+![Une racine, quatre branches : en vouloir, avec cette personne, maintenant, à quelles conditions.](<../../assets/schemas/pournous-08-quatre-questions.svg> "Séparer les questions évite de casser des couples pour rien.")
 
 ### 8.3 Le lieu : ce qu'on sous-estime
 

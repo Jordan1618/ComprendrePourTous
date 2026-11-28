@@ -28,6 +28,8 @@ C'est le fait historique le plus contre-intuitif. Pendant l'essentiel de l'histo
 
 La conséquence est développée dans [L'amour](<../L amour/README.md>), chapitre 6 : un couple fondé sur un sentiment est plus désirable et plus fragile qu'un couple fondé sur l'économie, puisque la disparition du sentiment dissout la raison d'être. Ce n'est pas que les gens sauraient moins s'engager qu'avant : c'est que le critère a changé. [Stephanie Coontz a montré que l'idée d'un mariage fondé sur l'amour s'impose en Occident à partir de la fin du XVIIIe siècle](https://search.worldcat.org/title/marriage-a-history-from-obedience-to-intimacy-or-how-love-conquered-marriage/oclc/57422388) (Coontz, *Marriage, a History*, Viking, 2005 ; vérification du 7 août 2026).
 
+![Frise : alliances et patrimoine longtemps, amour comme critère dès la fin du XVIIIe siècle, généralisé au XXe, 1965 en France.](<../../assets/schemas/pournous-11-mariage.svg> "Le critère du mariage a changé, pas la capacité à s'engager.")
+
 ### 11.3 La diversité des formes
 
 Un rappel factuel, sans exotisme et sans idéalisation.
@@ -55,6 +57,8 @@ Trois transformations, très récentes à l'échelle historique, qui expliquent 
 **L'allongement de la durée.** Un mariage « à vie » n'engageait pas la même durée quand l'espérance de vie était bien plus courte. Rester ensemble cinquante ou soixante ans est une situation historiquement inédite, dont personne n'a hérité le mode d'emploi. [En France, la loi du 13 juillet 1965 a permis pour la première fois à une femme mariée d'exercer une profession et d'ouvrir un compte bancaire sans l'autorisation de son mari](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000503950/) (loi n° 65-570 du 13 juillet 1965 ; vérification du 7 août 2026).
 
 Ces trois transformations se sont produites en l'espace d'une ou deux générations, ce qui est extrêmement court à l'échelle de l'histoire du mariage. Concrètement, cela signifie qu'une personne née avant 1965 en France a pu voir, au cours de sa propre vie d'adulte, le passage d'un cadre où sa mère ne pouvait pas ouvrir de compte en banque sans autorisation à un cadre où sa fille négocie à égalité juridique la répartition du travail domestique. Aucune norme intermédiaire stable n'a eu le temps de s'installer entre les deux, ce qui explique en partie pourquoi tant de couples se retrouvent à improviser des règles que ni leurs parents ni la loi ne leur ont vraiment transmises.
+
+![Trois satellites : autonomie économique des femmes, maîtrise de la fécondité, allongement de la durée.](<../../assets/schemas/pournous-11-changements.svg> "Aucune norme stable n'a eu le temps de s'installer entre les deux cadres.")
 
 ### 11.5 Ce que ça change pour vous, concrètement : réajuster le costume plutôt que le porter tel quel
 

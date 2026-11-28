@@ -12,9 +12,13 @@ licence: "CC BY 4.0"
 
 Chaque film a sa bande originale, composée pour amplifier ce qui se passe à l'écran, jamais pour décrire fidèlement une vie ordinaire. La plupart des couples grandissent avec une bande-son culturelle du même genre, composée par le cinéma, la musique et les stéréotypes ambiants, sans l'avoir choisie ni même toujours remarquée. Ce chapitre écoute cette bande-son piste par piste : ce qu'elle amplifie à tort, ce qu'un couple peut composer lui-même, et ce qu'un vieux disque rayé continue de faire tourner en boucle sans que personne ne l'ait remis en question.
 
+![Cinq satellites : comédies romantiques, musique, loisirs partagés, vieux couple, cuisiner à deux.](<../../assets/schemas/pournous-23-bande-son.svg> "Ce qu'un couple n'écrit pas, il l'hérite par défaut.")
+
 ### 23.1 Ce que les comédies romantiques cultivent vraiment : la piste la plus écoutée, la moins fidèle
 
 Une étude s'appuie sur la théorie de la cultivation, un cadre qui avance qu'une exposition répétée à des représentations idéalisées finit, avec le temps, par façonner les croyances des spectateurs sur ce qu'est une relation normale. [Cette étude montre qu'une consommation intensive de comédies romantiques peut créer de faux schémas sur ce que serait une relation idéale, et donc de fausses attentes sur ce à quoi on aurait droit dans sa propre vie amoureuse, ces films laissant fréquemment de côté des dimensions essentielles comme l'importance de la communication, le respect mutuel et la croissance personnelle](https://olemiss.edu/news/2024/07/romantic-movies-perception/index.html) (« Romance Media Could Alter Perceptions of Relationships, Study Says », Université du Mississippi ; vérification du 28 septembre 2026). Un résultat plus fin de cette même étude nuance la théorie plutôt que de la confirmer telle quelle : contrairement à ce qu'elle prédisait initialement, la quantité brute de médias consommés prédit moins bien les attentes irréalistes sur les relations amoureuses que le genre de média consommé. Ce n'est donc pas regarder beaucoup de films qui pose problème, mais regarder spécifiquement un genre qui présente une image très étroite de ce qu'est une relation.
+
+![Trois étapes : exposition répétée à un genre, faux schémas, fausses attentes.](<../../assets/schemas/pournous-23-cultivation.svg> "C'est le genre consommé, plus que la quantité, qui compte.")
 
 ### 23.2 La musique : la piste que le couple compose lui-même
 

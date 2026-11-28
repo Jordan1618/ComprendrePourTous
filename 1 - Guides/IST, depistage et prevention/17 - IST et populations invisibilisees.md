@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un rétroviseur bien réglé laisse toujours un angle mort quelque part, une zone que le conducteur ne voit jamais sans tourner la tête. Les messages de prévention contre les IST fonctionnent sur ce même principe : ils couvrent un large champ, mais laissent dans l'angle mort deux populations bien réelles, chacune pour des raisons différentes. Les hommes ayant des rapports sexuels avec des hommes, sur-représentés dans certaines IST sans que le dépistage suive toujours, et les personnes âgées, dont la vie sexuelle reste un impensé presque total des politiques de prévention.
 
+![Constellation : au centre des taux d'IST plus élevés chez les hommes ayant des rapports avec des hommes, autour cinq facteurs : accueil clinique, couverture santé, stress minoritaire, prévention, éducation sexuelle.](<../../assets/schemas/ist-17-hsh-freins.svg> "Plusieurs facteurs convergent, la biologie n'explique pas tout.")
+
 ### 17.1 Le premier angle mort : les hommes ayant des rapports avec des hommes
 
 Les recommandations médicales sont, sur ce point, sans ambiguïté et strictement pratiques. [Les hommes ayant des rapports sexuels avec des hommes doivent bénéficier d'un dépistage régulier du VIH, des hépatites B et C, de la gonorrhée, de la chlamydia et de la syphilis, avec une vaccination proposée contre les hépatites A et B ainsi que contre le papillomavirus](https://www.aafp.org/afp/2024/0400/preventive-care-men-who-have-sex-with-men) (American Academy of Family Physicians, recommandations de soins préventifs ; vérification du 16 septembre 2026). [Les IST qui touchent de façon disproportionnée cette population incluent le VIH, le cancer anal lié au HPV et la syphilis, avec des disparités additionnelles en santé mentale, risque suicidaire, accès aux soins et état de santé perçu](https://www.aafp.org/afp/2024/0400/preventive-care-men-who-have-sex-with-men) (vérification du 16 septembre 2026).
@@ -21,6 +23,8 @@ Ce n'est pas un hasard biologique isolé : [les freins à l'accès aux soins inc
 **Bons réflexes.**
 - Pour un homme ayant des rapports avec des hommes, viser un rythme de dépistage plus rapproché (tous les trois à six mois en cas de partenaires multiples) plutôt que le rythme annuel généralement suffisant en population générale.
 - Chercher, si possible, un praticien ou un centre réputé pour son accueil sans jugement : la qualité de cet accueil influence directement la régularité réelle du suivi dans la durée, davantage qu'une simple recommandation théorique.
+
+![Barres : entre 2010 et 2019, hausse de 383 % pour la gonorrhée, 200 % pour la chlamydia et 92 % pour le VIH chez les 55 ans et plus aux États-Unis.](<../../assets/schemas/ist-17-seniors.svg> "Les IST progressent chez les seniors, une population oubliée de la prévention.")
 
 ### 17.2 Le second angle mort : les personnes âgées, une population sexuellement active que la prévention oublie
 

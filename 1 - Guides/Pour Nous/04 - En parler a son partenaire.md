@@ -30,6 +30,8 @@ Trois choses, et les décider évite l'essentiel des dérapages.
 
 **L'objectif.** Cherchez-vous à être compris, ou à obtenir un changement concret ? Les deux sont valables, mais ce ne sont pas les mêmes conversations, et l'ambiguïté sur ce point crée de la frustration des deux côtés. [Le choix du moment et du cadre d'une conversation difficile influence directement le niveau d'activation physiologique des deux interlocuteurs](https://archive.org/details/scienceoftrustem0000gott) (Gottman, *The Science of Trust*, Norton, 2011 ; vérification du 7 août 2026).
 
+![Trois satellites autour de « Avant de parler » : le moment, le périmètre, l'objectif.](<../../assets/schemas/pournous-04-avant-de-parler.svg> "Décider ces trois points évite l'essentiel des dérapages.")
+
 ### 4.3 Les formulations, par situation : les pages de la notice
 
 **Pour annoncer sans tout dire.**
@@ -49,6 +51,8 @@ Une phrase courte, décidée à froid : « J'ai besoin de vingt minutes. Je revi
 
 **Pour l'intimité, quand elle est concernée.**
 « Il y a des moments où je pars ailleurs pendant qu'on est ensemble. Ce n'est ni toi ni le désir. Si tu le remarques, tu peux me demander si je suis là — sans que ça devienne un sujet. » [Ces formulations reprennent le principe de la communication non violente : décrire un fait et un besoin plutôt que d'évaluer ou d'exiger](https://search.worldcat.org/title/Nonviolent-communication-:-a-language-of-life/oclc/52312674) (Rosenberg, *Nonviolent Communication: A Language of Life*, PuddleDancer Press, 2003 ; vérification du 7 août 2026).
+
+![Quatre étapes : annoncer la conversation, nommer le déclencheur, donner une action concrète, reprendre à froid.](<../../assets/schemas/pournous-04-conversation.svg> "Annoncer, nommer, demander, reprendre : la notice d'un trauma dans le couple.")
 
 ### 4.4 Ce que le partenaire peut dire, et ne pas dire
 

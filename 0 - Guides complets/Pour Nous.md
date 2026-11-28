@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Pour Nous"
 sujet: "commun"
 chapitres: 25
-mots: 44695
+mots: 45990
 verifie_le: 2026-09-28
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Pour Nous"
@@ -82,6 +82,8 @@ Après un événement traumatique, ce circuit peut rester durablement plus réac
 
 **Le figement existe autant que la fuite ou le combat.** La sidération — se figer, se déconnecter, ne plus rien sentir — est une réponse physiologique documentée, pas un consentement ni de la passivité. C'est un point essentiel, notamment pour comprendre les situations d'agression. [L'exposition prolongée à l'activation du système de stress use l'organisme par un mécanisme que Bruce McEwen a nommé la charge allostatique](https://pubmed.ncbi.nlm.nih.gov/9629234/) (McEwen, « Stress, adaptation, and disease: allostasis and allostatic load », *Annals of the New York Academy of Sciences*, 1998 ; vérification du 7 août 2026).
 
+![Quatre étapes de gauche à droite : l'amygdale détecte la menace, l'axe du stress libère adrénaline et cortisol, le cœur et la respiration s'accélèrent, le cortex préfrontal faiblit.](<../assets/schemas/pournous-01-cascade.svg> "Face à un danger, la réflexion passe après l'alarme.")
+
 ### 1.3 La mémoire du corps
 
 Une des caractéristiques les plus déroutantes du trauma est que le souvenir n'est pas stocké comme un souvenir ordinaire.
@@ -103,6 +105,8 @@ Le mot s'est banalisé au point de désigner presque n'importe quel désagrémen
 **Avoir vécu un événement traumatique n'est pas la même chose que développer un trouble durable.** [La résilience est la réponse la plus fréquente à un événement potentiellement traumatique : George Bonanno l'a montré sur plusieurs cohortes exposées à des pertes et des événements violents](https://www.tc.columbia.edu/faculty/gab38/faculty-profile/files/americanPsychologist.pdf) (Bonanno, « Loss, trauma, and human resilience », *American Psychologist*, 2004 ; vérification du 7 août 2026). Dans la plupart des cas, l'alarme finit par se recalibrer avec le temps ou un accompagnement adapté ; un événement grave ne condamne pas systématiquement à vivre avec une séquelle.
 
 **Expliquer n'est pas excuser.** Un trauma explique une réaction ; il n'autorise pas un comportement blessant envers un partenaire. La différence entre les deux est traitée au chapitre 5, et elle recouvre les deux malentendus précédents : le mot ne doit ni être dilué par confort de langage, ni brandi comme un totem qui rendrait une réaction incontestable.
+
+![Trois cercles emboîtés : les épreuves difficiles, les événements potentiellement traumatiques, la séquelle traumatique durable.](<../assets/schemas/pournous-01-epreuves.svg> "Toute épreuve n'est pas un trauma, et tout événement traumatique ne laisse pas une séquelle.")
 
 ### 1.5 Recalibrer l'alarme : ce qui change réellement le seuil
 
@@ -149,6 +153,8 @@ En couple, ces deux stratégies produisent des malentendus caractéristiques. L'
 
 **Avoir raison de son ressenti n'est pas avoir raison sur la boucle.** Chaque partenaire perçoit correctement sa propre réaction ; aucun des deux ne voit, depuis sa place, le cycle entier qu'ils fabriquent à deux. C'est cette dernière confusion qui entretient le plus longtemps le cercle vicieux décrit plus loin dans ce chapitre.
 
+![Deux ensembles qui se recouvrent : l'hypervigilance et l'évitement, réunis par la même quête de sécurité.](<../assets/schemas/pournous-02-strategies.svg> "Deux réglages opposés, souvent chez la même personne.")
+
 ### 2.2 Les manifestations concrètes
 
 Ce que les partenaires décrivent le plus souvent, formulé du point de vue de celui qui observe.
@@ -178,6 +184,8 @@ La personne traumatisée cherche la sécurité. Elle la cherche par des moyens q
 Chacun se voit comme réagissant à l'autre. Aucun des deux ne voit la boucle. Et surtout : **chacun a raison de son point de vue**, ce qui rend la discussion insoluble tant qu'on reste sur les intentions.
 
 La sortie ne passe pas par la recherche du responsable. Elle passe par la description de la boucle elle-même — les deux personnes se plaçant du même côté, face au mécanisme. Ce cycle correspond au [schéma demande-retrait](<../2 - Notions/Schéma demande-retrait.md>), [l'un des mieux répliqués de la recherche sur le couple](https://www.researchgate.net/publication/20941551_Gender_and_Social_Structure_in_the_DemandWithdraw_Pattern_of_Marital_Conflict) (Christensen & Heavey, « Gender and social structure in the demand/withdraw pattern of marital conflict », *Journal of Personality and Social Psychology*, 1990 ; vérification du 7 août 2026).
+
+![Cycle de cinq étapes : la personne cherche la sécurité en vérifiant, le partenaire se sent suspecté, il s'éloigne, la distance ressemble au danger guetté, l'alarme monte.](<../assets/schemas/pournous-02-boucle.svg> "Chacun croit réagir à l'autre et personne ne voit la boucle.")
 
 ### 2.4 Ce qui aide, et ce qui n'aide pas
 
@@ -244,6 +252,8 @@ Les antidépresseurs de type ISRS ont une place documentée, notamment quand une
 
 Un effet indésirable a une importance particulière dans un guide sur le couple : les ISRS entraînent fréquemment une baisse de la libido et des difficultés orgasmiques. Cet effet est réel, fréquent, et souvent non anticipé. Il se discute avec le prescripteur — il existe des ajustements — et il ne doit jamais conduire à un arrêt brutal du traitement. [Une revue Cochrane a comparé les antidépresseurs au trouble de stress post-traumatique et conclu à un bénéfice modeste, inférieur à celui des psychothérapies centrées sur le trauma](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/pharmacotherapy-for-posttraumatic-stress-disorder-systematic-review-and-metaanalysis/596AAEA74F5BA470727289799ED63BEF) (Hoskins et al., « Pharmacotherapy for post-traumatic stress disorder », *British Journal of Psychiatry*, 2015 ; vérification du 7 août 2026).
 
+![Une racine, trois branches : première intention, appoint, à écarter.](<../assets/schemas/pournous-03-prises-en-charge.svg> "Les recommandations placent la psychothérapie en premier.")
+
 ### 3.4 Comment s'y retrouver en pratique, en France : choisir le bon guide de route
 
 **Les titres.** « Psychologue » et « psychiatre » sont des titres protégés. Le psychiatre est médecin, peut prescrire, et ses consultations sont remboursées. « Psychothérapeute » est un titre réglementé depuis 2010. En revanche, **« psychopraticien », « coach » et la plupart des appellations voisines ne correspondent à aucun cadre légal**, et n'importe qui peut les employer.
@@ -259,6 +269,8 @@ Un effet indésirable a une importance particulière dans un guide sur le couple
 **Une méthode dont le mécanisme reste débattu n'est pas une méthode non prouvée.** C'est le cas de l'EMDR, cité plus haut : on discute encore de la façon dont elle agit, pas du fait qu'elle agit, ce qui est établi par de nombreux essais contrôlés. Rejeter une approche efficace parce qu'on ne comprend pas totalement son mécanisme prive d'un itinéraire pourtant vérifié.
 
 **Se sentir mieux tout de suite n'est pas la même chose qu'une méthode efficace.** Certaines approches non validées procurent un soulagement immédiat, par la simple attention reçue, sans effet durable sur le fond du trouble. C'est ce qui rend les raccourcis non vérifiés de la section suivante si difficiles à repérer de l'intérieur.
+
+![Quatre niveaux du plus au moins encadré : psychiatre, psychologue, psychothérapeute, puis psychopraticien et coach sans cadre légal.](<../assets/schemas/pournous-03-titres.svg> "Un titre qui sonne sérieux n'est pas forcément protégé.")
 
 ### 3.5 Ce qui ne fonctionne pas, ou pas comme on le croit : les raccourcis qui mènent à une impasse
 
@@ -309,6 +321,8 @@ Trois choses, et les décider évite l'essentiel des dérapages.
 
 **L'objectif.** Cherchez-vous à être compris, ou à obtenir un changement concret ? Les deux sont valables, mais ce ne sont pas les mêmes conversations, et l'ambiguïté sur ce point crée de la frustration des deux côtés. [Le choix du moment et du cadre d'une conversation difficile influence directement le niveau d'activation physiologique des deux interlocuteurs](https://archive.org/details/scienceoftrustem0000gott) (Gottman, *The Science of Trust*, Norton, 2011 ; vérification du 7 août 2026).
 
+![Trois satellites autour de « Avant de parler » : le moment, le périmètre, l'objectif.](<../assets/schemas/pournous-04-avant-de-parler.svg> "Décider ces trois points évite l'essentiel des dérapages.")
+
 ### 4.3 Les formulations, par situation : les pages de la notice
 
 **Pour annoncer sans tout dire.**
@@ -328,6 +342,8 @@ Une phrase courte, décidée à froid : « J'ai besoin de vingt minutes. Je revi
 
 **Pour l'intimité, quand elle est concernée.**
 « Il y a des moments où je pars ailleurs pendant qu'on est ensemble. Ce n'est ni toi ni le désir. Si tu le remarques, tu peux me demander si je suis là — sans que ça devienne un sujet. » [Ces formulations reprennent le principe de la communication non violente : décrire un fait et un besoin plutôt que d'évaluer ou d'exiger](https://search.worldcat.org/title/Nonviolent-communication-:-a-language-of-life/oclc/52312674) (Rosenberg, *Nonviolent Communication: A Language of Life*, PuddleDancer Press, 2003 ; vérification du 7 août 2026).
+
+![Quatre étapes : annoncer la conversation, nommer le déclencheur, donner une action concrète, reprendre à froid.](<../assets/schemas/pournous-04-conversation.svg> "Annoncer, nommer, demander, reprendre : la notice d'un trauma dans le couple.")
 
 ### 4.4 Ce que le partenaire peut dire, et ne pas dire
 
@@ -408,6 +424,8 @@ C'est là que l'image du chantier reprend tout son sens : deux équipes qui camp
 
 **La question qui fait passer des positions aux intérêts** : « qu'est-ce que tu protèges, exactement, en demandant ça ? » [C'est l'apport central de la méthode de négociation développée au Harvard Negotiation Project](https://www2.hawaii.edu/~barkai/HO/GTY.pdf) (Fisher & Ury, *Getting to Yes*, Houghton Mifflin, 1981 ; vérification du 7 août 2026).
 
+![Deux positions opposées sur le logement, dont les intérêts se rejoignent dans un logement commun avec une pièce individuelle.](<../assets/schemas/pournous-05-positions.svg> "Les intérêts sont conciliables même quand les positions s'opposent.")
+
 ### 5.4 Décider quand l'un des deux a peur
 
 Une appréhension n'est pas un veto, et elle n'est pas non plus un détail à surmonter. Trois principes utiles.
@@ -419,6 +437,8 @@ Une appréhension n'est pas un veto, et elle n'est pas non plus un détail à su
 **Le point de contrôle daté.** Décider maintenant qu'on refera le point à une date précise évite les deux écueils symétriques : décider dans l'urgence, ou repousser indéfiniment. [Prévoir explicitement les conditions de sortie d'une décision est documenté comme un facteur qui réduit l'anxiété décisionnelle](https://www.prospectivepsych.org/sites/default/files/pictures/Gollwitzer_Implementation-intentions-1999.pdf) (Gollwitzer, « Implementation intentions: strong effects of simple plans », *American Psychologist*, 1999 ; vérification du 7 août 2026).
 
 Ces trois principes se combinent dans la pratique plus qu'ils ne s'appliquent séparément. Un couple qui hésite à emménager peut, par exemple, décider d'un essai de trois mois (fractionnement), avec la clause explicite que chacun garde son bail en cours pendant cette période (réversibilité), et une discussion fixée dans le calendrier au terme des trois mois plutôt qu'attendue au hasard d'un désaccord (point de contrôle daté). Aucun de ces trois éléments seuls ne suffit à désamorcer une peur ; ensemble, ils transforment une décision qui semblait être un saut dans le vide en une suite d'étapes dont chacune reste petite.
+
+![Frise en trois jalons : un essai de trois mois, chacun garde son bail, une discussion datée au terme.](<../assets/schemas/pournous-05-essai.svg> "Trois principes combinés transforment un saut dans le vide en étapes.")
 
 ### 5.5 Écrire, même entre personnes qui s'aiment
 
@@ -466,6 +486,8 @@ Trois éléments reviennent dans la littérature sur les couples résilients.
 
 Ce que ce travail montre concrètement, c'est qu'on peut observer ces trois facteurs séparément chez deux couples confrontés exactement à la même épreuve, par exemple un diagnostic de maladie chronique, et prédire correctement, plusieurs années à l'avance, lequel des deux tiendra. Ce n'est donc pas la nature de l'épreuve qui décide de l'issue, mais la structure que le couple lui oppose, ce qui est une bonne nouvelle : une structure se construit, elle ne dépend pas d'un trait de caractère figé chez l'un ou chez l'autre.
 
+![Trois satellites autour du couple qui traverse : sens partagé, souplesse des rôles, ressources extérieures.](<../assets/schemas/pournous-06-resilience.svg> "Ce n'est pas la nature de l'épreuve qui décide, mais la structure du couple.")
+
 ### 6.2 Le piège de l'aidant : quand tout le poids repose sur un seul pilier
 
 C'est la situation la plus fréquente quand l'un des deux porte un trauma, une dépression ou une maladie chronique, et elle est très peu abordée.
@@ -511,6 +533,8 @@ Le délitement est rarement soudain. Comme un pont, il donne des signaux de fiss
 **Tardifs.** Le mépris — le comportement dont l'effet destructeur est le mieux établi par les travaux de Gottman. L'indifférence à ce que l'autre ressent. La vie parallèle organisée.
 
 Ce n'est pas une fatalité mécanique : chacun de ces signaux est réversible, et d'autant plus facilement qu'il est repéré tôt. Le plus rentable est le premier de la liste — se raconter les petites choses — parce qu'il est à la fois le premier à disparaître et le plus simple à réinstaller. [Ces signaux reprennent les quatre comportements dont l'effet destructeur sur le couple est le mieux établi par l'observation](https://www.johngottman.net/wp-content/uploads/2011/05/Marital-processes-predictive-of-later-dissolution-behavior-physiology-and-health.pdf) (Gottman & Levenson, « Marital processes predictive of later dissolution », *Journal of Personality and Social Psychology*, 1992 ; vérification du 7 août 2026).
+
+![Frise en trois temps : signaux précoces, intermédiaires et tardifs d'épuisement du couple.](<../assets/schemas/pournous-06-fissures.svg> "Chaque signal est réversible, d'autant plus tôt qu'il est repéré.")
 
 ### 6.5 Une question à se poser régulièrement
 
@@ -565,6 +589,8 @@ Un couple peut avoir une répartition parfaitement égale des **tâches** et une
 
 **Déléguer une tâche n'est pas déléguer un domaine.** « Dis-moi ce que je dois faire » laisse la charge d'y penser intacte chez celui qui demande d'être guidé. Seul le transfert d'un domaine entier, avec la responsabilité d'y penser, déleste réellement, ce que détaille la méthode de la section suivante.
 
+![Trois plaques : les tâches, la charge mentale, la charge émotionnelle.](<../assets/schemas/pournous-07-trois-charges.svg> "Un partage égal des tâches peut cacher un déséquilibre des deux autres.")
+
 ### 7.3 Ce qui la rend invisible
 
 Trois mécanismes qui n'ont rien à voir avec la mauvaise volonté.
@@ -586,6 +612,8 @@ C'est concret, ça prend une heure, et c'est le seul exercice qui déplace vraim
 **Étape 3.** Redistribuer par **domaines entiers**, pas par tâches. « Tu prends tout ce qui concerne la voiture » signifie : y penser, le prévoir, le faire, en assumer les conséquences. C'est la seule redistribution qui déleste réellement.
 
 **Étape 4.** Accepter le standard de celui qui prend le domaine. C'est la condition de réussite la plus difficile, et sans elle rien ne tient : reprendre derrière l'autre annule le transfert. [Rendre explicite la répartition par un inventoire écrit est une recommandation directement issue des travaux sur le travail cognitif domestique](https://journals.sagepub.com/doi/10.1177/0003122419859007) (Daminger, « The Cognitive Dimension of Household Labor », *American Sociological Review*, 2019 ; vérification du 7 août 2026).
+
+![Frise en quatre étapes : lister, séparer qui fait et qui y pense, redistribuer par domaines, accepter le standard.](<../assets/schemas/pournous-07-inventaire.svg> "Une heure de travail écrit, le seul exercice qui déplace vraiment la charge.")
 
 ### 7.5 Ce qui use sans conflit
 
@@ -627,6 +655,8 @@ Elles sont **peu réversibles** — un enfant ne se défait pas, un déménageme
 
 D'où une règle qui traverse ce chapitre : sur ces sujets, **l'absence de décision est une décision**, celle de rester sur le quai, et elle est prise par défaut au détriment de celui pour qui le train part le premier. [Le caractère peu réversible de ces décisions et leur sensibilité au facteur temps sont bien documentés en psychologie de la décision, notamment sur les choix à fenêtre limitée](https://gwern.net/doc/psychology/2002-gilbert.pdf) (Gilbert & Ebert, « Decisions and revisions: the affective forecasting of changeable outcomes », *Journal of Personality and Social Psychology*, 2002 ; vérification du 7 août 2026).
 
+![Trois satellites autour des projets de vie : peu réversibles, asymétriques, datés.](<../assets/schemas/pournous-08-caracteres.svg> "Ne pas décider, c'est décider de rester sur le quai.")
+
 ### 8.2 L'enfant : le train qui a l'horaire le plus strict
 
 Elle est souvent réduite à une question binaire — tu en veux ou pas — posée trop tard et trop frontalement.
@@ -646,6 +676,8 @@ Elle est souvent réduite à une question binaire — tu en veux ou pas — pos�
 **Ne pas décider n'est pas rester neutre.** Sur ces trois sujets à fenêtre limitée, laisser filer le temps sans choisir revient à choisir par défaut, généralement au détriment de celui des deux pour qui l'horloge tourne le plus vite. Le silence n'est jamais une option sans coût ici.
 
 **Un accord immédiat n'est pas toujours un vrai accord.** Sur une décision de cette ampleur, un oui donné en quelques secondes cache souvent un renoncement plutôt qu'une adhésion réelle, ce que développe la fin de ce chapitre.
+
+![Une racine, quatre branches : en vouloir, avec cette personne, maintenant, à quelles conditions.](<../assets/schemas/pournous-08-quatre-questions.svg> "Séparer les questions évite de casser des couples pour rien.")
 
 ### 8.3 Le lieu : ce qu'on sous-estime
 
@@ -703,11 +735,15 @@ Un bateau ne coule pas parce qu'une vague est haute. Il coule si la vague le pre
 
 La plupart des épreuves d'un couple ne viennent pas de lui : elles viennent du dehors. Maladie, licenciement, famille, enfants, usure. Ce qui distingue les couples qui traversent n'est pas la taille de la vague, c'est l'orientation prise avant qu'elle n'arrive — et le fait de tenir la barre à deux plutôt que de se la disputer. [Le modèle vulnérabilité-stress-adaptation de Karney et Bradbury montre que ce sont les ressources d'adaptation du couple face aux événements extérieurs, plus que les événements eux-mêmes, qui prédisent la trajectoire de la relation](https://www.healthymarriageinfo.org/wp-content/uploads/2017/12/The-Longitudinal-Course-of.pdf) (Karney & Bradbury, « The longitudinal course of marital quality and stability », *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
 
+![Une racine, quatre branches : famille, travail et argent, enfants, maladie.](<../assets/schemas/pournous-09-epreuves.svg> "Les épreuves externes se traitent par des repères différents.")
+
 ### 9.2 Le principe qui vaut pour toutes
 
 Un couple soumis à une pression extérieure a tendance à transformer cette pression en conflit interne. C'est mécanique : la tension doit aller quelque part, et le partenaire est la cible la plus disponible.
 
 Le retournement qui protège tient en une phrase, à se dire explicitement : **« le problème, c'est la situation, pas toi. »** Cela paraît naïf écrit ainsi. Dit à voix haute au bon moment, cela change la géométrie d'une dispute — on passe de face à face à côte à côte, ce qui est exactement la [notion](<../2 - Notions/Côte à côte.md>) qui porte ce nom dans ce projet. [C'est l'apport central du modèle vulnérabilité-stress-adaptation : un stress externe se traduit en tension de couple selon la façon dont il est traité à deux](https://www.healthymarriageinfo.org/wp-content/uploads/2017/12/The-Longitudinal-Course-of.pdf) (Karney & Bradbury, « The longitudinal course of marital quality and stability », *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
+
+![Cycle de quatre étapes : pression extérieure, tension qui cherche un exutoire, partenaire cible, dispute.](<../assets/schemas/pournous-09-pression.svg> "Se dire que le problème est la situation change la géométrie de la dispute.")
 
 ### 9.3 La famille et la belle-famille
 
@@ -799,6 +835,8 @@ Le point important est que **l'oscillation entre les deux est le mécanisme sain
 
 **Un deuil qui dure n'est pas nécessairement un deuil qui dysfonctionne.** La durée seule n'alerte pas : c'est l'absence totale d'évolution au-delà d'environ un an, avec une identification qui empêche tout mouvement vers la vie, qui distingue un deuil prolongé à prendre en charge d'un deuil simplement long.
 
+![Deux ensembles, perte et restauration, dont l'intersection est l'oscillation entre les deux.](<../assets/schemas/pournous-10-double-processus.svg> "Alterner entre pleurer et s'activer est le mécanisme sain.")
+
 ### 10.3 Ce qui est normal et ce qui alerte
 
 **Normal, même si déroutant** : des vagues sans prévenir des mois plus tard ; le soulagement, notamment après une longue maladie, et la culpabilité qui l'accompagne ; la colère contre le défunt ; l'impression de « voir » ou d'entendre la personne dans les premiers temps ; une fatigue physique importante.
@@ -806,6 +844,8 @@ Le point important est que **l'oscillation entre les deux est le mécanisme sain
 **Ce qui justifie de consulter** : au-delà d'une durée prolongée — les repères cliniques évoquent plutôt un an — une douleur qui n'évolue pas du tout, une incapacité persistante à reprendre un fonctionnement, une identification qui empêche tout mouvement vers la vie. On parle alors de deuil prolongé, désormais reconnu comme un trouble à part entière, et qui bénéficie de prises en charge spécifiques.
 
 **Ce qui justifie d'appeler tout de suite** : des idées suicidaires. **3114**, gratuit, en permanence, ouvert aussi aux proches inquiets. [Le deuil prolongé, distinct d'un deuil normal par sa durée et son retentissement, est désormais reconnu comme un trouble à part entière](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2711304/) (Prigerson et al., « Prolonged Grief Disorder: psychometric validation of criteria », *PLOS Medicine*, 2009 ; vérification du 7 août 2026).
+
+![Une racine, trois branches : normal, justifie de consulter, appeler tout de suite.](<../assets/schemas/pournous-10-alerte.svg> "Le 3114 est gratuit, ouvert en permanence, y compris aux proches inquiets.")
 
 ### 10.4 Deux personnes ne suivent pas la même marée
 
@@ -865,6 +905,8 @@ C'est le fait historique le plus contre-intuitif. Pendant l'essentiel de l'histo
 
 La conséquence est développée dans [L'amour](<../1 - Guides/L amour/README.md>), chapitre 6 : un couple fondé sur un sentiment est plus désirable et plus fragile qu'un couple fondé sur l'économie, puisque la disparition du sentiment dissout la raison d'être. Ce n'est pas que les gens sauraient moins s'engager qu'avant : c'est que le critère a changé. [Stephanie Coontz a montré que l'idée d'un mariage fondé sur l'amour s'impose en Occident à partir de la fin du XVIIIe siècle](https://search.worldcat.org/title/marriage-a-history-from-obedience-to-intimacy-or-how-love-conquered-marriage/oclc/57422388) (Coontz, *Marriage, a History*, Viking, 2005 ; vérification du 7 août 2026).
 
+![Frise : alliances et patrimoine longtemps, amour comme critère dès la fin du XVIIIe siècle, généralisé au XXe, 1965 en France.](<../assets/schemas/pournous-11-mariage.svg> "Le critère du mariage a changé, pas la capacité à s'engager.")
+
 ### 11.3 La diversité des formes
 
 Un rappel factuel, sans exotisme et sans idéalisation.
@@ -892,6 +934,8 @@ Trois transformations, très récentes à l'échelle historique, qui expliquent 
 **L'allongement de la durée.** Un mariage « à vie » n'engageait pas la même durée quand l'espérance de vie était bien plus courte. Rester ensemble cinquante ou soixante ans est une situation historiquement inédite, dont personne n'a hérité le mode d'emploi. [En France, la loi du 13 juillet 1965 a permis pour la première fois à une femme mariée d'exercer une profession et d'ouvrir un compte bancaire sans l'autorisation de son mari](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000503950/) (loi n° 65-570 du 13 juillet 1965 ; vérification du 7 août 2026).
 
 Ces trois transformations se sont produites en l'espace d'une ou deux générations, ce qui est extrêmement court à l'échelle de l'histoire du mariage. Concrètement, cela signifie qu'une personne née avant 1965 en France a pu voir, au cours de sa propre vie d'adulte, le passage d'un cadre où sa mère ne pouvait pas ouvrir de compte en banque sans autorisation à un cadre où sa fille négocie à égalité juridique la répartition du travail domestique. Aucune norme intermédiaire stable n'a eu le temps de s'installer entre les deux, ce qui explique en partie pourquoi tant de couples se retrouvent à improviser des règles que ni leurs parents ni la loi ne leur ont vraiment transmises.
+
+![Trois satellites : autonomie économique des femmes, maîtrise de la fécondité, allongement de la durée.](<../assets/schemas/pournous-11-changements.svg> "Aucune norme stable n'a eu le temps de s'installer entre les deux cadres.")
 
 ### 11.5 Ce que ça change pour vous, concrètement : réajuster le costume plutôt que le porter tel quel
 
@@ -936,6 +980,8 @@ Avec le temps, deux autres substances prennent une place plus centrale : l'ocyto
 
 Ce changement de carburant n'éteint pas totalement le premier moteur, contrairement à une croyance répandue selon laquelle un couple installé n'éprouverait plus rien de comparable aux débuts. Une équipe a comparé, par imagerie cérébrale, des personnes tout juste tombées amoureuses à des personnes mariées depuis en moyenne vingt et un ans qui se décrivaient toujours comme intensément amoureuses de leur conjoint. Les chercheurs ont montré aux deux groupes des photos de leur partenaire pendant qu'ils étaient dans le scanner, puis comparé l'activité cérébrale obtenue. [L'étude a trouvé, chez les couples mariés depuis plus de vingt ans en moyenne, une activation des mêmes régions riches en dopamine, dont l'aire tegmentale ventrale, que celle observée chez les personnes récemment tombées amoureuses](https://academic.oup.com/scan/article/7/2/145/1622197) (Acevedo, Aron, Fisher et al., « Neural correlates of long-term intense romantic love », *Social Cognitive and Affective Neuroscience*, 2012 ; vérification du 28 septembre 2026). La dopamine continue donc de jouer un rôle des décennies après le démarrage, à condition que le lien reste vécu comme intensément investi, ce qui n'est pas automatique et rejoint le résultat de la section suivante.
 
+![Frise en trois jalons : dopamine au début, ocytocine et vasopressine avec le temps, dopamine encore chez des mariés de vingt et un ans.](<../assets/schemas/pournous-12-carburant.svg> "Le premier moteur ne s'éteint pas totalement.")
+
 ### 12.2 Un résultat qui bouscule l'idée reçue : l'amour compagnon décline aussi
 
 L'idée reçue veut que l'amour passionnel s'efface avec le temps pendant que l'amour compagnon, plus stable, prendrait le relais durablement. Une étude de référence a testé directement cette hypothèse en interrogeant deux populations différentes : 53 jeunes mariés suivis sur un an, pour observer l'évolution à court terme, et 240 femmes plus âgées, de 50 à 82 ans, mariées depuis une durée médiane de 33 ans, pour observer l'effet du temps long. Les deux groupes ont répondu à des questionnaires standardisés qui mesurent séparément l'intensité de l'amour passionnel, celui de l'excitation et du désir, et celle de l'amour compagnon, celui de l'affection stable et de l'attachement.
@@ -949,6 +995,8 @@ Le mécanisme décrit en 12.1 a une conséquence pratique directe. L'ocytocine e
 ### 12.4 Le désir sexuel dans la durée : ce que le corps demande de différent
 
 Le chapitre 8 de ce guide, sur les projets de vie, touchait déjà, en creux, à la question du désir dans le temps. Le mécanisme précis mérite d'être nommé directement ici. Il existe une distinction utile entre le [désir spontané](<../2 - Notions/Désir spontané et désir réactif.md>), qui surgit sans stimulation préalable, à la simple pensée du partenaire, et le désir réactif, qui apparaît en réponse à un contexte déjà engagé, un contact, une ambiance, une proximité. Cette distinction prend une importance croissante à mesure qu'une relation s'installe dans la durée : le désir spontané des débuts, porté par la dopamine et la nouveauté décrites en 12.1, cède statistiquement la place à un désir plus souvent réactif chez une large part des couples installés, sans que cela signale un problème en soi ni une baisse d'attirance réelle. Attendre le même signal qu'au début pour initier un moment d'intimité revient à attendre que la voiture reparte au carburant volatil du démarrage, alors qu'elle roule maintenant, très bien, sur un autre.
+
+![Deux ensembles, désir spontané et désir réactif, réunis par l'idée que passer de l'un à l'autre n'est pas un problème.](<../assets/schemas/pournous-12-desir.svg> "Le désir réactif reste un mécanisme sain et documenté.")
 
 ### 12.5 Ce que le stress conjugal chronique laisse dans le corps des enfants
 
@@ -1000,11 +1048,15 @@ Un époux marié, à l'inverse, bénéficie automatiquement d'une part de la suc
 
 Deux autres différences concrètes sont rarement anticipées avant qu'elles ne deviennent urgentes. Le mariage garantit une pension de réversion au conjoint survivant, un avantage totalement absent du PACS. Et sur le logement, l'écart est net : le PACS n'accorde qu'un droit d'occupation temporaire du logement commun, limité à un an après le décès, alors que le mariage assure au conjoint survivant un droit au logement à vie. Sur le plan fiscal en revanche, aucune différence n'existe plus entre les deux statuts depuis une réforme ancienne : en matière d'impôt sur le revenu et de donations, mariage et PACS sont traités de façon identique depuis 2011.
 
+![Deux ensembles, mariage et PACS, avec en commun la même fiscalité depuis 2011.](<../assets/schemas/pournous-13-pacs-mariage.svg> "Les différences se jouent au moment du décès.")
+
 ### 13.2 Le régime matrimonial : ce que la communauté et la séparation de biens changent au quotidien
 
 Deux régimes structurent la vie patrimoniale d'un couple marié qui n'a rien choisi d'autre. Sous le régime légal de la communauté, tous les biens acquis pendant le mariage entrent automatiquement dans une masse commune appartenant aux deux époux à parts égales, tandis que les biens possédés avant le mariage ou reçus par donation ou succession restent des biens propres à chacun. [Sous le régime de séparation de biens, chaque époux reste propriétaire exclusif de ce qu'il possédait avant le mariage et de ce qu'il acquiert pendant, sans masse commune](https://etude-rives-pontault-combault.notaires.fr/articles/regimes-matrimoniaux-comment-choisir-entre-communaute-separation-biens-1565.htm) (étude notariale Emmanuelle Rives, « Régimes matrimoniaux : comment choisir entre communauté et séparation de biens ? » ; vérification du 28 septembre 2026). La séparation de biens favorise l'indépendance patrimoniale et protège contre les risques professionnels d'un des deux conjoints, tandis que la communauté privilégie la solidarité patrimoniale et la protection du conjoint survivant.
 
 Une évolution mesurée par les notaires eux-mêmes mérite d'être connue, parce qu'elle montre que ce choix n'est pas figé dans le temps : [les couples qui se remarient optent nettement plus souvent pour la séparation de biens, 45 % d'entre eux, que les personnes qui se marient pour la première fois, où ce régime ne concerne que 28 % des unions](https://paris.notaires.fr/fr/actualites/couples-en-france-moins-de-mariages-plus-de-regimes-de-separation-de-biens-et-des-patrimoines-qui) (Chambre des notaires de Paris, « Couples en France : moins de mariages, plus de régimes de séparation de biens et des patrimoines qui évoluent » ; vérification du 28 septembre 2026). Ce n'est pas un hasard : une première expérience de divorce et de liquidation de communauté rend beaucoup de couples plus prudents patrimonialement la fois suivante. Ce choix se recoupe directement avec le guide [Les nouvelles compositions familiales](<../1 - Guides/Les nouvelles compositions familiales/README.md>) pour les couples qui se remarient avec des enfants d'une précédente union, la séparation de biens y étant souvent privilégiée pour protéger le patrimoine destiné à chaque lignée d'enfants.
+
+![Trois barres : la moitié du patrimoine avec un enfant, le tiers avec deux, le quart avec trois ou plus.](<../assets/schemas/pournous-13-quotite.svg> "La réserve héréditaire des enfants limite le testament.")
 
 ### 13.3 La donation au dernier vivant : protéger son conjoint, avec ses limites
 
@@ -1065,6 +1117,8 @@ Les chiffres sur l'infidélité varient beaucoup selon la façon dont la questio
 
 **Ce qui prédit vraiment l'infidélité.** Une revue de la littérature scientifique sur le sujet, qui rassemble les résultats de nombreuses études plutôt qu'une seule enquête isolée, converge sur un facteur qui domine largement les autres. [La satisfaction dans la relation principale est le prédicteur le plus constamment retrouvé dans les études sur l'infidélité, avec des effets bidirectionnels observés sur des données suivies pendant dix-sept ans : l'insatisfaction favorise l'infidélité, et l'infidélité aggrave en retour l'insatisfaction](https://fincham.info/papers/2016-infidelity-cop.pdf) (Fincham & May, « Infidelity in romantic relationships », *Current Opinion in Psychology*, 2016 ; vérification du 28 septembre 2026). Un nuance importante ressort cependant de cette même revue de la littérature : chez les hommes mariés, l'infidélité survient parfois même quand la satisfaction conjugale déclarée reste élevée, alors que chez les femmes, le lien entre insatisfaction et infidélité est nettement plus marqué. Ce n'est donc pas un mécanisme parfaitement identique des deux côtés, ce qui invite à se méfier d'une explication unique valable pour tout le monde.
 
+![Courbe croissante : 19 % en 1970, 30 % en 2001, 43 % aujourd'hui.](<../assets/schemas/pournous-14-ifop.svg> "Une partie de la hausse reflète une plus grande facilité à déclarer.")
+
 ### 14.2 Ce qui suit la découverte, et les chances réelles de rétablissement
 
 La découverte d'une infidélité provoque un choc qui rejoint directement ce que le chapitre 1 de ce guide décrivait sur les effets physiologiques d'un événement traumatique : colère, chagrin, pensées intrusives, anxiété, un sentiment que la réalité elle-même a été ébranlée. Ce n'est pas une figure de style, c'est un vécu documenté par les cliniciens qui accompagnent ces couples.
@@ -1090,6 +1144,8 @@ Contrairement à une idée reçue, la violence conjugale ne survient presque jam
 **La réconciliation** referme le cycle : excuses, promesses de changer, parfois recherche d'aide affichée, pardon et soutien de la victime.
 
 Connaître ce cycle change concrètement la lecture d'une situation : la phase de réconciliation, souvent vécue comme une preuve que « ça va s'arranger », fait en réalité partie intégrante du mécanisme qui permet au cycle de se reproduire, généralement avec une intensité croissante à chaque répétition, exactement comme l'a documenté Walker sur ses quinze cents entretiens.
+
+![Cycle en quatre temps : tension, explosion, justification, réconciliation.](<../assets/schemas/pournous-14-cycle-walker.svg> "La réconciliation fait partie du mécanisme, pas de la sortie.")
 
 ### 14.4 Les signaux précoces, avant l'explosion
 
@@ -1151,6 +1207,8 @@ Chacun de ces quatre schémas a une définition précise, pas un sens vague. **L
 
 Ces quatre schémas suivent une cascade typique observée dans les enregistrements : la critique ouvre la porte ; quand elle devient habituelle, le mépris suit ; le mépris invite l'attitude défensive ; et quand l'attitude défensive échoue à résoudre quoi que ce soit, le mutisme prend le relais, l'un des deux partenaires cessant purement et simplement de réagir. Connaître cette cascade permet d'intervenir tôt : repérer une critique répétée avant qu'elle ne glisse vers le mépris change concrètement la trajectoire du couple, puisque le mépris est justement l'étape la plus corrosive de la chaîne.
 
+![Quatre étapes : critique, mépris, attitude défensive, mutisme.](<../assets/schemas/pournous-15-cavaliers.svg> "Repérer la critique tôt change la trajectoire du couple.")
+
 ### 15.2 L'efficacité réelle de la thérapie de couple : le traitement une fois le diagnostic posé
 
 Face à des schémas installés, la thérapie de couple n'est pas un pari incertain — c'est une approche dont l'efficacité est mesurée avec une précision inhabituelle en psychothérapie. Une synthèse de plusieurs méta-analyses, c'est-à-dire d'études qui recombinent les résultats de dizaines d'essais indépendants pour dégager une tendance plus fiable qu'une seule étude isolée, permet de chiffrer précisément ce résultat. [Entre 60 et 80 % des couples en détresse relationnelle s'améliorent grâce aux approches comportementales ou centrées sur l'émotion en thérapie de couple, sans différence d'efficacité marquée entre les principales approches reconnues](https://onlinelibrary.wiley.com/doi/10.1111/1467-6427.12481) (Carr, « Couple therapy and systemic interventions for adult-focused problems: the evidence base », *Journal of Family Therapy*, 2025 ; vérification du 28 septembre 2026). Une méta-analyse centrée spécifiquement sur la thérapie centrée sur l'émotion, une des approches les mieux étudiées, affine encore ce résultat : [70 % des couples suivis sont exempts de symptômes à la fin du traitement, et une plus grande fidélité du thérapeute au protocole d'origine est associée à des progrès plus marqués pour le couple](https://www.researchgate.net/publication/363783246_A_comprehensive_meta-analysis_on_the_efficacy_of_emotionally_focused_couple_therapy) (méta-analyse sur l'efficacité de la thérapie de couple centrée sur l'émotion, 2022 ; vérification du 28 septembre 2026). Ce dernier point est concret pour qui cherche un thérapeute : demander explicitement quelle méthode est suivie, et depuis combien de temps le praticien la pratique, n'est pas une question indiscrète, c'est un facteur associé statistiquement au résultat.
@@ -1160,6 +1218,8 @@ Face à des schémas installés, la thérapie de couple n'est pas un pari incert
 Un mécanisme psychologique explique pourquoi certains couples s'accrochent à une relation qui ne fonctionne plus plutôt que d'en tirer les conséquences. [Le biais des coûts irrécupérables (sunk cost fallacy) désigne la tendance à continuer d'investir dans une décision en fonction des ressources déjà englouties (temps, argent, effort) plutôt que d'évaluer objectivement la situation présente ; appliqué à une relation, il peut conduire des couples à rester ensemble par sentiment d'obligation ou peur du temps perdu plutôt que par réel bonheur partagé](https://www.impossiblepsychservices.com.sg/our-resources/articles/2024/11/28/understanding-the-sunk-cost-fallacy-in-relationships/).
 
 Les relations amoureuses sont, structurellement, un terrain particulièrement propice à ce biais : contrairement à une carrière qu'on peut quitter ou un loisir qu'on peut abandonner, une relation intime implique des liens affectifs profonds, une identité partagée et des vies entremêlées, ce qui rend la sortie d'une relation qui ne fonctionne plus objectivement plus coûteuse à envisager, indépendamment de sa qualité réelle. Un second biais, plus discret, pèse aussi sur les désaccords quotidiens et mérite d'être nommé ici : [l'heuristique de disponibilité pousse à prendre des décisions à partir d'informations facilement accessibles en mémoire plutôt que d'évaluer l'ensemble des données disponibles, ce qui peut conduire à des conclusions hâtives sur le comportement d'un partenaire et alimenter malentendus et conflits](https://www.psychologytoday.com/us/blog/beyond-school-walls/202303/10-common-cognitive-biases-in-romantic-relationships) (« 10 Common Cognitive Biases in Romantic Relationships », *Psychology Today*, 2023 ; vérification du 28 septembre 2026). Concrètement, un incident marquant récent, une dispute vive de la semaine passée, pèse dans le jugement bien plus lourd que dix années de relation stable, simplement parce qu'il est plus facile à se remémorer, pas parce qu'il seul représenterait fidèlement la relation.
+
+![Deux barres : un à trois mois pour un consentement mutuel, douze à vingt-quatre mois pour un divorce contentieux.](<../assets/schemas/pournous-15-divorce-delai.svg> "Le consentement mutuel divise les délais.")
 
 ### 15.4 Ce que coûte, concrètement, la fin d'un couple
 
@@ -1208,6 +1268,8 @@ Le mécanisme qui rend ce moment particulièrement délicat n'est pas seulement 
 
 **Ce qui change l'approche clinique.** Le paradigme du couplepause aborde les besoins de santé sexuelle des couples vieillissants comme une unité, plutôt que de désigner un seul des deux partenaires comme « le problème » à traiter isolément. C'est un changement de regard concret : au lieu de chercher lequel des deux plants a flétri le premier, on soigne la terre commune plutôt qu'une seule racine, ce qui se traduit cliniquement par une consultation à deux plutôt qu'une prise en charge séparée de chaque partenaire.
 
+![Cycle de trois étapes : déséquilibre hormonal chez l'un, stress de l'autre, tension renvoyée.](<../assets/schemas/pournous-16-couplepause.svg> "Consulter à deux plutôt que désigner un seul problème.")
+
 ### 16.2 Traverser une maladie chronique à deux : le jardinier qui oublie de s'arroser lui-même
 
 **Le « dyadic coping », ou adaptation à deux, désigne les processus par lesquels un partenaire aide l'autre, ou les deux travaillent ensemble pour faire face au stress d'une maladie.** [Il est globalement associé à des bénéfices sur la santé physique, le bien-être et la satisfaction relationnelle](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.722740/full) — le jardinier qui prend soin du plant malade sans négliger le sien, dans le meilleur des cas.
@@ -1219,6 +1281,8 @@ Un point d'alerte concret mérite d'être nommé : [un partenaire aidant en épu
 💑 **Dans le couple**
 
 Le glissement du partenaire vers un rôle de soignant exclusif n'est jamais décidé d'un coup : il s'installe tâche après tâche, comme une terre qu'on réserve peu à peu à un seul plant au détriment de l'autre. Une formulation qui rouvre l'espace sans nier la maladie : **« je veux continuer à prendre soin de toi, et j'ai aussi besoin qu'on reste un couple, pas seulement une infirmière et un patient. Comment on fait pour garder les deux ? »**
+
+![Courbe décroissante : 73 % entre 57 et 64 ans, 53 % entre 65 et 74 ans, 26 % entre 75 et 85 ans.](<../assets/schemas/pournous-16-activite.svg> "Un déclin réel, loin de l'arrêt total supposé.")
 
 ### 16.3 La sexualité après 50, 60, 70 ans : le jardin qui peut encore fleurir tard en saison
 
@@ -1280,11 +1344,15 @@ Nommer cette double charge à voix haute désamorce une partie de la pression qu
 
 Ce constat se combine avec une tendance plus récente et, en apparence, contradictoire : [les Français se marient moins aujourd'hui qu'il y a cinquante ans, mais on observe une stabilisation du nombre annuel de mariages, autour de 240 000](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/nuptialite-et-conjugalite). Le mariage n'a donc pas disparu en France — il est devenu une étape choisie plutôt qu'une norme automatique, souvent après une période de cohabitation déjà longue, ce qui recoupe directement les questions juridiques posées au chapitre 13 de ce guide sur les statuts respectifs du mariage, du PACS et de l'union libre.
 
+![Deux barres : environ 10 % de couples cohabitant avant le mariage à la fin des années 1960, 90 % au milieu des années 1990.](<../assets/schemas/pournous-17-cohabitation.svg> "La France a rejoint les pays où cohabiter et se marier se distinguent à peine.")
+
 ### 17.3 Le remariage : ce que la sociologie documente sur sa réussite
 
 Une question sensible, rarement abordée avec des chiffres précis : un remariage a-t-il statistiquement moins de chances de durer qu'un premier mariage ? Une étude a suivi les parcours de vie complexes de 655 femmes remariées, en tenant compte non seulement du fait de se remarier, mais aussi de l'ordre exact des événements, une précédente cohabitation, la présence d'enfants, le moment de leur arrivée. [Cette étude a montré que le risque de rupture d'une seconde union s'élève significativement quand la femme amène des enfants d'une précédente relation dans le nouveau couple, alors que le fait que le nouveau conjoint amène lui-même un enfant n'augmente pas ce risque de la même façon](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1741-3737.2008.00482.x) (Teachman, « Complex Life Course Patterns and the Risk of Divorce in Second Marriages », *Journal of Marriage and Family*, 2008 ; vérification du 28 septembre 2026). Ce résultat, déjà contre-intuitif, invite à se méfier d'un chiffre global unique de divorce en seconde union : il masque un facteur bien plus déterminant que le simple fait de se remarier, celui de savoir qui amène des enfants et comment la relation avec eux se construit.
 
 **Le facteur qui change tout : la qualité du lien avec les beaux-enfants.** Les travaux plus récents sur les familles recomposées américaines convergent sur un ordre de grandeur cohérent avec celui de Teachman : les secondes unions sans beaux-enfants affichent un taux de rupture proche de celui des premiers mariages, tandis que les secondes unions avec beaux-enfants affichent un taux nettement plus élevé, et ce taux grimpe encore quand les deux conjoints amènent chacun des enfants d'une précédente union. Le facteur qui, au sein de cette situation déjà plus difficile, fait le plus basculer le pronostic n'est cependant pas le nombre d'enfants lui-même, c'est la qualité de la relation entre le beau-parent et les beaux-enfants : chaleureuse, elle rapproche le taux de rupture de celui d'un premier mariage ; conflictuelle, elle le fait grimper nettement au-dessus. Ce résultat referme directement la boucle avec le guide [Les nouvelles compositions familiales](<../1 - Guides/Les nouvelles compositions familiales/README.md>), et en particulier son chapitre 3 sur l'erreur la plus fréquente du beau-parent : la qualité de ce lien précis n'est pas un simple confort domestique, c'est le facteur qui, d'après ces travaux, pèse le plus lourd sur le pronostic du couple.
+
+![Trois niveaux de risque croissant : sans beaux-enfants, avec beaux-enfants, les deux conjoints amenant des enfants.](<../assets/schemas/pournous-17-seconde-union.svg> "Le risque se concentre sur des situations précises.")
 
 ### 17.4 Mariage arrangé et mariage d'amour : ce que montre vraiment la comparaison
 
@@ -1337,6 +1405,8 @@ Ce modèle particulier n'est pas présenté ici comme un idéal à reproduire �
 
 Une question utile à se poser régulièrement, dans l'esprit de ce principe : **« si je devais choisir aujourd'hui, pour la première fois, est-ce que je relèverais le rideau ? »** Elle ne sert pas à remettre la relation en question à chaque doute passager, mais à sortir du pilote automatique qui traite l'engagement comme un acquis qui n'aurait plus besoin d'être choisi.
 
+![Deux ensembles, relation essentielle et relations contingentes, réunis par la transparence totale.](<../assets/schemas/pournous-18-pacte.svg> "Un pacte explicite, pas un modèle à imiter.")
+
 ### 18.2 « Je t'aime » : transformer une rencontre en destin
 
 Un philosophe contemporain, Alain Badiou, apporte un second regard, plus proche de l'expérience ordinaire d'un couple. Son ouvrage, construit à partir d'une série d'entretiens menés au festival d'Avignon, présente l'amour non pas comme une émotion en quête de plaisir, mais comme ce qu'il appelle une procédure de vérité, une construction qui se déploie dans la durée à partir d'un événement initial. [Pour Badiou, le « je t'aime » est ce qui transforme une rencontre due au hasard en ce qu'il appelle un destin, une construction à deux qui oblige chacun des deux à voir désormais le monde depuis le point de vue du Deux plutôt que depuis celui d'un Un solitaire](https://marxandphilosophy.org.uk/reviews/7733_in-praise-of-love-review-by-fabian-van-onzen/) (Van Onzen, F., recension de « In Praise of Love » d'Alain Badiou, *Marx and Philosophy Review of Books* ; vérification du 28 septembre 2026). Un second point de sa pensée éclaire directement ce qui distingue l'amour d'une simple compatibilité : pour Badiou, l'amour véritable n'efface jamais la différence entre les deux personnes, il exige au contraire cette différence irréductible et la traverse, plutôt que de viser une fusion complète qui gommerait ce qui rend chacun distinct.
@@ -1348,6 +1418,8 @@ Un couple qui ne partage pas les mêmes croyances religieuses ou spirituelles tr
 [Quand un couple a des croyances religieuses différentes, il peut connaître des malentendus, des incompréhensions, du ressentiment et même de la culpabilité ; de nombreux couples interconfessionnels se retrouvent dans des débats chargés émotionnellement, en particulier sur la doctrine religieuse et sur la façon d'élever leurs enfants ; les mariages religieusement hétérogènes présentent un risque de divorce plus élevé](https://ir.library.illinoisstate.edu/cgi/viewcontent.cgi?article=3235&context=etd). Un résultat rassurant nuance immédiatement ce constat : [ce n'est pas la différence de religion elle-même, ni le fait d'être en désaccord, qui menace un mariage interconfessionnel — même avec des croyances différentes, un couple interconfessionnel peut être heureux s'il élabore un plan explicite pour gérer les questions religieuses dans sa relation](https://foreverfamilies.byu.edu/strengthening-interfaith-marriage) (Chinitz, J. & Brown, R., Université du Maryland ; vérification du 18 septembre 2026).
 
 Un point de communication concret mérite d'être connu, tant il explique une partie du risque documenté : [47 % des personnes mariées en couple interconfessionnel déclarent discuter de religion une fois par mois ou moins avec leur conjoint, contre une fréquence plus élevée chez les couples de même religion](https://ir.library.illinoisstate.edu/cgi/viewcontent.cgi?article=3235&context=etd) (« Interfaith Marriages: Exploring the Role of Upbringing and Communication », Illinois State University ; vérification du 28 septembre 2026). Le risque documenté semble donc tenir moins à la différence de croyance elle-même qu'à l'absence de conversation explicite sur le sujet, un principe qui rejoint directement le fil transversal de ce guide sur l'importance de nommer plutôt que de supposer. Voir aussi le guide [Les nouvelles compositions familiales](<../1 - Guides/Les nouvelles compositions familiales/README.md>) pour ce qui concerne spécifiquement la transmission religieuse divisée dans un contexte de famille recomposée.
+
+![Courbe croissante : 13 % pour la génération silencieuse, 19 % baby-boomers, 20 % génération X, 27 % Millennials.](<../assets/schemas/pournous-18-interconfessionnel.svg> "Une proportion en hausse générationnelle constante, aux États-Unis.")
 
 ### 18.4 Un dernier registre, directement actionnable au quotidien
 
@@ -1394,6 +1466,8 @@ Deux enfants qui grandissent ensemble finissent parfois par inventer un dialecte
 
 Une étude portant spécifiquement sur des couples non mariés, engagés dans une relation durable, a mesuré dans quelle mesure la présence de rituels partagés prédisait l'engagement ressenti par chacun des deux partenaires, indépendamment de la durée de la relation elle-même. [Cette étude a montré que les rituels sont des prédicteurs significatifs de l'engagement dans une relation, et que leur répétition dans le temps leur donne, aux yeux des deux partenaires, une signification positive croissante](https://www.tandfonline.com/doi/abs/10.1080/14681990601020383) (Campbell & Ponzetti, « The moderating effects of rituals on commitment in premarital involvements », *Sexual and Relationship Therapy*, 2007 ; vérification du 28 septembre 2026). Ce n'est donc pas la nature du rituel qui compte, un café du dimanche vaut autant qu'un geste plus élaboré, c'est sa répétition volontaire qui construit, avec le temps, un monde symbolique partagé et renforce l'identité de couple, exactement comme un dialecte renforce l'identité de ceux qui le parlent.
 
+![Six satellites autour du dialecte du couple : rituels, jeu, contact physique, humour, langage corporel, silence.](<../assets/schemas/pournous-19-dialecte.svg> "Un dialecte se construit par petites touches répétées.")
+
 ### 19.2 Le jeu et la nouveauté : inventer de nouveaux mots plutôt que répéter les mêmes
 
 Un dialecte qui n'invente plus de mots nouveaux finit par s'appauvrir. [Les expériences nouvelles partagées, la gratitude exprimée et l'écoute réactive comptent parmi les comportements de maintien de la relation les mieux étayés par la recherche](https://www.simplypsychology.com/articles/long-term-relationship-maintenance-psychology). [Le jeu interrompt le schéma fonctionnel des relations de longue durée en y réinjectant de la nouveauté, du flirt, de la spontanéité et de la légèreté](https://www.simplypsychology.com/articles/long-term-relationship-maintenance-psychology) — un contrepoint concret à l'érosion de l'amour passionnel déjà documentée au chapitre 12 de ce guide.
@@ -1415,6 +1489,8 @@ Ce dialecte partagé, rituels, contact, humour, ne se décrète pas d'un coup : 
 ### 19.5 La communication non verbale : le dialecte que le corps parle seul
 
 Un couple de longue date développe un langage corporel propre, largement inconscient, qui prédit la qualité de la relation aussi fidèlement que les mots échangés. [La synchronisation du langage corporel, être « en phase » avec son partenaire sur le plan non verbal, produit un sentiment d'intimité plus fort, en particulier quand elle porte sur le toucher, les gestes et les expressions émotionnelles](https://www.psychologytoday.com/us/blog/cutting-edge-leadership/202205/why-couples-should-coordinate-their-body-language) (« Why Couples Should Coordinate Their Body Language », *Psychology Today*, 2022 ; vérification du 28 septembre 2026). Une étude a mesuré directement cette synchronisation chez des couples filmés en train d'interagir, en codant image par image des comportements précis : la direction du regard, l'ouverture du corps, la distance maintenue, le contact, la posture. [Cette synchronisation des comportements d'immédiateté, qui régulent l'intimité entre partenaires, s'est révélée plus fréquente chez les couples satisfaits que chez les couples en difficulté](https://par.nsf.gov/biblio/10088106) (« Coupling Up: A Dynamic Investigation of Romantic Partners' Neurobiological States During Nonverbal Connection » ; vérification du 28 septembre 2026). Ce sont des mots du dialecte remarquablement difficiles à simuler, parce qu'ils se produisent, pour la plupart, en dessous du seuil de conscience.
+
+![Une racine, deux branches : la pause saine, le mutisme défensif.](<../assets/schemas/pournous-19-silence.svg> "C'est la communication et l'échéance qui distinguent les deux.")
 
 ### 19.6 Le silence : le seul mot du dialecte qui a deux sens opposés
 
@@ -1460,6 +1536,8 @@ Un iceberg ne se mesure jamais à sa seule partie visible : la masse qui compte 
 
 Une donnée chiffrée illustre concrètement ce déséquilibre sur une tâche précise, celle d'organiser les activités communes du foyer. La plupart des hommes et des femmes interrogés déclarent un partage égal de cette organisation, 67 % des femmes et 72 % des hommes le pensent, un chiffre qui masque pourtant un écart réel : 26 % des femmes contre seulement 19 % des hommes déclarent que ce sont elles qui gèrent habituellement ou systématiquement cette tâche. Cet écart entre la perception d'un partage égal et la réalité mesurée est, en lui-même, une donnée utile à connaître avant toute discussion de couple sur le sujet : c'est l'écart entre ce qu'on voit depuis le pont et ce qui existe réellement sous l'eau.
 
+![Quatre barres : 67 % des femmes et 72 % des hommes pensent partager à égalité l'organisation des activités, 26 % des femmes et 19 % des hommes disent que ce sont elles qui gèrent.](<../assets/schemas/pournous-20-partage.svg> "La perception d'égalité masque un écart réel.")
+
 ### 20.2 Ce que la charge mentale coûte à la santé : ce que la masse immergée fait couler
 
 Ce déséquilibre n'est pas qu'une question d'équité abstraite : il a un coût de santé mesuré et asymétrique entre les deux partenaires. Cette même synthèse relie le travail cognitif à la dépression, au stress, à l'épuisement professionnel et à la santé mentale globale des femmes qui le portent le plus, avec un effet dose-dépendant : plus la part de travail cognitif assumée par une femme est élevée, plus elle rapporte d'épuisement au travail. Pour les hommes, en revanche, la part relative de travail cognitif qu'ils assument ne prédit pas leur propre conflit entre vie professionnelle et vie familiale, ce qui suggère un mécanisme réellement asymétrique plutôt qu'un effet général du travail domestique sur n'importe qui. Un dernier résultat referme ce constat : le temps consacré au travail non rémunéré est associé à une moins bonne santé mentale chez les femmes, mais pas chez les hommes, à quantité de temps comparable.
@@ -1471,6 +1549,8 @@ Ce résultat mérite d'être connu précisément parce qu'il déplace la convers
 Un résultat de grande ampleur éclaire ce qui rend, ou non, un couple satisfait de sa répartition des rôles, de ce qui est visible comme de ce qui ne l'est pas. Une analyse portant sur plus de 34 000 déclarations recueillies auprès de 7 183 couples aux États-Unis et en Allemagne, une taille d'échantillon qui permet de dégager des tendances solides plutôt que des impressions isolées, montre que les partenaires sont globalement plus heureux quand ils partagent des attitudes similaires sur les rôles de genre dans le couple, [qu'elles soient fortement traditionnelles ou égalitaires, et plus heureux encore lorsque les hommes se montrent plus égalitaires que leurs partenaires femmes](https://academic.oup.com/pnasnexus/article/4/1/pgae589/7944955) (« Partner (in)congruence in gender role attitudes and relationship satisfaction », *PNAS Nexus*, 2024 ; vérification du 28 septembre 2026). Autrement dit, ce n'est pas tant la position sur l'échelle traditionnel-égalitaire qui compte le plus, c'est l'accord entre les deux partenaires sur cette position : un désaccord de fond, quel que soit le sens dans lequel il penche, pèse davantage sur la satisfaction qu'un choix commun même traditionnel.
 
 Dans un mariage égalitaire, les deux conjoints sont censés contribuer financièrement et participer à égalité au travail domestique, les couples négociant les responsabilités en fonction des préférences individuelles, des compétences et de la disponibilité plutôt que d'assigner des tâches par défaut selon le genre. Un obstacle concret à cette négociation mérite cependant d'être nommé honnêtement plutôt que passé sous silence : les couples aux revenus les plus modestes manquent souvent des ressources nécessaires pour maintenir une relation réellement égalitaire dans les faits, l'emploi précaire, l'absence de mode de garde abordable et l'accès limité à des politiques d'entreprise favorables à la famille rendant le partage égal des responsabilités concrètement difficile, même quand les deux partenaires le souhaitent sincèrement. C'est un rappel que la négociation des rôles dans un couple ne se joue pas seulement dans l'intention, mais aussi dans le contexte économique qui l'entoure, une part de l'iceberg qu'aucun des deux partenaires ne contrôle seul.
+
+![Frise en quatre jalons : 230 couples en comptes séparés, tirage au hasard, suivi de deux ans, qualité de relation plus élevée avec le compte joint.](<../assets/schemas/pournous-20-compte-joint.svg> "Une expérience contrôlée plutôt qu'une simple observation.")
 
 ### 20.4 Compte joint ou comptes séparés : la partie immergée de l'argent du couple
 
@@ -1519,11 +1599,15 @@ Précision de méthode : les statistiques du 20.3 et 20.4 portent majoritairemen
 
 Une cellule vivante ne survit pas en s'isolant totalement de son environnement : elle s'entoure d'une membrane semi-perméable, qui laisse entrer ce qui la nourrit et tente de filtrer ce qui l'empoisonne, sans jamais pouvoir tout contrôler parfaitement. Un couple fonctionne sur ce même principe : il ne vit jamais en vase clos, et sa propre membrane, plus ou moins bien réglée, laisse passer les réseaux sociaux, la belle-famille, les amitiés, le travail à la maison, chacun pouvant nourrir la relation ou l'user selon ce qui traverse le filtre.
 
+![Cinq satellites autour du couple : réseaux sociaux, belle-famille, voyages, amitiés, télétravail.](<../assets/schemas/pournous-21-membrane.svg> "La membrane se règle à deux, à chaque étape de la vie.")
+
 ### 21.1 Les réseaux sociaux : ce qui passe la membrane sans qu'on le veuille
 
 Le guide [Réseaux sociaux](<../1 - Guides/Reseaux sociaux/README.md>) traite en détail les mécanismes généraux de ces plateformes ; ce chapitre se concentre sur leur effet spécifique au sein du couple. Une étude portant sur des adultes de 18 à 46 ans a mesuré le lien entre l'usage actif de plateformes comme Twitter et Instagram et la satisfaction relationnelle. [Elle a trouvé qu'un usage actif de ces réseaux est négativement associé à la satisfaction relationnelle, un lien qui passe par le stress relationnel que cet usage génère plutôt que par un effet direct](https://digitalcommons.lindenwood.edu/cgi/viewcontent.cgi?article=1026&context=psych_journals) (« How Social Media is Perceived to Affect Romantic Relationships », *Lindenwood University* ; vérification du 28 septembre 2026). Un résultat plus récent distingue deux mécanismes qu'on confond souvent, la surveillance et la jalousie. [Consulter les publications, la liste d'amis et les mentions « j'aime » d'un partenaire, la surveillance électronique proprement dite, n'est pas directement liée à une satisfaction relationnelle plus faible ; le facteur réellement corrosif est la jalousie que suscite le contenu publié par le partenaire, pas le fait de l'avoir consulté](https://phys.org/news/2025-12-jealousy-fueled-social-media-erode.html) (« Jealousy fueled by social media can erode young couples' satisfaction with their relationships over time », *Phys.org* ; vérification du 28 septembre 2026).
 
 Le mécanisme de comparaison sociale, déjà documenté ailleurs dans ce dépôt, joue ici un rôle central : les gens publient une façade de leur vie idéalisée, et à force d'observer constamment celle des autres, on commence à s'y comparer et à se sentir moins bien par rapport à sa propre vie, une pression à se conformer à des attentes irréalistes qui finit par abaisser la satisfaction dans sa propre relation, indépendamment de ce qui s'y passe réellement.
+
+![Trois étapes : contenu publié par le partenaire, jalousie, satisfaction plus faible.](<../assets/schemas/pournous-21-jalousie.svg> "Le facteur corrosif est la jalousie, pas la consultation.")
 
 ### 21.2 La belle-famille : un flux qui nourrit ou empoisonne selon son dosage
 
@@ -1589,6 +1673,8 @@ La membrane de ce chapitre a une limite qu'il faut nommer : contrairement à une
 
 Un carrefour à deux routes ne propose jamais un chemin objectivement meilleur que l'autre : chacun mène quelque part de valable, et le seul vrai problème survient quand les deux voyageurs, debout au même carrefour, veulent emprunter deux routes différentes sans l'avoir anticipé. Ce chapitre traite trois moments distincts de ce carrefour dans la vie d'un couple : le choix assumé de prendre la route sans enfant, le désaccord entre deux partenaires qui ne veulent pas emprunter la même route, et la répartition réelle du poids du sac une fois la route avec enfant choisie.
 
+![Une racine, trois branches : couple sans enfant, désaccord sur l'enfant, coparentalité.](<../assets/schemas/pournous-22-carrefour.svg> "Aucune route n'est objectivement meilleure.")
+
 ### 22.1 Le couple sans enfant : une route à part entière, pas une impasse
 
 Une idée reçue tenace veut qu'un couple sans enfant soit, par défaut, moins épanoui qu'un couple parent. La recherche récente contredit directement cette intuition. Une revue systématique, qui rassemble les résultats de nombreuses études plutôt qu'une seule enquête isolée, a comparé les niveaux de satisfaction rapportés par des adultes sans enfant à ceux de la population générale. [Elle montre que les adultes sans enfant obtiennent des scores plus élevés en satisfaction de vie, en bonheur conjugal et en sentiment de contrôle sur leur avenir, une association positive retrouvée de façon cohérente entre l'absence d'enfant et la satisfaction de vie](https://journals.sagepub.com/doi/abs/10.1177/10664807221104795) (Stahnke, Cooley & Blackstone, « A Systematic Review of Life Satisfaction Experiences Among Childfree Adults », *Personality and Social Psychology Review*, 2023 ; vérification du 28 septembre 2026). La sociologue Amy Blackstone, qui étudie ce choix depuis plus d'une décennie, avance un mécanisme pour expliquer une partie de ce résultat : sans enfant, les partenaires consacrent structurellement davantage de temps et d'attention à la relation elle-même, et ne se sentent pas retenus dans une relation de mauvaise qualité par la présence d'un enfant commun, ce qui pourrait expliquer une part de l'écart de satisfaction observé.
@@ -1610,6 +1696,8 @@ Le guide [Les nouvelles compositions familiales](<../1 - Guides/Les nouvelles co
 Les couples qui partagent le travail domestique et les soins aux enfants rapportent des niveaux plus élevés de satisfaction relationnelle et de satisfaction sexuelle, ainsi que moins de discorde conjugale. Une étude récente affine ce constat déjà connu en isolant ce qui explique réellement ce lien : [le sentiment d'équité, un sentiment de justice perçu dans la répartition, explique en grande partie le lien entre la répartition des tâches ménagères et parentales et la satisfaction relationnelle](https://onlinelibrary.wiley.com/doi/10.1111/jomf.70022?af=R) (Barnett et al., « Child Care Labor Division: Expectations, Experiences, and Relationship With Life Goal Satisfaction », *Journal of Marriage and Family*, 2026 ; vérification du 28 septembre 2026). Un résultat contre-intuitif de cette même étude mérite d'être connu : ce ne serait pas tant la répartition réelle des tâches qui compte pour la satisfaction de vie du parent qui a porté l'enfant, mais ce qu'il ou elle attendait de cette répartition avant la naissance. Les parents ayant porté l'enfant qui anticipaient devoir assumer eux-mêmes davantage de garde rapportent une satisfaction plus faible, tandis que ceux qui attendaient une implication plus importante du partenaire rapportent une satisfaction plus élevée, indépendamment de ce qui se passe réellement une fois l'enfant là.
 
 Un dernier résultat, issu d'une autre équipe de recherche ayant suivi des couples à double revenu, éclaire ce qui se joue quand la réalité ne correspond pas à l'attente initiale : [des attentes non tenues sont associées à des symptômes dépressifs plus importants, chez les hommes comme chez les femmes, au-delà de l'effet de la répartition réelle des tâches elle-même](https://www.sciencedirect.com/science/article/abs/pii/S000187911730146X) (« It's not what I expected: The association between dual-earner couples' met expectations for the division of paid and family labor and well-being », *ScienceDirect* ; vérification du 28 septembre 2026). Autrement dit, ce n'est pas seulement « qui fait quoi » qui pèse sur le couple, mais l'écart entre ce qui avait été anticipé et ce qui se produit réellement une fois l'enfant là.
+
+![Quatre étapes : attentes avant la naissance, réalité de la répartition, attentes non tenues, symptômes dépressifs.](<../assets/schemas/pournous-22-attentes.svg> "L'écart entre attendu et vécu pèse plus que la répartition seule.")
 
 ### 22.4 Le soutien des grands-parents : un facteur qui rejaillit sur le couple lui-même
 
@@ -1649,9 +1737,13 @@ Le carrefour de ce chapitre a une limite qu'il faut nommer avant de le refermer 
 
 Chaque film a sa bande originale, composée pour amplifier ce qui se passe à l'écran, jamais pour décrire fidèlement une vie ordinaire. La plupart des couples grandissent avec une bande-son culturelle du même genre, composée par le cinéma, la musique et les stéréotypes ambiants, sans l'avoir choisie ni même toujours remarquée. Ce chapitre écoute cette bande-son piste par piste : ce qu'elle amplifie à tort, ce qu'un couple peut composer lui-même, et ce qu'un vieux disque rayé continue de faire tourner en boucle sans que personne ne l'ait remis en question.
 
+![Cinq satellites : comédies romantiques, musique, loisirs partagés, vieux couple, cuisiner à deux.](<../assets/schemas/pournous-23-bande-son.svg> "Ce qu'un couple n'écrit pas, il l'hérite par défaut.")
+
 ### 23.1 Ce que les comédies romantiques cultivent vraiment : la piste la plus écoutée, la moins fidèle
 
 Une étude s'appuie sur la théorie de la cultivation, un cadre qui avance qu'une exposition répétée à des représentations idéalisées finit, avec le temps, par façonner les croyances des spectateurs sur ce qu'est une relation normale. [Cette étude montre qu'une consommation intensive de comédies romantiques peut créer de faux schémas sur ce que serait une relation idéale, et donc de fausses attentes sur ce à quoi on aurait droit dans sa propre vie amoureuse, ces films laissant fréquemment de côté des dimensions essentielles comme l'importance de la communication, le respect mutuel et la croissance personnelle](https://olemiss.edu/news/2024/07/romantic-movies-perception/index.html) (« Romance Media Could Alter Perceptions of Relationships, Study Says », Université du Mississippi ; vérification du 28 septembre 2026). Un résultat plus fin de cette même étude nuance la théorie plutôt que de la confirmer telle quelle : contrairement à ce qu'elle prédisait initialement, la quantité brute de médias consommés prédit moins bien les attentes irréalistes sur les relations amoureuses que le genre de média consommé. Ce n'est donc pas regarder beaucoup de films qui pose problème, mais regarder spécifiquement un genre qui présente une image très étroite de ce qu'est une relation.
+
+![Trois étapes : exposition répétée à un genre, faux schémas, fausses attentes.](<../assets/schemas/pournous-23-cultivation.svg> "C'est le genre consommé, plus que la quantité, qui compte.")
 
 ### 23.2 La musique : la piste que le couple compose lui-même
 
@@ -1724,6 +1816,8 @@ Une intuition répandue veut qu'une relation à distance soit structurellement p
 
 Un second résultat, obtenu par une méthode différente, journal quotidien tenu par les couples sur une semaine pour consigner chaque interaction, éclaire un mécanisme complémentaire. [Les partenaires à distance rapportent des niveaux d'intimité plus élevés et une auto-révélation plus significative que les partenaires géographiquement proches, un effet attribué à une adaptation comportementale par laquelle les couples compensent l'absence de présence physique par une communication plus profonde et plus intentionnelle](https://onlinelibrary.wiley.com/doi/abs/10.1111/jcom.12029) (Jiang & Hancock, « Absence Makes the Communication Grow Fonder: Geographic Separation, Interpersonal Media, and Intimacy in Dating Relationships », *Journal of Communication*, 2013 ; vérification du 28 septembre 2026). Le mécanisme qui explique ce paradoxe apparent, deux relations qui se ressemblent peu dans leur quotidien mais se valent en stabilité, tient donc à deux renforts distincts propres à ce plan de construction : l'idéalisation, qui a ses propres limites au moment de la réunion, et une communication délibérément plus dense qui remplace, dans ce plan-ci, la présence physique quotidienne.
 
+![Quatre étapes : séparation, idéalisation et communication dense, absences longues, retrouvailles à risque.](<../assets/schemas/pournous-24-distance.svg> "Stable pendant la séparation, mais le risque se déplace aux retrouvailles.")
+
 ### 24.2 La non-monogamie consensuelle : un plan à plusieurs pièces, construit sur les mêmes fondations
 
 **La non-monogamie consensuelle désigne les configurations de couple où plusieurs relations amoureuses ou sexuelles coexistent avec l'accord explicite de toutes les personnes concernées**, à distinguer d'une infidélité, qui se construit précisément sans cet accord. [Comparées aux personnes en relation monogame, les personnes en non-monogamie consensuelle et en relation polyamoureuse sont aussi satisfaites ou plus satisfaites de leur relation, aussi engagées ou plus engagées, et plus satisfaites de la communication et de l'ouverture au sein du couple](https://www.researchgate.net/publication/359887554_Consensual_Non-Monogamy_and_Relationship_Satisfaction) (« Consensual Non-Monogamy and Relationship Satisfaction » ; vérification du 28 septembre 2026).
@@ -1737,6 +1831,8 @@ Sur la jalousie précisément, un résultat de cette même étude déjoue une au
 💑 **Dans le couple**
 
 Quel que soit le plan choisi, monogame, à distance, ou à plusieurs, la même question de fond revient : est-ce vraiment le plan des deux personnes concernées, ou celui que l'une a accepté pour ne pas perdre l'autre ? Une formulation qui vérifie honnêtement la solidité des fondations : **« si je pouvais choisir librement, sans crainte de te perdre, est-ce que je choisirais encore cette forme de relation ? »**
+
+![Deux ensembles, non-monogamie consensuelle et monogamie, réunis par trois pratiques communes.](<../assets/schemas/pournous-24-fondations.svg> "Aucun désavantage structurel, aucune supériorité universelle.")
 
 ### 24.3 Choisir de ne pas se marier : un plan complet, pas une construction inachevée
 
@@ -1785,6 +1881,8 @@ Aucun témoignage individuel nommé, avec un âge et une durée de mariage préc
 
 D'autres phares, nommés et vérifiables ceux-là, ont été retrouvés ailleurs. [Sammy et Macie Waller, mariés depuis 75 ans, résument leur longévité ainsi : « On se respecte et on s'aime. On est les meilleurs amis du monde »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Macie Waller, ABC News ; vérification du 25 septembre 2026). [Frank Hoffman, marié depuis 67 ans, formule le même constat autrement : « L'amour et une formidable compagnie. C'est ça, le grand secret »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Frank Hoffman, ABC News ; vérification du 25 septembre 2026). [Betty Mattocks, mariée depuis 51 ans, ajoute un élément que peu de guides mentionnent : « Il faut avoir le sens de l'humour, et ne pas prendre les choses trop au sérieux »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Betty Mattocks, ABC News ; vérification du 25 septembre 2026) — un écho direct au chapitre 19 de ce guide sur l'humour partagé comme ressource documentée, pas comme simple trait de caractère.
 
+![Six satellites : compromis, foi ou religion, pardon, communication, temps passé ensemble, centres d'intérêt communs.](<../assets/schemas/pournous-25-cles.svg> "Ce que ces couples identifient, avec le recul, comme ayant compté.")
+
 ### 25.2 L'étude de Harvard : ce que 85 ans de suivi permettent d'affirmer
 
 L'étude de développement des adultes de Harvard, lancée en 1938, reste à ce jour l'étude sur le bonheur la plus longue jamais menée : elle a suivi 724 hommes depuis l'adolescence jusqu'à un âge avancé, avant d'intégrer, au fil des décennies, leurs conjoints et 1 300 de leurs descendants. [Sa conclusion la plus claire et la plus constante, sur plus de huit décennies de suivi, est que la qualité de nos relations, chaleur émotionnelle, confiance et soutien, est le prédicteur le plus important du bonheur et de la santé à long terme](https://www.robertwaldinger.com/post/what-harvard-s-study-of-adult-development-reveals-about-happiness/) (Waldinger, R., « What Harvard's Study of Adult Development Reveals about Happiness » ; vérification du 28 septembre 2026).
@@ -1796,6 +1894,8 @@ Ce résultat referme, avec la plus grande ampleur temporelle possible dans ce ch
 **Un thème qui revient souvent dans des entretiens rétrospectifs n'est pas la preuve d'un lien de causalité.** Que le compromis, le pardon ou la communication reviennent le plus souvent dans ce que des couples de longue date nomment comme leur clé ne prouve pas mécaniquement que cultiver ces qualités suffit à produire un mariage long ; cela montre plutôt ce que ces couples eux-mêmes identifient, avec le recul, comme ayant compté.
 
 **Un témoignage individuel, aussi sincère soit-il, n'a pas la même valeur de preuve qu'une étude portant sur des centaines de couples.** Les mots de Sammy et Macie Waller ou de Betty Mattocks illustrent une trajectoire réelle et vérifiable, mais ce sont les études de Pillemer, d'Alford-Cooper et de Harvard qui permettent de dire que ces thèmes se retrouvent largement au-delà de ces quelques personnes précises.
+
+![Trois niveaux : témoignages nommés, entretiens approfondis, suivi longitudinal de Harvard.](<../assets/schemas/pournous-25-preuves.svg> "La qualité des relations prédit le bonheur et la santé à long terme.")
 
 ### 25.3 Ce que ce guide laisse ouvert
 

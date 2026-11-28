@@ -18,6 +18,8 @@ Un terrain de sport sans lignes tracées au sol ne devient pas un terrain sans r
 
 **Nuance nécessaire.** Cette absence de réglementation du diplôme ne veut pas dire absence totale de cadre légal : les obligations générales (hygiène, déclaration d'activité, fiscalité, responsabilité en cas de dommage causé à un client) s'appliquent normalement, comme pour n'importe quelle activité de service à la personne.
 
+![Un tronc se divise en trois : thérapeutique réservé aux kinésithérapeutes, bien-être sans diplôme obligatoire, ligne rouge pénale.](<../../assets/schemas/massage-16-statuts.svg> "Peu de lignes au sol, mais une ligne rouge à connaître.")
+
 ### 16.2 La ligne rouge : où s'arrête le massage bien-être, où commence autre chose
 
 C'est le point le moins bien connu du grand public, et pourtant le plus important pour un praticien comme pour un client. [Tout contact physique destiné à satisfaire sexuellement un client suffit à caractériser une infraction](https://www.useyourlaw.com/droit-social-et-travail-du-sexe-lincoherence-francaise/), y compris des massages sexuels, des attouchements ou des pratiques non pénétratives (analyse juridique sur le droit social et le travail du sexe en France ; vérification du 16 septembre 2026).
@@ -27,6 +29,8 @@ Le massage tantrique illustre bien cette zone grise, cette ligne tracée mais pe
 **Bons réflexes.**
 - Pour un praticien : définissez et annoncez clairement le cadre de votre pratique dès la prise de rendez-vous, sans ambiguïté sur ce que la séance comporte et ne comporte pas.
 - Pour un client : interrogez toute offre en ligne de « massage tantrique » qui insiste sur des critères physiques du praticien plutôt que sur sa formation, un signal fréquent de prestation déguisée plutôt que thérapeutique.
+
+![Trois étapes : un dommage causé à un client, une responsabilité civile engagée, une assurance professionnelle conseillée.](<../../assets/schemas/massage-16-responsabilite.svg> "L'absence de diplôme ne supprime pas la responsabilité.")
 
 ### 16.3 Ce que "non réglementé" implique concrètement pour la responsabilité
 

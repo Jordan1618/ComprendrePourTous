@@ -20,6 +20,8 @@ Le mécanisme qui rend ce moment particulièrement délicat n'est pas seulement 
 
 **Ce qui change l'approche clinique.** Le paradigme du couplepause aborde les besoins de santé sexuelle des couples vieillissants comme une unité, plutôt que de désigner un seul des deux partenaires comme « le problème » à traiter isolément. C'est un changement de regard concret : au lieu de chercher lequel des deux plants a flétri le premier, on soigne la terre commune plutôt qu'une seule racine, ce qui se traduit cliniquement par une consultation à deux plutôt qu'une prise en charge séparée de chaque partenaire.
 
+![Cycle de trois étapes : déséquilibre hormonal chez l'un, stress de l'autre, tension renvoyée.](<../../assets/schemas/pournous-16-couplepause.svg> "Consulter à deux plutôt que désigner un seul problème.")
+
 ### 16.2 Traverser une maladie chronique à deux : le jardinier qui oublie de s'arroser lui-même
 
 **Le « dyadic coping », ou adaptation à deux, désigne les processus par lesquels un partenaire aide l'autre, ou les deux travaillent ensemble pour faire face au stress d'une maladie.** [Il est globalement associé à des bénéfices sur la santé physique, le bien-être et la satisfaction relationnelle](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.722740/full) — le jardinier qui prend soin du plant malade sans négliger le sien, dans le meilleur des cas.
@@ -31,6 +33,8 @@ Un point d'alerte concret mérite d'être nommé : [un partenaire aidant en épu
 💑 **Dans le couple**
 
 Le glissement du partenaire vers un rôle de soignant exclusif n'est jamais décidé d'un coup : il s'installe tâche après tâche, comme une terre qu'on réserve peu à peu à un seul plant au détriment de l'autre. Une formulation qui rouvre l'espace sans nier la maladie : **« je veux continuer à prendre soin de toi, et j'ai aussi besoin qu'on reste un couple, pas seulement une infirmière et un patient. Comment on fait pour garder les deux ? »**
+
+![Courbe décroissante : 73 % entre 57 et 64 ans, 53 % entre 65 et 74 ans, 26 % entre 75 et 85 ans.](<../../assets/schemas/pournous-16-activite.svg> "Un déclin réel, loin de l'arrêt total supposé.")
 
 ### 16.3 La sexualité après 50, 60, 70 ans : le jardin qui peut encore fleurir tard en saison
 

@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Le chapitre 10 a fait le point sur ce qui est reconnu aujourd'hui, Orient et Occident. Ce chapitre remonte plus loin dans le temps : comment le massage a traversé les civilisations, pourquoi il a presque disparu de la médecine occidentale, et comment il est redevenu un secteur économique mondial.
 
+![Frise de six jalons : Chine vers 2700 avant notre ère, Grèce au 8e siècle av. J.-C., Hippocrate au 5e, déclin vers 1600, Ling au 19e siècle, médecine du sport au 20e.](<../../assets/schemas/massage-19-frise.svg> "Une pratique ancienne, presque disparue en Occident, redécouverte.")
+
 ### 19.1 Une pratique vieille de plusieurs millénaires, sur plusieurs continents à la fois
 
 [En Chine, le massage faisait partie intégrante de la médecine traditionnelle chinoise dès 2700 avant notre ère, envisagé comme un moyen de restaurer l'équilibre du corps](https://florida-academy.edu/history-of-massage-therapy/) (histoire du massage thérapeutique, 5000 ans de guérison naturelle ; vérification du 16 septembre 2026). [Le massage progresse vers la civilisation occidentale vers le 8e siècle avant notre ère, où les athlètes de la Grèce antique l'utilisent avant les compétitions](https://florida-academy.edu/history-of-massage-therapy/). [Hippocrate traitait les blessures physiques par la friction au 5e siècle avant notre ère](https://florida-academy.edu/history-of-massage-therapy/), et [le médecin romain Galien l'appliquait aux empereurs, tandis que le grand public affluait vers les thermes romains](https://florida-academy.edu/history-of-massage-therapy/).
@@ -33,6 +35,8 @@ Cette légitimation progressive a ouvert la voie à ce que le chapitre 17.3 a d�
 **Bons réflexes.**
 - Resituer, pour un client curieux, la technique reçue dans son histoire réelle plutôt que dans un folklore approximatif : ça renforce la crédibilité du praticien et évite les approximations culturelles (voir aussi le chapitre 10 sur ce qui est reconnu aujourd'hui).
 - Rappelez que la méthode suédoise, souvent présentée comme "la base", est elle-même une redécouverte du 19e siècle, pas une tradition ininterrompue depuis l'Antiquité occidentale.
+
+![Un tronc se divise en deux pôles : soin médical sérieux et loisir de bien-être.](<../../assets/schemas/massage-19-pendule.svg> "Le massage n'a jamais fini d'osciller entre deux statuts.")
 
 ### 19.4 Ce que cette histoire longue change dans le regard porté sur le métier aujourd'hui
 

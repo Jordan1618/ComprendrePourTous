@@ -12,11 +12,15 @@ licence: "CC BY 4.0"
 
 Quatre portes reviennent dans ce chapitre, chacune redoutée pour de mauvaises raisons et chacune plus facile à ouvrir qu'elle n'y paraît une fois qu'on connaît la bonne poignée : arrêter le préservatif après un moment ensemble, aborder le sujet avec un nouveau partenaire, annoncer une IST chronique, prévenir un ex-partenaire. Ce chapitre donne, porte par porte, la formulation qui l'ouvre sans la forcer.
 
+![Constellation : au centre parler des IST, autour quatre conversations : arrêter le préservatif, nouveau partenaire, annoncer une IST chronique, prévenir un ex-partenaire.](<../../assets/schemas/ist-08-quatre-portes.svg> "Les quatre conversations difficiles du chapitre.")
+
 ### 8.1 Première porte : le dépistage à deux, avant d'arrêter le préservatif
 
 Le moment le plus fréquent où la question des IST se pose vraiment dans un couple, c'est celui où l'un des deux propose d'arrêter le préservatif parce que "on est ensemble depuis un moment". C'est une décision légitime, mais elle ne devrait jamais reposer sur une simple impression de confiance : elle se prend après un dépistage des deux côtés, pas avant. La formulation qui ouvre cette conversation sans accusation ni malaise mobilise le levier du menu fermé plutôt qu'une question ouverte : "on est prêts à laisser tomber le préservatif entre nous, tu es partant·e pour qu'on fasse un dépistage chacun de son côté avant, comme ça on part sur une base claire ?". C'est une proposition commune, pas une suspicion envers l'autre.
 
 **💑 Dans le couple** : proposer un dépistage à deux n'est jamais une accusation, même quand l'idée vient d'un doute ponctuel, la meilleure façon de le présenter reste de le poser comme une étape normale de toute relation qui change de rythme, au même titre qu'une discussion sur la contraception (voir chapitre 9).
+
+![Quatre étapes : proposer un dépistage commun, que chacun se fasse dépister, connaître les résultats, puis décider d'arrêter le préservatif.](<../../assets/schemas/ist-08-avant-arreter-preservatif.svg> "Le dépistage à deux précède l'arrêt du préservatif, jamais l'inverse.")
 
 ### 8.2 Deuxième porte : en parler à un nouveau partenaire, avant le premier rapport
 

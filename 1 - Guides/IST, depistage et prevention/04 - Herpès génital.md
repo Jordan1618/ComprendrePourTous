@@ -16,6 +16,8 @@ Causé par le virus HSV (le plus souvent HSV-2, parfois HSV-1, celui qui cause a
 
 Imagine le virus de l'herpès comme un locataire qui s'installe définitivement dans un sous-sol (les ganglions nerveux) et qui, de temps en temps, remonte faire du bruit à l'étage, on ne l'expulse jamais complètement, mais on peut très bien apprendre à vivre avec, et le bruit s'espace généralement avec le temps.
 
+![Cycle de quatre étapes : virus dormant dans les ganglions nerveux, déclencheur, picotements puis vésicules, cicatrisation, puis retour à la dormance.](<../../assets/schemas/ist-04-poussees.svg> "Entre deux poussées, le virus reste dormant, sans jamais quitter l'organisme.")
+
 ### 4.2 Ce qui change concrètement la vie avec le virus
 
 - Les traitements antiviraux (aciclovir et apparentés) raccourcissent les poussées et, pris en traitement continu, réduisent fortement leur fréquence et le risque de transmission à un partenaire.
@@ -23,6 +25,8 @@ Imagine le virus de l'herpès comme un locataire qui s'installe définitivement 
 - Le stress, la fatigue et l'exposition solaire (pour les formes labiales) sont des déclencheurs de poussées bien identifiés.
 
 [L'efficacité des antiviraux suppressifs pour réduire la fréquence des poussées et le risque de transmission est bien établie](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf) (Workowski & Bachmann, *MMWR Recommendations and Reports*, CDC, 2021 ; vérification du 8 août 2026).
+
+![Frise en trois étapes : contamination, première année souvent la plus difficile, puis années suivantes avec des poussées généralement moins fréquentes.](<../../assets/schemas/ist-04-vivre-avec.svg> "La première année est rarement représentative de la vie avec le virus.")
 
 ### 4.3 Le tabou social, disproportionné par rapport à la réalité médicale
 

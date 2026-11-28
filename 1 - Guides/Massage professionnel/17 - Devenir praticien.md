@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Personne ne monte les murs d'une maison avant d'avoir coulé les fondations, même quand rien n'y oblige légalement sur un terrain donné : les murs tiendraient un temps, puis céderaient au premier mouvement de sol. Se lancer comme praticien suit la même logique de fondations avant élévation : formation et assurance d'abord, même sans obligation, puis stratégie économique et spécialisation par-dessus. Ce chapitre s'adresse à qui envisage sérieusement le massage bien-être comme métier, pas seulement comme passe-temps.
 
+![Quatre plaques du haut vers le bas : spécialisation, stratégie économique, assurance, formation.](<../../assets/schemas/massage-17-fondations.svg> "Formation et assurance d'abord, même sans obligation légale.")
+
 ### 17.1 Se former sans diplôme obligatoire : pourquoi ce n'est pas une option à sauter
 
 Le chapitre 16 a établi qu'aucun diplôme d'État n'est obligatoire pour exercer le massage bien-être. Sauter l'étape de la formation reste malgré tout une mauvaise idée, pour une raison très concrète : l'assurance, la première pierre de cette fondation. [Sans certification, il devient très difficile de trouver une assurance responsabilité civile professionnelle qui accepte de couvrir un praticien](https://reassurez-moi.fr/guide/pro/assurance-metiers/praticien-bien-etre) (guide sur l'assurance professionnelle pour praticien bien-être ; vérification du 16 septembre 2026), et [la Fédération Française de Massages-Bien-Être recommande fortement de suivre un cursus d'au moins 200 heures de formation](https://reassurez-moi.fr/guide/pro/assurance-metiers/praticien-bien-etre).
@@ -41,6 +43,8 @@ Un praticien qui démarre gagne souvent à ne pas dépendre d'un seul canal de r
 **Bons réflexes.**
 - Négocier, dès le départ, des conditions claires avec toute structure partenaire (pourcentage reversé, exclusivité ou non) plutôt que de découvrir ces détails après coup.
 - Garder une trace de ses revenus par canal (clientèle directe, structure partenaire, cours ou formations données) pour identifier rapidement quel canal mérite d'être développé en priorité.
+
+![Deux ensembles, généraliste et spécialiste, avec au centre les critères communs du choix.](<../../assets/schemas/massage-17-niche.svg> "Pas de réponse universelle : le choix dépend du contexte.")
 
 ### 17.5 La question de la spécialisation : généraliste ou expert d'une niche
 

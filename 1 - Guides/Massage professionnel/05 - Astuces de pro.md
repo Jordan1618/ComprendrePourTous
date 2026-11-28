@@ -18,6 +18,8 @@ licence: "CC BY 4.0"
 6. **Travailler en périphérie avant le centre d'une douleur.** Sur une contracture, on masse d'abord autour, jamais directement et fort sur le point le plus sensible en premier.
 7. **Adapter la durée par zone à la densité musculaire** : le dos et les cuisses supportent des séquences longues, la nuque et les mains demandent des gestes plus courts et plus fins.
 
+![Cycle de quatre étapes autour de la pression modérée : lire le retour du corps, ajuster la pression, caler sur l'expiration, garder le contact.](<../../assets/schemas/massage-05-boucle.svg> "On ne règle pas la pression une fois : on la réajuste en continu.")
+
 ### 5.1 Pourquoi la pression modérée l'emporte sur la force
 
 Le point 1 mérite d'être développé, tant l'idée reçue "plus fort, c'est plus efficace" reste répandue chez les débutants comme chez certains clients qui la réclament explicitement. [C'est la pression perçue comme confortable par le client, pas la pression maximale tolérable, qui reste le facteur le plus fiable associé à un résultat positif](https://scholar.google.com/scholar?q=%22Amount+of+massage+therapy+and+pressure+preferences%3A+a+survey+study%22) (Cambron et coll., *Journal of Bodywork and Movement Therapies* ; vérification du 8 août 2026). Ce constat rejoint le mécanisme neurobiologique détaillé au chapitre 13 : les fibres nerveuses responsables des effets les plus recherchés du massage (détente, libération d'ocytocine) répondent spécifiquement à une stimulation douce et lente, pas à une pression maximale.
@@ -32,6 +34,8 @@ Le point 4 touche à un sujet qui dépasse le seul confort immédiat de la séan
 - Utiliser systématiquement l'avant-bras ou le coude pour les pressions profondes et prolongées, en réservant les pouces aux gestes fins et courts : ce sont les articulations les plus fragiles du praticien à long terme.
 - Ajuster la hauteur de table à chaque changement de position (debout, légèrement penché) plutôt que de garder un réglage unique pour toute la séance.
 - Varier consciemment les appuis d'une séance à l'autre pour répartir l'usure entre plusieurs groupes articulaires, plutôt que de répéter toujours la même combinaison de gestes par habitude.
+
+![Un tronc, le cycle respiratoire, se divise en deux : expiration, corps relâché, on appuie ; inspiration, tonus plus haut, on allège.](<../../assets/schemas/massage-05-respiration.svg> "Un geste calé sur l'expiration demande moins de force pour le même effet.")
 
 ### 5.3 Respiration et transitions : les deux astuces les plus sous-estimées par les débutants
 

@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un tribunal ne rend jamais le même verdict avec un témoin oculaire formel et avec un faisceau d'indices circonstanciels, même si les deux pointent dans la même direction : la force de la preuve compte autant que sa direction. Ce chapitre instruit, pathologie par pathologie, le dossier de preuves du massage avec cette même rigueur. Le chapitre 9 liste les contre-indications, les situations où il ne faut pas masser. Celui-ci répond à la question inverse, souvent mal posée par excès d'enthousiasme marketing : pour quoi le massage a-t-il, réellement, un niveau de preuve solide, et pour quoi reste-t-il un soutien modeste plutôt qu'un traitement ?
 
+![Un centre, dossier de preuves, relié à quatre dossiers : fibromyalgie, cancer, prématuré, fascia.](<../../assets/schemas/massage-14-dossier.svg> "Aucun verdict n'est définitif : la preuve reste modeste ou faible.")
+
 ### 14.1 Fibromyalgie et douleur chronique : un effet réel, mais modeste
 
 Premier dossier instruit : [une méta-analyse de neuf essais randomisés contrôlés montre qu'un massage de cinq semaines ou plus améliore significativement la douleur, l'anxiété et la dépression liées à la fibromyalgie](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930706/), sans effet significatif sur le sommeil (méta-analyse sur le massage pour la fibromyalgie, essais randomisés contrôlés ; vérification du 16 septembre 2026). Plus largement, [le niveau de preuve global pour le massage dans la fibromyalgie et les douleurs chroniques mixtes reste modeste et préliminaire](https://www.sciencedirect.com/science/article/abs/pii/S1744388117303419) (étude sur le massage, le rythme cortisolaire et la douleur dans la fibromyalgie ; vérification du 16 septembre 2026) : un témoignage cohérent, mais pas encore un dossier béton.
@@ -39,6 +41,8 @@ Dernier dossier, le plus disputé : le terme "fascia" revient souvent dans le di
 **Bons réflexes.**
 - Parler du fascia comme d'un mécanisme plausible et documenté en partie, pas comme d'une certitude scientifique complète : la nuance protège autant la crédibilité du praticien que l'honnêteté envers le client.
 - Ne jamais promettre un résultat garanti sur la base du seul mot "fascia", un vocabulaire technique qui impressionne mais qui ne remplace pas une preuve solide.
+
+![Un tronc se divise en deux : vocabulaire de probabilité à privilégier, formules absolues à éviter.](<../../assets/schemas/massage-14-vocabulaire.svg> "Le vocabulaire protège le client et la crédibilité du praticien.")
 
 ### 14.5 Ce que cette prudence méthodologique signifie concrètement pour un praticien
 

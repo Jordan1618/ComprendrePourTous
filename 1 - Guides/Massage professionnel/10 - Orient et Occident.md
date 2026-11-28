@@ -20,6 +20,8 @@ Le code de la route change de pays en pays, on roule à gauche ici, à droite l�
 
 Le chapitre 16 détaille le statut légal complet du massage professionnel en France, et le chapitre 19 retrace l'histoire longue du massage, de ses origines multiples à son quasi-effacement de la médecine occidentale puis sa renaissance.
 
+![Quatre plaques empilées, de la plus régulée à la moins régulée : Allemagne, Canada, Royaume-Uni, Japon.](<../../assets/schemas/massage-10-pays.svg> "Le même métier est un acte médical ici et un loisir ailleurs.")
+
 ### 10.1 Un même métier, des cadres légaux radicalement différents selon le pays
 
 Le statut français, décrit ci-dessus, n'a rien d'universel : la façon dont chaque pays traite le massage bien-être varie énormément, d'une régulation quasi médicale à une absence quasi totale de cadre. [L'Allemagne traite le massage thérapeutique comme une pratique médicale à part entière, avec un nombre d'heures de formation imposé](http://davetaylortraining.blogspot.com/2016/01/massage-regulation-through-world.html) (comparatif de la réglementation du massage à travers le monde ; vérification du 16 septembre 2026). À l'inverse, [au Royaume-Uni, il n'existe pas de réglementation gouvernementale nationale encadrant la pratique du massage](http://davetaylortraining.blogspot.com/2016/01/massage-regulation-through-world.html), bien que certaines juridictions locales imposent des licences aux établissements.
@@ -31,6 +33,8 @@ Le statut français, décrit ci-dessus, n'a rien d'universel : la façon dont ch
 **Bons réflexes.**
 - Pour un praticien envisageant d'exercer à l'étranger, vérifiez toujours le cadre réglementaire local avant de s'installer : un statut parfaitement légal en France peut être insuffisant ailleurs, ou à l'inverse une contrainte française peut ne pas exister dans un autre pays.
 - Interrogez toute formation qui prétend offrir une « équivalence internationale automatique » : la reconnaissance d'un diplôme de massage reste, à ce jour, largement nationale voire régionale, jamais garantie d'un pays à l'autre.
+
+![Un centre, reconnaissance des traditions, relié à quatre : Nuad Thaï, shiatsu et tuina, ayurveda, Lomi Lomi.](<../../assets/schemas/massage-10-traditions.svg> "Moins reconnue ne veut pas dire moins sérieuse : les trajectoires diffèrent.")
 
 ### 10.2 Ayurveda et Lomi Lomi : deux traditions moins institutionnalisées mais bien vivantes
 

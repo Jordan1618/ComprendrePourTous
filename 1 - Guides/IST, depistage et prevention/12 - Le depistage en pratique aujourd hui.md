@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Trois portes différentes peuvent mener au même résultat, un dépistage fait : celle qu'on pousse sans rendez-vous ni justification, celle qui arrive directement dans la boîte aux lettres, et celle qu'on trouve en pharmacie du coin. Ce chapitre ouvre les trois, l'une après l'autre.
 
+![Schéma en trois branches : le réseau CeGIDD, le kit Mon Test IST à domicile, l'autotest VIH en pharmacie.](<../../assets/schemas/ist-12-trois-portes.svg> "Trois façons d'accéder au dépistage, de la plus solide à la moins solide.")
+
 ### 12.1 La première porte : le réseau CeGIDD, gratuit, anonyme, sans ordonnance
 
 Le premier obstacle au dépistage n'est presque jamais la peur du résultat, c'est l'idée qu'il faut un motif sérieux, une ordonnance, ou de l'argent pour s'y présenter. Ce n'est pas le cas. [Les Centres gratuits d'information, de dépistage et de diagnostic (CeGIDD) proposent des consultations anonymes et gratuites de dépistage, de prise en charge et de traitement des IST, accessibles à tous sans prescription ni carte Vitale, avec plus de 400 centres répartis sur le territoire métropolitain et ultramarin](https://www.ameli.fr/assure/sante/themes/mst-ist/depistage) (Assurance Maladie, ameli.fr ; vérification du 16 septembre 2026).
@@ -27,6 +29,8 @@ Concrètement, un CeGIDD ne demande ni identité ni justification. On peut s'y p
 Le chapitre 10.2 détaille le fonctionnement du dispositif "Mon Test IST" (kit d'autoprélèvement à domicile pour la chlamydia et le gonocoque). Un chiffre mérite d'y être ajouté pour mesurer l'ampleur réelle de la demande : [dès le premier mois de ce programme gratuit lancé en septembre 2024, environ 41 000 personnes en ont bénéficié](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (Santé publique France, Bulletin national VIH et IST bactériennes, 23 octobre 2025 ; vérification du 16 septembre 2026), un volume qui suggère que le principal frein au dépistage, pour une partie importante de la population concernée, n'était pas le refus de se tester mais la seule contrainte logistique du rendez-vous physique.
 
 **Nuance nécessaire.** Ce dispositif ne couvre, à ce jour, que deux IST bactériennes précises et une tranche d'âge délimitée. Pour le VIH, la syphilis, ou en dehors de cette tranche d'âge, le passage par un laboratoire ou un CeGIDD (voir 12.1) reste la voie de référence.
+
+![Quatre étapes : exposition à risque, respect du délai de la notice, autotest, puis confirmation en laboratoire si le résultat est positif.](<../../assets/schemas/ist-12-autotest-confirmation.svg> "Un autotest ne remplace pas le test de confirmation en laboratoire.")
 
 ### 12.3 La troisième porte : l'autotest en pharmacie, la moins solide des trois
 

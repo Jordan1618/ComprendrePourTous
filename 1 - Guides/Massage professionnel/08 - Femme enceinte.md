@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Le périmètre de sécurité d'un chantier ne reste jamais fixe : il se déplace à mesure que le bâtiment s'élève, une zone dangereuse au rez-de-chaussée devenant sans risque une fois les fondations coulées, une autre s'ouvrant plus haut là où rien ne menaçait avant. La grossesse fonctionne sur ce même principe de périmètre mobile : ce qui est à éviter change de trimestre en trimestre, et continue de se déplacer bien après la naissance. C'est la section la plus importante en matière de sécurité, donc autant être précis.
 
+![Frise de quatre jalons : premier trimestre, à partir de la 13e semaine, après le premier trimestre, post-partum.](<../../assets/schemas/massage-08-trimestres.svg> "Le périmètre de sécurité se déplace avec la grossesse puis après la naissance.")
+
 ### 8.1 Premier trimestre : le vrai motif de prudence, pas celui qu'on croit
 
 De nombreux praticiens évitent le massage corps entier au premier trimestre par précaution. [Le massage reste généralement sûr tout au long de la grossesse, premier trimestre compris, lorsqu'il est réalisé par un praticien formé et validé par le suivi médical](https://arcrehabphysio.ca/en/prenatal-massage-first-trimester-safety/) (guide sur la sécurité du massage prénatal au premier trimestre ; vérification du 16 septembre 2026). [De nombreux obstétriciens recommandent malgré tout d'attendre la fin de la 12e ou 13e semaine, parce que le risque naturel de fausse couche le plus élevé se situe sur cette période et n'a rien à voir avec le massage lui-même](https://arcrehabphysio.ca/en/prenatal-massage-first-trimester-safety/), un massage abdominal profond restant la seule contre-indication réellement spécifique à ce trimestre.
@@ -29,6 +31,8 @@ De nombreux praticiens évitent le massage corps entier au premier trimestre par
 - Abdomen : contact très léger uniquement, jamais de pression.
 - Chevilles/certains points du pied : dans plusieurs traditions (dont la médecine chinoise), certains points d'acupression sont réputés stimuler des contractions utérines, par principe de précaution, on les évite en dehors d'un encadrement par un professionnel formé spécifiquement au massage prénatal.
 - Jambes en profondeur : risque de thrombose veineuse accru pendant la grossesse, donc massage léger uniquement, jamais de pétrissage profond des mollets.
+
+![Un centre, séance exclue, relié à six situations : prééclampsie, placenta praevia, œdème sévère, saignement récent, hypertension non contrôlée, risque d'accouchement prématuré.](<../../assets/schemas/massage-08-exclusions.svg> "Une seule de ces situations suffit pour renoncer à la séance.")
 
 ### 8.4 Les contre-indications qui excluent totalement la séance
 

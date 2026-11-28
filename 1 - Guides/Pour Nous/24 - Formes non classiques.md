@@ -18,6 +18,8 @@ Une intuition répandue veut qu'une relation à distance soit structurellement p
 
 Un second résultat, obtenu par une méthode différente, journal quotidien tenu par les couples sur une semaine pour consigner chaque interaction, éclaire un mécanisme complémentaire. [Les partenaires à distance rapportent des niveaux d'intimité plus élevés et une auto-révélation plus significative que les partenaires géographiquement proches, un effet attribué à une adaptation comportementale par laquelle les couples compensent l'absence de présence physique par une communication plus profonde et plus intentionnelle](https://onlinelibrary.wiley.com/doi/abs/10.1111/jcom.12029) (Jiang & Hancock, « Absence Makes the Communication Grow Fonder: Geographic Separation, Interpersonal Media, and Intimacy in Dating Relationships », *Journal of Communication*, 2013 ; vérification du 28 septembre 2026). Le mécanisme qui explique ce paradoxe apparent, deux relations qui se ressemblent peu dans leur quotidien mais se valent en stabilité, tient donc à deux renforts distincts propres à ce plan de construction : l'idéalisation, qui a ses propres limites au moment de la réunion, et une communication délibérément plus dense qui remplace, dans ce plan-ci, la présence physique quotidienne.
 
+![Quatre étapes : séparation, idéalisation et communication dense, absences longues, retrouvailles à risque.](<../../assets/schemas/pournous-24-distance.svg> "Stable pendant la séparation, mais le risque se déplace aux retrouvailles.")
+
 ### 24.2 La non-monogamie consensuelle : un plan à plusieurs pièces, construit sur les mêmes fondations
 
 **La non-monogamie consensuelle désigne les configurations de couple où plusieurs relations amoureuses ou sexuelles coexistent avec l'accord explicite de toutes les personnes concernées**, à distinguer d'une infidélité, qui se construit précisément sans cet accord. [Comparées aux personnes en relation monogame, les personnes en non-monogamie consensuelle et en relation polyamoureuse sont aussi satisfaites ou plus satisfaites de leur relation, aussi engagées ou plus engagées, et plus satisfaites de la communication et de l'ouverture au sein du couple](https://www.researchgate.net/publication/359887554_Consensual_Non-Monogamy_and_Relationship_Satisfaction) (« Consensual Non-Monogamy and Relationship Satisfaction » ; vérification du 28 septembre 2026).
@@ -31,6 +33,8 @@ Sur la jalousie précisément, un résultat de cette même étude déjoue une au
 💑 **Dans le couple**
 
 Quel que soit le plan choisi, monogame, à distance, ou à plusieurs, la même question de fond revient : est-ce vraiment le plan des deux personnes concernées, ou celui que l'une a accepté pour ne pas perdre l'autre ? Une formulation qui vérifie honnêtement la solidité des fondations : **« si je pouvais choisir librement, sans crainte de te perdre, est-ce que je choisirais encore cette forme de relation ? »**
+
+![Deux ensembles, non-monogamie consensuelle et monogamie, réunis par trois pratiques communes.](<../../assets/schemas/pournous-24-fondations.svg> "Aucun désavantage structurel, aucune supériorité universelle.")
 
 ### 24.3 Choisir de ne pas se marier : un plan complet, pas une construction inachevée
 

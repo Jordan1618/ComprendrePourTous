@@ -10,6 +10,8 @@ licence: "CC BY 4.0"
 
 # Résistance aux antibiotiques : l'urgence silencieuse des IST bactériennes
 
+![Cycle de quatre étapes : antibiotique très utilisé, variante qui le contourne, traitement partiel où les souches résistantes survivent, multiplication de ces souches.](<../../assets/schemas/ist-13-naissance-resistance.svg> "Un traitement interrompu sélectionne les souches résistantes.")
+
 ### 13.1 La gonorrhée qui résiste : une course contre la montre documentée
 
 La chlamydia et la gonorrhée sont présentées, dans ce guide, comme des IST bactériennes qui se soignent simplement par antibiotiques. C'est vrai aujourd'hui, mais la marge de sécurité se réduit d'année en année pour la gonorrhée, et c'est un fait documenté à l'échelle mondiale, pas une inquiétude théorique. [Entre 2022 et 2024, la résistance de la bactérie responsable de la gonorrhée à la ceftriaxone est passée de 0,8 % à 5 %, et celle au céfixime de 1,7 % à 11 %](https://www.managedhealthcareexecutive.com/view/who-warns-of-global-rise-in-drug-resistant-gonorrhea) (Organisation mondiale de la santé, Programme renforcé de surveillance antimicrobienne du gonocoque, 2025 ; vérification du 16 septembre 2026) — soit une résistance au céfixime multipliée par plus de six en deux ans seulement, sur ces deux antibiotiques de première intention. [Des souches résistantes ont par ailleurs été détectées dans un nombre croissant de pays, tandis que la résistance à la ciprofloxacine, un antibiotique plus ancien, atteint déjà 95 %](https://www.managedhealthcareexecutive.com/view/who-warns-of-global-rise-in-drug-resistant-gonorrhea) (même source, 2025 ; vérification du 16 septembre 2026) — un antibiotique désormais inefficace dans dix-neuf cas sur vingt.
@@ -17,6 +19,8 @@ La chlamydia et la gonorrhée sont présentées, dans ce guide, comme des IST ba
 **Analogie utile.** C'est le même mécanisme qu'un mot de passe réutilisé sur trop de comptes : plus un antibiotique est employé largement et longtemps, plus il devient probable qu'une variante de la bactérie apprenne à le contourner, jusqu'à ce que la clé ne fonctionne plus du tout pour personne.
 
 Ce n'est pas une raison de paniquer à l'idée de se faire traiter, la ceftriaxone reste efficace dans l'immense majorité des cas en 2026. C'est en revanche une raison de ne jamais interrompre un traitement en cours, même en cas d'amélioration rapide des symptômes : un traitement partiel est précisément le terreau qui sélectionne les souches résistantes, celles qui survivent à une dose insuffisante et se multiplient ensuite.
+
+![Barres : résistance du gonocoque à la ceftriaxone de 0,8 % à 5 % et au céfixime de 1,7 % à 11 % entre 2022 et 2024, et à la ciprofloxacine 95 %.](<../../assets/schemas/ist-13-resistance-gonocoque.svg> "La résistance monte vite sur les antibiotiques de première intention.")
 
 ### 13.2 Pourquoi la ciprofloxacine ne fonctionne quasiment plus
 

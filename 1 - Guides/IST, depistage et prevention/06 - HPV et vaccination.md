@@ -12,9 +12,13 @@ licence: "CC BY 4.0"
 
 Une loterie où presque tout le monde finit par tirer un billet, et où l'immense majorité des billets sont blancs, sans aucune conséquence : c'est ainsi que fonctionne le HPV pour le corps humain. Peu de gens l'imaginent aussi répandu, précisément parce que la plupart des billets ne laissent jamais de trace.
 
+![Cercles emboîtés du plus large au plus petit : exposition au HPV, infection qui persiste, lésions précancéreuses, cancer.](<../../assets/schemas/ist-06-hpv-entonnoir.svg> "La plupart des expositions au HPV s'arrêtent sans conséquence.")
+
 ### 6.1 Une infection quasi universelle
 
 Le HPV touche environ **80 % de la population sexuellement active** à un moment de sa vie, c'est, de loin, l'IST la plus répandue, au point qu'on pourrait presque parler de "rite de passage" viral plutôt que d'exception. Dans la grande majorité des cas, le système immunitaire élimine spontanément le virus en un à deux ans, sans aucune conséquence : c'est le billet blanc, tiré par la grande majorité des personnes exposées. Le problème survient dans environ 10 % des cas, quand l'infection persiste : c'est le billet perdant, qui peut alors évoluer, sur 10 à 20 ans, vers des lésions précancéreuses puis un cancer, le plus connu étant le **cancer du col de l'utérus** (près de 3 000 nouveaux cas par an en France, environ 1 000 décès), mais aussi des cancers de la sphère ORL, de l'anus ou du pénis. [Une étude mondiale récente confirme que l'exposition génitale au HPV concerne aussi massivement les hommes (près d'un tiers de prévalence à un instant donné), une part significative des cancers liés au HPV survenant chez eux](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(23)00305-4/fulltext) (Bruni et coll., *The Lancet Global Health*, 2023 ; HAS ; Vaccination Info Service ; vérification du 27 juillet 2026).
+
+![Barres : 48 % des filles et 24,5 % des garçons de 16 ans avaient complété leur schéma vaccinal en 2024, contre un objectif de 80 % en 2030.](<../../assets/schemas/ist-06-vaccination-16-ans.svg> "Très loin de l'objectif national, surtout pour les garçons.")
 
 ### 6.2 La vaccination : retirer des billets de la loterie avant de jouer
 

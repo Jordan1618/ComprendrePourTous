@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Une trousse à outils bien pensée ne contient jamais un seul outil universel : elle rassemble plusieurs outils, chacun pour un usage précis, rangés pour qu'on les retrouve vite le jour où on en a besoin. Ce chapitre de synthèse fonctionne sur ce principe, pensé pour être actionnable directement, sans avoir à relire l'ensemble du guide : chaque section est un outil distinct de la même trousse.
 
+![Constellation : au centre la trousse de réduction des risques, autour quatre outils : préservatif, dépistage, gorge et anus, santé mentale.](<../../assets/schemas/ist-11-trousse.svg> "Chaque section du chapitre est un outil distinct de la même trousse.")
+
 ### 11.1 Le préservatif, bien utilisé plutôt que simplement présent
 
 L'écart entre l'efficacité théorique du préservatif et son efficacité réelle en usage courant vient presque toujours des mêmes erreurs : mauvaise taille, pose après le début du contact plutôt qu'avant, retrait mal fait, stockage à la chaleur (portefeuille, boîte à gants) qui fragilise le latex. [Cet écart entre usage parfait et usage courant est documenté pour le préservatif comme pour toutes les méthodes contraceptives, avec un taux d'échec sur un an nettement plus élevé en usage courant qu'en usage parfait](https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states) (Guttmacher Institute, *Contraceptive Effectiveness in the United States* ; vérification du 13 août 2026). La bonne taille et la pose avant tout contact, déjà rappelées dans [Pour Lui (chapitre 9)](<../Pour Lui/09 - La contraception masculine.md>), sont les deux facteurs qui réduisent le plus cet écart en pratique. Le préservatif interne suit la même logique et reste une option utile quand la pose côté externe n'est pas possible ou souhaitée.
@@ -28,6 +30,8 @@ Il n'existe pas une fréquence unique valable pour tout le monde, mais des repè
 **Bons réflexes**
 - Se faire dépister à chaque nouveau partenaire régulier, indépendamment du dépistage déjà fait avec un partenaire précédent.
 - Ne pas attendre un symptôme pour se faire dépister, la majorité des IST n'en donnent aucun (voir chapitre 1 et 7).
+
+![Trois niveaux de fréquence de dépistage : aucun dépistage systématique en relation stable, au moins un par an avec partenaires multiples, jusqu'à quatre par an pour le VIH en cas d'exposition la plus fréquente.](<../../assets/schemas/ist-11-frequence-depistage.svg> "Plus l'exposition est fréquente, plus le dépistage est rapproché.")
 
 ### 11.3 Rapports oraux et anaux : les angles morts du dépistage classique
 

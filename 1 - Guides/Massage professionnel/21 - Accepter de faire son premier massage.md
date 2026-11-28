@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Ce guide a beaucoup parlé de technique, de preuves scientifiques et de cadre légal. Il manquait un chapitre sur ce qui bloque, très concrètement, avant même la première séance : oser masser quelqu'un pour la première fois, avec ses mains, son propre corps, sa propre gêne.
 
+![Quatre étapes : nervosité du praticien, respiration retenue et muscles tendus, tension perçue par le client, stress transféré.](<../../assets/schemas/massage-21-trac.svg> "Se détendre soi-même fait partie du soin transmis.")
+
 ### 21.1 La nervosité du premier massage n'est pas un signe qu'on n'est "pas fait pour ça"
 
 [Les élèves en formation de massage ressentent fréquemment de la nervosité au moment de pratiquer en tant que thérapeute](https://mblexguide.com/how-to-survive-massage-therapy-school-tips-for-success/), ce qui pousse à retenir sa respiration et à augmenter la tension musculaire (guide de réussite en école de massage thérapeutique ; vérification du 16 septembre 2026). Un point mérite d'être connu avant même la première séance, parce qu'il change la façon d'aborder cette nervosité : [les muscles tendus ou l'état nerveux du praticien peuvent être ressentis inconsciemment par le client](https://nielasher.com/blogs/video-blog/anxiety-relief-through-massage-what-really-helps-what-doesn-t-and-how-to-work-safely), ce qui entraîne un transfert du stress du praticien vers le corps de la personne massée (ressource de formation continue sur la gestion de l'anxiété en massage ; vérification du 16 septembre 2026).
@@ -28,6 +30,8 @@ Ce guide a beaucoup parlé de technique, de preuves scientifiques et de cadre l�
 [La profession de praticien bien-être reste, en France, très majoritairement féminine](https://massagelazarus.fr/masseur-homme/), et il est généralement moins facile pour un homme que pour une femme de s'y installer (analyse sur les préjugés et la réalité du métier de masseur homme ; vérification du 16 septembre 2026). [Entre 10 et 20 % des clients refusent un massage donné par une personne du sexe opposé](https://massagelazarus.fr/masseur-homme/), en particulier lorsqu'ils n'ont pas été informés du sexe du praticien au moment de la réservation. [L'idée d'être massé par un autre homme peut être perturbante pour certains clients masculins eux-mêmes](https://massagelazarus.fr/masseur-homme/), une partie de la clientèle refusant par principe un massage donné par un homme.
 
 👁️ **Vu de l'autre côté.** Un homme qui envisage ce métier affronte souvent, avant même sa première séance professionnelle, une question que ses collègues femmes se posent rarement dans les mêmes termes : "est-ce que mon genre va être perçu comme un problème avant même que j'ouvre la bouche ?" Ce n'est pas de la paranoïa, les chiffres ci-dessus le confirment. Ce que ça change concrètement : accepter que ce refus, quand il arrive, ne dit rien de la compétence du praticien, et que le professionnalisme affiché dès le premier contact (présentation claire, cadre annoncé, voir aussi le chapitre 20) reste le meilleur levier pour rassurer une clientèle hésitante sur ce seul critère.
+
+![Deux ensembles : la nervosité de masser et la gêne d'être massé, avec au centre un cadre clair qui rassure.](<../../assets/schemas/massage-21-deux-nervosites.svg> "Une rencontre entre deux nervosités, rassurées par un cadre clair.")
 
 ### 21.3 La gêne spécifique côté client, à connaître pour mieux la désamorcer
 

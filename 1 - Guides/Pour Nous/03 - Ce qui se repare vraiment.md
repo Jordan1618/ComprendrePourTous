@@ -40,6 +40,8 @@ Les antidépresseurs de type ISRS ont une place documentée, notamment quand une
 
 Un effet indésirable a une importance particulière dans un guide sur le couple : les ISRS entraînent fréquemment une baisse de la libido et des difficultés orgasmiques. Cet effet est réel, fréquent, et souvent non anticipé. Il se discute avec le prescripteur — il existe des ajustements — et il ne doit jamais conduire à un arrêt brutal du traitement. [Une revue Cochrane a comparé les antidépresseurs au trouble de stress post-traumatique et conclu à un bénéfice modeste, inférieur à celui des psychothérapies centrées sur le trauma](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/pharmacotherapy-for-posttraumatic-stress-disorder-systematic-review-and-metaanalysis/596AAEA74F5BA470727289799ED63BEF) (Hoskins et al., « Pharmacotherapy for post-traumatic stress disorder », *British Journal of Psychiatry*, 2015 ; vérification du 7 août 2026).
 
+![Une racine, trois branches : première intention, appoint, à écarter.](<../../assets/schemas/pournous-03-prises-en-charge.svg> "Les recommandations placent la psychothérapie en premier.")
+
 ### 3.4 Comment s'y retrouver en pratique, en France : choisir le bon guide de route
 
 **Les titres.** « Psychologue » et « psychiatre » sont des titres protégés. Le psychiatre est médecin, peut prescrire, et ses consultations sont remboursées. « Psychothérapeute » est un titre réglementé depuis 2010. En revanche, **« psychopraticien », « coach » et la plupart des appellations voisines ne correspondent à aucun cadre légal**, et n'importe qui peut les employer.
@@ -55,6 +57,8 @@ Un effet indésirable a une importance particulière dans un guide sur le couple
 **Une méthode dont le mécanisme reste débattu n'est pas une méthode non prouvée.** C'est le cas de l'EMDR, cité plus haut : on discute encore de la façon dont elle agit, pas du fait qu'elle agit, ce qui est établi par de nombreux essais contrôlés. Rejeter une approche efficace parce qu'on ne comprend pas totalement son mécanisme prive d'un itinéraire pourtant vérifié.
 
 **Se sentir mieux tout de suite n'est pas la même chose qu'une méthode efficace.** Certaines approches non validées procurent un soulagement immédiat, par la simple attention reçue, sans effet durable sur le fond du trouble. C'est ce qui rend les raccourcis non vérifiés de la section suivante si difficiles à repérer de l'intérieur.
+
+![Quatre niveaux du plus au moins encadré : psychiatre, psychologue, psychothérapeute, puis psychopraticien et coach sans cadre légal.](<../../assets/schemas/pournous-03-titres.svg> "Un titre qui sonne sérieux n'est pas forcément protégé.")
 
 ### 3.5 Ce qui ne fonctionne pas, ou pas comme on le croit : les raccourcis qui mènent à une impasse
 

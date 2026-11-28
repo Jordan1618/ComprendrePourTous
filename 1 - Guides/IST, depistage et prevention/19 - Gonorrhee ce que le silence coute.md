@@ -16,11 +16,15 @@ Une étiquette collée sur un objet se décolle rarement d'un coup : elle laisse
 
 La gonorrhée n'est pas un vestige du passé : c'est l'une des IST bactériennes en plus forte progression actuellement en France, avec [une hausse du dépistage de 26 % entre 2022 et 2024, plus marquée encore chez les hommes (+37 %), et environ 25 800 personnes diagnostiquées en 2024 selon les données de l'Assurance Maladie](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (Santé publique France, Bulletin national VIH et IST bactériennes, 23 octobre 2025 ; vérification du 16 septembre 2026). C'est une infection qui, contrairement à une idée répandue, touche largement au-delà de tout profil stéréotypé.
 
+![Deux barres : hausse du dépistage de la gonorrhée en France de 26 % entre 2022 et 2024, et de 37 % chez les hommes.](<../../assets/schemas/ist-19-hausse-depistage.svg> "Le dépistage progresse davantage chez les hommes.")
+
 ### 19.2 Deux cas de résistance extrême déjà documentés en France
 
 Le chapitre 13 a détaillé la montée mondiale de la résistance aux antibiotiques du gonocoque. La France n'y échappe pas. [Deux cas d'infection à gonocoque combinant une résistance à la ceftriaxone et une résistance de haut niveau à l'azithromycine ont été identifiés en France en novembre 2022 et mai 2023, un profil de résistance étendue (XDR) qui rend le traitement de première intention inefficace](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10687985/) (deux cas de gonocoque extensivement résistant aux antibiotiques en France, étude de cas ; vérification du 16 septembre 2026).
 
 **Nuance nécessaire.** Ces deux cas restent, à ce jour, exceptionnels et pas représentatifs de la majorité des infections traitées en France, qui répondent encore bien à la ceftriaxone. Ils sont un signal d'alerte précoce, pas une description de la situation courante, ce qui justifie de terminer systématiquement son traitement et de refaire un test de contrôle, plutôt qu'une inquiétude disproportionnée à chaque diagnostic.
+
+![Trois étapes : symptôme inhabituel, crainte de l'étiquette sale, consultation retardée.](<../../assets/schemas/ist-19-etiquette-retard.svg> "L'étiquette retarde la consultation bien plus que le symptôme.")
 
 ### 19.3 L'étiquette elle-même : le tabou d'une infection perçue comme "sale"
 

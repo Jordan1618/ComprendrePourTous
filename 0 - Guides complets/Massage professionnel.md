@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Massage professionnel"
 sujet: "commun"
 chapitres: 21
-mots: 23900
+mots: 25114
 verifie_le: 2026-09-16
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Massage professionnel"
@@ -78,6 +78,8 @@ Le drapage mérite un mot à part, parce qu'il est souvent réduit à une simple
 
 Le chapitre 20 approfondit ce sujet du consentement dans le cadre spécifiquement professionnel, au-delà des principes de base posés ici : comment le vérifier tout au long d'une séance, et comment réagir face à une situation où il semble se déliter.
 
+![Un tronc se divise en trois branches : massage thérapeutique réservé aux masseurs-kinésithérapeutes, massage bien-être encadré par des chartes, geste personnel entre proches.](<../assets/schemas/massage-01-cadres.svg> "Ce qu'on a le droit de faire dépend du cadre, pas seulement du geste.")
+
 ### 1.3 Le cadre légal en France, en bref
 
 À date du 21 juillet 2026, la distinction légale est claire et vaut la peine d'être connue :
@@ -86,6 +88,8 @@ Le chapitre 20 approfondit ce sujet du consentement dans le cadre spécifiquemen
 - Ce que tu feras chez toi, entre proches ou avec ta partenaire, relève du geste personnel et affectif, pas d'un acte professionnel réglementé. Mais les principes de sécurité (chapitre 9) restent valables, peu importe le cadre.
 
 Le chapitre 16 détaille ce cadre légal bien au-delà de ce résumé : le statut réel de la profession non réglementée, et surtout la ligne précise, souvent mal connue, entre massage bien-être et prestation à caractère sexuel.
+
+![Quatre cercles emboîtés, du plus large au plus petit : avant le rendez-vous, l'installation, le consentement, le geste technique.](<../assets/schemas/massage-01-cercles.svg> "Le geste technique est le cœur d'un ensemble que le cadre entoure.")
 
 ### 1.4 Pourquoi l'installation compte autant que la technique
 
@@ -132,6 +136,8 @@ Toutes les langues du monde servent à peu près la même fonction, communiquer,
 | **Trigger points / points gâchette** | Médecine du sport | Pression statique sur un point précis de tension | Ciblée, peut être inconfortable | Désamorcer une douleur référée |
 | **Réflexologie plantaire** | Popularisée aux USA (bases anciennes) | Pression sur des zones du pied censées correspondre à des organes | Ciblée, pouce principalement | Détente globale via le pied |
 
+![Un centre, les écoles orientales, relié à six méthodes : shiatsu, tuina, Nuad Thaï, abhyanga, Lomi Lomi, watsu.](<../assets/schemas/massage-02-orient.svg> "Six méthodes, six origines, une même ambition de parler au corps.")
+
 ### 2.2 Écoles orientales
 
 | Méthode | Origine | Principe | Particularité |
@@ -144,6 +150,8 @@ Toutes les langues du monde servent à peu près la même fonction, communiquer,
 | **Watsu** | Fusion shiatsu + eau (Californie, inspiré du Japon) | Mobilisations et étirements en piscine à 35°C | Nécessite un cadre aquatique spécifique |
 
 **Point de vigilance culturel** : beaucoup de ces méthodes reposent sur des cadres théoriques (méridiens, doshas, éléments) qui ne sont pas validés par la médecine occidentale factuelle, même si leurs effets pratiques (détente, relâchement musculaire, effet placebo positif) sont eux bien documentés. Un bon praticien sait faire la différence entre "ce geste fonctionne et fait du bien" et "ce geste soigne une maladie via un mécanisme énergétique prouvé", les deux affirmations n'ont pas le même niveau de preuve. L'absence de validation scientifique des cadres théoriques énergétiques (méridiens, doshas) tout en reconnaissant des bénéfices cliniques mesurables sur la détente est une conclusion récurrente des revues systématiques sur les médecines complémentaires, cohérente avec [la synthèse de référence sur les effets et la sécurité du massage en général](https://pubmed.ncbi.nlm.nih.gov/14717648/) (Moyer, Rounds & Hannum, *Psychological Bulletin*, 2004 ; vérification du 8 août 2026).
+
+![Quatre plaques empilées, de la pression la plus légère à la plus forte : drainage lymphatique, californien, suédois, deep tissue.](<../assets/schemas/massage-02-pression.svg> "Une même langue du toucher, réglée par un seul curseur de profondeur.")
 
 ### 2.3 Suédois contre deep tissue : deux dialectes de la même langue
 
@@ -199,11 +207,15 @@ Ce sont les briques de base, communes à presque toutes les écoles : chaque tec
 
 **Astuce de pro n°1** : ne jamais commencer une zone par un geste profond. Toujours effleurage → pétrissage léger → puis intensité progressive. Le muscle a besoin d'un "signal d'annonce" avant d'accepter une pression forte, sinon il se contracte en réflexe de défense, l'exact inverse de l'effet recherché.
 
+![Trois étapes de gauche à droite : effleurage, pétrissage léger, intensité progressive.](<../assets/schemas/massage-03-ordre.svg> "Le muscle a besoin d'un signal d'annonce avant d'accepter une pression forte.")
+
 ### 3.1 D'où viennent réellement ces gestes
 
 Ces termes, aujourd'hui enseignés comme un vocabulaire universel du massage, ont une origine précise et relativement récente. [Effleurage vient du mot français « effleurer », et désigne des glissés longs réalisés avec les paumes, les pouces ou le bout des doigts](https://en.wikipedia.org/wiki/Effleurage), utilisés pour réchauffer le muscle avant le travail plus profond du pétrissage (définition et historique du geste ; vérification du 16 septembre 2026). [Le pétrissage vient du mot français « pétrir », et désigne le fait de malaxer le corps par pression et soulèvement](https://theprofessionalmassageacademy.com/2019/11/21/beginners-guide-to-swedish-massage-petrissage/), ciblant les couches plus profondes du muscle (guide du débutant sur le pétrissage en massage suédois ; vérification du 16 septembre 2026).
 
 [Le massage suédois a été développé par le physiologiste Per Henrik Ling au 19e siècle](https://www.aicm.edu/blog/2018/2/25/swedish-massage-expect) (guide complet du massage suédois ; vérification du 16 septembre 2026), mais [c'est le médecin néerlandais Johan Mezger qui a introduit les termes effleurage, pétrissage et tapotement dans l'usage courant](https://www.aicm.edu/blog/2018/2/25/swedish-massage-expect), et créé les cinq techniques qui composent aujourd'hui le massage suédois. Ce détail a son importance pratique : le vocabulaire enseigné dans la quasi-totalité des écoles occidentales aujourd'hui, y compris pour des techniques présentées comme « différentes » du suédois, descend directement de cette même codification du 19e siècle.
+
+![Un tronc se divise en deux branches : effleurage et pétrissage envoient un signal de relâchement, tapotement et vibrations un signal de réveil.](<../assets/schemas/massage-03-signaux.svg> "L'ordre des gestes n'est jamais arbitraire : il compose un message.")
 
 ### 3.1 bis Tapotement et vibrations : les gestes stimulants, à manier avec discernement
 
@@ -262,6 +274,8 @@ Un peintre qui maîtrise parfaitement son geste produit quand même une toile ra
 - [À proscrire pendant la grossesse sans avis d'un professionnel formé en aromathérapie prénatale](https://pubmed.ncbi.nlm.nih.gov/9439282/) (beaucoup d'huiles essentielles sont contre-indiquées, notamment celles à cétones ou emménagogues ; Tiran, *Complementary Therapies in Nursing and Midwifery*, 1996 ; vérification du 8 août 2026).
 - Vérifier systématiquement les allergies avant emploi.
 
+![Un centre, choisir son huile, relié à cinq options : amande douce, jojoba, pépins de raisin, coco fractionnée, mélange amande et jojoba.](<../assets/schemas/massage-04-huiles.svg> "Pas d'huile universelle : le bon choix suit la peau et l'objectif.")
+
 ### 4.2 Pourquoi le choix de l'huile n'est jamais anodin
 
 Le chapitre 4.1 a posé un comparatif pratique. Il vaut la peine d'expliquer pourquoi ces différences de texture, comme deux peintures de viscosité différente, ne sont pas qu'une question de préférence esthétique. [L'huile de jojoba est en réalité un ester de cire, ce qui explique sa proximité avec le sébum naturel de la peau](https://www.healthline.com/health/carrier-oil) : non grasse et légère, elle s'absorbe facilement sans obstruer les pores (guide sur les huiles végétales de massage ; vérification du 16 septembre 2026). [L'huile d'amande douce, à l'inverse, reste l'une des huiles les plus riches](https://www.healthline.com/health/carrier-oil), ses molécules plus grandes restant plus longtemps en surface de la peau, ce qui verrouille physiquement l'hydratation, un avantage réel pour un massage long mais un inconvénient pour une peau déjà grasse.
@@ -275,6 +289,8 @@ Le chapitre 4.1 a posé un comparatif pratique. Il vaut la peine d'expliquer pou
 ### 4.3 Les pierres chaudes, un outil à manier avec rigueur thermique
 
 - **Pierres chaudes** (basalte, volcaniques) : chauffées à 45-55°C, jamais posées directement sans test sur l'avant-bras du praticien d'abord. Contre-indiqué en cas de troubles de la sensibilité (diabète avancé) ou de problèmes circulatoires. [Le basalte retient exceptionnellement bien la chaleur du fait de sa teneur élevée en fer, ce qui en fait la norme de référence dans cette pratique](https://www.spatheory.com/spa-theory-wellness-beauty-blog/hot-stone-massage/) (guide sur le massage aux pierres chaudes ; vérification du 16 septembre 2026). Le chapitre 2.4 détaille le mécanisme physiologique complet de la thermothérapie qui justifie cette pratique.
+
+![Quatre étapes : dépression sous la ventouse, rupture de petits capillaires, marque circulaire indolore, disparition en trois à dix jours.](<../assets/schemas/massage-04-cupping.svg> "Expliquer la marque avant la séance évite qu'on la prenne pour une blessure.")
 
 ### 4.4 Les ventouses (cupping) : comprendre la marque avant de l'annoncer
 
@@ -317,6 +333,8 @@ La palette de ce chapitre a une limite qu'il faut nommer : contrairement à une 
 6. **Travailler en périphérie avant le centre d'une douleur.** Sur une contracture, on masse d'abord autour, jamais directement et fort sur le point le plus sensible en premier.
 7. **Adapter la durée par zone à la densité musculaire** : le dos et les cuisses supportent des séquences longues, la nuque et les mains demandent des gestes plus courts et plus fins.
 
+![Cycle de quatre étapes autour de la pression modérée : lire le retour du corps, ajuster la pression, caler sur l'expiration, garder le contact.](<../assets/schemas/massage-05-boucle.svg> "On ne règle pas la pression une fois : on la réajuste en continu.")
+
 ### 5.1 Pourquoi la pression modérée l'emporte sur la force
 
 Le point 1 mérite d'être développé, tant l'idée reçue "plus fort, c'est plus efficace" reste répandue chez les débutants comme chez certains clients qui la réclament explicitement. [C'est la pression perçue comme confortable par le client, pas la pression maximale tolérable, qui reste le facteur le plus fiable associé à un résultat positif](https://scholar.google.com/scholar?q=%22Amount+of+massage+therapy+and+pressure+preferences%3A+a+survey+study%22) (Cambron et coll., *Journal of Bodywork and Movement Therapies* ; vérification du 8 août 2026). Ce constat rejoint le mécanisme neurobiologique détaillé au chapitre 13 : les fibres nerveuses responsables des effets les plus recherchés du massage (détente, libération d'ocytocine) répondent spécifiquement à une stimulation douce et lente, pas à une pression maximale.
@@ -331,6 +349,8 @@ Le point 4 touche à un sujet qui dépasse le seul confort immédiat de la séan
 - Utiliser systématiquement l'avant-bras ou le coude pour les pressions profondes et prolongées, en réservant les pouces aux gestes fins et courts : ce sont les articulations les plus fragiles du praticien à long terme.
 - Ajuster la hauteur de table à chaque changement de position (debout, légèrement penché) plutôt que de garder un réglage unique pour toute la séance.
 - Varier consciemment les appuis d'une séance à l'autre pour répartir l'usure entre plusieurs groupes articulaires, plutôt que de répéter toujours la même combinaison de gestes par habitude.
+
+![Un tronc, le cycle respiratoire, se divise en deux : expiration, corps relâché, on appuie ; inspiration, tonus plus haut, on allège.](<../assets/schemas/massage-05-respiration.svg> "Un geste calé sur l'expiration demande moins de force pour le même effet.")
 
 ### 5.3 Respiration et transitions : les deux astuces les plus sous-estimées par les débutants
 
@@ -361,6 +381,8 @@ Le point 6, masser autour d'une douleur avant de la toucher directement, répond
 
 Une carte topographique ne trace jamais un seul type de relief : elle distingue la plaine, la falaise, le marécage, parce que chacun demande un mode de déplacement différent, à pied, en cordée ou en barque. Le corps se découpe de la même façon en zones de relief distinct, chacune avec ses techniques, ses précautions et sa carte propre. Pour chaque zone : techniques adaptées, précautions générales, et notes spécifiques homme/femme/grossesse quand c'est pertinent.
 
+![Un centre, le corps par zones, relié à six zones : dos, nuque et épaules, bras et mains, jambes et pieds, visage, abdomen, chacune avec sa précaution.](<../assets/schemas/massage-06-zones.svg> "Chaque zone a son relief et sa règle de prudence.")
+
 ### 6.1 Le dos
 - **Techniques** : effleurage large en éventail, pétrissage des trapèzes et lombaires, friction le long de la colonne (jamais directement **sur** les vertèbres, toujours de part et d'autre), tapotements en fin de séquence.
 - **Précaution générale** : ne jamais appuyer directement sur la colonne vertébrale ni sur les côtes flottantes avec une pression forte.
@@ -376,6 +398,8 @@ Une carte topographique ne trace jamais un seul type de relief : elle distingue 
 - **Techniques** : effleurage du poignet vers l'épaule (sens veineux), pétrissage de l'avant-bras, pressions des paumes et mobilisation douce des doigts.
 - **Précaution** : éviter la face interne du coude (zone vasculaire sensible) en pression forte.
 - Zone souvent négligée alors qu'elle est très riche en terminaisons nerveuses (mains), excellente pour une détente rapide et un contact rassurant, [la main figure parmi les zones du corps à plus forte densité de récepteurs tactiles et à plus grande représentation corticale](https://academic.oup.com/brain/article-abstract/60/4/389/332082) (Penfield & Boldrey, *Brain*, 1937 ; vérification du 8 août 2026).
+
+![Quatre étapes : douleur d'un seul côté, chaleur et rougeur du mollet, arrêt du massage, orientation vers un médecin.](<../assets/schemas/massage-06-phlebite.svg> "Face à ces signes, on ne masse pas pour voir.")
 
 ### 6.4 Jambes et pieds
 - **Techniques** : effleurage toujours du pied vers la cuisse (retour veineux), pétrissage des mollets, réflexologie plantaire sur la voûte.
@@ -422,6 +446,8 @@ Il faut être prudent avec les généralités ici, la variabilité individuelle 
 
 [La masse musculaire squelettique est en moyenne plus élevée chez l'homme](https://journals.physiology.org/doi/full/10.1152/jappl.2000.89.1.81) (Janssen et coll., *Journal of Applied Physiology*, 2000 ; vérification du 8 août 2026), ce qui permet souvent, pas systématiquement, une pression de départ un peu plus soutenue sans gêne. Cette même étude documente aussi que la masse musculaire décline avec l'âge chez les deux sexes, ce qui signifie qu'un repère pertinent à 25 ans ne l'est plus forcément à 70, indépendamment du sexe de la personne : l'âge reste, à masse musculaire égale, un facteur au moins aussi déterminant que le sexe pour calibrer une pression de départ.
 
+![Diagramme en barres : sur douze points de pression testés, cinq montrent des seuils plus élevés chez les hommes, sept ne montrent aucune différence.](<../assets/schemas/massage-07-seuils.svg> "Une moyenne statistique ne prédit jamais la tolérance d'une personne.")
+
 ### 7.2 Sensibilité à la douleur : ce que dit vraiment la recherche, contre l'idée reçue de "pas de différence"
 
 Contrairement à une idée répandue selon laquelle la sensibilité à la pression ne serait pas liée au sexe, la recherche disponible montre l'inverse, avec un niveau de preuve solide. [Les femmes présentent en moyenne une sensibilité à la douleur plus élevée que les hommes, avec des seuils de douleur à la pression mécanique plus bas, un résultat parmi les plus reproduits de la littérature psychophysique](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690315/) (revue sur les différences de sexe dans la douleur, détaillée au chapitre 6.8 ; vérification du 16 septembre 2026). Ce n'est donc pas une règle à ignorer, mais une règle à manier avec la nuance qui s'impose : elle décrit une moyenne de population, pas une prédiction individuelle fiable.
@@ -449,6 +475,8 @@ Un point mérite d'être clarifié, tant la confusion reste fréquente : les dif
 
 Ce chapitre s'est concentré sur les différences physiologiques mesurables entre les sexes. Le chapitre 21.2 aborde un angle complémentaire, de nature sociale plutôt que physiologique : la façon dont le sexe du praticien lui-même, et non celui du client, influence la perception de la séance, avec des données concrètes sur les taux de refus client selon le sexe du praticien. Les deux chapitres se complètent sans se recouper : l'un porte sur le corps massé, l'autre sur le corps qui masse.
 
+![Deux ensembles qui se recoupent : les repères statistiques et la personne sur la table, avec au centre l'ajustement en temps réel.](<../assets/schemas/massage-07-venn.svg> "Connaître les moyennes sans jamais remplacer l'écoute.")
+
 ### 7.5 Pourquoi ce chapitre existe malgré le risque de généralisation
 
 **Nuance nécessaire.** On pourrait se demander pourquoi consacrer un chapitre entier à des différences moyennes aussi fortement nuancées par la variabilité individuelle. La réponse tient en une phrase : ignorer complètement une donnée statistique documentée par excès de prudence n'est pas plus rigoureux que de l'appliquer aveuglément à chaque personne. La bonne posture professionnelle consiste à connaître ces repères, sans jamais les laisser remplacer l'écoute réelle de la personne en face, un équilibre plus exigeant que le choix binaire entre "tout ignorer" et "tout appliquer".
@@ -463,6 +491,8 @@ Ce chapitre s'est concentré sur les différences physiologiques mesurables entr
 ## 8. Femme enceinte : ce qui change vraiment
 
 Le périmètre de sécurité d'un chantier ne reste jamais fixe : il se déplace à mesure que le bâtiment s'élève, une zone dangereuse au rez-de-chaussée devenant sans risque une fois les fondations coulées, une autre s'ouvrant plus haut là où rien ne menaçait avant. La grossesse fonctionne sur ce même principe de périmètre mobile : ce qui est à éviter change de trimestre en trimestre, et continue de se déplacer bien après la naissance. C'est la section la plus importante en matière de sécurité, donc autant être précis.
+
+![Frise de quatre jalons : premier trimestre, à partir de la 13e semaine, après le premier trimestre, post-partum.](<../assets/schemas/massage-08-trimestres.svg> "Le périmètre de sécurité se déplace avec la grossesse puis après la naissance.")
 
 ### 8.1 Premier trimestre : le vrai motif de prudence, pas celui qu'on croit
 
@@ -481,6 +511,8 @@ De nombreux praticiens évitent le massage corps entier au premier trimestre par
 - Abdomen : contact très léger uniquement, jamais de pression.
 - Chevilles/certains points du pied : dans plusieurs traditions (dont la médecine chinoise), certains points d'acupression sont réputés stimuler des contractions utérines, par principe de précaution, on les évite en dehors d'un encadrement par un professionnel formé spécifiquement au massage prénatal.
 - Jambes en profondeur : risque de thrombose veineuse accru pendant la grossesse, donc massage léger uniquement, jamais de pétrissage profond des mollets.
+
+![Un centre, séance exclue, relié à six situations : prééclampsie, placenta praevia, œdème sévère, saignement récent, hypertension non contrôlée, risque d'accouchement prématuré.](<../assets/schemas/massage-08-exclusions.svg> "Une seule de ces situations suffit pour renoncer à la séance.")
 
 ### 8.4 Les contre-indications qui excluent totalement la séance
 
@@ -533,11 +565,15 @@ Un feu de signalisation ne demande jamais au conducteur de deviner s'il doit s'a
 
 **Le réflexe numéro un** : dans le doute, on masse plus léger, jamais plus fort, comme on ralentit à l'approche d'un feu orange plutôt que d'accélérer pour le passer. Un massage trop doux ne fait jamais de mal. Un massage trop fort sur la mauvaise zone peut créer un vrai problème (aggravation d'une inflammation, déclenchement d'une douleur nerveuse, etc.).
 
+![Un tronc se divise en trois niveaux de risque : élevé, modéré, variable, chacun avec sa conduite à tenir.](<../assets/schemas/massage-09-feu.svg> "Chaque couleur encode un niveau de risque et l'action qui va avec.")
+
 ### 9.1 Pourquoi ce tableau plutôt qu'une liste vague de "précautions"
 
 Ce tableau n'est pas une formalité administrative : chaque ligne correspond à un mécanisme physiologique précis qui explique pourquoi la contre-indication existe, pas seulement qu'elle existe, exactement comme un feu rouge n'est jamais arbitraire mais encode un carrefour réellement dangereux. La phlébite, par exemple, n'est pas contre-indiquée par prudence excessive : masser un mollet où un caillot s'est formé risque, mécaniquement, de le détacher et de le faire migrer vers les poumons, une complication potentiellement mortelle appelée embolie pulmonaire. Ce n'est pas un risque théorique lointain, c'est la raison concrète, jamais expliquée aux clients dans le détail, derrière une règle qui peut sinon sembler arbitraire.
 
 De la même façon, le diabète avancé n'est pas listé par précaution générique : une neuropathie diabétique peut réduire la sensibilité d'une zone au point que la personne ne ressente pas une pression excessive en train de créer une lésion tissulaire, ce qui inverse le principe de base du massage sûr (la douleur ressentie comme signal d'alerte fiable) précisément dans les cas où ce signal ferait le plus défaut.
+
+![Quatre étapes : caillot dans le mollet, détaché par le massage, migration vers les poumons, embolie pulmonaire.](<../assets/schemas/massage-09-embolie.svg> "La règle n'est pas arbitraire : elle évite une complication potentiellement mortelle.")
 
 ### 9.2 Fréquence réelle des effets indésirables : rassurer sans minimiser
 
@@ -583,6 +619,8 @@ Le code de la route change de pays en pays, on roule à gauche ici, à droite l�
 
 Le chapitre 16 détaille le statut légal complet du massage professionnel en France, et le chapitre 19 retrace l'histoire longue du massage, de ses origines multiples à son quasi-effacement de la médecine occidentale puis sa renaissance.
 
+![Quatre plaques empilées, de la plus régulée à la moins régulée : Allemagne, Canada, Royaume-Uni, Japon.](<../assets/schemas/massage-10-pays.svg> "Le même métier est un acte médical ici et un loisir ailleurs.")
+
 ### 10.1 Un même métier, des cadres légaux radicalement différents selon le pays
 
 Le statut français, décrit ci-dessus, n'a rien d'universel : la façon dont chaque pays traite le massage bien-être varie énormément, d'une régulation quasi médicale à une absence quasi totale de cadre. [L'Allemagne traite le massage thérapeutique comme une pratique médicale à part entière, avec un nombre d'heures de formation imposé](http://davetaylortraining.blogspot.com/2016/01/massage-regulation-through-world.html) (comparatif de la réglementation du massage à travers le monde ; vérification du 16 septembre 2026). À l'inverse, [au Royaume-Uni, il n'existe pas de réglementation gouvernementale nationale encadrant la pratique du massage](http://davetaylortraining.blogspot.com/2016/01/massage-regulation-through-world.html), bien que certaines juridictions locales imposent des licences aux établissements.
@@ -594,6 +632,8 @@ Le statut français, décrit ci-dessus, n'a rien d'universel : la façon dont ch
 **Bons réflexes.**
 - Pour un praticien envisageant d'exercer à l'étranger, vérifiez toujours le cadre réglementaire local avant de s'installer : un statut parfaitement légal en France peut être insuffisant ailleurs, ou à l'inverse une contrainte française peut ne pas exister dans un autre pays.
 - Interrogez toute formation qui prétend offrir une « équivalence internationale automatique » : la reconnaissance d'un diplôme de massage reste, à ce jour, largement nationale voire régionale, jamais garantie d'un pays à l'autre.
+
+![Un centre, reconnaissance des traditions, relié à quatre : Nuad Thaï, shiatsu et tuina, ayurveda, Lomi Lomi.](<../assets/schemas/massage-10-traditions.svg> "Moins reconnue ne veut pas dire moins sérieuse : les trajectoires diffèrent.")
 
 ### 10.2 Ayurveda et Lomi Lomi : deux traditions moins institutionnalisées mais bien vivantes
 
@@ -630,11 +670,15 @@ Aucun dictionnaire ne peut apprendre à un couple la langue privée qu'il invent
 
 Le chapitre 20 traite du consentement dans un cadre différent, celui de la relation professionnelle entre praticien et client, et le chapitre 16.2 précise où la loi française situe la limite entre massage bien-être et prestation à caractère sexuel.
 
+![Un tronc se divise en trois branches : cadre professionnel bien-être, massage érotique, cadre de couple.](<../assets/schemas/massage-11-cadres.svg> "Le même toucher change de nature selon le cadre.")
+
 ### 11.1 Ce que le toucher non sexuel change réellement dans un couple, sur la durée
 
 Le massage en couple, même sans dimension érotique, n'est pas un geste anodin sur le plan relationnel. [La fréquence du toucher affectueux partagé avec le partenaire prédit une augmentation de la satisfaction relationnelle, de la satisfaction de vie et de la santé mentale sur cinq ans](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6845267/) (étude longitudinale sur le toucher affectueux chez des couples âgés ; vérification du 16 septembre 2026). [Les couples qui se touchent davantage, et qui sont satisfaits de la quantité de toucher reçu, tendent à être plus satisfaits sexuellement et plus heureux dans leur relation](https://news.iu.edu/kinseyinstitute/live/news/45752-the-power-of-touch-physical-affection-is-important-in-) (Kinsey Institute, sur le pouvoir du toucher dans les relations ; vérification du 16 septembre 2026).
 
 Le mécanisme rejoint directement ce que le chapitre 13 a détaillé sur le plan neurobiologique : le toucher lent et affectueux active les mêmes circuits (fibres C-tactiles, ocytocine) qu'il s'agisse d'un massage professionnel ou d'un geste entre partenaires, ce qui explique pourquoi un massage en couple, même technique simple, produit un effet relationnel mesurable au-delà du seul plaisir immédiat.
+
+![Un centre, toucher en couple, relié à cinq éléments : consentement continu, communication directe, rythme lent, environnement, sensibilité variable.](<../assets/schemas/massage-11-couple.svg> "Pas une liste de gestes : cinq conditions à construire à deux.")
 
 ### 11.2 Le toucher même pendant un désaccord : un effet documenté
 
@@ -665,6 +709,8 @@ Ce dernier chapitre rassemble ce qui reste à faire une fois la théorie de ce g
 
 Garde toujours en tête la hiérarchie : **sécurité > consentement > technique**. Un praticien qui maîtrise dix techniques mais qui ne sait pas lire le corps de la personne en face de lui reste moins bon qu'un praticien qui maîtrise trois gestes mais qui écoute parfaitement. Cette hiérarchie n'est pas qu'une formule : elle a une conséquence pratique directe sur l'ordre d'apprentissage. Les chapitres 1, 9 et 20 de ce guide, consacrés au cadre, aux contre-indications et au consentement, comptent davantage pour la qualité réelle d'une pratique que le chapitre 2 sur les écoles de massage, aussi tentant soit-il de se précipiter sur la technique la plus impressionnante à apprendre en premier.
 
+![Trois plaques du haut vers le bas : sécurité, consentement, technique.](<../assets/schemas/massage-12-hierarchie.svg> "Cette hiérarchie fixe l'ordre d'apprentissage.")
+
 ### 12.2 Se former réellement : la main avant la lecture
 
 Pour structurer une pratique fiable, pour soi, sa famille, son ou sa partenaire, ou en vue d'un métier, une initiation courte en massage bien-être (weekend de formation, il en existe beaucoup en France, voir le chapitre 17 pour les critères de choix) vaut largement mieux que la théorie seule. Le geste s'apprend par la main, pas seulement par la lecture : ce guide donne les repères, les mécanismes et les précautions, il ne remplace jamais la correction en temps réel d'un formateur qui observe la posture des mains, l'angle de pression, la fluidité des transitions, autant de détails qu'un texte ne peut pas ajuster à la place d'un corps réel.
@@ -680,6 +726,8 @@ Ce document peut servir de base si tu veux, plus tard, construire ta propre fich
 ### 12.4 Ce que ce guide ne remplace pas
 
 Ce document est informatif et ne remplace ni une formation certifiante en massothérapie, ni un avis médical. Il rassemble des repères sourcés et vérifiés, pas un protocole clinique validé pour chaque situation individuelle. Les sources scientifiques et institutionnelles citées dans ce guide sont regroupées dans [4 - Sources — Massage professionnel](<../4 - Sources/Massage professionnel.md>), consultable pour qui veut vérifier ou approfondir une affirmation précise plutôt que de la prendre pour acquise.
+
+![Un centre, sa question, relié à six situations avec les chapitres à relire.](<../assets/schemas/massage-12-retour.svg> "Un guide se relit par la question qu'on se pose.")
 
 ### 12.5 Récapitulatif : par où recommencer selon la question qu'on se pose
 
@@ -702,11 +750,15 @@ Ce guide n'a jamais prétendu remplacer une formation certifiante ni un avis mé
 
 Pourquoi un massage lent apaise alors qu'une pression rapide ne produit pas le même effet, ce n'est pas une question de style, c'est une question de câblage nerveux précis.
 
+![Un tronc se divise en deux : toucher lent et doux, qui active les fibres C-tactiles, toucher rapide ou brutal, traité par un autre circuit.](<../assets/schemas/massage-13-vitesses.svg> "Le système nerveux distingue les deux vitesses par des circuits différents.")
+
 ### 13.1 Les fibres C-tactiles, un circuit dédié au toucher affectif
 
 Il existe, dans la peau, une catégorie de fibres nerveuses spécifiquement réglée pour répondre à un toucher lent et doux plutôt qu'à n'importe quel contact. [La stimulation de ces fibres C-tactiles déclenche une libération d'ocytocine](https://e-space.mmu.ac.uk/618306/3/Walker%20et%20alCTs,OxytocinRevised_Manuscript%20(1).pdf), mais seulement lorsque le toucher est perçu comme distinctement positif (revue sur les fibres C-tactiles et la médiation de l'ocytocine ; vérification du 16 septembre 2026). Ce mécanisme explique pourquoi la même pression, appliquée vite ou lentement, ne produit pas le même effet ressenti : le système nerveux distingue littéralement les deux vitesses par des circuits différents.
 
 **Analogie utile.** Imagine deux lignes téléphoniques séparées, l'une pour les appels urgents (la douleur, la pression brutale), l'autre pour les appels de confiance (le contact lent, affectif) : la seconde ligne ne s'active que si l'appel est reçu comme sincère, pas seulement si le téléphone sonne.
+
+![Quatre étapes : toucher lent et doux, fibres C-tactiles, libération d'ocytocine, douleur atténuée.](<../assets/schemas/massage-13-ocytocine.svg> "Un massage agréable et apaisant passe par un même système nerveux.")
 
 ### 13.2 L'ocytocine, du cerveau à la moelle épinière
 
@@ -745,6 +797,8 @@ Le circuit décrit dans ce chapitre n'est pas propre à la séance professionnel
 
 Un tribunal ne rend jamais le même verdict avec un témoin oculaire formel et avec un faisceau d'indices circonstanciels, même si les deux pointent dans la même direction : la force de la preuve compte autant que sa direction. Ce chapitre instruit, pathologie par pathologie, le dossier de preuves du massage avec cette même rigueur. Le chapitre 9 liste les contre-indications, les situations où il ne faut pas masser. Celui-ci répond à la question inverse, souvent mal posée par excès d'enthousiasme marketing : pour quoi le massage a-t-il, réellement, un niveau de preuve solide, et pour quoi reste-t-il un soutien modeste plutôt qu'un traitement ?
 
+![Un centre, dossier de preuves, relié à quatre dossiers : fibromyalgie, cancer, prématuré, fascia.](<../assets/schemas/massage-14-dossier.svg> "Aucun verdict n'est définitif : la preuve reste modeste ou faible.")
+
 ### 14.1 Fibromyalgie et douleur chronique : un effet réel, mais modeste
 
 Premier dossier instruit : [une méta-analyse de neuf essais randomisés contrôlés montre qu'un massage de cinq semaines ou plus améliore significativement la douleur, l'anxiété et la dépression liées à la fibromyalgie](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930706/), sans effet significatif sur le sommeil (méta-analyse sur le massage pour la fibromyalgie, essais randomisés contrôlés ; vérification du 16 septembre 2026). Plus largement, [le niveau de preuve global pour le massage dans la fibromyalgie et les douleurs chroniques mixtes reste modeste et préliminaire](https://www.sciencedirect.com/science/article/abs/pii/S1744388117303419) (étude sur le massage, le rythme cortisolaire et la douleur dans la fibromyalgie ; vérification du 16 septembre 2026) : un témoignage cohérent, mais pas encore un dossier béton.
@@ -772,6 +826,8 @@ Dernier dossier, le plus disputé : le terme "fascia" revient souvent dans le di
 **Bons réflexes.**
 - Parler du fascia comme d'un mécanisme plausible et documenté en partie, pas comme d'une certitude scientifique complète : la nuance protège autant la crédibilité du praticien que l'honnêteté envers le client.
 - Ne jamais promettre un résultat garanti sur la base du seul mot "fascia", un vocabulaire technique qui impressionne mais qui ne remplace pas une preuve solide.
+
+![Un tronc se divise en deux : vocabulaire de probabilité à privilégier, formules absolues à éviter.](<../assets/schemas/massage-14-vocabulaire.svg> "Le vocabulaire protège le client et la crédibilité du praticien.")
 
 ### 14.5 Ce que cette prudence méthodologique signifie concrètement pour un praticien
 
@@ -808,6 +864,8 @@ Le rouleau de mousse (foam roller) et les balles de massage, popularisés dans l
 - Utiliser un rouleau de mousse avant un effort pour l'amplitude articulaire, après un effort pour la sensation de récupération, sans attendre un effet miracle sur la performance pure.
 - Rester sur les masses musculaires, jamais directement sur une articulation, un os saillant ou une zone douloureuse aiguë.
 
+![Deux ensembles : auto-massage et massage reçu, avec au centre leur complémentarité entre deux séances.](<../assets/schemas/massage-15-venn.svg> "Deux pratiques complémentaires, pas concurrentes.")
+
 ### 15.2 Les limites réelles de l'auto-massage
 
 Un auto-massage a un plafond mécanique que le massage par un tiers n'a pas : on ne peut jamais complètement relâcher son propre système nerveux en restant actif dans le geste, contrairement à ce qui se passe en recevant un massage, où le lâcher-prise reste possible précisément parce que le corps n'a rien à faire.
@@ -823,6 +881,8 @@ Un auto-massage a un plafond mécanique que le massage par un tiers n'a pas : on
 Le chapitre 4.5 a présenté les outils disponibles (rouleaux, balles, gua sha). Pour l'auto-massage myofascial spécifiquement, la taille et la dureté de l'outil comptent autant que le geste lui-même. Un rouleau de mousse large convient aux grandes masses musculaires (cuisses, dos), là où une balle plus petite et plus dure permet d'atteindre des zones précises et circonscrites (voûte plantaire, muscles profonds de l'épaule) qu'un rouleau ne peut pas cibler avec la même précision.
 
 **Analogie utile.** Utiliser un grand rouleau de mousse sur un point précis de tension revient à essayer de dessiner un détail fin avec un gros pinceau : l'outil n'est pas mauvais en soi, il est simplement mal adapté à la précision recherchée à cet endroit.
+
+![Quatre étapes : 30 à 60 secondes par passage, répéter plutôt que prolonger, une journée d'écart par zone, arrêt en cas de douleur vive.](<../assets/schemas/massage-15-frequence.svg> "Stimuler le tissu sans l'irriter.")
 
 ### 15.4 Fréquence et durée : ce qui reste raisonnable
 
@@ -857,6 +917,8 @@ Un terrain de sport sans lignes tracées au sol ne devient pas un terrain sans r
 
 **Nuance nécessaire.** Cette absence de réglementation du diplôme ne veut pas dire absence totale de cadre légal : les obligations générales (hygiène, déclaration d'activité, fiscalité, responsabilité en cas de dommage causé à un client) s'appliquent normalement, comme pour n'importe quelle activité de service à la personne.
 
+![Un tronc se divise en trois : thérapeutique réservé aux kinésithérapeutes, bien-être sans diplôme obligatoire, ligne rouge pénale.](<../assets/schemas/massage-16-statuts.svg> "Peu de lignes au sol, mais une ligne rouge à connaître.")
+
 ### 16.2 La ligne rouge : où s'arrête le massage bien-être, où commence autre chose
 
 C'est le point le moins bien connu du grand public, et pourtant le plus important pour un praticien comme pour un client. [Tout contact physique destiné à satisfaire sexuellement un client suffit à caractériser une infraction](https://www.useyourlaw.com/droit-social-et-travail-du-sexe-lincoherence-francaise/), y compris des massages sexuels, des attouchements ou des pratiques non pénétratives (analyse juridique sur le droit social et le travail du sexe en France ; vérification du 16 septembre 2026).
@@ -866,6 +928,8 @@ Le massage tantrique illustre bien cette zone grise, cette ligne tracée mais pe
 **Bons réflexes.**
 - Pour un praticien : définissez et annoncez clairement le cadre de votre pratique dès la prise de rendez-vous, sans ambiguïté sur ce que la séance comporte et ne comporte pas.
 - Pour un client : interrogez toute offre en ligne de « massage tantrique » qui insiste sur des critères physiques du praticien plutôt que sur sa formation, un signal fréquent de prestation déguisée plutôt que thérapeutique.
+
+![Trois étapes : un dommage causé à un client, une responsabilité civile engagée, une assurance professionnelle conseillée.](<../assets/schemas/massage-16-responsabilite.svg> "L'absence de diplôme ne supprime pas la responsabilité.")
 
 ### 16.3 Ce que "non réglementé" implique concrètement pour la responsabilité
 
@@ -899,6 +963,8 @@ Le terrain sans lignes de ce chapitre a une limite qu'il faut nommer : contraire
 
 Personne ne monte les murs d'une maison avant d'avoir coulé les fondations, même quand rien n'y oblige légalement sur un terrain donné : les murs tiendraient un temps, puis céderaient au premier mouvement de sol. Se lancer comme praticien suit la même logique de fondations avant élévation : formation et assurance d'abord, même sans obligation, puis stratégie économique et spécialisation par-dessus. Ce chapitre s'adresse à qui envisage sérieusement le massage bien-être comme métier, pas seulement comme passe-temps.
 
+![Quatre plaques du haut vers le bas : spécialisation, stratégie économique, assurance, formation.](<../assets/schemas/massage-17-fondations.svg> "Formation et assurance d'abord, même sans obligation légale.")
+
 ### 17.1 Se former sans diplôme obligatoire : pourquoi ce n'est pas une option à sauter
 
 Le chapitre 16 a établi qu'aucun diplôme d'État n'est obligatoire pour exercer le massage bien-être. Sauter l'étape de la formation reste malgré tout une mauvaise idée, pour une raison très concrète : l'assurance, la première pierre de cette fondation. [Sans certification, il devient très difficile de trouver une assurance responsabilité civile professionnelle qui accepte de couvrir un praticien](https://reassurez-moi.fr/guide/pro/assurance-metiers/praticien-bien-etre) (guide sur l'assurance professionnelle pour praticien bien-être ; vérification du 16 septembre 2026), et [la Fédération Française de Massages-Bien-Être recommande fortement de suivre un cursus d'au moins 200 heures de formation](https://reassurez-moi.fr/guide/pro/assurance-metiers/praticien-bien-etre).
@@ -929,6 +995,8 @@ Un praticien qui démarre gagne souvent à ne pas dépendre d'un seul canal de r
 - Négocier, dès le départ, des conditions claires avec toute structure partenaire (pourcentage reversé, exclusivité ou non) plutôt que de découvrir ces détails après coup.
 - Garder une trace de ses revenus par canal (clientèle directe, structure partenaire, cours ou formations données) pour identifier rapidement quel canal mérite d'être développé en priorité.
 
+![Deux ensembles, généraliste et spécialiste, avec au centre les critères communs du choix.](<../assets/schemas/massage-17-niche.svg> "Pas de réponse universelle : le choix dépend du contexte.")
+
 ### 17.5 La question de la spécialisation : généraliste ou expert d'une niche
 
 Une décision structurante pour la trajectoire d'un praticien concerne le choix entre une pratique généraliste (offrir plusieurs écoles présentées au chapitre 2, pour toucher un public large) et une spécialisation ciblée (massage sportif uniquement, massage prénatal, ou une tradition orientale précise). Le chapitre 17.3 a montré que le marché du bien-être connaît une croissance globale forte, mais cette croissance profite différemment à un généraliste, qui capte un flux plus large mais plus dispersé, et à un spécialiste reconnu, qui capte moins de volume mais avec une clientèle plus fidèle et prête à payer davantage pour une expertise précise.
@@ -953,6 +1021,8 @@ Un marché sans étiquetage obligatoire n'est jamais un marché sans faux produi
 
 [Une pratique commerciale est considérée comme trompeuse dès lors qu'elle contient des éléments faux, ou omet une information essentielle pour pousser un consommateur à acheter, ce qui inclut afficher de fausses promotions, utiliser de faux avis clients, créer une fausse urgence, ou imiter une marque ou un label reconnu](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/pratiques-commerciales-trompeuses-les-cles-pour-les-reconnaitre-et-sen-premunir) (DGCCRF, fiche pratique sur les pratiques commerciales trompeuses ; vérification du 16 septembre 2026). Dans le secteur du bien-être, ça se traduit concrètement par : des faux avis clients accumulés artificiellement, des labels de "certification" sans reconnaissance réelle, ou des promesses de résultats médicaux qu'un massage bien-être ne peut légalement pas garantir.
 
+![Un centre, avant de réserver, relié à trois signaux : insistance sur le physique, formation invérifiable, prix anormalement bas.](<../assets/schemas/massage-18-signaux.svg> "Trois signaux concrets pour lire l'étiquette.")
+
 ### 18.2 Les signaux qui doivent alerter, côté client
 
 Trois signaux concrets méritent une vigilance particulière avant de réserver une séance : une insistance sur les critères physiques du praticien plutôt que sur sa formation ou son expérience, une absence totale d'information vérifiable sur la formation suivie, et un prix anormalement bas par rapport au marché local, souvent révélateur d'un manque de formation réelle plutôt que d'une bonne affaire. Le chapitre 16.2 a détaillé un cas spécifique de dérive, la prostitution déguisée en massage tantrique : les mêmes signaux d'alerte (insistance sur le physique, absence de cadre professionnel clair) s'y retrouvent.
@@ -974,6 +1044,8 @@ Le secteur du bien-être se prête particulièrement bien à la manipulation des
 **Bons réflexes.**
 - Interrogez un profil d'avis trop uniformément excellent, sans aucune critique même mineure : c'est un signal souvent associé à des avis achetés ou incités plutôt que spontanés, la même logique qu'une étiquette trop parfaite pour être honnête.
 - Croisez les avis d'une plateforme avec ceux d'une autre plutôt que de vous fier à une seule source, les pratiques de manipulation ciblant généralement une plateforme à la fois plutôt que toutes simultanément.
+
+![Un tronc se divise en deux : dérive commerciale traitée par SignalConso, dérive pénale traitée par les forces de l'ordre.](<../assets/schemas/massage-18-gravite.svg> "Confondre les deux niveaux dessert le client comme le secteur.")
 
 ### 18.5 Ce qui distingue une dérive commerciale d'une dérive plus grave
 
@@ -1000,6 +1072,8 @@ L'étiquette de ce chapitre a une limite qu'il faut nommer : contrairement à un
 
 Le chapitre 10 a fait le point sur ce qui est reconnu aujourd'hui, Orient et Occident. Ce chapitre remonte plus loin dans le temps : comment le massage a traversé les civilisations, pourquoi il a presque disparu de la médecine occidentale, et comment il est redevenu un secteur économique mondial.
 
+![Frise de six jalons : Chine vers 2700 avant notre ère, Grèce au 8e siècle av. J.-C., Hippocrate au 5e, déclin vers 1600, Ling au 19e siècle, médecine du sport au 20e.](<../assets/schemas/massage-19-frise.svg> "Une pratique ancienne, presque disparue en Occident, redécouverte.")
+
 ### 19.1 Une pratique vieille de plusieurs millénaires, sur plusieurs continents à la fois
 
 [En Chine, le massage faisait partie intégrante de la médecine traditionnelle chinoise dès 2700 avant notre ère, envisagé comme un moyen de restaurer l'équilibre du corps](https://florida-academy.edu/history-of-massage-therapy/) (histoire du massage thérapeutique, 5000 ans de guérison naturelle ; vérification du 16 septembre 2026). [Le massage progresse vers la civilisation occidentale vers le 8e siècle avant notre ère, où les athlètes de la Grèce antique l'utilisent avant les compétitions](https://florida-academy.edu/history-of-massage-therapy/). [Hippocrate traitait les blessures physiques par la friction au 5e siècle avant notre ère](https://florida-academy.edu/history-of-massage-therapy/), et [le médecin romain Galien l'appliquait aux empereurs, tandis que le grand public affluait vers les thermes romains](https://florida-academy.edu/history-of-massage-therapy/).
@@ -1022,6 +1096,8 @@ Cette légitimation progressive a ouvert la voie à ce que le chapitre 17.3 a d�
 - Resituer, pour un client curieux, la technique reçue dans son histoire réelle plutôt que dans un folklore approximatif : ça renforce la crédibilité du praticien et évite les approximations culturelles (voir aussi le chapitre 10 sur ce qui est reconnu aujourd'hui).
 - Rappelez que la méthode suédoise, souvent présentée comme "la base", est elle-même une redécouverte du 19e siècle, pas une tradition ininterrompue depuis l'Antiquité occidentale.
 
+![Un tronc se divise en deux pôles : soin médical sérieux et loisir de bien-être.](<../assets/schemas/massage-19-pendule.svg> "Le massage n'a jamais fini d'osciller entre deux statuts.")
+
 ### 19.4 Ce que cette histoire longue change dans le regard porté sur le métier aujourd'hui
 
 Connaître cette histoire n'est pas un exercice de culture générale déconnecté de la pratique quotidienne. Elle éclaire directement une tension encore présente aujourd'hui, déjà évoquée au chapitre 17.5 : le massage oscille en permanence entre statut de soin médical sérieux (son statut chez Hippocrate et Galien, et de nouveau depuis le 20e siècle en médecine du sport) et statut de loisir de bien-être (son statut pendant une bonne partie de son histoire occidentale récente, et encore aujourd'hui dans la perception d'une partie du public). Cette oscillation historique n'est pas résolue, elle continue de se rejouer dans le statut légal actuel détaillé au chapitre 16, à mi-chemin entre acte médical réglementé pour le kinésithérapeute et activité de bien-être non réglementée pour les autres praticiens.
@@ -1042,6 +1118,8 @@ Connaître cette histoire n'est pas un exercice de culture générale déconnect
 
 Un garde-frontière ne décide jamais, une fois pour toutes au premier contrôle, que tel voyageur peut désormais franchir n'importe quel poste sans nouvelle vérification : chaque passage se recontrôle, même pour quelqu'un de déjà connu. Le consentement en cadre professionnel fonctionne sur ce même principe de poste-frontière répété : rien ne se vérifie une fois pour toutes, tout se revérifie à chaque geste, à chaque séance. Le chapitre 11 traite du consentement dans le cadre du couple. Celui-ci traite d'un cadre différent, tout aussi central : la relation professionnelle entre un praticien et un client, où le consentement se construit et se vérifie autrement.
 
+![Cycle de quatre étapes : annoncer la zone, toucher, vérifier le ressenti, revérifier au geste suivant.](<../assets/schemas/massage-20-poste.svg> "Rien ne se vérifie une fois pour toutes.")
+
 ### 20.1 Le consentement en cadre professionnel n'est jamais acquis une fois pour toutes
 
 Un client qui a réservé et payé une séance n'a pas, de ce seul fait, donné un consentement global et permanent à tout ce que la séance pourrait comporter. Le consentement professionnel se vérifie au fil de la séance, zone par zone, geste par geste, exactement comme le principe déjà posé au chapitre 11 pour le cadre du couple, mais avec une dimension supplémentaire propre au cadre professionnel : l'asymétrie de position entre le praticien, en position d'autorité technique, et le client, souvent allongé, dévêtu, en position de vulnérabilité.
@@ -1058,6 +1136,8 @@ Le chapitre 16.2 a posé la ligne légale entre massage bien-être et prestation
 - Nommer le cadre clairement et calmement dès le premier signal ambigu ("cette séance reste un massage bien-être, je m'arrête là"), plutôt que d'ignorer la situation en espérant qu'elle se résolve d'elle-même.
 - Mettre fin à une séance en cas d'insistance après un cadrage clair, sans culpabilité : protéger son propre cadre professionnel n'est jamais un manque de professionnalisme, c'en est au contraire une composante essentielle.
 - Consigner par écrit un incident significatif, utile en cas de récidive du même client ou de besoin ultérieur de justifier une décision (refus d'un futur rendez-vous, par exemple).
+
+![Trois étapes : nommer le cadre calmement, mettre fin à la séance en cas d'insistance, consigner l'incident.](<../assets/schemas/massage-20-ambigu.svg> "Protéger son cadre est une composante du professionnalisme.")
 
 ### 20.3 La charge émotionnelle propre aux métiers du contact physique répété
 
@@ -1103,6 +1183,8 @@ Le poste-frontière de ce chapitre a une limite qu'il faut nommer : contrairemen
 
 Ce guide a beaucoup parlé de technique, de preuves scientifiques et de cadre légal. Il manquait un chapitre sur ce qui bloque, très concrètement, avant même la première séance : oser masser quelqu'un pour la première fois, avec ses mains, son propre corps, sa propre gêne.
 
+![Quatre étapes : nervosité du praticien, respiration retenue et muscles tendus, tension perçue par le client, stress transféré.](<../assets/schemas/massage-21-trac.svg> "Se détendre soi-même fait partie du soin transmis.")
+
 ### 21.1 La nervosité du premier massage n'est pas un signe qu'on n'est "pas fait pour ça"
 
 [Les élèves en formation de massage ressentent fréquemment de la nervosité au moment de pratiquer en tant que thérapeute](https://mblexguide.com/how-to-survive-massage-therapy-school-tips-for-success/), ce qui pousse à retenir sa respiration et à augmenter la tension musculaire (guide de réussite en école de massage thérapeutique ; vérification du 16 septembre 2026). Un point mérite d'être connu avant même la première séance, parce qu'il change la façon d'aborder cette nervosité : [les muscles tendus ou l'état nerveux du praticien peuvent être ressentis inconsciemment par le client](https://nielasher.com/blogs/video-blog/anxiety-relief-through-massage-what-really-helps-what-doesn-t-and-how-to-work-safely), ce qui entraîne un transfert du stress du praticien vers le corps de la personne massée (ressource de formation continue sur la gestion de l'anxiété en massage ; vérification du 16 septembre 2026).
@@ -1119,6 +1201,8 @@ Ce guide a beaucoup parlé de technique, de preuves scientifiques et de cadre l�
 [La profession de praticien bien-être reste, en France, très majoritairement féminine](https://massagelazarus.fr/masseur-homme/), et il est généralement moins facile pour un homme que pour une femme de s'y installer (analyse sur les préjugés et la réalité du métier de masseur homme ; vérification du 16 septembre 2026). [Entre 10 et 20 % des clients refusent un massage donné par une personne du sexe opposé](https://massagelazarus.fr/masseur-homme/), en particulier lorsqu'ils n'ont pas été informés du sexe du praticien au moment de la réservation. [L'idée d'être massé par un autre homme peut être perturbante pour certains clients masculins eux-mêmes](https://massagelazarus.fr/masseur-homme/), une partie de la clientèle refusant par principe un massage donné par un homme.
 
 👁️ **Vu de l'autre côté.** Un homme qui envisage ce métier affronte souvent, avant même sa première séance professionnelle, une question que ses collègues femmes se posent rarement dans les mêmes termes : "est-ce que mon genre va être perçu comme un problème avant même que j'ouvre la bouche ?" Ce n'est pas de la paranoïa, les chiffres ci-dessus le confirment. Ce que ça change concrètement : accepter que ce refus, quand il arrive, ne dit rien de la compétence du praticien, et que le professionnalisme affiché dès le premier contact (présentation claire, cadre annoncé, voir aussi le chapitre 20) reste le meilleur levier pour rassurer une clientèle hésitante sur ce seul critère.
+
+![Deux ensembles : la nervosité de masser et la gêne d'être massé, avec au centre un cadre clair qui rassure.](<../assets/schemas/massage-21-deux-nervosites.svg> "Une rencontre entre deux nervosités, rassurées par un cadre clair.")
 
 ### 21.3 La gêne spécifique côté client, à connaître pour mieux la désamorcer
 

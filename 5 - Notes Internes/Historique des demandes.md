@@ -231,3 +231,4 @@ Heures en UTC (heure du serveur d'enregistrement des sessions).
 | 217 | 28/11/2026 | Feu vert pour la vague 2 du guide L'amitié, avec contrôles de cohérence | « Vas-y, chapitre 2 [vague 2], check de cohérence, liens, glossaire, fil agréable à lire, schémas, puis propose la vague 3 et des schémas pour tous les guides existants ; commit et push à chaque fois » |
 | 218 | 28/11/2026 | Après L'amitié : demande de reprendre chaque guide existant et d'y mettre au moins 1 ou 2 schémas par chapitre, avant de continuer les vagues | « Reprends chaque guide, dont celui de l'amitié, et remarque s'il y a des schémas : par chapitre, au moins 1 ou 2 schémas. Bon courage. » |
 | 219 | 28/11/2026 | Feu vert pour les schémas sur les 14 autres guides, guide par guide, 2 par chapitre | « Oui, guide par guide » |
+| 220 | 28/11/2026 | Feu vert pour la vague suivante de schémas (Massage professionnel, Pour Nous, IST) | « Oui, vague suivante » |

@@ -24,6 +24,8 @@ Aucun témoignage individuel nommé, avec un âge et une durée de mariage préc
 
 D'autres phares, nommés et vérifiables ceux-là, ont été retrouvés ailleurs. [Sammy et Macie Waller, mariés depuis 75 ans, résument leur longévité ainsi : « On se respecte et on s'aime. On est les meilleurs amis du monde »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Macie Waller, ABC News ; vérification du 25 septembre 2026). [Frank Hoffman, marié depuis 67 ans, formule le même constat autrement : « L'amour et une formidable compagnie. C'est ça, le grand secret »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Frank Hoffman, ABC News ; vérification du 25 septembre 2026). [Betty Mattocks, mariée depuis 51 ans, ajoute un élément que peu de guides mentionnent : « Il faut avoir le sens de l'humour, et ne pas prendre les choses trop au sérieux »](https://abcnews.com/amp/Lifestyle/couples-married-longer-50-years-spill-secret-long/story?id=45222748) (Betty Mattocks, ABC News ; vérification du 25 septembre 2026) — un écho direct au chapitre 19 de ce guide sur l'humour partagé comme ressource documentée, pas comme simple trait de caractère.
 
+![Six satellites : compromis, foi ou religion, pardon, communication, temps passé ensemble, centres d'intérêt communs.](<../../assets/schemas/pournous-25-cles.svg> "Ce que ces couples identifient, avec le recul, comme ayant compté.")
+
 ### 25.2 L'étude de Harvard : ce que 85 ans de suivi permettent d'affirmer
 
 L'étude de développement des adultes de Harvard, lancée en 1938, reste à ce jour l'étude sur le bonheur la plus longue jamais menée : elle a suivi 724 hommes depuis l'adolescence jusqu'à un âge avancé, avant d'intégrer, au fil des décennies, leurs conjoints et 1 300 de leurs descendants. [Sa conclusion la plus claire et la plus constante, sur plus de huit décennies de suivi, est que la qualité de nos relations, chaleur émotionnelle, confiance et soutien, est le prédicteur le plus important du bonheur et de la santé à long terme](https://www.robertwaldinger.com/post/what-harvard-s-study-of-adult-development-reveals-about-happiness/) (Waldinger, R., « What Harvard's Study of Adult Development Reveals about Happiness » ; vérification du 28 septembre 2026).
@@ -35,6 +37,8 @@ Ce résultat referme, avec la plus grande ampleur temporelle possible dans ce ch
 **Un thème qui revient souvent dans des entretiens rétrospectifs n'est pas la preuve d'un lien de causalité.** Que le compromis, le pardon ou la communication reviennent le plus souvent dans ce que des couples de longue date nomment comme leur clé ne prouve pas mécaniquement que cultiver ces qualités suffit à produire un mariage long ; cela montre plutôt ce que ces couples eux-mêmes identifient, avec le recul, comme ayant compté.
 
 **Un témoignage individuel, aussi sincère soit-il, n'a pas la même valeur de preuve qu'une étude portant sur des centaines de couples.** Les mots de Sammy et Macie Waller ou de Betty Mattocks illustrent une trajectoire réelle et vérifiable, mais ce sont les études de Pillemer, d'Alford-Cooper et de Harvard qui permettent de dire que ces thèmes se retrouvent largement au-delà de ces quelques personnes précises.
+
+![Trois niveaux : témoignages nommés, entretiens approfondis, suivi longitudinal de Harvard.](<../../assets/schemas/pournous-25-preuves.svg> "La qualité des relations prédit le bonheur et la santé à long terme.")
 
 ### 25.3 Ce que ce guide laisse ouvert
 

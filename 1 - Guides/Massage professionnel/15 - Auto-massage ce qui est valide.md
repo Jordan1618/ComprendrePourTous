@@ -20,6 +20,8 @@ Le rouleau de mousse (foam roller) et les balles de massage, popularisés dans l
 - Utiliser un rouleau de mousse avant un effort pour l'amplitude articulaire, après un effort pour la sensation de récupération, sans attendre un effet miracle sur la performance pure.
 - Rester sur les masses musculaires, jamais directement sur une articulation, un os saillant ou une zone douloureuse aiguë.
 
+![Deux ensembles : auto-massage et massage reçu, avec au centre leur complémentarité entre deux séances.](<../../assets/schemas/massage-15-venn.svg> "Deux pratiques complémentaires, pas concurrentes.")
+
 ### 15.2 Les limites réelles de l'auto-massage
 
 Un auto-massage a un plafond mécanique que le massage par un tiers n'a pas : on ne peut jamais complètement relâcher son propre système nerveux en restant actif dans le geste, contrairement à ce qui se passe en recevant un massage, où le lâcher-prise reste possible précisément parce que le corps n'a rien à faire.
@@ -35,6 +37,8 @@ Un auto-massage a un plafond mécanique que le massage par un tiers n'a pas : on
 Le chapitre 4.5 a présenté les outils disponibles (rouleaux, balles, gua sha). Pour l'auto-massage myofascial spécifiquement, la taille et la dureté de l'outil comptent autant que le geste lui-même. Un rouleau de mousse large convient aux grandes masses musculaires (cuisses, dos), là où une balle plus petite et plus dure permet d'atteindre des zones précises et circonscrites (voûte plantaire, muscles profonds de l'épaule) qu'un rouleau ne peut pas cibler avec la même précision.
 
 **Analogie utile.** Utiliser un grand rouleau de mousse sur un point précis de tension revient à essayer de dessiner un détail fin avec un gros pinceau : l'outil n'est pas mauvais en soi, il est simplement mal adapté à la précision recherchée à cet endroit.
+
+![Quatre étapes : 30 à 60 secondes par passage, répéter plutôt que prolonger, une journée d'écart par zone, arrêt en cas de douleur vive.](<../../assets/schemas/massage-15-frequence.svg> "Stimuler le tissu sans l'irriter.")
 
 ### 15.4 Fréquence et durée : ce qui reste raisonnable
 

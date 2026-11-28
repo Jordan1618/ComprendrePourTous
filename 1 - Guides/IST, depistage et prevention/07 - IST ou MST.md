@@ -14,11 +14,15 @@ licence: "CC BY 4.0"
 
 Le vocabulaire a changé trois fois en un siècle, et chaque changement reflète un vrai déplacement de compréhension, pas une simple mode. Le terme "maladie vénérienne" (de Vénus, déesse de l'amour), utilisé jusqu'au milieu du XXe siècle, a laissé place à "maladie sexuellement transmissible" (MST) dans les années 1970 et 1980, un terme plus neutre mais encore centré sur l'idée de maladie déclarée. Depuis les années 2000, les grandes agences de santé publique lui préfèrent "infection sexuellement transmissible" (IST). [Le CDC explique explicitement ce choix : une maladie sexuellement transmissible se développe à partir d'une infection, et le terme laisse entendre à tort qu'un symptôme est déjà là, alors que l'objectif de santé publique est justement de prévenir et traiter l'infection avant qu'elle ne devienne une maladie](https://www.cdc.gov/sti/about/index.html) (CDC, *About Sexually Transmitted Infections*, vérification du 13 août 2026).
 
+![Frise en trois jalons : mal vénérien jusqu'au milieu du XXe siècle, MST dans les années 1970 et 1980, IST depuis les années 2000.](<../../assets/schemas/ist-07-trois-mots.svg> "Chaque changement de mot reflète un déplacement de compréhension.")
+
 ### 7.2 Ce que "infection" change concrètement, par rapport à "maladie"
 
 Une maladie, dans l'usage courant, sous-entend des symptômes : on se sent malade, on le sait, on va consulter. Une infection n'a pas cette obligation, elle peut être présente, active, transmissible, sans qu'aucun signe ne le trahisse pendant des mois ou des années (voir le chapitre 1 de ce guide pour le détail des chiffres, la majorité des IST bactériennes et virales suivent exactement ce schéma). Le mot "MST" installait, sans le vouloir, une fausse promesse de sécurité : "je me sentirais malade si j'avais quelque chose". Le mot "IST" corrige cette promesse fausse en la nommant directement. [Cette distinction entre infection et maladie, et son caractère majoritairement silencieux, justifie à elle seule une politique de dépistage plutôt que d'attente de symptômes](https://pubmed.ncbi.nlm.nih.gov/12649059/) (Farley, Cohen & Elkins, *Preventive Medicine*, 2003 ; vérification du 13 août 2026).
 
 Imagine la différence entre les deux mots comme celle entre "il y a un incendie" et "il y a un court-circuit" : le second peut exister longtemps, sans flamme visible, avant de déclencher ou non le premier. Attendre l'incendie pour agir, c'est laisser au court-circuit tout le temps de faire des dégâts avant qu'on s'en aperçoive.
+
+![Diagramme de Venn : MST (maladie, suppose des symptômes) et IST (infection, peut être silencieuse), avec en commun la même réalité.](<../../assets/schemas/ist-07-maladie-infection.svg> "Deux mots pour une même réalité, avec deux promesses différentes.")
 
 ### 7.3 Un vocabulaire pensé aussi pour la déstigmatisation
 

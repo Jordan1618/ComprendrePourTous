@@ -12,11 +12,15 @@ licence: "CC BY 4.0"
 
 Une route qui mène au dépistage n'est jamais gratuite pour tout le monde : chacun y rencontre ses propres péages, celui de l'application de rencontre qui pousse ou non à consulter, celui de l'accès géographique et financier réel, celui de l'âge où l'information circule ou non. Le dépistage n'est jamais réparti au hasard dans une population : l'âge, le milieu social, l'orientation, l'accès géographique et même l'usage d'une application de rencontre pèsent tous sur la probabilité qu'une personne se fasse tester, à risque égal.
 
+![Constellation : au centre se faire dépister, autour cinq facteurs : âge, milieu social, orientation, accès géographique, application de rencontre.](<../../assets/schemas/ist-16-facteurs.svg> "Le dépistage n'est jamais réparti au hasard.")
+
 ### 16.1 Les applications de rencontre : plus de dépistage, mais pas forcément moins de risque
 
 L'idée reçue veut que les applications de rencontre soient simplement responsables d'une hausse des IST. La réalité est plus nuancée, et plus intéressante. [Une étude publiée dans Frontiers in Reproductive Health a établi que les utilisateurs d'applications de rencontre étaient 1,8 fois plus susceptibles de recourir au dépistage IST dans les cliniques universitaires que les non-utilisateurs](https://scienceblog.com/dating-app-use-linked-to-higher-sexual-health-risks-among-college-students/) (étude sur les liens entre usage des applications de rencontre et risques pour la santé sexuelle, *Frontiers in Reproductive Health* ; vérification du 16 septembre 2026). Les mêmes recherches montrent aussi un usage plus fréquent de comportements à risque (davantage de partenaires, protection moins systématique) chez ces mêmes utilisateurs.
 
 **Nuance nécessaire.** Les chercheurs soulignent explicitement que la causalité va probablement dans les deux sens : les applications facilitent la rencontre de partenaires occasionnels, mais des personnes déjà engagées dans des comportements à risque plus élevés se tournent aussi, indépendamment, davantage vers ces applications. Ce n'est donc pas un verdict moral sur l'outil lui-même : c'est un facteur qui accélère à la fois l'exposition et, de façon positive, le réflexe de dépistage associé.
+
+![Schéma en trois branches : plus de dépistage, plus de comportements à risque, causalité dans les deux sens.](<../../assets/schemas/ist-16-applications.svg> "Les applications accélèrent à la fois l'exposition et le réflexe de dépistage.")
 
 ### 16.2 Le péage de l'accès, un facteur documenté au-delà du comportement individuel
 

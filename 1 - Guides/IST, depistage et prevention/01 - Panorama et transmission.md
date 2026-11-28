@@ -22,6 +22,8 @@ Imagine une infection comme un locataire silencieux dans un appartement : il peu
 
 **Pourquoi cette résurgence, alors que le préservatif est mieux connu qu'il y a 30 ans ?** Les explications avancées convergent : recul de l'usage du préservatif à mesure que le VIH est devenu une maladie chronique plutôt qu'une urgence vitale immédiate, applications de rencontre qui multiplient le nombre de partenaires, et, plus positivement, un dépistage élargi qui détecte des cas qui seraient passés inaperçus auparavant.
 
+![Constellation : au centre la transmission des IST, autour quatre voies : contact muqueux direct, contact cutané simple, sang, de la mère à l'enfant.](<../../assets/schemas/ist-01-transmission.svg> "Les quatre voies par lesquelles une IST peut se transmettre.")
+
 ### 1.3 Comment ça se transmet, concrètement
 
 - **Par contact muqueux direct** (rapport vaginal, anal, oral) : la majorité des IST.
@@ -30,6 +32,8 @@ Imagine une infection comme un locataire silencieux dans un appartement : il peu
 - **De la mère à l'enfant** : pendant la grossesse ou l'accouchement pour plusieurs IST.
 
 [Ces voies de transmission et les mesures de prévention associées sont détaillées dans les recommandations cliniques de référence](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf) (Workowski & Bachmann, *MMWR Recommendations and Reports*, CDC, 2021 ; vérification du 8 août 2026).
+
+![Schéma en deux branches : sur huit IST fréquentes, quatre se guérissent (chlamydia, gonorrhée, syphilis, trichomonase) et quatre se gèrent (herpès, VIH, HPV, hépatite B).](<../../assets/schemas/ist-01-curables-virales.svg> "Quatre IST se guérissent, quatre se gèrent : deux attitudes différentes.")
 
 ### 1.4 Curable ne veut pas dire anodin, incurable ne veut pas dire grave au quotidien
 

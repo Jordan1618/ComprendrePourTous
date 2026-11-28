@@ -27,6 +27,8 @@ Toutes les langues du monde servent à peu près la même fonction, communiquer,
 | **Trigger points / points gâchette** | Médecine du sport | Pression statique sur un point précis de tension | Ciblée, peut être inconfortable | Désamorcer une douleur référée |
 | **Réflexologie plantaire** | Popularisée aux USA (bases anciennes) | Pression sur des zones du pied censées correspondre à des organes | Ciblée, pouce principalement | Détente globale via le pied |
 
+![Un centre, les écoles orientales, relié à six méthodes : shiatsu, tuina, Nuad Thaï, abhyanga, Lomi Lomi, watsu.](<../../assets/schemas/massage-02-orient.svg> "Six méthodes, six origines, une même ambition de parler au corps.")
+
 ### 2.2 Écoles orientales
 
 | Méthode | Origine | Principe | Particularité |
@@ -39,6 +41,8 @@ Toutes les langues du monde servent à peu près la même fonction, communiquer,
 | **Watsu** | Fusion shiatsu + eau (Californie, inspiré du Japon) | Mobilisations et étirements en piscine à 35°C | Nécessite un cadre aquatique spécifique |
 
 **Point de vigilance culturel** : beaucoup de ces méthodes reposent sur des cadres théoriques (méridiens, doshas, éléments) qui ne sont pas validés par la médecine occidentale factuelle, même si leurs effets pratiques (détente, relâchement musculaire, effet placebo positif) sont eux bien documentés. Un bon praticien sait faire la différence entre "ce geste fonctionne et fait du bien" et "ce geste soigne une maladie via un mécanisme énergétique prouvé", les deux affirmations n'ont pas le même niveau de preuve. L'absence de validation scientifique des cadres théoriques énergétiques (méridiens, doshas) tout en reconnaissant des bénéfices cliniques mesurables sur la détente est une conclusion récurrente des revues systématiques sur les médecines complémentaires, cohérente avec [la synthèse de référence sur les effets et la sécurité du massage en général](https://pubmed.ncbi.nlm.nih.gov/14717648/) (Moyer, Rounds & Hannum, *Psychological Bulletin*, 2004 ; vérification du 8 août 2026).
+
+![Quatre plaques empilées, de la pression la plus légère à la plus forte : drainage lymphatique, californien, suédois, deep tissue.](<../../assets/schemas/massage-02-pression.svg> "Une même langue du toucher, réglée par un seul curseur de profondeur.")
 
 ### 2.3 Suédois contre deep tissue : deux dialectes de la même langue
 

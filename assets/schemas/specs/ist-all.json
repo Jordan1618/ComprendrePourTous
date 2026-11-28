@@ -1,0 +1,1279 @@
+[
+ {
+  "name": "ist-01-transmission",
+  "type": "hub",
+  "title": "Quatre voies de transmission",
+  "center": "Transmission des IST",
+  "note": "Le préservatif réduit sans l'éliminer le risque par contact cutané.",
+  "items": [
+   {
+    "label": "Contact muqueux direct",
+    "detail": "Rapport vaginal, anal, oral : la majorité des IST"
+   },
+   {
+    "label": "Contact cutané simple",
+    "detail": "Herpès, HPV, syphilis au stade du chancre, même sans pénétration"
+   },
+   {
+    "label": "Par le sang",
+    "detail": "VIH, hépatite B principalement"
+   },
+   {
+    "label": "De la mère à l'enfant",
+    "detail": "Grossesse ou accouchement, pour plusieurs IST"
+   }
+  ],
+  "alt": "Constellation : au centre la transmission des IST, autour quatre voies : contact muqueux direct, contact cutané simple, sang, de la mère à l'enfant.",
+  "caption": "Les quatre voies par lesquelles une IST peut se transmettre.",
+  "chapter": "1 - Guides/IST, depistage et prevention/01 - Panorama et transmission.md",
+  "before": "1.3 "
+ },
+ {
+  "name": "ist-01-curables-virales",
+  "type": "fork",
+  "title": "Curables ou gérées au long cours",
+  "root": "Huit IST parmi les plus fréquentes",
+  "note": "Curable ne veut pas dire anodin, incurable ne veut pas dire grave au quotidien.",
+  "items": [
+   {
+    "label": "Se guérissent",
+    "detail": "Chlamydia, gonorrhée, syphilis, trichomonase : traitement antibiotique"
+   },
+   {
+    "label": "Se gèrent",
+    "detail": "Herpès, VIH, HPV, hépatite B : suivi au long cours"
+   }
+  ],
+  "alt": "Schéma en deux branches : sur huit IST fréquentes, quatre se guérissent (chlamydia, gonorrhée, syphilis, trichomonase) et quatre se gèrent (herpès, VIH, HPV, hépatite B).",
+  "caption": "Quatre IST se guérissent, quatre se gèrent : deux attitudes différentes.",
+  "chapter": "1 - Guides/IST, depistage et prevention/01 - Panorama et transmission.md",
+  "before": "1.4 "
+ },
+ {
+  "name": "ist-02-chlamydia-silence",
+  "type": "bars",
+  "title": "Chlamydia : infectés sans aucun symptôme",
+  "max": 100,
+  "note": "Ce silence explique la large circulation de la chlamydia.",
+  "items": [
+   {
+    "label": "Femmes infectées sans symptôme",
+    "value": 70,
+    "display": "environ 70 %"
+   },
+   {
+    "label": "Hommes infectés sans symptôme",
+    "value": 50,
+    "display": "environ 50 %"
+   }
+  ],
+  "alt": "Deux barres : environ 70 % des femmes et 50 % des hommes infectés par la chlamydia n'ont aucun symptôme.",
+  "caption": "Plus des deux tiers des femmes porteuses ne savent pas qu'elles le sont.",
+  "chapter": "1 - Guides/IST, depistage et prevention/02 - Chlamydia et gonorrhée.md",
+  "before": "2.1 "
+ },
+ {
+  "name": "ist-02-chlamydia-complications",
+  "type": "layers",
+  "title": "Quand la chlamydia remonte, non traitée",
+  "items": [
+   {
+    "label": "Infection silencieuse",
+    "detail": "Souvent aucun symptôme, donc pas de consultation"
+   },
+   {
+    "label": "Remontée vers les trompes",
+    "detail": "Elle atteint les trompes de Fallope"
+   },
+   {
+    "label": "Salpingite",
+    "detail": "Infection des trompes"
+   },
+   {
+    "label": "Infertilité, grossesse extra-utérine",
+    "detail": "Cause la plus fréquente d'infertilité évitable, pays occidentaux"
+   }
+  ],
+  "alt": "Quatre niveaux du haut vers le bas : infection silencieuse, remontée vers les trompes, salpingite, puis infertilité tubaire et grossesse extra-utérine.",
+  "caption": "De l'infection silencieuse à l'infertilité évitable, si personne ne la dépiste.",
+  "chapter": "1 - Guides/IST, depistage et prevention/02 - Chlamydia et gonorrhée.md",
+  "before": "2.2 "
+ },
+ {
+  "name": "ist-03-trois-stades",
+  "type": "timeline",
+  "title": "La syphilis en trois stades",
+  "note": "Le stade tertiaire est aujourd'hui rare grâce au dépistage.",
+  "items": [
+   {
+    "label": "Primaire",
+    "detail": "Chancre unique et indolore, disparaît seul en 3 à 6 semaines"
+   },
+   {
+    "label": "Secondaire",
+    "detail": "Quelques semaines à mois plus tard : éruption diffuse, parfois fièvre"
+   },
+   {
+    "label": "Tertiaire",
+    "detail": "Des années après, sans traitement : atteintes cardiovasculaire et neurologique"
+   }
+  ],
+  "alt": "Frise en trois étapes : syphilis primaire avec chancre, secondaire avec éruption cutanée, tertiaire avec atteintes cardiovasculaire et neurologique.",
+  "caption": "Le chancre qui disparaît n'est pas une guérison : la maladie passe au stade suivant.",
+  "chapter": "1 - Guides/IST, depistage et prevention/03 - Syphilis.md",
+  "before": "3.1 "
+ },
+ {
+  "name": "ist-03-hausse-europe",
+  "type": "bars",
+  "title": "Syphilis en Europe : la hausse des notifications",
+  "max": 50,
+  "note": "Taux de notification (ECDC, rapport 2022) ; deux périodes de référence différentes, à ne pas additionner.",
+  "items": [
+   {
+    "label": "Hausse 2021 à 2022",
+    "value": 34,
+    "display": "+34 %"
+   },
+   {
+    "label": "Hausse depuis 2018",
+    "value": 41,
+    "display": "+41 %"
+   }
+  ],
+  "alt": "Deux barres : le taux de notification de la syphilis en Europe a augmenté de 34 % entre 2021 et 2022, et de 41 % depuis 2018.",
+  "caption": "Le taux de notification de la syphilis grimpe en Europe.",
+  "chapter": "1 - Guides/IST, depistage et prevention/03 - Syphilis.md",
+  "before": "3.2 "
+ },
+ {
+  "name": "ist-04-poussees",
+  "type": "cycle",
+  "title": "Le cycle des poussées d'herpès",
+  "center": "Herpès",
+  "note": "Le soleil concerne les formes labiales.",
+  "items": [
+   {
+    "label": "Virus dormant dans les ganglions nerveux"
+   },
+   {
+    "label": "Déclencheurs : stress, fatigue, soleil"
+   },
+   {
+    "label": "Picotements puis vésicules douloureuses"
+   },
+   {
+    "label": "Cicatrisation complète"
+   }
+  ],
+  "alt": "Cycle de quatre étapes : virus dormant dans les ganglions nerveux, déclencheur, picotements puis vésicules, cicatrisation, puis retour à la dormance.",
+  "caption": "Entre deux poussées, le virus reste dormant, sans jamais quitter l'organisme.",
+  "chapter": "1 - Guides/IST, depistage et prevention/04 - Herpès génital.md",
+  "before": "4.2 "
+ },
+ {
+  "name": "ist-04-vivre-avec",
+  "type": "timeline",
+  "title": "Vivre avec l'herpès dans le temps",
+  "items": [
+   {
+    "label": "Contamination",
+    "detail": "Le virus s'installe à vie dans les ganglions nerveux"
+   },
+   {
+    "label": "Première année",
+    "detail": "Souvent la plus difficile, peu représentative de la suite"
+   },
+   {
+    "label": "Années suivantes",
+    "detail": "Poussées généralement moins fréquentes ; antiviraux possibles"
+   }
+  ],
+  "alt": "Frise en trois étapes : contamination, première année souvent la plus difficile, puis années suivantes avec des poussées généralement moins fréquentes.",
+  "caption": "La première année est rarement représentative de la vie avec le virus.",
+  "chapter": "1 - Guides/IST, depistage et prevention/04 - Herpès génital.md",
+  "before": "4.3 "
+ },
+ {
+  "name": "ist-05-trois-leviers",
+  "type": "hub",
+  "title": "VIH : trois leviers",
+  "center": "Prévention du VIH",
+  "note": "U=U protège uniquement du VIH, pas des autres IST.",
+  "items": [
+   {
+    "label": "U=U",
+    "detail": "Indétectable depuis au moins 6 mois : plus de transmission sexuelle"
+   },
+   {
+    "label": "PrEP",
+    "detail": "Avant l'exposition ; orale, ou injectable environ tous les 2 mois"
+   },
+   {
+    "label": "TPE",
+    "detail": "Traitement d'urgence dans les 48 heures après une prise de risque"
+   }
+  ],
+  "alt": "Constellation : au centre le VIH, autour trois leviers : U=U, PrEP et traitement post-exposition (TPE).",
+  "caption": "Trois outils actuels face au VIH, à des moments différents.",
+  "chapter": "1 - Guides/IST, depistage et prevention/05 - Le VIH aujourd'hui.md",
+  "before": "5.1 "
+ },
+ {
+  "name": "ist-05-conditions-uu",
+  "type": "flow",
+  "title": "Les conditions d'U=U",
+  "items": [
+   {
+    "label": "Traitement antirétroviral efficace",
+    "detail": "Études HPTN 052, PARTNER 1 et 2"
+   },
+   {
+    "label": "Charge virale indétectable",
+    "detail": "Depuis au moins 6 mois, avec suivi médical régulier"
+   },
+   {
+    "label": "Plus de transmission sexuelle",
+    "detail": "Y compris sans préservatif, pour le VIH seulement"
+   }
+  ],
+  "alt": "Trois étapes : traitement antirétroviral efficace, charge virale indétectable depuis au moins 6 mois avec suivi régulier, puis absence de transmission sexuelle du VIH.",
+  "caption": "Indétectable égale intransmissible, sous conditions.",
+  "chapter": "1 - Guides/IST, depistage et prevention/05 - Le VIH aujourd'hui.md",
+  "before": "5.2 "
+ },
+ {
+  "name": "ist-06-hpv-entonnoir",
+  "type": "circles",
+  "title": "Du HPV au cancer : un entonnoir",
+  "items": [
+   {
+    "label": "Exposition au HPV",
+    "detail": "Environ 80 % de la population sexuellement active"
+   },
+   {
+    "label": "Infection qui persiste",
+    "detail": "Environ 10 % des cas ; sinon éliminée en 1 à 2 ans"
+   },
+   {
+    "label": "Lésions précancéreuses",
+    "detail": "Évolution possible sur 10 à 20 ans"
+   },
+   {
+    "label": "Cancer",
+    "detail": "Col de l'utérus : près de 3 000 cas par an en France"
+   }
+  ],
+  "alt": "Cercles emboîtés du plus large au plus petit : exposition au HPV, infection qui persiste, lésions précancéreuses, cancer.",
+  "caption": "La plupart des expositions au HPV s'arrêtent sans conséquence.",
+  "chapter": "1 - Guides/IST, depistage et prevention/06 - HPV et vaccination.md",
+  "before": "6.1 "
+ },
+ {
+  "name": "ist-06-vaccination-16-ans",
+  "type": "bars",
+  "title": "Vaccination HPV à 16 ans en 2024",
+  "max": 100,
+  "note": "L'objectif de 80 % est une cible pour 2030, pas une mesure de 2024.",
+  "items": [
+   {
+    "label": "Filles, schéma complet",
+    "value": 48,
+    "display": "48 %"
+   },
+   {
+    "label": "Garçons, schéma complet",
+    "value": 24.5,
+    "display": "24,5 %"
+   },
+   {
+    "label": "Objectif national pour 2030",
+    "value": 80,
+    "display": "80 %"
+   }
+  ],
+  "alt": "Barres : 48 % des filles et 24,5 % des garçons de 16 ans avaient complété leur schéma vaccinal en 2024, contre un objectif de 80 % en 2030.",
+  "caption": "Très loin de l'objectif national, surtout pour les garçons.",
+  "chapter": "1 - Guides/IST, depistage et prevention/06 - HPV et vaccination.md",
+  "before": "6.2 "
+ },
+ {
+  "name": "ist-07-trois-mots",
+  "type": "timeline",
+  "title": "Trois mots en un siècle",
+  "items": [
+   {
+    "label": "Mal vénérien",
+    "detail": "Utilisé jusqu'au milieu du XXe siècle"
+   },
+   {
+    "label": "MST",
+    "detail": "Années 1970 et 1980 : maladie sexuellement transmissible"
+   },
+   {
+    "label": "IST",
+    "detail": "Depuis les années 2000, terme préféré des agences de santé"
+   }
+  ],
+  "alt": "Frise en trois jalons : mal vénérien jusqu'au milieu du XXe siècle, MST dans les années 1970 et 1980, IST depuis les années 2000.",
+  "caption": "Chaque changement de mot reflète un déplacement de compréhension.",
+  "chapter": "1 - Guides/IST, depistage et prevention/07 - IST ou MST.md",
+  "before": "7.2 "
+ },
+ {
+  "name": "ist-07-maladie-infection",
+  "type": "venn",
+  "title": "Maladie ou infection ?",
+  "overlap": "Désignent la même réalité",
+  "items": [
+   {
+    "label": "MST, maladie",
+    "detail": "Suppose des symptômes : on se sent malade"
+   },
+   {
+    "label": "IST, infection",
+    "detail": "Peut être active et transmissible sans aucun signe"
+   }
+  ],
+  "alt": "Diagramme de Venn : MST (maladie, suppose des symptômes) et IST (infection, peut être silencieuse), avec en commun la même réalité.",
+  "caption": "Deux mots pour une même réalité, avec deux promesses différentes.",
+  "chapter": "1 - Guides/IST, depistage et prevention/07 - IST ou MST.md",
+  "before": "7.3 "
+ },
+ {
+  "name": "ist-08-quatre-portes",
+  "type": "hub",
+  "title": "Quatre portes pour parler des IST",
+  "center": "Parler des IST",
+  "items": [
+   {
+    "label": "Arrêter le préservatif",
+    "detail": "Dépistage des deux côtés avant, pas après"
+   },
+   {
+    "label": "Nouveau partenaire",
+    "detail": "En amont du premier rapport, hors du moment intime"
+   },
+   {
+    "label": "Annoncer une IST chronique",
+    "detail": "Tôt, avec des informations factuelles"
+   },
+   {
+    "label": "Prévenir un ex-partenaire",
+    "detail": "Notification possible de façon anonyme"
+   }
+  ],
+  "alt": "Constellation : au centre parler des IST, autour quatre conversations : arrêter le préservatif, nouveau partenaire, annoncer une IST chronique, prévenir un ex-partenaire.",
+  "caption": "Les quatre conversations difficiles du chapitre.",
+  "chapter": "1 - Guides/IST, depistage et prevention/08 - En parler en couple.md",
+  "before": "8.1 "
+ },
+ {
+  "name": "ist-08-avant-arreter-preservatif",
+  "type": "flow",
+  "title": "Arrêter le préservatif, dans l'ordre",
+  "items": [
+   {
+    "label": "Proposer un dépistage commun",
+    "detail": "Comme une étape normale, sans suspicion"
+   },
+   {
+    "label": "Chacun se fait dépister",
+    "detail": "Des deux côtés, avant toute décision"
+   },
+   {
+    "label": "Résultats connus",
+    "detail": "Une base claire, pas une impression de confiance"
+   },
+   {
+    "label": "Décider d'arrêter",
+    "detail": "Ensemble, après le dépistage"
+   }
+  ],
+  "alt": "Quatre étapes : proposer un dépistage commun, que chacun se fasse dépister, connaître les résultats, puis décider d'arrêter le préservatif.",
+  "caption": "Le dépistage à deux précède l'arrêt du préservatif, jamais l'inverse.",
+  "chapter": "1 - Guides/IST, depistage et prevention/08 - En parler en couple.md",
+  "before": "8.2 "
+ },
+ {
+  "name": "ist-09-grossesse-ist",
+  "type": "venn",
+  "title": "Ce qui protège de quoi",
+  "overlap": "Préservatif externe et interne",
+  "note": "Une pilule bien suivie ne protège en rien d'une chlamydia, d'une gonorrhée ou du VIH.",
+  "items": [
+   {
+    "label": "Évitent la grossesse",
+    "detail": "Pilule, anneau, patch, implant, stérilet, diaphragme, vasectomie"
+   },
+   {
+    "label": "Protègent des IST",
+    "detail": "Seule famille de méthodes concernée"
+   }
+  ],
+  "alt": "Diagramme de Venn : les méthodes qui évitent la grossesse et celles qui protègent des IST ne se recoupent que pour le préservatif externe et interne.",
+  "caption": "Une seule famille de méthodes fait les deux à la fois.",
+  "chapter": "1 - Guides/IST, depistage et prevention/09 - Contraception et prevention des IST.md",
+  "before": "9.2 "
+ },
+ {
+  "name": "ist-09-couple-stable",
+  "type": "flow",
+  "title": "Le raccourci du couple stable",
+  "items": [
+   {
+    "label": "Contraception hormonale ou stérilet",
+    "detail": "Le risque de grossesse est couvert"
+   },
+   {
+    "label": "Préservatif abandonné",
+    "detail": "Au même moment"
+   },
+   {
+    "label": "Aucun dépistage préalable",
+    "detail": "Le sujet des IST semble clos"
+   },
+   {
+    "label": "« On est protégés »",
+    "detail": "Vrai pour la grossesse, pas pour les IST"
+   }
+  ],
+  "alt": "Quatre étapes : passage à une contraception hormonale ou un stérilet, préservatif abandonné, aucun dépistage préalable, puis l'impression d'être protégé au sens large.",
+  "caption": "Un raccourci mental entre protégé de la grossesse et protégé des IST.",
+  "chapter": "1 - Guides/IST, depistage et prevention/09 - Contraception et prevention des IST.md",
+  "before": "9.5 "
+ },
+ {
+  "name": "ist-10-chantier",
+  "type": "layers",
+  "title": "La recherche : où en est chaque pièce ?",
+  "items": [
+   {
+    "label": "Déjà habitable",
+    "detail": "Mon test IST, autotest VIH en pharmacie"
+   },
+   {
+    "label": "Tout juste livré",
+    "detail": "PrEP injectable, lénacapavir (FDA, juin 2025), doxyPEP"
+   },
+   {
+    "label": "En gros œuvre",
+    "detail": "Vaccin ARN contre la chlamydia en phase 1/2 ; 4CMenB non confirmé"
+   }
+  ],
+  "alt": "Trois niveaux : autotests déjà disponibles, PrEP injectable et doxyPEP tout juste livrés, vaccins contre les IST bactériennes encore en essais.",
+  "caption": "Distinguer ce qui est disponible de ce qui reste expérimental.",
+  "chapter": "1 - Guides/IST, depistage et prevention/10 - La recherche en cours.md",
+  "before": "10.1 "
+ },
+ {
+  "name": "ist-10-doxypep",
+  "type": "bars",
+  "title": "doxyPEP : réduction des infections",
+  "max": 100,
+  "note": "Ni méthode universelle, ni substitut au préservatif ; suivi médical nécessaire.",
+  "items": [
+   {
+    "label": "Syphilis et chlamydia",
+    "value": 70,
+    "display": "plus de 70 %"
+   },
+   {
+    "label": "Gonocoque",
+    "value": 50,
+    "display": "environ 50 %"
+   }
+  ],
+  "alt": "Deux barres : trois essais randomisés montrent une réduction de plus de 70 % des infections à syphilis et chlamydia et d'environ 50 % de celles à gonocoque avec le doxyPEP.",
+  "caption": "Une dose de doxycycline dans les 72 heures réduit certaines infections.",
+  "chapter": "1 - Guides/IST, depistage et prevention/10 - La recherche en cours.md",
+  "before": "10.4 "
+ },
+ {
+  "name": "ist-11-trousse",
+  "type": "hub",
+  "title": "La trousse de réduction des risques",
+  "center": "Trousse à outils",
+  "items": [
+   {
+    "label": "Préservatif bien utilisé",
+    "detail": "Bonne taille, pose avant tout contact, stockage hors chaleur"
+   },
+   {
+    "label": "Dépistage selon le profil",
+    "detail": "Des repères selon la situation, pas une fréquence unique"
+   },
+   {
+    "label": "Angles morts : gorge et anus",
+    "detail": "Préciser ses pratiques pour des prélèvements adaptés"
+   },
+   {
+    "label": "Santé mentale",
+    "detail": "La stigmatisation pèse au-delà de la gravité médicale"
+   }
+  ],
+  "alt": "Constellation : au centre la trousse de réduction des risques, autour quatre outils : préservatif, dépistage, gorge et anus, santé mentale.",
+  "caption": "Chaque section du chapitre est un outil distinct de la même trousse.",
+  "chapter": "1 - Guides/IST, depistage et prevention/11 - Bonnes pratiques et reduction des risques.md",
+  "before": "11.1 "
+ },
+ {
+  "name": "ist-11-frequence-depistage",
+  "type": "layers",
+  "title": "Fréquence de dépistage selon l'exposition",
+  "note": "Après une prise de risque isolée : dépistage à distance et TPE dans les 48 heures si le risque VIH est significatif.",
+  "items": [
+   {
+    "label": "Relation exclusive stable",
+    "detail": "Dépistage complet fait à deux : pas de dépistage systématique"
+   },
+   {
+    "label": "Partenaires multiples ou occasionnels",
+    "detail": "Au moins un dépistage complet par an"
+   },
+   {
+    "label": "Exposition la plus fréquente",
+    "detail": "HAS : jusqu'à 4 fois par an pour le VIH"
+   }
+  ],
+  "alt": "Trois niveaux de fréquence de dépistage : aucun dépistage systématique en relation stable, au moins un par an avec partenaires multiples, jusqu'à quatre par an pour le VIH en cas d'exposition la plus fréquente.",
+  "caption": "Plus l'exposition est fréquente, plus le dépistage est rapproché.",
+  "chapter": "1 - Guides/IST, depistage et prevention/11 - Bonnes pratiques et reduction des risques.md",
+  "before": "11.3 "
+ },
+ {
+  "name": "ist-12-trois-portes",
+  "type": "fork",
+  "title": "Trois portes vers le dépistage",
+  "root": "Se faire dépister",
+  "items": [
+   {
+    "label": "CeGIDD",
+    "detail": "Gratuit, anonyme, sans ordonnance ni carte Vitale ; plus de 400 centres"
+   },
+   {
+    "label": "Mon Test IST",
+    "detail": "Kit d'autoprélèvement à domicile : chlamydia et gonocoque"
+   },
+   {
+    "label": "Autotest VIH en pharmacie",
+    "detail": "Pratique, mais moins sensible qu'un test de laboratoire"
+   }
+  ],
+  "alt": "Schéma en trois branches : le réseau CeGIDD, le kit Mon Test IST à domicile, l'autotest VIH en pharmacie.",
+  "caption": "Trois façons d'accéder au dépistage, de la plus solide à la moins solide.",
+  "chapter": "1 - Guides/IST, depistage et prevention/12 - Le depistage en pratique aujourd hui.md",
+  "before": "12.1 "
+ },
+ {
+  "name": "ist-12-autotest-confirmation",
+  "type": "flow",
+  "title": "Autotest VIH : le bon ordre",
+  "items": [
+   {
+    "label": "Exposition à risque",
+    "detail": "Un test trop précoce peut être faussement négatif"
+   },
+   {
+    "label": "Respecter le délai de la notice",
+    "detail": "Avant ce délai, le résultat n'est pas fiable"
+   },
+   {
+    "label": "Autotest",
+    "detail": "Outil de première intention, mode opératoire respecté"
+   },
+   {
+    "label": "Si positif : laboratoire",
+    "detail": "Test de confirmation avant toute conclusion"
+   }
+  ],
+  "alt": "Quatre étapes : exposition à risque, respect du délai de la notice, autotest, puis confirmation en laboratoire si le résultat est positif.",
+  "caption": "Un autotest ne remplace pas le test de confirmation en laboratoire.",
+  "chapter": "1 - Guides/IST, depistage et prevention/12 - Le depistage en pratique aujourd hui.md",
+  "before": "12.3 "
+ },
+ {
+  "name": "ist-13-naissance-resistance",
+  "type": "cycle",
+  "title": "Comment naît une résistance",
+  "center": "Résistance",
+  "note": "Ne jamais interrompre un traitement en cours, même si les symptômes s'améliorent.",
+  "items": [
+   {
+    "label": "Antibiotique très utilisé, longtemps"
+   },
+   {
+    "label": "Une variante apprend à le contourner"
+   },
+   {
+    "label": "Traitement partiel : les résistantes survivent"
+   },
+   {
+    "label": "Elles se multiplient"
+   }
+  ],
+  "alt": "Cycle de quatre étapes : antibiotique très utilisé, variante qui le contourne, traitement partiel où les souches résistantes survivent, multiplication de ces souches.",
+  "caption": "Un traitement interrompu sélectionne les souches résistantes.",
+  "chapter": "1 - Guides/IST, depistage et prevention/13 - Resistance aux antibiotiques.md",
+  "before": "13.1 "
+ },
+ {
+  "name": "ist-13-resistance-gonocoque",
+  "type": "bars",
+  "title": "Gonocoque : résistance aux antibiotiques",
+  "max": 100,
+  "note": "Source OMS 2025 ; ciprofloxacine : chiffre cité sans année précise ; la ceftriaxone reste efficace dans l'immense majorité des cas.",
+  "items": [
+   {
+    "label": "Ceftriaxone, 2022",
+    "value": 0.8,
+    "display": "0,8 %"
+   },
+   {
+    "label": "Ceftriaxone, 2024",
+    "value": 5,
+    "display": "5 %"
+   },
+   {
+    "label": "Céfixime, 2022",
+    "value": 1.7,
+    "display": "1,7 %"
+   },
+   {
+    "label": "Céfixime, 2024",
+    "value": 11,
+    "display": "11 %"
+   },
+   {
+    "label": "Ciprofloxacine",
+    "value": 95,
+    "display": "95 %"
+   }
+  ],
+  "alt": "Barres : résistance du gonocoque à la ceftriaxone de 0,8 % à 5 % et au céfixime de 1,7 % à 11 % entre 2022 et 2024, et à la ciprofloxacine 95 %.",
+  "caption": "La résistance monte vite sur les antibiotiques de première intention.",
+  "chapter": "1 - Guides/IST, depistage et prevention/13 - Resistance aux antibiotiques.md",
+  "before": "13.2 "
+ },
+ {
+  "name": "ist-14-connaissance-uu",
+  "type": "layers",
+  "title": "Connaître U=U : l'écart selon le public",
+  "note": "Partout, l'acceptation reste nettement plus basse que la connaissance.",
+  "items": [
+   {
+    "label": "Personnes séropositives",
+    "detail": "Connaissance élevée"
+   },
+   {
+    "label": "Hommes ayant des rapports avec des hommes",
+    "detail": "Et professionnels de santé : connaissance modérée"
+   },
+   {
+    "label": "Population générale",
+    "detail": "Connaissance faible"
+   }
+  ],
+  "alt": "Trois niveaux du plus au moins informé : personnes séropositives, hommes ayant des rapports avec des hommes et professionnels de santé, population générale.",
+  "caption": "La connaissance d'U=U varie selon le public.",
+  "chapter": "1 - Guides/IST, depistage et prevention/14 - Vivre avec une IST chronique.md",
+  "before": "14.2 "
+ },
+ {
+  "name": "ist-14-divulgation",
+  "type": "fork",
+  "title": "La divulgation du statut VIH",
+  "root": "Divulguer son statut",
+  "note": "Retarder une divulgation est une réponse rationnelle à un risque social réel.",
+  "items": [
+   {
+    "label": "Ce qui freine",
+    "detail": "Peur de la stigmatisation : discrimination, rupture, insécurité sociale"
+   },
+   {
+    "label": "Non-divulgation",
+    "detail": "Associée à plus de détresse et à un soin retardé"
+   },
+   {
+    "label": "Divulgation sécurisée",
+    "detail": "Associée à une meilleure santé physique et psychologique"
+   }
+  ],
+  "alt": "Schéma en trois branches autour de la divulgation du statut VIH : ce qui freine, la non-divulgation, la divulgation dans un contexte sécurisant.",
+  "caption": "Le nœud du problème est la stigmatisation, pas la divulgation.",
+  "chapter": "1 - Guides/IST, depistage et prevention/14 - Vivre avec une IST chronique.md",
+  "before": "14.3 "
+ },
+ {
+  "name": "ist-15-reperes",
+  "type": "timeline",
+  "title": "De la grande vérole au sida",
+  "items": [
+   {
+    "label": "1495",
+    "detail": "Naples : la syphilis, nommée d'après le pays voisin"
+   },
+   {
+    "label": "1910",
+    "detail": "Salvarsan, premier traitement ciblé de l'histoire"
+   },
+   {
+    "label": "1940",
+    "detail": "La pénicilline s'impose (découverte en 1928)"
+   },
+   {
+    "label": "1987",
+    "detail": "Act Up naît à New York"
+   },
+   {
+    "label": "1996",
+    "detail": "Trithérapie efficace disponible"
+   },
+   {
+    "label": "2017",
+    "detail": "Sortie du film « 120 battements par minute »"
+   }
+  ],
+  "alt": "Frise en six jalons : 1495 épidémie de Naples, 1910 Salvarsan, 1940 pénicilline, 1987 Act Up, 1996 trithérapie, 2017 film 120 battements par minute.",
+  "caption": "Six repères de l'histoire de la syphilis et du sida.",
+  "chapter": "1 - Guides/IST, depistage et prevention/15 - Histoire de la stigmatisation.md",
+  "before": "15.1 "
+ },
+ {
+  "name": "ist-15-syphilis-sida",
+  "type": "venn",
+  "title": "Deux épidémies, un même réflexe",
+  "overlap": "Marqueur moral avant maladie",
+  "note": "Conséquences communes : retard de traitement, silence institutionnel, violence sociale.",
+  "items": [
+   {
+    "label": "Syphilis, dès 1495",
+    "detail": "Imputée à l'étranger ; mercure pendant des siècles"
+   },
+   {
+    "label": "Sida, années 1980",
+    "detail": "Silence institutionnel ; hommes homosexuels touchés d'abord"
+   }
+  ],
+  "alt": "Diagramme de Venn : la syphilis et le sida ont en commun d'avoir été traités comme un marqueur moral avant d'être traités comme une maladie.",
+  "caption": "Dans les deux cas, la morale a précédé la médecine.",
+  "chapter": "1 - Guides/IST, depistage et prevention/15 - Histoire de la stigmatisation.md",
+  "before": "15.3 "
+ },
+ {
+  "name": "ist-16-facteurs",
+  "type": "hub",
+  "title": "Ce qui pèse sur le dépistage",
+  "center": "Se faire dépister",
+  "items": [
+   {
+    "label": "Âge",
+    "detail": "L'information fiable arrive à des âges très variables"
+   },
+   {
+    "label": "Milieu social",
+    "detail": "À risque égal, la probabilité de se tester varie"
+   },
+   {
+    "label": "Orientation",
+    "detail": "Pèse aussi sur la probabilité de se faire tester"
+   },
+   {
+    "label": "Accès géographique",
+    "detail": "Structure de santé, temps disponible, confiance"
+   },
+   {
+    "label": "Application de rencontre",
+    "detail": "Utilisateurs 1,8 fois plus dépistés en cliniques universitaires"
+   }
+  ],
+  "alt": "Constellation : au centre se faire dépister, autour cinq facteurs : âge, milieu social, orientation, accès géographique, application de rencontre.",
+  "caption": "Le dépistage n'est jamais réparti au hasard.",
+  "chapter": "1 - Guides/IST, depistage et prevention/16 - Sociologie du depistage.md",
+  "before": "16.1 "
+ },
+ {
+  "name": "ist-16-applications",
+  "type": "fork",
+  "title": "Applications de rencontre : deux effets",
+  "root": "Utilisateurs d'applications",
+  "note": "Ce n'est pas un verdict moral sur l'outil.",
+  "items": [
+   {
+    "label": "Plus de dépistage",
+    "detail": "1,8 fois plus de recours en cliniques universitaires"
+   },
+   {
+    "label": "Plus de comportements à risque",
+    "detail": "Davantage de partenaires, protection moins systématique"
+   },
+   {
+    "label": "Causalité dans les deux sens",
+    "detail": "Les applications attirent aussi des profils déjà à risque"
+   }
+  ],
+  "alt": "Schéma en trois branches : plus de dépistage, plus de comportements à risque, causalité dans les deux sens.",
+  "caption": "Les applications accélèrent à la fois l'exposition et le réflexe de dépistage.",
+  "chapter": "1 - Guides/IST, depistage et prevention/16 - Sociologie du depistage.md",
+  "before": "16.2 "
+ },
+ {
+  "name": "ist-17-hsh-freins",
+  "type": "hub",
+  "title": "Pourquoi des taux d'IST plus élevés",
+  "center": "Taux d'IST plus élevés",
+  "subtitle": "Hommes ayant des rapports avec des hommes",
+  "note": "Facteurs cités par les recommandations, sans classement.",
+  "items": [
+   {
+    "label": "Accueil clinique",
+    "detail": "Absence d'un environnement clinique accueillant"
+   },
+   {
+    "label": "Couverture santé",
+    "detail": "Couverture insuffisante, soins adaptés difficiles d'accès"
+   },
+   {
+    "label": "Stress minoritaire",
+    "detail": "Lié à l'orientation sexuelle et à la stigmatisation"
+   },
+   {
+    "label": "Prévention",
+    "detail": "Préservatif moins systématique, partenaires plus nombreux"
+   },
+   {
+    "label": "Éducation sexuelle",
+    "detail": "Déficit d'une éducation sexuelle spécifique"
+   }
+  ],
+  "alt": "Constellation : au centre des taux d'IST plus élevés chez les hommes ayant des rapports avec des hommes, autour cinq facteurs : accueil clinique, couverture santé, stress minoritaire, prévention, éducation sexuelle.",
+  "caption": "Plusieurs facteurs convergent, la biologie n'explique pas tout.",
+  "chapter": "1 - Guides/IST, depistage et prevention/17 - IST et populations invisibilisees.md",
+  "before": "17.1 "
+ },
+ {
+  "name": "ist-17-seniors",
+  "type": "bars",
+  "title": "IST chez les 55 ans et plus aux États-Unis",
+  "max": 400,
+  "note": "Hausses de 2010 à 2019 ; une part reflète une meilleure détection.",
+  "items": [
+   {
+    "label": "Gonorrhée",
+    "value": 383,
+    "display": "+383 %"
+   },
+   {
+    "label": "Chlamydia",
+    "value": 200,
+    "display": "+200 %"
+   },
+   {
+    "label": "VIH",
+    "value": 92,
+    "display": "+92 %"
+   }
+  ],
+  "alt": "Barres : entre 2010 et 2019, hausse de 383 % pour la gonorrhée, 200 % pour la chlamydia et 92 % pour le VIH chez les 55 ans et plus aux États-Unis.",
+  "caption": "Les IST progressent chez les seniors, une population oubliée de la prévention.",
+  "chapter": "1 - Guides/IST, depistage et prevention/17 - IST et populations invisibilisees.md",
+  "before": "17.2 "
+ },
+ {
+  "name": "ist-18-gravite-ressenti",
+  "type": "fork",
+  "title": "Un diagnostic, deux poids",
+  "root": "Un diagnostic de chlamydia",
+  "items": [
+   {
+    "label": "Sur le plan médical",
+    "detail": "Silencieuse le plus souvent, guérie en une prise d'antibiotique"
+   },
+   {
+    "label": "Sur le plan émotionnel",
+    "detail": "Impuissance, confusion, difficultés relationnelles, baisse d'estime de soi"
+   }
+  ],
+  "alt": "Schéma en deux branches : la chlamydia est médicalement bénigne, mais le diagnostic pèse émotionnellement.",
+  "caption": "Le poids ressenti ne suit pas la gravité clinique.",
+  "chapter": "1 - Guides/IST, depistage et prevention/18 - Chlamydia le poids d une infection silencieuse.md",
+  "before": "18.2 "
+ },
+ {
+  "name": "ist-18-honte-depistage",
+  "type": "flow",
+  "title": "Quand la honte retarde le soin",
+  "note": "Association constatée, pas causalité démontrée ; une information factuelle reçue tôt est un levier.",
+  "items": [
+   {
+    "label": "Stigmatisation ressentie forte",
+    "detail": "Étude chez de jeunes adultes"
+   },
+   {
+    "label": "Moins de dépistage",
+    "detail": "Probabilité plus faible de se faire tester"
+   },
+   {
+    "label": "Partenaires moins prévenus",
+    "detail": "Moindre volonté de les informer"
+   }
+  ],
+  "alt": "Trois étapes associées : stigmatisation ressentie forte, moindre dépistage, partenaires moins prévenus.",
+  "caption": "Une stigmatisation forte est associée à moins de dépistage.",
+  "chapter": "1 - Guides/IST, depistage et prevention/18 - Chlamydia le poids d une infection silencieuse.md",
+  "before": "18.3 "
+ },
+ {
+  "name": "ist-19-hausse-depistage",
+  "type": "bars",
+  "title": "Gonorrhée en France : le dépistage progresse",
+  "max": 40,
+  "note": "Entre 2022 et 2024 ; environ 25 800 personnes diagnostiquées en 2024.",
+  "items": [
+   {
+    "label": "Dépistage, ensemble",
+    "value": 26,
+    "display": "+26 %"
+   },
+   {
+    "label": "Dépistage, hommes",
+    "value": 37,
+    "display": "+37 %"
+   }
+  ],
+  "alt": "Deux barres : hausse du dépistage de la gonorrhée en France de 26 % entre 2022 et 2024, et de 37 % chez les hommes.",
+  "caption": "Le dépistage progresse davantage chez les hommes.",
+  "chapter": "1 - Guides/IST, depistage et prevention/19 - Gonorrhee ce que le silence coute.md",
+  "before": "19.2 "
+ },
+ {
+  "name": "ist-19-etiquette-retard",
+  "type": "flow",
+  "title": "Entre le symptôme et la consultation",
+  "note": "Une injection unique règle la quasi-totalité des cas non résistants.",
+  "items": [
+   {
+    "label": "Symptôme inhabituel",
+    "detail": "Brûlure, écoulement"
+   },
+   {
+    "label": "Crainte de l'étiquette « sale »",
+    "detail": "Souvent plus forte que la gêne du symptôme"
+   },
+   {
+    "label": "Consultation retardée",
+    "detail": "L'infection continue de se transmettre sans traitement"
+   }
+  ],
+  "alt": "Trois étapes : symptôme inhabituel, crainte de l'étiquette sale, consultation retardée.",
+  "caption": "L'étiquette retarde la consultation bien plus que le symptôme.",
+  "chapter": "1 - Guides/IST, depistage et prevention/19 - Gonorrhee ce que le silence coute.md",
+  "before": "19.3 "
+ },
+ {
+  "name": "ist-20-faux-soulagement",
+  "type": "flow",
+  "title": "Le piège du chancre qui disparaît",
+  "items": [
+   {
+    "label": "Chancre indolore",
+    "detail": "Premier stade de la syphilis"
+   },
+   {
+    "label": "Disparition spontanée",
+    "detail": "En quelques semaines, sans traitement"
+   },
+   {
+    "label": "Fausse impression de guérison",
+    "detail": "La bactérie progresse en silence"
+   },
+   {
+    "label": "Diagnostic parfois tardif",
+    "detail": "Au stade secondaire : éruption cutanée visible"
+   }
+  ],
+  "alt": "Quatre étapes : chancre indolore, disparition spontanée, fausse impression de guérison, diagnostic parfois tardif au stade secondaire.",
+  "caption": "Le faux sentiment de guérison retarde le diagnostic.",
+  "chapter": "1 - Guides/IST, depistage et prevention/20 - Syphilis la honte d une maladie du passe.md",
+  "before": "20.2 "
+ },
+ {
+  "name": "ist-20-apres-annonce",
+  "type": "fork",
+  "title": "Face à la syphilis : trois réflexes",
+  "root": "Face à la syphilis",
+  "items": [
+   {
+    "label": "Se faire tester",
+    "detail": "Au moindre doute, même si la lésion a disparu"
+   },
+   {
+    "label": "Se traiter",
+    "detail": "Une injection unique de pénicilline suffit pour une syphilis récente"
+   },
+   {
+    "label": "Ne pas rester seul",
+    "detail": "CeGIDD : traitement, questions, notification des partenaires"
+   }
+  ],
+  "alt": "Schéma en trois branches : se faire tester, se traiter par pénicilline, ne pas rester seul avec l'annonce.",
+  "caption": "Un traitement simple contraste avec la gravité historique de la maladie.",
+  "chapter": "1 - Guides/IST, depistage et prevention/20 - Syphilis la honte d une maladie du passe.md",
+  "before": "20.3 "
+ },
+ {
+  "name": "ist-21-fil-invisible",
+  "type": "flow",
+  "title": "Le fil entre infection et cancer",
+  "items": [
+   {
+    "label": "Infection banale",
+    "detail": "Contractée des années plus tôt"
+   },
+   {
+    "label": "Des années plus tard",
+    "detail": "Un cancer est diagnostiqué"
+   },
+   {
+    "label": "Un lien rarement fait",
+    "detail": "L'entourage n'y voit presque jamais une IST"
+   }
+  ],
+  "alt": "Trois étapes : infection banale, cancer des années plus tard, lien rarement fait avec une IST.",
+  "caption": "Un fil que presque personne ne relie spontanément.",
+  "chapter": "1 - Guides/IST, depistage et prevention/21 - HPV le virus le plus frequent et le moins nomme.md",
+  "before": "21.1 "
+ },
+ {
+  "name": "ist-21-parcours-laure",
+  "type": "timeline",
+  "title": "Le parcours de Laure Roulle",
+  "items": [
+   {
+    "label": "Février 2022",
+    "detail": "Cancer du canal anal invasif, tumeur de 5 cm"
+   },
+   {
+    "label": "Traitements",
+    "detail": "Chimiothérapie et radiothérapie pelvienne"
+   },
+   {
+    "label": "Dernier bilan",
+    "detail": "Plus de tumeur détectée, sans guérison définitive"
+   },
+   {
+    "label": "Association",
+    "detail": "Fonde « Papillomavirus NO TABOO » contre le silence"
+   }
+  ],
+  "alt": "Frise en quatre jalons : diagnostic en février 2022, traitements, dernier bilan sans tumeur détectée, création de l'association.",
+  "caption": "Du diagnostic à l'association contre le silence.",
+  "chapter": "1 - Guides/IST, depistage et prevention/21 - HPV le virus le plus frequent et le moins nomme.md",
+  "before": "21.2 "
+ },
+ {
+  "name": "ist-22-silence-transmis",
+  "type": "flow",
+  "title": "Le silence qui expose",
+  "items": [
+   {
+    "label": "Max, porteur chronique inactif",
+    "detail": "Découvert quatre ans plus tôt"
+   },
+   {
+    "label": "Peur d'être rejeté",
+    "detail": "Il ne révèle pas son diagnostic"
+   },
+   {
+    "label": "Pas de vaccination pour Hélène",
+    "detail": "Max affirme avoir vacciné le foyer, sans organiser la sienne"
+   },
+   {
+    "label": "Hépatite B aiguë",
+    "detail": "Hélène est la compagne de Max depuis 13 ans"
+   }
+  ],
+  "alt": "Quatre étapes : Max porteur chronique inactif, peur d'être rejeté, pas de vaccination pour Hélène, hépatite B aiguë.",
+  "caption": "Le silence d'un proche, motivé par la peur, peut exposer.",
+  "chapter": "1 - Guides/IST, depistage et prevention/22 - Hepatite B une IST qu on oublie de nommer.md",
+  "before": "22.1 "
+ },
+ {
+  "name": "ist-22-helene",
+  "type": "timeline",
+  "title": "L'hépatite B aiguë d'Hélène",
+  "items": [
+   {
+    "label": "Premiers jours",
+    "detail": "Symptômes grippaux"
+   },
+   {
+    "label": "Dans les dix jours",
+    "detail": "Jaunissement des yeux"
+   },
+   {
+    "label": "Bilan sanguin",
+    "detail": "Atteinte hépatique sévère"
+   },
+   {
+    "label": "Diagnostic",
+    "detail": "Hépatite B aiguë ; guérison spontanée dans la grande majorité des cas"
+   }
+  ],
+  "alt": "Frise en quatre jalons : symptômes grippaux, jaunissement des yeux, bilan sanguin révélant une atteinte hépatique, diagnostic d'hépatite B aiguë.",
+  "caption": "Quelques jours suffisent entre les premiers symptômes et le diagnostic.",
+  "chapter": "1 - Guides/IST, depistage et prevention/22 - Hepatite B une IST qu on oublie de nommer.md",
+  "before": "22.2 "
+ },
+ {
+  "name": "ist-23-transmission",
+  "type": "fork",
+  "title": "Hépatite C : au-delà des drogues injectables",
+  "root": "Transmission de l'hépatite C",
+  "items": [
+   {
+    "label": "Longtemps seule association",
+    "detail": "Usage de drogues injectables"
+   },
+   {
+    "label": "Rapports traumatiques",
+    "detail": "Transmission sexuelle possible, notamment avec saignement"
+   },
+   {
+    "label": "Autre IST présente",
+    "detail": "Autre contexte cité pour la transmission sexuelle"
+   }
+  ],
+  "alt": "Schéma en trois branches : drogues injectables longtemps seules associées, rapports traumatiques, présence d'une autre IST.",
+  "caption": "La transmission sexuelle existe et reste sous-connue.",
+  "chapter": "1 - Guides/IST, depistage et prevention/23 - Hepatite C le silence d une infection qui se transmet aussi sexuellement.md",
+  "before": "23.1 "
+ },
+ {
+  "name": "ist-23-guerison",
+  "type": "bars",
+  "title": "Hépatite C : taux de guérison actuels",
+  "max": 100,
+  "note": "Antiviraux à action directe, 8 à 12 semaines de traitement.",
+  "items": [
+   {
+    "label": "Personnes traitées",
+    "value": 95,
+    "display": "au moins 95 %"
+   },
+   {
+    "label": "Jamais traitées, sans cirrhose",
+    "value": 98,
+    "display": "plus de 98 %"
+   }
+  ],
+  "alt": "Deux barres : les antiviraux à action directe guérissent au moins 95 % des personnes traitées, plus de 98 % de celles jamais traitées et sans cirrhose.",
+  "caption": "Une hépatite C se guérit aujourd'hui dans la quasi-totalité des cas traités.",
+  "chapter": "1 - Guides/IST, depistage et prevention/23 - Hepatite C le silence d une infection qui se transmet aussi sexuellement.md",
+  "before": "23.2 "
+ },
+ {
+  "name": "ist-24-invisible",
+  "type": "hub",
+  "title": "Pourquoi la trichomonase passe inaperçue",
+  "center": "Trichomonase",
+  "items": [
+   {
+    "label": "Un parasite",
+    "detail": "Trichomonas vaginalis, ni bactérie ni virus"
+   },
+   {
+    "label": "Souvent silencieuse",
+    "detail": "Environ 70 % des personnes infectées sans symptôme"
+   },
+   {
+    "label": "Peu dépistée",
+    "detail": "Pas toujours incluse dans les tests standards"
+   },
+   {
+    "label": "Peu nommée",
+    "detail": "Absente du vocabulaire courant"
+   }
+  ],
+  "alt": "Constellation : au centre la trichomonase, autour quatre raisons de son invisibilité : parasite, souvent silencieuse, peu dépistée, peu nommée.",
+  "caption": "Quatre raisons pour lesquelles l'IST curable la plus fréquente reste ignorée.",
+  "chapter": "1 - Guides/IST, depistage et prevention/24 - Trichomonase l IST la plus frequente et la plus ignoree.md",
+  "before": "24.1 "
+ },
+ {
+  "name": "ist-24-ping-pong",
+  "type": "cycle",
+  "title": "La réinfection en aller-retour",
+  "center": "Ping-pong",
+  "note": "Traiter systématiquement le ou les partenaires coupe ce cycle.",
+  "items": [
+   {
+    "label": "Partenaire A traité"
+   },
+   {
+    "label": "Partenaire B non traité"
+   },
+   {
+    "label": "B reste porteur"
+   },
+   {
+    "label": "A est réinfecté"
+   }
+  ],
+  "alt": "Cycle de quatre étapes : un partenaire traité, l'autre non traité, qui reste porteur et réinfecte le premier.",
+  "caption": "Sans traitement des partenaires, l'infection circule en aller-retour.",
+  "chapter": "1 - Guides/IST, depistage et prevention/24 - Trichomonase l IST la plus frequente et la plus ignoree.md",
+  "before": "24.2 "
+ },
+ {
+  "name": "ist-25-sous-diagnostic",
+  "type": "flow",
+  "title": "Une infection sous-diagnostiquée",
+  "items": [
+   {
+    "label": "Culture difficile en laboratoire",
+    "detail": "Difficultés techniques d'isolement"
+   },
+   {
+    "label": "Sous-dépistage",
+    "detail": "Souvent pas testée chez qui a déjà une autre IST"
+   },
+   {
+    "label": "Erreurs et prise en charge inadaptée",
+    "detail": "Symptômes attribués à autre chose"
+   }
+  ],
+  "alt": "Trois étapes : culture difficile en laboratoire, sous-dépistage, erreurs de diagnostic et prise en charge inadaptée.",
+  "caption": "Pourquoi Mycoplasma genitalium passe sous le radar.",
+  "chapter": "1 - Guides/IST, depistage et prevention/25 - Mycoplasma genitalium l infection que la medecine decouvre encore.md",
+  "before": "25.1 "
+ },
+ {
+  "name": "ist-25-prevalence",
+  "type": "bars",
+  "title": "Prévalence génitale en population générale",
+  "max": 5,
+  "note": "Revue systématique portant sur plus de 27 000 femmes dépistées.",
+  "items": [
+   {
+    "label": "Gonocoque",
+    "value": 0.4,
+    "display": "0,4 %"
+   },
+   {
+    "label": "Mycoplasma genitalium",
+    "value": 1,
+    "display": "environ 1 %"
+   },
+   {
+    "label": "Chlamydia",
+    "value": 4.2,
+    "display": "4,2 %"
+   }
+  ],
+  "alt": "Barres : prévalence génitale en population générale de 0,4 % pour le gonocoque, environ 1 % pour Mycoplasma genitalium et 4,2 % pour la chlamydia.",
+  "caption": "Mycoplasma genitalium se situe entre le gonocoque et la chlamydia.",
+  "chapter": "1 - Guides/IST, depistage et prevention/25 - Mycoplasma genitalium l infection que la medecine decouvre encore.md",
+  "before": "25.2 "
+ }
+]

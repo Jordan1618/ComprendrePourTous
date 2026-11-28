@@ -23,11 +23,15 @@ Ce sont les briques de base, communes à presque toutes les écoles : chaque tec
 
 **Astuce de pro n°1** : ne jamais commencer une zone par un geste profond. Toujours effleurage → pétrissage léger → puis intensité progressive. Le muscle a besoin d'un "signal d'annonce" avant d'accepter une pression forte, sinon il se contracte en réflexe de défense, l'exact inverse de l'effet recherché.
 
+![Trois étapes de gauche à droite : effleurage, pétrissage léger, intensité progressive.](<../../assets/schemas/massage-03-ordre.svg> "Le muscle a besoin d'un signal d'annonce avant d'accepter une pression forte.")
+
 ### 3.1 D'où viennent réellement ces gestes
 
 Ces termes, aujourd'hui enseignés comme un vocabulaire universel du massage, ont une origine précise et relativement récente. [Effleurage vient du mot français « effleurer », et désigne des glissés longs réalisés avec les paumes, les pouces ou le bout des doigts](https://en.wikipedia.org/wiki/Effleurage), utilisés pour réchauffer le muscle avant le travail plus profond du pétrissage (définition et historique du geste ; vérification du 16 septembre 2026). [Le pétrissage vient du mot français « pétrir », et désigne le fait de malaxer le corps par pression et soulèvement](https://theprofessionalmassageacademy.com/2019/11/21/beginners-guide-to-swedish-massage-petrissage/), ciblant les couches plus profondes du muscle (guide du débutant sur le pétrissage en massage suédois ; vérification du 16 septembre 2026).
 
 [Le massage suédois a été développé par le physiologiste Per Henrik Ling au 19e siècle](https://www.aicm.edu/blog/2018/2/25/swedish-massage-expect) (guide complet du massage suédois ; vérification du 16 septembre 2026), mais [c'est le médecin néerlandais Johan Mezger qui a introduit les termes effleurage, pétrissage et tapotement dans l'usage courant](https://www.aicm.edu/blog/2018/2/25/swedish-massage-expect), et créé les cinq techniques qui composent aujourd'hui le massage suédois. Ce détail a son importance pratique : le vocabulaire enseigné dans la quasi-totalité des écoles occidentales aujourd'hui, y compris pour des techniques présentées comme « différentes » du suédois, descend directement de cette même codification du 19e siècle.
+
+![Un tronc se divise en deux branches : effleurage et pétrissage envoient un signal de relâchement, tapotement et vibrations un signal de réveil.](<../../assets/schemas/massage-03-signaux.svg> "L'ordre des gestes n'est jamais arbitraire : il compose un message.")
 
 ### 3.1 bis Tapotement et vibrations : les gestes stimulants, à manier avec discernement
 

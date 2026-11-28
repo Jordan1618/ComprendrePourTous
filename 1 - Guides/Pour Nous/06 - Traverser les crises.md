@@ -26,6 +26,8 @@ Trois éléments reviennent dans la littérature sur les couples résilients.
 
 Ce que ce travail montre concrètement, c'est qu'on peut observer ces trois facteurs séparément chez deux couples confrontés exactement à la même épreuve, par exemple un diagnostic de maladie chronique, et prédire correctement, plusieurs années à l'avance, lequel des deux tiendra. Ce n'est donc pas la nature de l'épreuve qui décide de l'issue, mais la structure que le couple lui oppose, ce qui est une bonne nouvelle : une structure se construit, elle ne dépend pas d'un trait de caractère figé chez l'un ou chez l'autre.
 
+![Trois satellites autour du couple qui traverse : sens partagé, souplesse des rôles, ressources extérieures.](<../../assets/schemas/pournous-06-resilience.svg> "Ce n'est pas la nature de l'épreuve qui décide, mais la structure du couple.")
+
 ### 6.2 Le piège de l'aidant : quand tout le poids repose sur un seul pilier
 
 C'est la situation la plus fréquente quand l'un des deux porte un trauma, une dépression ou une maladie chronique, et elle est très peu abordée.
@@ -71,6 +73,8 @@ Le délitement est rarement soudain. Comme un pont, il donne des signaux de fiss
 **Tardifs.** Le mépris — le comportement dont l'effet destructeur est le mieux établi par les travaux de Gottman. L'indifférence à ce que l'autre ressent. La vie parallèle organisée.
 
 Ce n'est pas une fatalité mécanique : chacun de ces signaux est réversible, et d'autant plus facilement qu'il est repéré tôt. Le plus rentable est le premier de la liste — se raconter les petites choses — parce qu'il est à la fois le premier à disparaître et le plus simple à réinstaller. [Ces signaux reprennent les quatre comportements dont l'effet destructeur sur le couple est le mieux établi par l'observation](https://www.johngottman.net/wp-content/uploads/2011/05/Marital-processes-predictive-of-later-dissolution-behavior-physiology-and-health.pdf) (Gottman & Levenson, « Marital processes predictive of later dissolution », *Journal of Personality and Social Psychology*, 1992 ; vérification du 7 août 2026).
+
+![Frise en trois temps : signaux précoces, intermédiaires et tardifs d'épuisement du couple.](<../../assets/schemas/pournous-06-fissures.svg> "Chaque signal est réversible, d'autant plus tôt qu'il est repéré.")
 
 ### 6.5 Une question à se poser régulièrement
 

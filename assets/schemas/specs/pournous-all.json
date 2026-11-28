@@ -1,0 +1,1264 @@
+[
+ {
+  "name": "pournous-01-cascade",
+  "type": "flow",
+  "title": "La cascade du stress",
+  "alt": "Quatre étapes de gauche à droite : l'amygdale détecte la menace, l'axe du stress libère adrénaline et cortisol, le cœur et la respiration s'accélèrent, le cortex préfrontal faiblit.",
+  "caption": "Face à un danger, la réflexion passe après l'alarme.",
+  "chapter": "1 - Guides/Pour Nous/01 - Ce qu un trauma fait au corps.md",
+  "before": "1.3 La mémoire du corps",
+  "items": [
+   {
+    "label": "Amygdale",
+    "detail": "Détecte la menace"
+   },
+   {
+    "label": "Axe du stress",
+    "detail": "Libère adrénaline et cortisol"
+   },
+   {
+    "label": "Corps",
+    "detail": "Cœur et respiration s'accélèrent"
+   },
+   {
+    "label": "Cortex préfrontal",
+    "detail": "Analyse et nuance diminuent"
+   }
+  ]
+ },
+ {
+  "name": "pournous-01-epreuves",
+  "type": "circles",
+  "title": "Épreuve difficile et trauma",
+  "alt": "Trois cercles emboîtés : les épreuves difficiles, les événements potentiellement traumatiques, la séquelle traumatique durable.",
+  "caption": "Toute épreuve n'est pas un trauma, et tout événement traumatique ne laisse pas une séquelle.",
+  "chapter": "1 - Guides/Pour Nous/01 - Ce qu un trauma fait au corps.md",
+  "before": "1.5 Recalibrer",
+  "items": [
+   {
+    "label": "Épreuves difficiles",
+    "detail": "Rupture, licenciement, conflit familial"
+   },
+   {
+    "label": "Événements potentiellement traumatiques",
+    "detail": "La résilience est la réponse la plus fréquente"
+   },
+   {
+    "label": "Séquelle traumatique durable",
+    "detail": "Détection du danger durablement recalibrée"
+   }
+  ]
+ },
+ {
+  "name": "pournous-02-boucle",
+  "type": "cycle",
+  "title": "Le cercle vicieux à deux",
+  "alt": "Cycle de cinq étapes : la personne cherche la sécurité en vérifiant, le partenaire se sent suspecté, il s'éloigne, la distance ressemble au danger guetté, l'alarme monte.",
+  "caption": "Chacun croit réagir à l'autre et personne ne voit la boucle.",
+  "chapter": "1 - Guides/Pour Nous/02 - Hypervigilance et evitement en couple.md",
+  "before": "2.4 Ce qui aide",
+  "items": [
+   {
+    "label": "Elle cherche la sécurité : vérifie, questionne"
+   },
+   {
+    "label": "Le partenaire se sent suspecté"
+   },
+   {
+    "label": "Il se défend ou prend de la distance"
+   },
+   {
+    "label": "La distance ressemble au danger guetté"
+   },
+   {
+    "label": "L'alarme monte"
+   }
+  ],
+  "center": "Cercle vicieux"
+ },
+ {
+  "name": "pournous-02-strategies",
+  "type": "venn",
+  "title": "Deux stratégies de protection",
+  "alt": "Deux ensembles qui se recouvrent : l'hypervigilance et l'évitement, réunis par la même quête de sécurité.",
+  "caption": "Deux réglages opposés, souvent chez la même personne.",
+  "chapter": "1 - Guides/Pour Nous/02 - Hypervigilance et evitement en couple.md",
+  "before": "2.2 Les manifestations",
+  "items": [
+   {
+    "label": "Hypervigilance",
+    "detail": "Scruter les signes de danger ; coût : l'épuisement"
+   },
+   {
+    "label": "Évitement",
+    "detail": "Se tenir à distance ; échoue à long terme"
+   }
+  ],
+  "overlap": "Même quête de sécurité, en alternance"
+ },
+ {
+  "name": "pournous-03-prises-en-charge",
+  "type": "fork",
+  "title": "Ce qui a des preuves, ce qui n'en a pas",
+  "alt": "Une racine, trois branches : première intention, appoint, à écarter.",
+  "caption": "Les recommandations placent la psychothérapie en premier.",
+  "chapter": "1 - Guides/Pour Nous/03 - Ce qui se repare vraiment.md",
+  "before": "3.4 Comment s'y retrouver",
+  "root": "Prises en charge du psychotrauma",
+  "items": [
+   {
+    "label": "Première intention",
+    "detail": "TCC centrées trauma, EMDR, exposition prolongée"
+   },
+   {
+    "label": "Appoint",
+    "detail": "ISRS : bénéfice modeste, place documentée"
+   },
+   {
+    "label": "À écarter",
+    "detail": "Débriefing de groupe immédiat, benzodiazépines"
+   }
+  ]
+ },
+ {
+  "name": "pournous-03-titres",
+  "type": "layers",
+  "title": "Les titres des praticiens",
+  "alt": "Quatre niveaux du plus au moins encadré : psychiatre, psychologue, psychothérapeute, puis psychopraticien et coach sans cadre légal.",
+  "caption": "Un titre qui sonne sérieux n'est pas forcément protégé.",
+  "chapter": "1 - Guides/Pour Nous/03 - Ce qui se repare vraiment.md",
+  "before": "3.5 Ce qui ne fonctionne pas",
+  "items": [
+   {
+    "label": "Psychiatre",
+    "detail": "Médecin, peut prescrire, consultations remboursées"
+   },
+   {
+    "label": "Psychologue",
+    "detail": "Titre protégé"
+   },
+   {
+    "label": "Psychothérapeute",
+    "detail": "Titre réglementé depuis 2010"
+   },
+   {
+    "label": "Psychopraticien, coach",
+    "detail": "Aucun cadre légal"
+   }
+  ],
+  "note": "Classement par degré d'encadrement légal."
+ },
+ {
+  "name": "pournous-04-avant-de-parler",
+  "type": "hub",
+  "title": "Trois choix avant de parler",
+  "alt": "Trois satellites autour de « Avant de parler » : le moment, le périmètre, l'objectif.",
+  "caption": "Décider ces trois points évite l'essentiel des dérapages.",
+  "chapter": "1 - Guides/Pour Nous/04 - En parler a son partenaire.md",
+  "before": "4.3 Les formulations",
+  "center": "Avant de parler",
+  "items": [
+   {
+    "label": "Le moment",
+    "detail": "Jamais en activation ni avant de dormir"
+   },
+   {
+    "label": "Le périmètre",
+    "detail": "Pas obligé de tout raconter"
+   },
+   {
+    "label": "L'objectif",
+    "detail": "Être compris, ou obtenir un changement ?"
+   }
+  ]
+ },
+ {
+  "name": "pournous-04-conversation",
+  "type": "flow",
+  "title": "Une conversation en quatre gestes",
+  "alt": "Quatre étapes : annoncer la conversation, nommer le déclencheur, donner une action concrète, reprendre à froid.",
+  "caption": "Annoncer, nommer, demander, reprendre : la notice d'un trauma dans le couple.",
+  "chapter": "1 - Guides/Pour Nous/04 - En parler a son partenaire.md",
+  "before": "4.4 Ce que le partenaire",
+  "items": [
+   {
+    "label": "Annoncer",
+    "detail": "Pas maintenant, ce week-end"
+   },
+   {
+    "label": "Nommer le déclencheur",
+    "detail": "Ce qui se passe maintenant"
+   },
+   {
+    "label": "Action concrète",
+    "detail": "Ce qui m'aide, c'est..."
+   },
+   {
+    "label": "Reprendre à froid",
+    "detail": "Reconstituer la chronologie"
+   }
+  ]
+ },
+ {
+  "name": "pournous-05-positions",
+  "type": "venn",
+  "title": "Deux positions, un terrain commun",
+  "alt": "Deux positions opposées sur le logement, dont les intérêts se rejoignent dans un logement commun avec une pièce individuelle.",
+  "caption": "Les intérêts sont conciliables même quand les positions s'opposent.",
+  "chapter": "1 - Guides/Pour Nous/05 - Decider et construire ensemble.md",
+  "before": "5.4 Décider quand",
+  "items": [
+   {
+    "label": "Garder chacun son appartement",
+    "detail": "Intérêt : un lieu à soi, une porte de sortie"
+   },
+   {
+    "label": "Emménager ensemble",
+    "detail": "Intérêt : moins de logistique, relation qui avance"
+   }
+  ],
+  "overlap": "Logement commun avec une pièce individuelle garantie"
+ },
+ {
+  "name": "pournous-05-essai",
+  "type": "timeline",
+  "title": "Fractionner, réverser, dater",
+  "alt": "Frise en trois jalons : un essai de trois mois, chacun garde son bail, une discussion datée au terme.",
+  "caption": "Trois principes combinés transforment un saut dans le vide en étapes.",
+  "chapter": "1 - Guides/Pour Nous/05 - Decider et construire ensemble.md",
+  "before": "5.5 Écrire",
+  "items": [
+   {
+    "label": "Départ",
+    "detail": "Essai de trois mois (fractionnement)"
+   },
+   {
+    "label": "Pendant",
+    "detail": "Chacun garde son bail (réversibilité)"
+   },
+   {
+    "label": "Au terme",
+    "detail": "Discussion fixée au calendrier"
+   }
+  ]
+ },
+ {
+  "name": "pournous-06-resilience",
+  "type": "hub",
+  "title": "Trois piliers des couples qui traversent",
+  "alt": "Trois satellites autour du couple qui traverse : sens partagé, souplesse des rôles, ressources extérieures.",
+  "caption": "Ce n'est pas la nature de l'épreuve qui décide, mais la structure du couple.",
+  "chapter": "1 - Guides/Pour Nous/06 - Traverser les crises.md",
+  "before": "6.2 Le piège",
+  "center": "Couple qui traverse",
+  "items": [
+   {
+    "label": "Sens partagé",
+    "detail": "Un récit commun : ça nous est arrivé"
+   },
+   {
+    "label": "Souplesse des rôles",
+    "detail": "Échanger temporairement les fonctions"
+   },
+   {
+    "label": "Ressources extérieures",
+    "detail": "Amis, famille, professionnels"
+   }
+  ]
+ },
+ {
+  "name": "pournous-06-fissures",
+  "type": "timeline",
+  "title": "Les fissures avant l'effondrement",
+  "alt": "Frise en trois temps : signaux précoces, intermédiaires et tardifs d'épuisement du couple.",
+  "caption": "Chaque signal est réversible, d'autant plus tôt qu'il est repéré.",
+  "chapter": "1 - Guides/Pour Nous/06 - Traverser les crises.md",
+  "before": "6.5 Une question",
+  "items": [
+   {
+    "label": "Précoces",
+    "detail": "On ne se raconte plus les petites choses"
+   },
+   {
+    "label": "Intermédiaires",
+    "detail": "Ironie, sujets évités, parler à des tiers"
+   },
+   {
+    "label": "Tardifs",
+    "detail": "Mépris, indifférence, vie parallèle"
+   }
+  ]
+ },
+ {
+  "name": "pournous-07-trois-charges",
+  "type": "layers",
+  "title": "Trois choses qu'on confond",
+  "alt": "Trois plaques : les tâches, la charge mentale, la charge émotionnelle.",
+  "caption": "Un partage égal des tâches peut cacher un déséquilibre des deux autres.",
+  "chapter": "1 - Guides/Pour Nous/07 - Le quotidien et sa charge.md",
+  "before": "7.3 Ce qui la rend invisible",
+  "items": [
+   {
+    "label": "Tâches",
+    "detail": "Ce qui s'exécute : visible, se compte"
+   },
+   {
+    "label": "Charge mentale",
+    "detail": "Ce qui s'anticipe : continue, invisible"
+   },
+   {
+    "label": "Charge émotionnelle",
+    "detail": "Prendre soin du climat et des liens"
+   }
+  ],
+  "note": "Ordonné du plus visible au moins visible."
+ },
+ {
+  "name": "pournous-07-inventaire",
+  "type": "timeline",
+  "title": "L'inventaire en quatre étapes",
+  "alt": "Frise en quatre étapes : lister, séparer qui fait et qui y pense, redistribuer par domaines, accepter le standard.",
+  "caption": "Une heure de travail écrit, le seul exercice qui déplace vraiment la charge.",
+  "chapter": "1 - Guides/Pour Nous/07 - Le quotidien et sa charge.md",
+  "before": "7.5 Ce qui use",
+  "items": [
+   {
+    "label": "Lister",
+    "detail": "Tout ce qui fait tourner le foyer"
+   },
+   {
+    "label": "Deux colonnes",
+    "detail": "Qui fait, qui y pense"
+   },
+   {
+    "label": "Redistribuer",
+    "detail": "Par domaines entiers, pas par tâches"
+   },
+   {
+    "label": "Accepter",
+    "detail": "Le standard de celui qui prend le domaine"
+   }
+  ]
+ },
+ {
+  "name": "pournous-08-caracteres",
+  "type": "hub",
+  "title": "Pourquoi ces décisions sont à part",
+  "alt": "Trois satellites autour des projets de vie : peu réversibles, asymétriques, datés.",
+  "caption": "Ne pas décider, c'est décider de rester sur le quai.",
+  "chapter": "1 - Guides/Pour Nous/08 - Les projets de vie.md",
+  "before": "8.2 L'enfant",
+  "center": "Projets de vie",
+  "items": [
+   {
+    "label": "Peu réversibles",
+    "detail": "Un enfant ne se défait pas"
+   },
+   {
+    "label": "Asymétriques",
+    "detail": "Ils ne coûtent pas la même chose aux deux"
+   },
+   {
+    "label": "Datés",
+    "detail": "Certaines fenêtres se referment"
+   }
+  ]
+ },
+ {
+  "name": "pournous-08-quatre-questions",
+  "type": "fork",
+  "title": "Quatre questions sur l'enfant",
+  "alt": "Une racine, quatre branches : en vouloir, avec cette personne, maintenant, à quelles conditions.",
+  "caption": "Séparer les questions évite de casser des couples pour rien.",
+  "chapter": "1 - Guides/Pour Nous/08 - Les projets de vie.md",
+  "before": "8.3 Le lieu",
+  "root": "Un projet d'enfant",
+  "items": [
+   {
+    "label": "J'en veux ?",
+    "detail": "Une question binaire donne une réponse fausse"
+   },
+   {
+    "label": "Avec cette personne ?",
+    "detail": "Autre question, autre réponse"
+   },
+   {
+    "label": "Maintenant ?",
+    "detail": "Beaucoup de non sont des pas maintenant"
+   },
+   {
+    "label": "À quelles conditions ?",
+    "detail": "Ou des pas dans ces conditions"
+   }
+  ]
+ },
+ {
+  "name": "pournous-09-epreuves",
+  "type": "fork",
+  "title": "Quatre épreuves venues du dehors",
+  "alt": "Une racine, quatre branches : famille, travail et argent, enfants, maladie.",
+  "caption": "Les épreuves externes se traitent par des repères différents.",
+  "chapter": "1 - Guides/Pour Nous/09 - Faire face aux epreuves.md",
+  "before": "9.2 Le principe",
+  "root": "Épreuves extérieures",
+  "items": [
+   {
+    "label": "Famille",
+    "detail": "Chacun parle à sa famille, par défaut"
+   },
+   {
+    "label": "Travail et argent",
+    "detail": "Une période se traverse, un état se négocie"
+   },
+   {
+    "label": "Enfants",
+    "detail": "Ils révèlent et amplifient ; voir le sommeil"
+   },
+   {
+    "label": "Maladie",
+    "detail": "Le partenaire glisse vers le rôle de soignant"
+   }
+  ]
+ },
+ {
+  "name": "pournous-09-pression",
+  "type": "cycle",
+  "title": "Quand la pression devient dispute",
+  "alt": "Cycle de quatre étapes : pression extérieure, tension qui cherche un exutoire, partenaire cible, dispute.",
+  "caption": "Se dire que le problème est la situation change la géométrie de la dispute.",
+  "chapter": "1 - Guides/Pour Nous/09 - Faire face aux epreuves.md",
+  "before": "9.3 La famille",
+  "items": [
+   {
+    "label": "Pression extérieure"
+   },
+   {
+    "label": "La tension doit aller quelque part"
+   },
+   {
+    "label": "Le partenaire, cible la plus disponible"
+   },
+   {
+    "label": "Dispute dans le couple"
+   }
+  ],
+  "center": "Le problème, c'est la situation"
+ },
+ {
+  "name": "pournous-10-double-processus",
+  "type": "venn",
+  "title": "Le double processus du deuil",
+  "alt": "Deux ensembles, perte et restauration, dont l'intersection est l'oscillation entre les deux.",
+  "caption": "Alterner entre pleurer et s'activer est le mécanisme sain.",
+  "chapter": "1 - Guides/Pour Nous/10 - Le deuil.md",
+  "before": "10.3 Ce qui est normal",
+  "items": [
+   {
+    "label": "Orientation vers la perte",
+    "detail": "Pleurer, se souvenir, ressentir le manque"
+   },
+   {
+    "label": "Orientation vers la restauration",
+    "detail": "Quotidien, démarches, reconstruire une vie"
+   }
+  ],
+  "overlap": "L'oscillation entre les deux est le mécanisme sain"
+ },
+ {
+  "name": "pournous-10-alerte",
+  "type": "fork",
+  "title": "Ce qui est normal, ce qui alerte",
+  "alt": "Une racine, trois branches : normal, justifie de consulter, appeler tout de suite.",
+  "caption": "Le 3114 est gratuit, ouvert en permanence, y compris aux proches inquiets.",
+  "chapter": "1 - Guides/Pour Nous/10 - Le deuil.md",
+  "before": "10.4 Deux personnes",
+  "root": "Un deuil",
+  "items": [
+   {
+    "label": "Normal, même déroutant",
+    "detail": "Vagues tardives, soulagement, colère contre le défunt"
+   },
+   {
+    "label": "Justifie de consulter",
+    "detail": "Douleur sans évolution au-delà d'environ un an"
+   },
+   {
+    "label": "Appeler tout de suite",
+    "detail": "Idées suicidaires : 3114"
+   }
+  ]
+ },
+ {
+  "name": "pournous-11-mariage",
+  "type": "timeline",
+  "title": "Le mariage : de l'alliance à l'amour",
+  "alt": "Frise : alliances et patrimoine longtemps, amour comme critère dès la fin du XVIIIe siècle, généralisé au XXe, 1965 en France.",
+  "caption": "Le critère du mariage a changé, pas la capacité à s'engager.",
+  "chapter": "1 - Guides/Pour Nous/11 - Le couple a travers les ages.md",
+  "before": "11.3 La diversité",
+  "items": [
+   {
+    "label": "Longtemps",
+    "detail": "Alliances, patrimoine, répartition du travail"
+   },
+   {
+    "label": "Fin XVIIIe siècle",
+    "detail": "L'amour devient critère en Occident"
+   },
+   {
+    "label": "XXe siècle",
+    "detail": "L'idée se généralise"
+   },
+   {
+    "label": "1965",
+    "detail": "France : la femme mariée ouvre un compte seule"
+   }
+  ]
+ },
+ {
+  "name": "pournous-11-changements",
+  "type": "hub",
+  "title": "Trois changements récents et rapides",
+  "alt": "Trois satellites : autonomie économique des femmes, maîtrise de la fécondité, allongement de la durée.",
+  "caption": "Aucune norme stable n'a eu le temps de s'installer entre les deux cadres.",
+  "chapter": "1 - Guides/Pour Nous/11 - Le couple a travers les ages.md",
+  "before": "11.5 Ce que ça change",
+  "center": "Changements récents",
+  "items": [
+   {
+    "label": "Autonomie économique",
+    "detail": "1965 : profession et compte sans autorisation"
+   },
+   {
+    "label": "Maîtrise de la fécondité",
+    "detail": "Contraception et IVG"
+   },
+   {
+    "label": "Allongement de la durée",
+    "detail": "Cinquante ou soixante ans ensemble"
+   }
+  ]
+ },
+ {
+  "name": "pournous-12-carburant",
+  "type": "timeline",
+  "title": "Du démarrage à la croisière",
+  "alt": "Frise en trois jalons : dopamine au début, ocytocine et vasopressine avec le temps, dopamine encore chez des mariés de vingt et un ans.",
+  "caption": "Le premier moteur ne s'éteint pas totalement.",
+  "chapter": "1 - Guides/Pour Nous/12 - Le corps du lien.md",
+  "before": "12.2 Un résultat",
+  "items": [
+   {
+    "label": "Premiers mois",
+    "detail": "Dopamine : excitation, concentration sur l'autre"
+   },
+   {
+    "label": "Avec le temps",
+    "detail": "Ocytocine et vasopressine prennent le relais"
+   },
+   {
+    "label": "Mariés depuis 21 ans",
+    "detail": "Mêmes régions dopaminergiques chez les très amoureux"
+   }
+  ]
+ },
+ {
+  "name": "pournous-12-desir",
+  "type": "venn",
+  "title": "Deux formes de désir",
+  "alt": "Deux ensembles, désir spontané et désir réactif, réunis par l'idée que passer de l'un à l'autre n'est pas un problème.",
+  "caption": "Le désir réactif reste un mécanisme sain et documenté.",
+  "chapter": "1 - Guides/Pour Nous/12 - Le corps du lien.md",
+  "before": "12.5 Ce que le stress",
+  "items": [
+   {
+    "label": "Désir spontané",
+    "detail": "Surgit sans stimulation ; typique des débuts"
+   },
+   {
+    "label": "Désir réactif",
+    "detail": "Répond à un contact, une ambiance"
+   }
+  ],
+  "overlap": "Passer de l'un à l'autre n'est pas un problème"
+ },
+ {
+  "name": "pournous-13-pacs-mariage",
+  "type": "venn",
+  "title": "Mariage et PACS face au décès",
+  "alt": "Deux ensembles, mariage et PACS, avec en commun la même fiscalité depuis 2011.",
+  "caption": "Les différences se jouent au moment du décès.",
+  "chapter": "1 - Guides/Pour Nous/13 - Le droit et l argent du couple.md",
+  "before": "13.2 Le régime",
+  "items": [
+   {
+    "label": "Mariage",
+    "detail": "Héritier légal, pension de réversion, logement à vie"
+   },
+   {
+    "label": "PACS",
+    "detail": "Testament nécessaire, pas de réversion, logement un an"
+   }
+  ],
+  "overlap": "Même fiscalité depuis 2011, même exonération de succession"
+ },
+ {
+  "name": "pournous-13-quotite",
+  "type": "bars",
+  "title": "Part disponible pour le partenaire pacsé",
+  "alt": "Trois barres : la moitié du patrimoine avec un enfant, le tiers avec deux, le quart avec trois ou plus.",
+  "caption": "La réserve héréditaire des enfants limite le testament.",
+  "chapter": "1 - Guides/Pour Nous/13 - Le droit et l argent du couple.md",
+  "before": "13.3 La donation",
+  "items": [
+   {
+    "label": "Avec un enfant",
+    "value": 50,
+    "display": "la moitié"
+   },
+   {
+    "label": "Avec deux enfants",
+    "value": 33.3,
+    "display": "le tiers"
+   },
+   {
+    "label": "Avec trois enfants ou plus",
+    "value": 25,
+    "display": "le quart"
+   }
+  ],
+  "max": 50,
+  "note": "Barres proportionnelles aux fractions du patrimoine ; le reste est la réserve des enfants."
+ },
+ {
+  "name": "pournous-14-ifop",
+  "type": "curve",
+  "title": "Français déclarant une infidélité",
+  "alt": "Courbe croissante : 19 % en 1970, 30 % en 2001, 43 % aujourd'hui.",
+  "caption": "Une partie de la hausse reflète une plus grande facilité à déclarer.",
+  "chapter": "1 - Guides/Pour Nous/14 - Infidelite violence et securite.md",
+  "before": "14.2 Ce qui suit",
+  "items": [
+   {
+    "x": "1970",
+    "y": 19,
+    "note": "19 %"
+   },
+   {
+    "x": "2001",
+    "y": 30,
+    "note": "30 %"
+   },
+   {
+    "x": "Aujourd'hui",
+    "y": 43,
+    "note": "43 %"
+   }
+  ],
+  "ylabel": "% ayant déjà été infidèles",
+  "ymin": 0,
+  "ymax": 50,
+  "note": "Enquêtes déclaratives Ifop."
+ },
+ {
+  "name": "pournous-14-cycle-walker",
+  "type": "cycle",
+  "title": "Le cycle de la violence conjugale",
+  "alt": "Cycle en quatre temps : tension, explosion, justification, réconciliation.",
+  "caption": "La réconciliation fait partie du mécanisme, pas de la sortie.",
+  "chapter": "1 - Guides/Pour Nous/14 - Infidelite violence et securite.md",
+  "before": "14.4 Les signaux",
+  "items": [
+   {
+    "label": "Tension : reproches, contrôles, isolement"
+   },
+   {
+    "label": "Explosion : verbale, physique, sexuelle, économique"
+   },
+   {
+    "label": "Justification : la victime s'attribue une part"
+   },
+   {
+    "label": "Réconciliation : excuses, promesses de changer"
+   }
+  ],
+  "center": "Boucle",
+  "note": "Décrit par Lenore Walker ; la boucle revient, souvent plus intense."
+ },
+ {
+  "name": "pournous-15-cavaliers",
+  "type": "flow",
+  "title": "La cascade des quatre cavaliers",
+  "alt": "Quatre étapes : critique, mépris, attitude défensive, mutisme.",
+  "caption": "Repérer la critique tôt change la trajectoire du couple.",
+  "chapter": "1 - Guides/Pour Nous/15 - Ce qui predit la reussite ou l echec.md",
+  "before": "15.2 L'efficacité",
+  "items": [
+   {
+    "label": "Critique",
+    "detail": "Attaque le caractère"
+   },
+   {
+    "label": "Mépris",
+    "detail": "Le prédicteur le plus fort"
+   },
+   {
+    "label": "Attitude défensive",
+    "detail": "Se présenter en victime"
+   },
+   {
+    "label": "Mutisme",
+    "detail": "Retrait de l'interaction"
+   }
+  ]
+ },
+ {
+  "name": "pournous-15-divorce-delai",
+  "type": "bars",
+  "title": "Délai d'un divorce",
+  "alt": "Deux barres : un à trois mois pour un consentement mutuel, douze à vingt-quatre mois pour un divorce contentieux.",
+  "caption": "Le consentement mutuel divise les délais.",
+  "chapter": "1 - Guides/Pour Nous/15 - Ce qui predit la reussite ou l echec.md",
+  "before": "15.4 Ce que coûte",
+  "items": [
+   {
+    "label": "Consentement mutuel",
+    "value": 3,
+    "display": "1 à 3 mois"
+   },
+   {
+    "label": "Divorce contentieux",
+    "value": 24,
+    "display": "12 à 24 mois"
+   }
+  ],
+  "max": 24,
+  "note": "Barres tracées sur la borne haute de chaque fourchette."
+ },
+ {
+  "name": "pournous-16-couplepause",
+  "type": "cycle",
+  "title": "La boucle du couplepause",
+  "alt": "Cycle de trois étapes : déséquilibre hormonal chez l'un, stress de l'autre, tension renvoyée.",
+  "caption": "Consulter à deux plutôt que désigner un seul problème.",
+  "chapter": "1 - Guides/Pour Nous/16 - Traverser la maladie et vieillir ensemble.md",
+  "before": "16.2 Traverser",
+  "items": [
+   {
+    "label": "Déséquilibre hormonal chez l'un"
+   },
+   {
+    "label": "Stress et insatisfaction de l'autre"
+   },
+   {
+    "label": "Tension renvoyée au premier"
+   }
+  ],
+  "center": "Couplepause"
+ },
+ {
+  "name": "pournous-16-activite",
+  "type": "curve",
+  "title": "Activité sexuelle selon l'âge",
+  "alt": "Courbe décroissante : 73 % entre 57 et 64 ans, 53 % entre 65 et 74 ans, 26 % entre 75 et 85 ans.",
+  "caption": "Un déclin réel, loin de l'arrêt total supposé.",
+  "chapter": "1 - Guides/Pour Nous/16 - Traverser la maladie et vieillir ensemble.md",
+  "before": "16.3 La sexualité",
+  "items": [
+   {
+    "x": "57 à 64 ans",
+    "y": 73,
+    "note": "73 %"
+   },
+   {
+    "x": "65 à 74 ans",
+    "y": 53,
+    "note": "53 %"
+   },
+   {
+    "x": "75 à 85 ans",
+    "y": 26,
+    "note": "26 %"
+   }
+  ],
+  "ylabel": "% sexuellement actifs",
+  "ymin": 0,
+  "ymax": 100
+ },
+ {
+  "name": "pournous-17-cohabitation",
+  "type": "bars",
+  "title": "Cohabiter avant le mariage",
+  "alt": "Deux barres : environ 10 % de couples cohabitant avant le mariage à la fin des années 1960, 90 % au milieu des années 1990.",
+  "caption": "La France a rejoint les pays où cohabiter et se marier se distinguent à peine.",
+  "chapter": "1 - Guides/Pour Nous/17 - Sociologie anthropologie et histoire du couple.md",
+  "before": "17.3 Le remariage",
+  "items": [
+   {
+    "label": "Fin des années 1960",
+    "value": 10,
+    "display": "environ 10 %"
+   },
+   {
+    "label": "Milieu des années 1990",
+    "value": 90,
+    "display": "90 %"
+   }
+  ],
+  "max": 100
+ },
+ {
+  "name": "pournous-17-seconde-union",
+  "type": "layers",
+  "title": "Le risque de rupture en seconde union",
+  "alt": "Trois niveaux de risque croissant : sans beaux-enfants, avec beaux-enfants, les deux conjoints amenant des enfants.",
+  "caption": "Le risque se concentre sur des situations précises.",
+  "chapter": "1 - Guides/Pour Nous/17 - Sociologie anthropologie et histoire du couple.md",
+  "before": "17.4 Mariage arrangé",
+  "items": [
+   {
+    "label": "Seconde union sans beaux-enfants",
+    "detail": "Rupture proche du premier mariage"
+   },
+   {
+    "label": "Avec beaux-enfants",
+    "detail": "Taux nettement plus élevé"
+   },
+   {
+    "label": "Les deux amènent des enfants",
+    "detail": "Le taux grimpe encore"
+   }
+  ],
+  "note": "Avec beaux-enfants, un lien chaleureux rapproche du premier mariage, un lien conflictuel aggrave."
+ },
+ {
+  "name": "pournous-18-pacte",
+  "type": "venn",
+  "title": "Le pacte de Sartre et de Beauvoir",
+  "alt": "Deux ensembles, relation essentielle et relations contingentes, réunis par la transparence totale.",
+  "caption": "Un pacte explicite, pas un modèle à imiter.",
+  "chapter": "1 - Guides/Pour Nous/18 - Philosophie et sens de l engagement.md",
+  "before": "18.2",
+  "items": [
+   {
+    "label": "Relation essentielle",
+    "detail": "Travail et vie partagés de 1929 à la mort"
+   },
+   {
+    "label": "Relations contingentes",
+    "detail": "Libres, vécues par ailleurs"
+   }
+  ],
+  "overlap": "Transparence totale entre eux"
+ },
+ {
+  "name": "pournous-18-interconfessionnel",
+  "type": "curve",
+  "title": "Parents de deux confessions, par génération",
+  "alt": "Courbe croissante : 13 % pour la génération silencieuse, 19 % baby-boomers, 20 % génération X, 27 % Millennials.",
+  "caption": "Une proportion en hausse générationnelle constante, aux États-Unis.",
+  "chapter": "1 - Guides/Pour Nous/18 - Philosophie et sens de l engagement.md",
+  "before": "18.4 Un dernier",
+  "items": [
+   {
+    "x": "Silencieuse",
+    "y": 13,
+    "note": "13 %"
+   },
+   {
+    "x": "Baby-boomers",
+    "y": 19,
+    "note": "19 %"
+   },
+   {
+    "x": "Génération X",
+    "y": 20,
+    "note": "20 %"
+   },
+   {
+    "x": "Millennials",
+    "y": 27,
+    "note": "27 %"
+   }
+  ],
+  "ylabel": "% élevés par deux confessions",
+  "ymin": 0,
+  "ymax": 30
+ },
+ {
+  "name": "pournous-19-dialecte",
+  "type": "hub",
+  "title": "Les mots du dialecte du couple",
+  "alt": "Six satellites autour du dialecte du couple : rituels, jeu, contact physique, humour, langage corporel, silence.",
+  "caption": "Un dialecte se construit par petites touches répétées.",
+  "chapter": "1 - Guides/Pour Nous/19 - Rituels et communication non dite.md",
+  "before": "19.2 Le jeu",
+  "center": "Dialecte du couple",
+  "items": [
+   {
+    "label": "Rituels",
+    "detail": "Répétés, choisis, reconnus"
+   },
+   {
+    "label": "Jeu et nouveauté",
+    "detail": "Flirt, spontanéité, légèreté"
+   },
+   {
+    "label": "Contact physique",
+    "detail": "Une main posée, une étreinte"
+   },
+   {
+    "label": "Humour partagé",
+    "detail": "Blagues propres au couple"
+   },
+   {
+    "label": "Langage corporel",
+    "detail": "Synchronisation, plus fréquente si satisfaits"
+   },
+   {
+    "label": "Silence",
+    "detail": "Deux sens opposés"
+   }
+  ]
+ },
+ {
+  "name": "pournous-19-silence",
+  "type": "fork",
+  "title": "Deux silences opposés",
+  "alt": "Une racine, deux branches : la pause saine, le mutisme défensif.",
+  "caption": "C'est la communication et l'échéance qui distinguent les deux.",
+  "chapter": "1 - Guides/Pour Nous/19 - Rituels et communication non dite.md",
+  "before": "19.6 Le silence",
+  "root": "Un silence dans le couple",
+  "items": [
+   {
+    "label": "Pause saine",
+    "detail": "Annoncée, avec retour ; mène à la réparation"
+   },
+   {
+    "label": "Mutisme défensif",
+    "detail": "Sans contexte ni échéance ; coupe la relation"
+   }
+  ]
+ },
+ {
+  "name": "pournous-20-partage",
+  "type": "bars",
+  "title": "Partage perçu, partage réel",
+  "alt": "Quatre barres : 67 % des femmes et 72 % des hommes pensent partager à égalité l'organisation des activités, 26 % des femmes et 19 % des hommes disent que ce sont elles qui gèrent.",
+  "caption": "La perception d'égalité masque un écart réel.",
+  "chapter": "1 - Guides/Pour Nous/20 - La charge domestique et l argent de poche.md",
+  "before": "20.2 Ce que la charge",
+  "items": [
+   {
+    "label": "Femmes : partage égal",
+    "value": 67,
+    "display": "67 %"
+   },
+   {
+    "label": "Hommes : partage égal",
+    "value": 72,
+    "display": "72 %"
+   },
+   {
+    "label": "Femmes : ce sont elles qui gèrent",
+    "value": 26,
+    "display": "26 %"
+   },
+   {
+    "label": "Hommes : même réponse",
+    "value": 19,
+    "display": "19 %"
+   }
+  ],
+  "max": 100,
+  "note": "Deux questions d'une même enquête, sur l'organisation des activités communes du foyer."
+ },
+ {
+  "name": "pournous-20-compte-joint",
+  "type": "timeline",
+  "title": "L'expérience du compte joint",
+  "alt": "Frise en quatre jalons : 230 couples en comptes séparés, tirage au hasard, suivi de deux ans, qualité de relation plus élevée avec le compte joint.",
+  "caption": "Une expérience contrôlée plutôt qu'une simple observation.",
+  "chapter": "1 - Guides/Pour Nous/20 - La charge domestique et l argent de poche.md",
+  "before": "20.4 Compte joint",
+  "items": [
+   {
+    "label": "230 couples",
+    "detail": "Fiancés ou jeunes mariés, comptes séparés"
+   },
+   {
+    "label": "Tirage au hasard",
+    "detail": "Compte joint ou comptes séparés"
+   },
+   {
+    "label": "Deux ans de suivi",
+    "detail": "Qualité de la relation mesurée"
+   },
+   {
+    "label": "Résultat",
+    "detail": "Qualité plus élevée avec le compte joint"
+   }
+  ]
+ },
+ {
+  "name": "pournous-21-membrane",
+  "type": "hub",
+  "title": "Cinq flux qui traversent le couple",
+  "alt": "Cinq satellites autour du couple : réseaux sociaux, belle-famille, voyages, amitiés, télétravail.",
+  "caption": "La membrane se règle à deux, à chaque étape de la vie.",
+  "chapter": "1 - Guides/Pour Nous/21 - Le couple vu du dehors.md",
+  "before": "21.1 Les réseaux",
+  "center": "Le couple et sa membrane",
+  "items": [
+   {
+    "label": "Réseaux sociaux",
+    "detail": "Usage actif lié au stress relationnel"
+   },
+   {
+    "label": "Belle-famille",
+    "detail": "Temps modéré et choisi"
+   },
+   {
+    "label": "Voyages",
+    "detail": "Activités nouvelles : plus de passion"
+   },
+   {
+    "label": "Amitiés",
+    "detail": "Cercle commun : plus de satisfaction"
+   },
+   {
+    "label": "Télétravail",
+    "detail": "Le travail envahit le temps familial"
+   }
+  ]
+ },
+ {
+  "name": "pournous-21-jalousie",
+  "type": "flow",
+  "title": "Ce qui abîme vraiment sur les réseaux",
+  "alt": "Trois étapes : contenu publié par le partenaire, jalousie, satisfaction plus faible.",
+  "caption": "Le facteur corrosif est la jalousie, pas la consultation.",
+  "chapter": "1 - Guides/Pour Nous/21 - Le couple vu du dehors.md",
+  "before": "21.2 La belle-famille",
+  "items": [
+   {
+    "label": "Contenu du partenaire"
+   },
+   {
+    "label": "Jalousie suscitée"
+   },
+   {
+    "label": "Satisfaction plus faible"
+   }
+  ],
+  "note": "Consulter les publications n'est pas, en soi, le facteur corrosif."
+ },
+ {
+  "name": "pournous-22-carrefour",
+  "type": "fork",
+  "title": "Le carrefour du désir d'enfant",
+  "alt": "Une racine, trois branches : couple sans enfant, désaccord sur l'enfant, coparentalité.",
+  "caption": "Aucune route n'est objectivement meilleure.",
+  "chapter": "1 - Guides/Pour Nous/22 - Enfant pas enfant.md",
+  "before": "22.1",
+  "root": "Le carrefour du couple",
+  "items": [
+   {
+    "label": "Sans enfant",
+    "detail": "Satisfaction de vie et bonheur conjugal plus élevés"
+   },
+   {
+    "label": "Désaccord",
+    "detail": "Pas toujours de troisième route"
+   },
+   {
+    "label": "Avec enfant",
+    "detail": "L'équité perçue explique la satisfaction"
+   }
+  ]
+ },
+ {
+  "name": "pournous-22-attentes",
+  "type": "flow",
+  "title": "Quand les attentes ne sont pas tenues",
+  "alt": "Quatre étapes : attentes avant la naissance, réalité de la répartition, attentes non tenues, symptômes dépressifs.",
+  "caption": "L'écart entre attendu et vécu pèse plus que la répartition seule.",
+  "chapter": "1 - Guides/Pour Nous/22 - Enfant pas enfant.md",
+  "before": "22.4 Le soutien",
+  "items": [
+   {
+    "label": "Attentes",
+    "detail": "Avant la naissance"
+   },
+   {
+    "label": "Réalité",
+    "detail": "La répartition vécue"
+   },
+   {
+    "label": "Attentes non tenues",
+    "detail": "L'écart s'installe"
+   },
+   {
+    "label": "Symptômes dépressifs",
+    "detail": "Chez les hommes comme chez les femmes"
+   }
+  ]
+ },
+ {
+  "name": "pournous-23-bande-son",
+  "type": "hub",
+  "title": "La bande-son d'un couple",
+  "alt": "Cinq satellites : comédies romantiques, musique, loisirs partagés, vieux couple, cuisiner à deux.",
+  "caption": "Ce qu'un couple n'écrit pas, il l'hérite par défaut.",
+  "chapter": "1 - Guides/Pour Nous/23 - Le couple en culture.md",
+  "before": "23.1",
+  "center": "Bande-son du couple",
+  "items": [
+   {
+    "label": "Comédies romantiques",
+    "detail": "Genre étroit : attentes irréalistes"
+   },
+   {
+    "label": "Musique",
+    "detail": "60 % ont des chansons associées à leur relation"
+   },
+   {
+    "label": "Loisirs partagés",
+    "detail": "Jouer ensemble, pas côte à côte"
+   },
+   {
+    "label": "Vieux couple",
+    "detail": "Stéréotype démenti : passion aux deux âges"
+   },
+   {
+    "label": "Cuisiner à deux",
+    "detail": "Coopération concrète, objectif commun"
+   }
+  ]
+ },
+ {
+  "name": "pournous-23-cultivation",
+  "type": "flow",
+  "title": "Comment la fiction forme les attentes",
+  "alt": "Trois étapes : exposition répétée à un genre, faux schémas, fausses attentes.",
+  "caption": "C'est le genre consommé, plus que la quantité, qui compte.",
+  "chapter": "1 - Guides/Pour Nous/23 - Le couple en culture.md",
+  "before": "23.2 La musique",
+  "items": [
+   {
+    "label": "Exposition répétée au genre"
+   },
+   {
+    "label": "Faux schémas de la relation idéale"
+   },
+   {
+    "label": "Fausses attentes sur sa vie"
+   }
+  ],
+  "note": "Le genre omet communication, respect mutuel et croissance personnelle."
+ },
+ {
+  "name": "pournous-24-distance",
+  "type": "flow",
+  "title": "Le couple à distance dans le temps",
+  "alt": "Quatre étapes : séparation, idéalisation et communication dense, absences longues, retrouvailles à risque.",
+  "caption": "Stable pendant la séparation, mais le risque se déplace aux retrouvailles.",
+  "chapter": "1 - Guides/Pour Nous/24 - Formes non classiques.md",
+  "before": "24.2 La non-monogamie",
+  "items": [
+   {
+    "label": "Séparation",
+    "detail": "Stabilité plus grande"
+   },
+   {
+    "label": "Idéalisation, communication dense",
+    "detail": "Intimité plus élevée"
+   },
+   {
+    "label": "Absence longue, idéalisation extrême",
+    "detail": "Prédit l'instabilité"
+   },
+   {
+    "label": "Retrouvailles",
+    "detail": "Une part des couples se sépare"
+   }
+  ]
+ },
+ {
+  "name": "pournous-24-fondations",
+  "type": "venn",
+  "title": "Mêmes fondations, nombre de pièces différent",
+  "alt": "Deux ensembles, non-monogamie consensuelle et monogamie, réunis par trois pratiques communes.",
+  "caption": "Aucun désavantage structurel, aucune supériorité universelle.",
+  "chapter": "1 - Guides/Pour Nous/24 - Formes non classiques.md",
+  "before": "24.3 Choisir",
+  "items": [
+   {
+    "label": "Non-monogamie consensuelle",
+    "detail": "Neuf habitudes, dont réguler la jalousie"
+   },
+   {
+    "label": "Monogamie",
+    "detail": "Satisfaction égale ou moindre"
+   }
+  ],
+  "overlap": "Parler de la jalousie, partager les ressources, soigner la santé sexuelle"
+ },
+ {
+  "name": "pournous-25-cles",
+  "type": "hub",
+  "title": "Les clés citées par les couples de longue date",
+  "alt": "Six satellites : compromis, foi ou religion, pardon, communication, temps passé ensemble, centres d'intérêt communs.",
+  "caption": "Ce que ces couples identifient, avec le recul, comme ayant compté.",
+  "chapter": "1 - Guides/Pour Nous/25 - Ce que les couples de longue date en disent.md",
+  "before": "25.2 L'étude de Harvard",
+  "center": "Clés de la longévité conjugale",
+  "items": [
+   {
+    "label": "Compromis"
+   },
+   {
+    "label": "Foi ou religion"
+   },
+   {
+    "label": "Pardon"
+   },
+   {
+    "label": "Communication",
+    "detail": "Discuter et résoudre les conflits"
+   },
+   {
+    "label": "Temps passé ensemble"
+   },
+   {
+    "label": "Centres d'intérêt communs"
+   }
+  ],
+  "note": "D'après 576 couples mariés depuis 50 ans ou plus (Alford-Cooper)."
+ },
+ {
+  "name": "pournous-25-preuves",
+  "type": "layers",
+  "title": "Du témoignage à l'étude longitudinale",
+  "alt": "Trois niveaux : témoignages nommés, entretiens approfondis, suivi longitudinal de Harvard.",
+  "caption": "La qualité des relations prédit le bonheur et la santé à long terme.",
+  "chapter": "1 - Guides/Pour Nous/25 - Ce que les couples de longue date en disent.md",
+  "before": "25.3 Ce que ce guide",
+  "items": [
+   {
+    "label": "Témoignages nommés",
+    "detail": "Waller, Hoffman, Mattocks : trajectoires réelles"
+   },
+   {
+    "label": "Entretiens approfondis",
+    "detail": "Cornell : plus de 700 personnes ; 576 couples"
+   },
+   {
+    "label": "Suivi longitudinal",
+    "detail": "Harvard depuis 1938 : relations, bonheur, santé"
+   }
+  ],
+  "note": "Du plus illustratif au plus généralisable."
+ }
+]

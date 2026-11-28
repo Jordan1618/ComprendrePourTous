@@ -18,6 +18,8 @@ Les chiffres sur l'infidélité varient beaucoup selon la façon dont la questio
 
 **Ce qui prédit vraiment l'infidélité.** Une revue de la littérature scientifique sur le sujet, qui rassemble les résultats de nombreuses études plutôt qu'une seule enquête isolée, converge sur un facteur qui domine largement les autres. [La satisfaction dans la relation principale est le prédicteur le plus constamment retrouvé dans les études sur l'infidélité, avec des effets bidirectionnels observés sur des données suivies pendant dix-sept ans : l'insatisfaction favorise l'infidélité, et l'infidélité aggrave en retour l'insatisfaction](https://fincham.info/papers/2016-infidelity-cop.pdf) (Fincham & May, « Infidelity in romantic relationships », *Current Opinion in Psychology*, 2016 ; vérification du 28 septembre 2026). Un nuance importante ressort cependant de cette même revue de la littérature : chez les hommes mariés, l'infidélité survient parfois même quand la satisfaction conjugale déclarée reste élevée, alors que chez les femmes, le lien entre insatisfaction et infidélité est nettement plus marqué. Ce n'est donc pas un mécanisme parfaitement identique des deux côtés, ce qui invite à se méfier d'une explication unique valable pour tout le monde.
 
+![Courbe croissante : 19 % en 1970, 30 % en 2001, 43 % aujourd'hui.](<../../assets/schemas/pournous-14-ifop.svg> "Une partie de la hausse reflète une plus grande facilité à déclarer.")
+
 ### 14.2 Ce qui suit la découverte, et les chances réelles de rétablissement
 
 La découverte d'une infidélité provoque un choc qui rejoint directement ce que le chapitre 1 de ce guide décrivait sur les effets physiologiques d'un événement traumatique : colère, chagrin, pensées intrusives, anxiété, un sentiment que la réalité elle-même a été ébranlée. Ce n'est pas une figure de style, c'est un vécu documenté par les cliniciens qui accompagnent ces couples.
@@ -43,6 +45,8 @@ Contrairement à une idée reçue, la violence conjugale ne survient presque jam
 **La réconciliation** referme le cycle : excuses, promesses de changer, parfois recherche d'aide affichée, pardon et soutien de la victime.
 
 Connaître ce cycle change concrètement la lecture d'une situation : la phase de réconciliation, souvent vécue comme une preuve que « ça va s'arranger », fait en réalité partie intégrante du mécanisme qui permet au cycle de se reproduire, généralement avec une intensité croissante à chaque répétition, exactement comme l'a documenté Walker sur ses quinze cents entretiens.
+
+![Cycle en quatre temps : tension, explosion, justification, réconciliation.](<../../assets/schemas/pournous-14-cycle-walker.svg> "La réconciliation fait partie du mécanisme, pas de la sortie.")
 
 ### 14.4 Les signaux précoces, avant l'explosion
 

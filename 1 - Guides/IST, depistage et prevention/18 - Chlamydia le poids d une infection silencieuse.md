@@ -18,6 +18,8 @@ La chlamydia est, sur le plan strictement médical, l'une des IST les plus béni
 
 **Analogie utile.** C'est un peu comme recevoir une amende pour un stationnement gênant et ressentir la même honte que pour une infraction bien plus grave : l'intensité de la réaction émotionnelle ne se calibre pas sur la gravité réelle des faits, elle se calibre sur ce que le sujet représente socialement. Une IST bactérienne facilement traitée continue de déclencher une charge émotionnelle disproportionnée à sa gravité clinique, précisément parce qu'elle touche à la sexualité, un terrain où la moindre nouvelle négative se charge immédiatement de sens moral.
 
+![Schéma en deux branches : la chlamydia est médicalement bénigne, mais le diagnostic pèse émotionnellement.](<../../assets/schemas/ist-18-gravite-ressenti.svg> "Le poids ressenti ne suit pas la gravité clinique.")
+
 ### 18.2 Pourquoi consulter vite, même sans symptôme
 
 Le chapitre 2.1 rappelle que la majorité des infections à chlamydia sont asymptomatiques. C'est précisément ce silence qui rend la consultation nécessaire plutôt que facultative : une infection non traitée peut, chez une femme, évoluer vers une infection pelvienne et affecter la fertilité à long terme, un risque qui ne se manifeste souvent qu'après coup, une fois le lien avec l'infection initiale difficile à établir.
@@ -25,6 +27,8 @@ Le chapitre 2.1 rappelle que la majorité des infections à chlamydia sont asymp
 **Bons réflexes.**
 - Ne jamais attendre un symptôme pour se faire dépister si un partenaire a été diagnostiqué ou si un rapport à risque a eu lieu : le silence de l'infection n'est pas un signe de bénignité.
 - Traiter les deux partenaires en même temps, même si l'un des deux n'a aucun signe : sans ça, l'infection circule en aller-retour entre les deux.
+
+![Trois étapes associées : stigmatisation ressentie forte, moindre dépistage, partenaires moins prévenus.](<../../assets/schemas/ist-18-honte-depistage.svg> "Une stigmatisation forte est associée à moins de dépistage.")
 
 ### 18.3 Ce qui aide à traverser l'annonce
 

@@ -32,6 +32,8 @@ Après un événement traumatique, ce circuit peut rester durablement plus réac
 
 **Le figement existe autant que la fuite ou le combat.** La sidération — se figer, se déconnecter, ne plus rien sentir — est une réponse physiologique documentée, pas un consentement ni de la passivité. C'est un point essentiel, notamment pour comprendre les situations d'agression. [L'exposition prolongée à l'activation du système de stress use l'organisme par un mécanisme que Bruce McEwen a nommé la charge allostatique](https://pubmed.ncbi.nlm.nih.gov/9629234/) (McEwen, « Stress, adaptation, and disease: allostasis and allostatic load », *Annals of the New York Academy of Sciences*, 1998 ; vérification du 7 août 2026).
 
+![Quatre étapes de gauche à droite : l'amygdale détecte la menace, l'axe du stress libère adrénaline et cortisol, le cœur et la respiration s'accélèrent, le cortex préfrontal faiblit.](<../../assets/schemas/pournous-01-cascade.svg> "Face à un danger, la réflexion passe après l'alarme.")
+
 ### 1.3 La mémoire du corps
 
 Une des caractéristiques les plus déroutantes du trauma est que le souvenir n'est pas stocké comme un souvenir ordinaire.
@@ -53,6 +55,8 @@ Le mot s'est banalisé au point de désigner presque n'importe quel désagrémen
 **Avoir vécu un événement traumatique n'est pas la même chose que développer un trouble durable.** [La résilience est la réponse la plus fréquente à un événement potentiellement traumatique : George Bonanno l'a montré sur plusieurs cohortes exposées à des pertes et des événements violents](https://www.tc.columbia.edu/faculty/gab38/faculty-profile/files/americanPsychologist.pdf) (Bonanno, « Loss, trauma, and human resilience », *American Psychologist*, 2004 ; vérification du 7 août 2026). Dans la plupart des cas, l'alarme finit par se recalibrer avec le temps ou un accompagnement adapté ; un événement grave ne condamne pas systématiquement à vivre avec une séquelle.
 
 **Expliquer n'est pas excuser.** Un trauma explique une réaction ; il n'autorise pas un comportement blessant envers un partenaire. La différence entre les deux est traitée au chapitre 5, et elle recouvre les deux malentendus précédents : le mot ne doit ni être dilué par confort de langage, ni brandi comme un totem qui rendrait une réaction incontestable.
+
+![Trois cercles emboîtés : les épreuves difficiles, les événements potentiellement traumatiques, la séquelle traumatique durable.](<../../assets/schemas/pournous-01-epreuves.svg> "Toute épreuve n'est pas un trauma, et tout événement traumatique ne laisse pas une séquelle.")
 
 ### 1.5 Recalibrer l'alarme : ce qui change réellement le seuil
 

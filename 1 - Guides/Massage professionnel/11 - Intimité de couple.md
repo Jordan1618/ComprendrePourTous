@@ -28,11 +28,15 @@ Aucun dictionnaire ne peut apprendre à un couple la langue privée qu'il invent
 
 Le chapitre 20 traite du consentement dans un cadre différent, celui de la relation professionnelle entre praticien et client, et le chapitre 16.2 précise où la loi française situe la limite entre massage bien-être et prestation à caractère sexuel.
 
+![Un tronc se divise en trois branches : cadre professionnel bien-être, massage érotique, cadre de couple.](<../../assets/schemas/massage-11-cadres.svg> "Le même toucher change de nature selon le cadre.")
+
 ### 11.1 Ce que le toucher non sexuel change réellement dans un couple, sur la durée
 
 Le massage en couple, même sans dimension érotique, n'est pas un geste anodin sur le plan relationnel. [La fréquence du toucher affectueux partagé avec le partenaire prédit une augmentation de la satisfaction relationnelle, de la satisfaction de vie et de la santé mentale sur cinq ans](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6845267/) (étude longitudinale sur le toucher affectueux chez des couples âgés ; vérification du 16 septembre 2026). [Les couples qui se touchent davantage, et qui sont satisfaits de la quantité de toucher reçu, tendent à être plus satisfaits sexuellement et plus heureux dans leur relation](https://news.iu.edu/kinseyinstitute/live/news/45752-the-power-of-touch-physical-affection-is-important-in-) (Kinsey Institute, sur le pouvoir du toucher dans les relations ; vérification du 16 septembre 2026).
 
 Le mécanisme rejoint directement ce que le chapitre 13 a détaillé sur le plan neurobiologique : le toucher lent et affectueux active les mêmes circuits (fibres C-tactiles, ocytocine) qu'il s'agisse d'un massage professionnel ou d'un geste entre partenaires, ce qui explique pourquoi un massage en couple, même technique simple, produit un effet relationnel mesurable au-delà du seul plaisir immédiat.
+
+![Un centre, toucher en couple, relié à cinq éléments : consentement continu, communication directe, rythme lent, environnement, sensibilité variable.](<../../assets/schemas/massage-11-couple.svg> "Pas une liste de gestes : cinq conditions à construire à deux.")
 
 ### 11.2 Le toucher même pendant un désaccord : un effet documenté
 

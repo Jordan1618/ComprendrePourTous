@@ -10,6 +10,8 @@ licence: "CC BY 4.0"
 
 # Le VIH aujourd'hui : une réalité radicalement différente d'il y a 20 ans
 
+![Constellation : au centre le VIH, autour trois leviers : U=U, PrEP et traitement post-exposition (TPE).](<../../assets/schemas/ist-05-trois-leviers.svg> "Trois outils actuels face au VIH, à des moments différents.")
+
 ### 5.1 Le changement de paradigme le plus important à connaître : U=U
 
 Le fait le plus mal connu du grand public sur le VIH aujourd'hui (7 Français sur 10 n'en ont jamais entendu parler, selon Sida Info Service) : une personne séropositive sous traitement antirétroviral efficace, avec une **charge virale indétectable depuis au moins 6 mois** et un suivi médical régulier, **ne transmet plus le virus par voie sexuelle**, y compris sans préservatif. C'est le principe **U=U** (indétectable = intransmissible), ou TasP ("Treatment as Prevention") en anglais, confirmé par plusieurs grandes études (HPTN 052, PARTNER 1 et 2). [Ces études n'ont recensé aucune transmission dans ces conditions sur des milliers de couples suivis](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)30418-0/fulltext) (Rodger et coll., étude PARTNER, *The Lancet*, 2019 ; vérification du 27 juillet 2026), y compris chez des couples sérodifférents ayant eu des rapports sans préservatif pendant des années de suivi.
@@ -17,6 +19,8 @@ Le fait le plus mal connu du grand public sur le VIH aujourd'hui (7 Français su
 Imagine la charge virale indétectable comme un feu qui a été si bien éteint qu'il ne reste plus une seule braise capable d'en rallumer un autre, même en contact direct, le "feu" existe toujours quelque part dans l'histoire de la personne, mais il n'y a plus rien qui puisse se propager. Le chapitre 14.1 revient sur l'écart, documenté, entre la connaissance de ce principe et son acceptation réelle une fois qu'il touche sa propre vie.
 
 **Nuance importante** : le TasP protège uniquement du VIH, pas des autres IST, le préservatif garde son rôle pour tout le reste (voir [1.4](<01 - Panorama et transmission.md#1-4-curable-ne-veut-pas-dire-anodin-incurable-ne-veut-pas-dire-grave-au-quotidien>)).
+
+![Trois étapes : traitement antirétroviral efficace, charge virale indétectable depuis au moins 6 mois avec suivi régulier, puis absence de transmission sexuelle du VIH.](<../../assets/schemas/ist-05-conditions-uu.svg> "Indétectable égale intransmissible, sous conditions.")
 
 ### 5.2 La PrEP : se protéger avant l'exposition
 

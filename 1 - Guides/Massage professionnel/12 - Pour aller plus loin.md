@@ -16,6 +16,8 @@ Ce dernier chapitre rassemble ce qui reste à faire une fois la théorie de ce g
 
 Garde toujours en tête la hiérarchie : **sécurité > consentement > technique**. Un praticien qui maîtrise dix techniques mais qui ne sait pas lire le corps de la personne en face de lui reste moins bon qu'un praticien qui maîtrise trois gestes mais qui écoute parfaitement. Cette hiérarchie n'est pas qu'une formule : elle a une conséquence pratique directe sur l'ordre d'apprentissage. Les chapitres 1, 9 et 20 de ce guide, consacrés au cadre, aux contre-indications et au consentement, comptent davantage pour la qualité réelle d'une pratique que le chapitre 2 sur les écoles de massage, aussi tentant soit-il de se précipiter sur la technique la plus impressionnante à apprendre en premier.
 
+![Trois plaques du haut vers le bas : sécurité, consentement, technique.](<../../assets/schemas/massage-12-hierarchie.svg> "Cette hiérarchie fixe l'ordre d'apprentissage.")
+
 ### 12.2 Se former réellement : la main avant la lecture
 
 Pour structurer une pratique fiable, pour soi, sa famille, son ou sa partenaire, ou en vue d'un métier, une initiation courte en massage bien-être (weekend de formation, il en existe beaucoup en France, voir le chapitre 17 pour les critères de choix) vaut largement mieux que la théorie seule. Le geste s'apprend par la main, pas seulement par la lecture : ce guide donne les repères, les mécanismes et les précautions, il ne remplace jamais la correction en temps réel d'un formateur qui observe la posture des mains, l'angle de pression, la fluidité des transitions, autant de détails qu'un texte ne peut pas ajuster à la place d'un corps réel.
@@ -31,6 +33,8 @@ Ce document peut servir de base si tu veux, plus tard, construire ta propre fich
 ### 12.4 Ce que ce guide ne remplace pas
 
 Ce document est informatif et ne remplace ni une formation certifiante en massothérapie, ni un avis médical. Il rassemble des repères sourcés et vérifiés, pas un protocole clinique validé pour chaque situation individuelle. Les sources scientifiques et institutionnelles citées dans ce guide sont regroupées dans [4 - Sources — Massage professionnel](<../../4 - Sources/Massage professionnel.md>), consultable pour qui veut vérifier ou approfondir une affirmation précise plutôt que de la prendre pour acquise.
+
+![Un centre, sa question, relié à six situations avec les chapitres à relire.](<../../assets/schemas/massage-12-retour.svg> "Un guide se relit par la question qu'on se pose.")
 
 ### 12.5 Récapitulatif : par où recommencer selon la question qu'on se pose
 

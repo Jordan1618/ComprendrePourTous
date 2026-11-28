@@ -16,11 +16,15 @@ Un bateau ne coule pas parce qu'une vague est haute. Il coule si la vague le pre
 
 La plupart des épreuves d'un couple ne viennent pas de lui : elles viennent du dehors. Maladie, licenciement, famille, enfants, usure. Ce qui distingue les couples qui traversent n'est pas la taille de la vague, c'est l'orientation prise avant qu'elle n'arrive — et le fait de tenir la barre à deux plutôt que de se la disputer. [Le modèle vulnérabilité-stress-adaptation de Karney et Bradbury montre que ce sont les ressources d'adaptation du couple face aux événements extérieurs, plus que les événements eux-mêmes, qui prédisent la trajectoire de la relation](https://www.healthymarriageinfo.org/wp-content/uploads/2017/12/The-Longitudinal-Course-of.pdf) (Karney & Bradbury, « The longitudinal course of marital quality and stability », *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
 
+![Une racine, quatre branches : famille, travail et argent, enfants, maladie.](<../../assets/schemas/pournous-09-epreuves.svg> "Les épreuves externes se traitent par des repères différents.")
+
 ### 9.2 Le principe qui vaut pour toutes
 
 Un couple soumis à une pression extérieure a tendance à transformer cette pression en conflit interne. C'est mécanique : la tension doit aller quelque part, et le partenaire est la cible la plus disponible.
 
 Le retournement qui protège tient en une phrase, à se dire explicitement : **« le problème, c'est la situation, pas toi. »** Cela paraît naïf écrit ainsi. Dit à voix haute au bon moment, cela change la géométrie d'une dispute — on passe de face à face à côte à côte, ce qui est exactement la [notion](<../../2 - Notions/Côte à côte.md>) qui porte ce nom dans ce projet. [C'est l'apport central du modèle vulnérabilité-stress-adaptation : un stress externe se traduit en tension de couple selon la façon dont il est traité à deux](https://www.healthymarriageinfo.org/wp-content/uploads/2017/12/The-Longitudinal-Course-of.pdf) (Karney & Bradbury, « The longitudinal course of marital quality and stability », *Psychological Bulletin*, 1995 ; vérification du 7 août 2026).
+
+![Cycle de quatre étapes : pression extérieure, tension qui cherche un exutoire, partenaire cible, dispute.](<../../assets/schemas/pournous-09-pression.svg> "Se dire que le problème est la situation change la géométrie de la dispute.")
 
 ### 9.3 La famille et la belle-famille
 

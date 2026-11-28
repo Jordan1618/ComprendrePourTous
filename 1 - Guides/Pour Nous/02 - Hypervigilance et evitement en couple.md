@@ -30,6 +30,8 @@ En couple, ces deux stratégies produisent des malentendus caractéristiques. L'
 
 **Avoir raison de son ressenti n'est pas avoir raison sur la boucle.** Chaque partenaire perçoit correctement sa propre réaction ; aucun des deux ne voit, depuis sa place, le cycle entier qu'ils fabriquent à deux. C'est cette dernière confusion qui entretient le plus longtemps le cercle vicieux décrit plus loin dans ce chapitre.
 
+![Deux ensembles qui se recouvrent : l'hypervigilance et l'évitement, réunis par la même quête de sécurité.](<../../assets/schemas/pournous-02-strategies.svg> "Deux réglages opposés, souvent chez la même personne.")
+
 ### 2.2 Les manifestations concrètes
 
 Ce que les partenaires décrivent le plus souvent, formulé du point de vue de celui qui observe.
@@ -59,6 +61,8 @@ La personne traumatisée cherche la sécurité. Elle la cherche par des moyens q
 Chacun se voit comme réagissant à l'autre. Aucun des deux ne voit la boucle. Et surtout : **chacun a raison de son point de vue**, ce qui rend la discussion insoluble tant qu'on reste sur les intentions.
 
 La sortie ne passe pas par la recherche du responsable. Elle passe par la description de la boucle elle-même — les deux personnes se plaçant du même côté, face au mécanisme. Ce cycle correspond au [schéma demande-retrait](<../../2 - Notions/Schéma demande-retrait.md>), [l'un des mieux répliqués de la recherche sur le couple](https://www.researchgate.net/publication/20941551_Gender_and_Social_Structure_in_the_DemandWithdraw_Pattern_of_Marital_Conflict) (Christensen & Heavey, « Gender and social structure in the demand/withdraw pattern of marital conflict », *Journal of Personality and Social Psychology*, 1990 ; vérification du 7 août 2026).
+
+![Cycle de cinq étapes : la personne cherche la sécurité en vérifiant, le partenaire se sent suspecté, il s'éloigne, la distance ressemble au danger guetté, l'alarme monte.](<../../assets/schemas/pournous-02-boucle.svg> "Chacun croit réagir à l'autre et personne ne voit la boucle.")
 
 ### 2.4 Ce qui aide, et ce qui n'aide pas
 

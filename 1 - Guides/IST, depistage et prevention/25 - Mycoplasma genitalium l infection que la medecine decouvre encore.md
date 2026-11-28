@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Ce chapitre couvre une IST qu'une grande partie des professionnels de santé eux-mêmes découvrent encore, tant sa reconnaissance clinique est récente comparée aux IST plus anciennement identifiées de ce guide.
 
+![Trois étapes : culture difficile en laboratoire, sous-dépistage, erreurs de diagnostic et prise en charge inadaptée.](<../../assets/schemas/ist-25-sous-diagnostic.svg> "Pourquoi Mycoplasma genitalium passe sous le radar.")
+
 ### 25.1 Une bactérie identifiée tardivement, encore mal dépistée
 
 **Mycoplasma genitalium est une bactérie sexuellement transmissible identifiée bien plus récemment que la chlamydia ou la gonorrhée, ce qui explique le retard pris par sa reconnaissance clinique.** [Elle se situe, en population générale, à une prévalence génitale d'environ 1 %, entre celle du gonocoque (0,4 %) et celle de la chlamydia (4,2 %)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969327/) (revue systématique et méta-analyse sur la prévalence de Mycoplasma genitalium, portant sur plus de 27 000 femmes dépistées à travers le monde ; vérification du 16 septembre 2026). [Ses taux grimpent nettement dans les populations plus exposées (7,3 %) et chez les travailleuses du sexe (15,9 %)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969327/) (même source ; vérification du 16 septembre 2026) — soit une prévalence multipliée par plus de quinze entre la population générale et les travailleuses du sexe, un écart bien supérieur à celui observé pour la plupart des autres IST bactériennes de ce guide.
@@ -19,6 +21,8 @@ Ce chapitre couvre une IST qu'une grande partie des professionnels de santé eux
 Ce qui distingue cette infection des autres IST bactériennes de ce guide, ce n'est pas sa fréquence, comparable à celle de la chlamydia, c'est sa quasi-invisibilité en pratique clinique courante. [Cette IST est probablement sous-diagnostiquée en pratique clinique, parce que sa culture et son isolement en laboratoire posent des difficultés techniques spécifiques qui contribuent au sous-dépistage, aux erreurs de diagnostic et à une prise en charge inadaptée ; un dépistage n'est généralement pas réalisé chez les personnes déjà diagnostiquées avec une autre IST, alors même que la co-occurrence est fréquente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102684/) (Mycoplasma genitalium, cause émergente d'infection sexuellement transmissible chez la femme ; vérification du 16 septembre 2026).
 
 **Analogie utile.** C'est un peu comme chercher une clé sous un lampadaire simplement parce que c'est l'endroit le mieux éclairé : les laboratoires et les praticiens testent en priorité ce qu'ils savent bien tester (chlamydia, gonorrhée), pas nécessairement ce qui est le plus probable chez une personne donnée, ce qui laisse Mycoplasma genitalium largement hors du champ de recherche par défaut.
+
+![Barres : prévalence génitale en population générale de 0,4 % pour le gonocoque, environ 1 % pour Mycoplasma genitalium et 4,2 % pour la chlamydia.](<../../assets/schemas/ist-25-prevalence.svg> "Mycoplasma genitalium se situe entre le gonocoque et la chlamydia.")
 
 ### 25.2 Les symptômes, quand ils existent, et pourquoi consulter malgré tout
 

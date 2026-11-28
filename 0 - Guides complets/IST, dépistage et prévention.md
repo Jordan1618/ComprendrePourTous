@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "IST, dépistage et prévention"
 sujet: "commun"
 chapitres: 25
-mots: 19580
+mots: 21160
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/IST, depistage et prevention"
@@ -70,6 +70,8 @@ Imagine une infection comme un locataire silencieux dans un appartement : il peu
 
 **Pourquoi cette résurgence, alors que le préservatif est mieux connu qu'il y a 30 ans ?** Les explications avancées convergent : recul de l'usage du préservatif à mesure que le VIH est devenu une maladie chronique plutôt qu'une urgence vitale immédiate, applications de rencontre qui multiplient le nombre de partenaires, et, plus positivement, un dépistage élargi qui détecte des cas qui seraient passés inaperçus auparavant.
 
+![Constellation : au centre la transmission des IST, autour quatre voies : contact muqueux direct, contact cutané simple, sang, de la mère à l'enfant.](<../assets/schemas/ist-01-transmission.svg> "Les quatre voies par lesquelles une IST peut se transmettre.")
+
 ### 1.3 Comment ça se transmet, concrètement
 
 - **Par contact muqueux direct** (rapport vaginal, anal, oral) : la majorité des IST.
@@ -78,6 +80,8 @@ Imagine une infection comme un locataire silencieux dans un appartement : il peu
 - **De la mère à l'enfant** : pendant la grossesse ou l'accouchement pour plusieurs IST.
 
 [Ces voies de transmission et les mesures de prévention associées sont détaillées dans les recommandations cliniques de référence](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf) (Workowski & Bachmann, *MMWR Recommendations and Reports*, CDC, 2021 ; vérification du 8 août 2026).
+
+![Schéma en deux branches : sur huit IST fréquentes, quatre se guérissent (chlamydia, gonorrhée, syphilis, trichomonase) et quatre se gèrent (herpès, VIH, HPV, hépatite B).](<../assets/schemas/ist-01-curables-virales.svg> "Quatre IST se guérissent, quatre se gèrent : deux attitudes différentes.")
 
 ### 1.4 Curable ne veut pas dire anodin, incurable ne veut pas dire grave au quotidien
 
@@ -95,6 +99,8 @@ Les chapitres 18 à 25 consacrent, pour chacune de ces infections (y compris l'h
 
 ## 2. Chlamydia et gonorrhée : les deux plus fréquentes, souvent silencieuses
 
+![Deux barres : environ 70 % des femmes et 50 % des hommes infectés par la chlamydia n'ont aucun symptôme.](<../assets/schemas/ist-02-chlamydia-silence.svg> "Plus des deux tiers des femmes porteuses ne savent pas qu'elles le sont.")
+
 ### 2.1 Chlamydia trachomatis
 
 La première cause d'IST bactérienne dans les pays occidentaux. Environ **70 % des femmes et 50 % des hommes infectés ne présentent aucun symptôme**, ce qui explique sa circulation large : autrement dit, plus des deux tiers des femmes porteuses ne savent tout simplement pas qu'elles le sont, faute du moindre signal d'alerte corporel. Quand des symptômes existent : brûlures urinaires, pertes vaginales ou écoulement urétral inhabituels, douleurs pelviennes. [La Haute Autorité de Santé recommande un dépistage systématique chez toutes les femmes sexuellement actives de 15 à 25 ans, symptômes ou non](https://www.has-sante.fr/jcms/c_2879454/fr/ist-la-has-recommande-un-depistage-systematique-de-l-infection-a-chlamydia-trachomatis-chez-les-jeunes-femmes) (HAS ; vérification du 27 juillet 2026).
@@ -102,6 +108,8 @@ La première cause d'IST bactérienne dans les pays occidentaux. Environ **70 % 
 **Ce qui rend la chlamydia sérieuse malgré son silence** : non traitée, elle peut remonter vers les trompes de Fallope et provoquer une salpingite (infection des trompes), elle-même cause majeure d'infertilité tubaire évitable et de grossesse extra-utérine. C'est littéralement la cause la plus fréquente d'infertilité **évitable** chez la femme dans les pays occidentaux, un point détaillé dans le guide sur le corps féminin (section 7.16).
 
 **Traitement** : antibiotique en prise unique ou courte cure, simple, efficace, à condition d'être dépisté.
+
+![Quatre niveaux du haut vers le bas : infection silencieuse, remontée vers les trompes, salpingite, puis infertilité tubaire et grossesse extra-utérine.](<../assets/schemas/ist-02-chlamydia-complications.svg> "De l'infection silencieuse à l'infertilité évitable, si personne ne la dépiste.")
 
 ### 2.2 Gonorrhée (gonococcie)
 
@@ -123,6 +131,8 @@ Les chapitres 18 et 19 approfondissent respectivement le poids émotionnel de la
 
 ## 3. Syphilis : la grande oubliée qui revient en force
 
+![Frise en trois étapes : syphilis primaire avec chancre, secondaire avec éruption cutanée, tertiaire avec atteintes cardiovasculaire et neurologique.](<../assets/schemas/ist-03-trois-stades.svg> "Le chancre qui disparaît n'est pas une guérison : la maladie passe au stade suivant.")
+
 ### 3.1 Une infection en trois actes
 
 La syphilis ("Treponema pallidum") évolue en stades bien définis si elle n'est pas traitée :
@@ -133,6 +143,8 @@ La syphilis ("Treponema pallidum") évolue en stades bien définis si elle n'est
 [Cette évolution en trois stades, avec des phases de latence entre chacun, est la description clinique de référence de la maladie](https://pubmed.ncbi.nlm.nih.gov/29022569/) (Peeling et coll., *Nature Reviews Disease Primers*, 2017 ; vérification du 8 août 2026).
 
 Imagine la syphilis comme un signal d'alarme qui sonne une fois puis s'éteint tout seul, alors que le feu couve toujours derrière, le chancre qui disparaît n'est pas une guérison, c'est juste que le corps est passé à la phase suivante.
+
+![Deux barres : le taux de notification de la syphilis en Europe a augmenté de 34 % entre 2021 et 2022, et de 41 % depuis 2018.](<../assets/schemas/ist-03-hausse-europe.svg> "Le taux de notification de la syphilis grimpe en Europe.")
 
 ### 3.2 Pourquoi elle revient
 
@@ -158,6 +170,8 @@ Causé par le virus HSV (le plus souvent HSV-2, parfois HSV-1, celui qui cause a
 
 Imagine le virus de l'herpès comme un locataire qui s'installe définitivement dans un sous-sol (les ganglions nerveux) et qui, de temps en temps, remonte faire du bruit à l'étage, on ne l'expulse jamais complètement, mais on peut très bien apprendre à vivre avec, et le bruit s'espace généralement avec le temps.
 
+![Cycle de quatre étapes : virus dormant dans les ganglions nerveux, déclencheur, picotements puis vésicules, cicatrisation, puis retour à la dormance.](<../assets/schemas/ist-04-poussees.svg> "Entre deux poussées, le virus reste dormant, sans jamais quitter l'organisme.")
+
 ### 4.2 Ce qui change concrètement la vie avec le virus
 
 - Les traitements antiviraux (aciclovir et apparentés) raccourcissent les poussées et, pris en traitement continu, réduisent fortement leur fréquence et le risque de transmission à un partenaire.
@@ -165,6 +179,8 @@ Imagine le virus de l'herpès comme un locataire qui s'installe définitivement 
 - Le stress, la fatigue et l'exposition solaire (pour les formes labiales) sont des déclencheurs de poussées bien identifiés.
 
 [L'efficacité des antiviraux suppressifs pour réduire la fréquence des poussées et le risque de transmission est bien établie](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf) (Workowski & Bachmann, *MMWR Recommendations and Reports*, CDC, 2021 ; vérification du 8 août 2026).
+
+![Frise en trois étapes : contamination, première année souvent la plus difficile, puis années suivantes avec des poussées généralement moins fréquentes.](<../assets/schemas/ist-04-vivre-avec.svg> "La première année est rarement représentative de la vie avec le virus.")
 
 ### 4.3 Le tabou social, disproportionné par rapport à la réalité médicale
 
@@ -183,6 +199,8 @@ Le chapitre 14.2 prolonge ce sujet avec le témoignage de Rose, 30 ans de vie av
 
 ## 5. Le VIH aujourd'hui : une réalité radicalement différente d'il y a 20 ans
 
+![Constellation : au centre le VIH, autour trois leviers : U=U, PrEP et traitement post-exposition (TPE).](<../assets/schemas/ist-05-trois-leviers.svg> "Trois outils actuels face au VIH, à des moments différents.")
+
 ### 5.1 Le changement de paradigme le plus important à connaître : U=U
 
 Le fait le plus mal connu du grand public sur le VIH aujourd'hui (7 Français sur 10 n'en ont jamais entendu parler, selon Sida Info Service) : une personne séropositive sous traitement antirétroviral efficace, avec une **charge virale indétectable depuis au moins 6 mois** et un suivi médical régulier, **ne transmet plus le virus par voie sexuelle**, y compris sans préservatif. C'est le principe **U=U** (indétectable = intransmissible), ou TasP ("Treatment as Prevention") en anglais, confirmé par plusieurs grandes études (HPTN 052, PARTNER 1 et 2). [Ces études n'ont recensé aucune transmission dans ces conditions sur des milliers de couples suivis](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)30418-0/fulltext) (Rodger et coll., étude PARTNER, *The Lancet*, 2019 ; vérification du 27 juillet 2026), y compris chez des couples sérodifférents ayant eu des rapports sans préservatif pendant des années de suivi.
@@ -190,6 +208,8 @@ Le fait le plus mal connu du grand public sur le VIH aujourd'hui (7 Français su
 Imagine la charge virale indétectable comme un feu qui a été si bien éteint qu'il ne reste plus une seule braise capable d'en rallumer un autre, même en contact direct, le "feu" existe toujours quelque part dans l'histoire de la personne, mais il n'y a plus rien qui puisse se propager. Le chapitre 14.1 revient sur l'écart, documenté, entre la connaissance de ce principe et son acceptation réelle une fois qu'il touche sa propre vie.
 
 **Nuance importante** : le TasP protège uniquement du VIH, pas des autres IST, le préservatif garde son rôle pour tout le reste (voir [1.4](<../1 - Guides/IST, depistage et prevention/01 - Panorama et transmission.md#1-4-curable-ne-veut-pas-dire-anodin-incurable-ne-veut-pas-dire-grave-au-quotidien>)).
+
+![Trois étapes : traitement antirétroviral efficace, charge virale indétectable depuis au moins 6 mois avec suivi régulier, puis absence de transmission sexuelle du VIH.](<../assets/schemas/ist-05-conditions-uu.svg> "Indétectable égale intransmissible, sous conditions.")
 
 ### 5.2 La PrEP : se protéger avant l'exposition
 
@@ -211,9 +231,13 @@ Imagine la charge virale indétectable comme un feu qui a été si bien éteint 
 
 Une loterie où presque tout le monde finit par tirer un billet, et où l'immense majorité des billets sont blancs, sans aucune conséquence : c'est ainsi que fonctionne le HPV pour le corps humain. Peu de gens l'imaginent aussi répandu, précisément parce que la plupart des billets ne laissent jamais de trace.
 
+![Cercles emboîtés du plus large au plus petit : exposition au HPV, infection qui persiste, lésions précancéreuses, cancer.](<../assets/schemas/ist-06-hpv-entonnoir.svg> "La plupart des expositions au HPV s'arrêtent sans conséquence.")
+
 ### 6.1 Une infection quasi universelle
 
 Le HPV touche environ **80 % de la population sexuellement active** à un moment de sa vie, c'est, de loin, l'IST la plus répandue, au point qu'on pourrait presque parler de "rite de passage" viral plutôt que d'exception. Dans la grande majorité des cas, le système immunitaire élimine spontanément le virus en un à deux ans, sans aucune conséquence : c'est le billet blanc, tiré par la grande majorité des personnes exposées. Le problème survient dans environ 10 % des cas, quand l'infection persiste : c'est le billet perdant, qui peut alors évoluer, sur 10 à 20 ans, vers des lésions précancéreuses puis un cancer, le plus connu étant le **cancer du col de l'utérus** (près de 3 000 nouveaux cas par an en France, environ 1 000 décès), mais aussi des cancers de la sphère ORL, de l'anus ou du pénis. [Une étude mondiale récente confirme que l'exposition génitale au HPV concerne aussi massivement les hommes (près d'un tiers de prévalence à un instant donné), une part significative des cancers liés au HPV survenant chez eux](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(23)00305-4/fulltext) (Bruni et coll., *The Lancet Global Health*, 2023 ; HAS ; Vaccination Info Service ; vérification du 27 juillet 2026).
+
+![Barres : 48 % des filles et 24,5 % des garçons de 16 ans avaient complété leur schéma vaccinal en 2024, contre un objectif de 80 % en 2030.](<../assets/schemas/ist-06-vaccination-16-ans.svg> "Très loin de l'objectif national, surtout pour les garçons.")
 
 ### 6.2 La vaccination : retirer des billets de la loterie avant de jouer
 
@@ -239,11 +263,15 @@ Le chapitre 21 prolonge ce sujet avec le témoignage de Laure Roulle, dont le ca
 
 Le vocabulaire a changé trois fois en un siècle, et chaque changement reflète un vrai déplacement de compréhension, pas une simple mode. Le terme "maladie vénérienne" (de Vénus, déesse de l'amour), utilisé jusqu'au milieu du XXe siècle, a laissé place à "maladie sexuellement transmissible" (MST) dans les années 1970 et 1980, un terme plus neutre mais encore centré sur l'idée de maladie déclarée. Depuis les années 2000, les grandes agences de santé publique lui préfèrent "infection sexuellement transmissible" (IST). [Le CDC explique explicitement ce choix : une maladie sexuellement transmissible se développe à partir d'une infection, et le terme laisse entendre à tort qu'un symptôme est déjà là, alors que l'objectif de santé publique est justement de prévenir et traiter l'infection avant qu'elle ne devienne une maladie](https://www.cdc.gov/sti/about/index.html) (CDC, *About Sexually Transmitted Infections*, vérification du 13 août 2026).
 
+![Frise en trois jalons : mal vénérien jusqu'au milieu du XXe siècle, MST dans les années 1970 et 1980, IST depuis les années 2000.](<../assets/schemas/ist-07-trois-mots.svg> "Chaque changement de mot reflète un déplacement de compréhension.")
+
 ### 7.2 Ce que "infection" change concrètement, par rapport à "maladie"
 
 Une maladie, dans l'usage courant, sous-entend des symptômes : on se sent malade, on le sait, on va consulter. Une infection n'a pas cette obligation, elle peut être présente, active, transmissible, sans qu'aucun signe ne le trahisse pendant des mois ou des années (voir le chapitre 1 de ce guide pour le détail des chiffres, la majorité des IST bactériennes et virales suivent exactement ce schéma). Le mot "MST" installait, sans le vouloir, une fausse promesse de sécurité : "je me sentirais malade si j'avais quelque chose". Le mot "IST" corrige cette promesse fausse en la nommant directement. [Cette distinction entre infection et maladie, et son caractère majoritairement silencieux, justifie à elle seule une politique de dépistage plutôt que d'attente de symptômes](https://pubmed.ncbi.nlm.nih.gov/12649059/) (Farley, Cohen & Elkins, *Preventive Medicine*, 2003 ; vérification du 13 août 2026).
 
 Imagine la différence entre les deux mots comme celle entre "il y a un incendie" et "il y a un court-circuit" : le second peut exister longtemps, sans flamme visible, avant de déclencher ou non le premier. Attendre l'incendie pour agir, c'est laisser au court-circuit tout le temps de faire des dégâts avant qu'on s'en aperçoive.
+
+![Diagramme de Venn : MST (maladie, suppose des symptômes) et IST (infection, peut être silencieuse), avec en commun la même réalité.](<../assets/schemas/ist-07-maladie-infection.svg> "Deux mots pour une même réalité, avec deux promesses différentes.")
 
 ### 7.3 Un vocabulaire pensé aussi pour la déstigmatisation
 
@@ -270,11 +298,15 @@ Un vocabulaire plus juste ne rend pas les infections moins réelles ni moins sé
 
 Quatre portes reviennent dans ce chapitre, chacune redoutée pour de mauvaises raisons et chacune plus facile à ouvrir qu'elle n'y paraît une fois qu'on connaît la bonne poignée : arrêter le préservatif après un moment ensemble, aborder le sujet avec un nouveau partenaire, annoncer une IST chronique, prévenir un ex-partenaire. Ce chapitre donne, porte par porte, la formulation qui l'ouvre sans la forcer.
 
+![Constellation : au centre parler des IST, autour quatre conversations : arrêter le préservatif, nouveau partenaire, annoncer une IST chronique, prévenir un ex-partenaire.](<../assets/schemas/ist-08-quatre-portes.svg> "Les quatre conversations difficiles du chapitre.")
+
 ### 8.1 Première porte : le dépistage à deux, avant d'arrêter le préservatif
 
 Le moment le plus fréquent où la question des IST se pose vraiment dans un couple, c'est celui où l'un des deux propose d'arrêter le préservatif parce que "on est ensemble depuis un moment". C'est une décision légitime, mais elle ne devrait jamais reposer sur une simple impression de confiance : elle se prend après un dépistage des deux côtés, pas avant. La formulation qui ouvre cette conversation sans accusation ni malaise mobilise le levier du menu fermé plutôt qu'une question ouverte : "on est prêts à laisser tomber le préservatif entre nous, tu es partant·e pour qu'on fasse un dépistage chacun de son côté avant, comme ça on part sur une base claire ?". C'est une proposition commune, pas une suspicion envers l'autre.
 
 **💑 Dans le couple** : proposer un dépistage à deux n'est jamais une accusation, même quand l'idée vient d'un doute ponctuel, la meilleure façon de le présenter reste de le poser comme une étape normale de toute relation qui change de rythme, au même titre qu'une discussion sur la contraception (voir chapitre 9).
+
+![Quatre étapes : proposer un dépistage commun, que chacun se fasse dépister, connaître les résultats, puis décider d'arrêter le préservatif.](<../assets/schemas/ist-08-avant-arreter-preservatif.svg> "Le dépistage à deux précède l'arrêt du préservatif, jamais l'inverse.")
 
 ### 8.2 Deuxième porte : en parler à un nouveau partenaire, avant le premier rapport
 
@@ -319,6 +351,8 @@ Une méthode contraceptive répond à une question (éviter une grossesse), une 
 
 Imagine deux systèmes de sécurité distincts installés sur une même porte : un verrou qui empêche quelqu'un d'entrer (la grossesse), et un filtre qui empêche un microbe de passer (l'infection). Verrouiller la porte très solidement ne filtre rien du tout, ce sont deux mécanismes différents, et un seul des deux fait les deux à la fois.
 
+![Diagramme de Venn : les méthodes qui évitent la grossesse et celles qui protègent des IST ne se recoupent que pour le préservatif externe et interne.](<../assets/schemas/ist-09-grossesse-ist.svg> "Une seule famille de méthodes fait les deux à la fois.")
+
 ### 9.2 Ce qui protège des deux : le préservatif, externe et interne
 
 Le préservatif externe (porté sur le pénis) et le préservatif interne (porté dans le vagin ou l'anus) sont, à ce jour, les seules méthodes qui offrent une protection réelle contre la grossesse **et** contre la transmission de la plupart des IST, y compris le VIH, quand ils sont utilisés correctement et systématiquement. [Les préservatifs masculins et féminins jouent un rôle central documenté à la fois dans la prévention des grossesses non désirées et dans celle des IST et du VIH](https://www.sciencedirect.com/science/article/abs/pii/S1521693419301774) (revue sur le rôle des préservatifs dans la prévention combinée grossesse/IST ; vérification du 13 août 2026). Cette protection reste partielle pour les infections qui se transmettent par simple contact cutané en dehors de la zone couverte (herpès, HPV, syphilis au stade du chancre, voir chapitre 1.3), mais elle reste, de loin, la plus large des méthodes disponibles.
@@ -336,6 +370,8 @@ Toutes les autres méthodes contraceptives, aussi efficaces soient-elles contre 
 La double protection consiste à combiner une méthode très efficace contre la grossesse (pilule, stérilet, implant) avec le préservatif pour la partie IST, plutôt que de choisir l'une ou l'autre. [Cette combinaison reste, en pratique, nettement moins utilisée qu'elle ne le devrait, y compris chez les couples qui en connaissent le principe, faute de discussion explicite avec un professionnel de santé sur les deux dimensions à la fois](https://pmc.ncbi.nlm.nih.gov/articles/PMC3320009/) (Sales et coll., *Infectious Diseases in Obstetrics and Gynecology*, 2012 ; vérification du 13 août 2026). Elle a le plus de sens dans deux situations précises : au tout début d'une relation, avant que les deux partenaires n'aient fait un dépistage complet, et dans les relations non exclusives, où le risque IST reste présent quelle que soit l'efficacité de la contraception choisie par ailleurs.
 
 **💑 Dans le couple** : la décision de passer d'une double protection à une contraception seule (sans préservatif) devrait toujours suivre, et non précéder, un dépistage des deux partenaires (voir chapitre 8.1), pas seulement se décider sur la base de la durée de la relation ou d'un sentiment de confiance.
+
+![Quatre étapes : passage à une contraception hormonale ou un stérilet, préservatif abandonné, aucun dépistage préalable, puis l'impression d'être protégé au sens large.](<../assets/schemas/ist-09-couple-stable.svg> "Un raccourci mental entre protégé de la grossesse et protégé des IST.")
 
 ### 9.5 Le point aveugle le plus fréquent : le couple stable qui se croit "protégé"
 
@@ -356,6 +392,8 @@ Un schéma revient souvent : un couple qui passe à une contraception hormonale 
 
 Un chantier de construction avance rarement pièce par pièce dans l'ordre : certaines salles sont déjà livrées et habitables, d'autres en sont encore au stade du gros œuvre, d'autres ne sont encore qu'un plan sur une table à dessin. La recherche contre les IST avance sur ce même chantier à plusieurs vitesses. Ce chapitre visite chaque pièce en distinguant ce qui est déjà habitable de ce qui reste en travaux, une confusion fréquente et source de faux espoirs si elle n'est pas nommée clairement.
 
+![Trois niveaux : autotests déjà disponibles, PrEP injectable et doxyPEP tout juste livrés, vaccins contre les IST bactériennes encore en essais.](<../assets/schemas/ist-10-chantier.svg> "Distinguer ce qui est disponible de ce qui reste expérimental.")
+
 ### 10.1 Les vaccins contre les IST bactériennes : une pièce encore en gros œuvre
 
 Le vaccin méningococcique B (4CMenB), déjà utilisé contre la méningite, avait suscité un espoir réel de protection croisée contre la gonorrhée, à partir de proximité génétique entre les deux bactéries. [Une méta-analyse d'études observationnelles publiée en 2024-2025 concluait à un effet protecteur modeste mais réel](https://doi.org/10.1093/infdis/jiae383) (Abara, Kirkcaldy, Bernstein, Galloway & Learner, *The Journal of Infectious Diseases*, 2025 ; vérification du 13 août 2026), mais [un essai randomisé contrôlé mené en 2025-2026 chez des hommes à haut risque n'a pas confirmé cet effet protecteur en conditions expérimentales rigoureuses, contredisant les études d'observation antérieures](https://medicalxpress.com/news/2026-07-meningococcal-vaccine-ineffective-gonorrhea-men.html) (vérification du 13 août 2026). C'est un exemple utile de la façon dont la recherche progresse par corrections successives : plusieurs pays (Royaume-Uni, Espagne) avaient déjà commencé à proposer ce vaccin aux populations à risque avant ce résultat plus récent, une révision des recommandations est probable dans les prochains mois.
@@ -373,6 +411,8 @@ Le dépistage à domicile n'est plus un projet de recherche mais une réalité e
 Au-delà de la PrEP orale et injectable déjà disponibles (voir chapitre 5.2), [une injection semestrielle de lénacapavir a été approuvée par la FDA américaine en juin 2025 pour la prévention du VIH, avec une efficacité proche de 100 % dans les essais cliniques de référence (PURPOSE 1 et 2), et une recommandation de l'Organisation mondiale de la santé publiée en juillet 2025](https://www.who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention) (OMS, communiqué, 2025 ; vérification du 13 août 2026). Deux injections par an suffisent, contre une injection bimestrielle pour le cabotégravir déjà utilisé, un progrès réel pour l'observance sur le long terme.
 
 Pour les IST bactériennes hors VIH, une prophylaxie post-exposition existe désormais elle aussi : le doxyPEP, une dose de doxycycline prise dans les 72 heures suivant un rapport à risque. [Trois grands essais randomisés ont montré une réduction de plus de 70 % des infections à syphilis et chlamydia, et d'environ 50 % des infections à gonocoque, chez les personnes utilisant ce protocole](https://pmc.ncbi.nlm.nih.gov/articles/PMC11166373/) (Bachmann, Barbee, Chan, Reno, Workowski, Hoover, Mermin & Mena, *MMWR Recommendations and Reports*, CDC, 2024 ; vérification du 13 août 2026). Le CDC en recommande la discussion pour les hommes ayant des rapports sexuels avec des hommes et les femmes trans ayant eu une IST bactérienne dans les 12 mois précédents ; ce n'est pas une méthode universelle ni un substitut au préservatif, et un suivi médical régulier reste nécessaire pour surveiller la réponse aux antibiotiques.
+
+![Deux barres : trois essais randomisés montrent une réduction de plus de 70 % des infections à syphilis et chlamydia et d'environ 50 % de celles à gonocoque avec le doxyPEP.](<../assets/schemas/ist-10-doxypep.svg> "Une dose de doxycycline dans les 72 heures réduit certaines infections.")
 
 ### 10.4 La contraception masculine en développement, un sujet lié mais distinct
 
@@ -400,6 +440,8 @@ Le chantier de ce chapitre a une règle que l'on oublie facilement dans l'enthou
 
 Une trousse à outils bien pensée ne contient jamais un seul outil universel : elle rassemble plusieurs outils, chacun pour un usage précis, rangés pour qu'on les retrouve vite le jour où on en a besoin. Ce chapitre de synthèse fonctionne sur ce principe, pensé pour être actionnable directement, sans avoir à relire l'ensemble du guide : chaque section est un outil distinct de la même trousse.
 
+![Constellation : au centre la trousse de réduction des risques, autour quatre outils : préservatif, dépistage, gorge et anus, santé mentale.](<../assets/schemas/ist-11-trousse.svg> "Chaque section du chapitre est un outil distinct de la même trousse.")
+
 ### 11.1 Le préservatif, bien utilisé plutôt que simplement présent
 
 L'écart entre l'efficacité théorique du préservatif et son efficacité réelle en usage courant vient presque toujours des mêmes erreurs : mauvaise taille, pose après le début du contact plutôt qu'avant, retrait mal fait, stockage à la chaleur (portefeuille, boîte à gants) qui fragilise le latex. [Cet écart entre usage parfait et usage courant est documenté pour le préservatif comme pour toutes les méthodes contraceptives, avec un taux d'échec sur un an nettement plus élevé en usage courant qu'en usage parfait](https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states) (Guttmacher Institute, *Contraceptive Effectiveness in the United States* ; vérification du 13 août 2026). La bonne taille et la pose avant tout contact, déjà rappelées dans [Pour Lui (chapitre 9)](<../1 - Guides/Pour Lui/09 - La contraception masculine.md>), sont les deux facteurs qui réduisent le plus cet écart en pratique. Le préservatif interne suit la même logique et reste une option utile quand la pose côté externe n'est pas possible ou souhaitée.
@@ -416,6 +458,8 @@ Il n'existe pas une fréquence unique valable pour tout le monde, mais des repè
 **Bons réflexes**
 - Se faire dépister à chaque nouveau partenaire régulier, indépendamment du dépistage déjà fait avec un partenaire précédent.
 - Ne pas attendre un symptôme pour se faire dépister, la majorité des IST n'en donnent aucun (voir chapitre 1 et 7).
+
+![Trois niveaux de fréquence de dépistage : aucun dépistage systématique en relation stable, au moins un par an avec partenaires multiples, jusqu'à quatre par an pour le VIH en cas d'exposition la plus fréquente.](<../assets/schemas/ist-11-frequence-depistage.svg> "Plus l'exposition est fréquente, plus le dépistage est rapproché.")
 
 ### 11.3 Rapports oraux et anaux : les angles morts du dépistage classique
 
@@ -455,6 +499,8 @@ Le poids psychologique d'un diagnostic d'IST dépasse souvent largement sa gravi
 
 Trois portes différentes peuvent mener au même résultat, un dépistage fait : celle qu'on pousse sans rendez-vous ni justification, celle qui arrive directement dans la boîte aux lettres, et celle qu'on trouve en pharmacie du coin. Ce chapitre ouvre les trois, l'une après l'autre.
 
+![Schéma en trois branches : le réseau CeGIDD, le kit Mon Test IST à domicile, l'autotest VIH en pharmacie.](<../assets/schemas/ist-12-trois-portes.svg> "Trois façons d'accéder au dépistage, de la plus solide à la moins solide.")
+
 ### 12.1 La première porte : le réseau CeGIDD, gratuit, anonyme, sans ordonnance
 
 Le premier obstacle au dépistage n'est presque jamais la peur du résultat, c'est l'idée qu'il faut un motif sérieux, une ordonnance, ou de l'argent pour s'y présenter. Ce n'est pas le cas. [Les Centres gratuits d'information, de dépistage et de diagnostic (CeGIDD) proposent des consultations anonymes et gratuites de dépistage, de prise en charge et de traitement des IST, accessibles à tous sans prescription ni carte Vitale, avec plus de 400 centres répartis sur le territoire métropolitain et ultramarin](https://www.ameli.fr/assure/sante/themes/mst-ist/depistage) (Assurance Maladie, ameli.fr ; vérification du 16 septembre 2026).
@@ -470,6 +516,8 @@ Concrètement, un CeGIDD ne demande ni identité ni justification. On peut s'y p
 Le chapitre 10.2 détaille le fonctionnement du dispositif "Mon Test IST" (kit d'autoprélèvement à domicile pour la chlamydia et le gonocoque). Un chiffre mérite d'y être ajouté pour mesurer l'ampleur réelle de la demande : [dès le premier mois de ce programme gratuit lancé en septembre 2024, environ 41 000 personnes en ont bénéficié](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (Santé publique France, Bulletin national VIH et IST bactériennes, 23 octobre 2025 ; vérification du 16 septembre 2026), un volume qui suggère que le principal frein au dépistage, pour une partie importante de la population concernée, n'était pas le refus de se tester mais la seule contrainte logistique du rendez-vous physique.
 
 **Nuance nécessaire.** Ce dispositif ne couvre, à ce jour, que deux IST bactériennes précises et une tranche d'âge délimitée. Pour le VIH, la syphilis, ou en dehors de cette tranche d'âge, le passage par un laboratoire ou un CeGIDD (voir 12.1) reste la voie de référence.
+
+![Quatre étapes : exposition à risque, respect du délai de la notice, autotest, puis confirmation en laboratoire si le résultat est positif.](<../assets/schemas/ist-12-autotest-confirmation.svg> "Un autotest ne remplace pas le test de confirmation en laboratoire.")
 
 ### 12.3 La troisième porte : l'autotest en pharmacie, la moins solide des trois
 
@@ -494,6 +542,8 @@ Les trois portes de ce chapitre ont un point commun qu'il faut nommer avant de l
 
 ## 13. Résistance aux antibiotiques : l'urgence silencieuse des IST bactériennes
 
+![Cycle de quatre étapes : antibiotique très utilisé, variante qui le contourne, traitement partiel où les souches résistantes survivent, multiplication de ces souches.](<../assets/schemas/ist-13-naissance-resistance.svg> "Un traitement interrompu sélectionne les souches résistantes.")
+
 ### 13.1 La gonorrhée qui résiste : une course contre la montre documentée
 
 La chlamydia et la gonorrhée sont présentées, dans ce guide, comme des IST bactériennes qui se soignent simplement par antibiotiques. C'est vrai aujourd'hui, mais la marge de sécurité se réduit d'année en année pour la gonorrhée, et c'est un fait documenté à l'échelle mondiale, pas une inquiétude théorique. [Entre 2022 et 2024, la résistance de la bactérie responsable de la gonorrhée à la ceftriaxone est passée de 0,8 % à 5 %, et celle au céfixime de 1,7 % à 11 %](https://www.managedhealthcareexecutive.com/view/who-warns-of-global-rise-in-drug-resistant-gonorrhea) (Organisation mondiale de la santé, Programme renforcé de surveillance antimicrobienne du gonocoque, 2025 ; vérification du 16 septembre 2026) — soit une résistance au céfixime multipliée par plus de six en deux ans seulement, sur ces deux antibiotiques de première intention. [Des souches résistantes ont par ailleurs été détectées dans un nombre croissant de pays, tandis que la résistance à la ciprofloxacine, un antibiotique plus ancien, atteint déjà 95 %](https://www.managedhealthcareexecutive.com/view/who-warns-of-global-rise-in-drug-resistant-gonorrhea) (même source, 2025 ; vérification du 16 septembre 2026) — un antibiotique désormais inefficace dans dix-neuf cas sur vingt.
@@ -501,6 +551,8 @@ La chlamydia et la gonorrhée sont présentées, dans ce guide, comme des IST ba
 **Analogie utile.** C'est le même mécanisme qu'un mot de passe réutilisé sur trop de comptes : plus un antibiotique est employé largement et longtemps, plus il devient probable qu'une variante de la bactérie apprenne à le contourner, jusqu'à ce que la clé ne fonctionne plus du tout pour personne.
 
 Ce n'est pas une raison de paniquer à l'idée de se faire traiter, la ceftriaxone reste efficace dans l'immense majorité des cas en 2026. C'est en revanche une raison de ne jamais interrompre un traitement en cours, même en cas d'amélioration rapide des symptômes : un traitement partiel est précisément le terreau qui sélectionne les souches résistantes, celles qui survivent à une dose insuffisante et se multiplient ensuite.
+
+![Barres : résistance du gonocoque à la ceftriaxone de 0,8 % à 5 % et au céfixime de 1,7 % à 11 % entre 2022 et 2024, et à la ciprofloxacine 95 %.](<../assets/schemas/ist-13-resistance-gonocoque.svg> "La résistance monte vite sur les antibiotiques de première intention.")
 
 ### 13.2 Pourquoi la ciprofloxacine ne fonctionne quasiment plus
 
@@ -538,6 +590,8 @@ Ce décalage n'est pas propre aux partenaires : il touche aussi, parfois, la per
 
 🗣️ **Témoignage réel.** [Une médecin parisienne de 48 ans, séropositive depuis 23 ans, mère d'une fille de 20 ans elle-même séronégative, témoigne : "je n'ai plus peur mais je me méfie", et décrit continuer à cacher sa séropositivité, en choisissant avec soin à qui elle en parle. Ce qui l'épuise, dit-elle, "c'est l'énergie déployée au quotidien pour cacher, pour ne pas révéler que je vis avec le VIH depuis si longtemps". Dans son propre cabinet, elle entend des patients tenir des propos dévalorisants sur le VIH sans jamais réagir, convaincue qu'une révélation ferait fuir sa patientèle](https://www.aides.org/actualite/medecin-et-seropositive-je-nai-plus-peur-mais-je-me-mefie-2018-disance-vih) (témoignage recueilli par AIDES à l'occasion de la Journée de la Disance ; vérification du 16 septembre 2026). Ce témoignage, venant d'une professionnelle de santé qui connaît la science mieux que quiconque, illustre à quel point le savoir médical et le poids social de la stigmatisation restent deux choses distinctes : elle sait qu'elle ne transmet rien, et continue malgré tout de se taire.
 
+![Trois niveaux du plus au moins informé : personnes séropositives, hommes ayant des rapports avec des hommes et professionnels de santé, population générale.](<../assets/schemas/ist-14-connaissance-uu.svg> "La connaissance d'U=U varie selon le public.")
+
 ### 14.2 L'herpès génital : une gestion à vie, pas une urgence permanente
 
 Le chapitre 4 a déjà posé les bases médicales de l'herpès génital. Ce qui manque souvent, c'est la dimension du quotidien sur plusieurs années : la fréquence des poussées tend à diminuer avec le temps chez la majorité des personnes, l'anxiété initiale liée au diagnostic s'atténue généralement à mesure que la personne apprend à reconnaître les signes avant-coureurs d'une poussée (picotement, sensibilité localisée) et à s'organiser en conséquence, plutôt que de vivre dans l'appréhension continue d'un épisode imprévisible.
@@ -550,6 +604,8 @@ Ce témoignage résume, à lui seul, la tension centrale de ce chapitre : trente
 - Tenir, les premiers mois, un carnet des poussées (déclencheurs possibles : stress, fatigue, exposition solaire, règles) pour repérer ses propres facteurs plutôt que de subir l'imprévisibilité.
 - Traitez un diagnostic d'herpès comme une donnée médicale, jamais comme un jugement sur l'hygiène ou le comportement passé : le virus est extrêmement répandu, silencieux dans la majorité des cas, et son acquisition ne dit rien du nombre de partenaires ni de la prudence de la personne.
 - Chercher un groupe de pairs (associations comme PVSQ) en cas de besoin : Rose décrit ce soutien entre personnes concernées comme un espace libérateur, différent de ce qu'un cercle proche non concerné peut offrir.
+
+![Schéma en trois branches autour de la divulgation du statut VIH : ce qui freine, la non-divulgation, la divulgation dans un contexte sécurisant.](<../assets/schemas/ist-14-divulgation.svg> "Le nœud du problème est la stigmatisation, pas la divulgation.")
 
 ### 14.3 Le poids psychologique de la non-divulgation
 
@@ -573,6 +629,8 @@ Ce n'est pas un plaidoyer pour taire un diagnostic : la non-divulgation est asso
 
 Comprendre pourquoi les IST restent aujourd'hui plus taboues que d'autres maladies chroniques demande de remonter le fil de leur histoire : la honte qui les entoure n'est pas une réaction spontanée, elle s'est construite, épisode après épisode.
 
+![Frise en six jalons : 1495 épidémie de Naples, 1910 Salvarsan, 1940 pénicilline, 1987 Act Up, 1996 trithérapie, 2017 film 120 battements par minute.](<../assets/schemas/ist-15-reperes.svg> "Six repères de l'histoire de la syphilis et du sida.")
+
 ### 15.1 La grande vérole : une épidémie qu'on a nommée d'après l'ennemi du moment
 
 La syphilis offre le premier exemple documenté d'un réflexe qui allait se répéter pendant des siècles : attribuer une maladie honteuse à l'étranger plutôt qu'à soi-même. [Lorsqu'une épidémie de cette nouvelle et terrible maladie éclate en 1495 parmi les soldats de Charles VIII lors de l'invasion de Naples, les Français l'appellent "la maladie napolitaine", tandis que les Anglais et les Italiens la nomment "la maladie française" ou "la vérole française", chaque nation la baptisant du nom d'un pays voisin plutôt que du sien](https://jmvh.org/article/syphilis-its-early-history-and-treatment-until-penicillin-and-the-debate-on-its-origins/) (histoire de la syphilis et de son traitement jusqu'à la pénicilline, *Journal of Military and Veterans' Health* ; vérification du 16 septembre 2026).
@@ -590,6 +648,8 @@ C'est dans ce contexte de silence institutionnel que naît, en 1987 à New York,
 En France, le mouvement équivalent, Act Up-Paris, mène le même combat dans les années 1990. [Le film "120 battements par minute", réalisé par Robin Campillo et sorti en 2017, retrace l'action d'Act Up-Paris au début des années 1990 pour combattre l'indifférence générale face à l'épidémie de sida, alors que le VIH ravage la communauté homosexuelle ; le film obtient le Grand Prix du jury et le prix FIPRESCI au Festival de Cannes 2017, six César en 2018, et dépasse 850 000 entrées en France](https://fr.wikipedia.org/wiki/120_Battements_par_minute) (Wikipédia, fiche du film ; vérification du 16 septembre 2026). Le titre du film, qui fait référence à un tempo de musique house plutôt qu'à un rythme cardiaque, évoque volontairement une époque à la fois festive et anxieuse, exactement à l'image de ce que vivait la communauté concernée.
 
 👁️ **Vu de l'autre côté** Une génération née après la trithérapie efficace, disponible depuis 1996, perçoit souvent le sida comme un chapitre historique clos, une crise réglée depuis longtemps. Ce que les survivants de cette période, et les militants qui l'ont traversée, ne disent pas toujours à voix haute face à cette lecture : la maladie a été vaincue médicalement bien avant que la honte qui l'accompagnait ne le soit socialement, et cette dette-là n'a jamais été soldée, seulement recouverte par le temps.
+
+![Diagramme de Venn : la syphilis et le sida ont en commun d'avoir été traités comme un marqueur moral avant d'être traités comme une maladie.](<../assets/schemas/ist-15-syphilis-sida.svg> "Dans les deux cas, la morale a précédé la médecine.")
 
 ### 15.3 Ce que cette histoire explique encore aujourd'hui
 
@@ -614,11 +674,15 @@ C'est ce même mécanisme, sous une forme atténuée, qui explique pourquoi une 
 
 Une route qui mène au dépistage n'est jamais gratuite pour tout le monde : chacun y rencontre ses propres péages, celui de l'application de rencontre qui pousse ou non à consulter, celui de l'accès géographique et financier réel, celui de l'âge où l'information circule ou non. Le dépistage n'est jamais réparti au hasard dans une population : l'âge, le milieu social, l'orientation, l'accès géographique et même l'usage d'une application de rencontre pèsent tous sur la probabilité qu'une personne se fasse tester, à risque égal.
 
+![Constellation : au centre se faire dépister, autour cinq facteurs : âge, milieu social, orientation, accès géographique, application de rencontre.](<../assets/schemas/ist-16-facteurs.svg> "Le dépistage n'est jamais réparti au hasard.")
+
 ### 16.1 Les applications de rencontre : plus de dépistage, mais pas forcément moins de risque
 
 L'idée reçue veut que les applications de rencontre soient simplement responsables d'une hausse des IST. La réalité est plus nuancée, et plus intéressante. [Une étude publiée dans Frontiers in Reproductive Health a établi que les utilisateurs d'applications de rencontre étaient 1,8 fois plus susceptibles de recourir au dépistage IST dans les cliniques universitaires que les non-utilisateurs](https://scienceblog.com/dating-app-use-linked-to-higher-sexual-health-risks-among-college-students/) (étude sur les liens entre usage des applications de rencontre et risques pour la santé sexuelle, *Frontiers in Reproductive Health* ; vérification du 16 septembre 2026). Les mêmes recherches montrent aussi un usage plus fréquent de comportements à risque (davantage de partenaires, protection moins systématique) chez ces mêmes utilisateurs.
 
 **Nuance nécessaire.** Les chercheurs soulignent explicitement que la causalité va probablement dans les deux sens : les applications facilitent la rencontre de partenaires occasionnels, mais des personnes déjà engagées dans des comportements à risque plus élevés se tournent aussi, indépendamment, davantage vers ces applications. Ce n'est donc pas un verdict moral sur l'outil lui-même : c'est un facteur qui accélère à la fois l'exposition et, de façon positive, le réflexe de dépistage associé.
+
+![Schéma en trois branches : plus de dépistage, plus de comportements à risque, causalité dans les deux sens.](<../assets/schemas/ist-16-applications.svg> "Les applications accélèrent à la fois l'exposition et le réflexe de dépistage.")
 
 ### 16.2 Le péage de l'accès, un facteur documenté au-delà du comportement individuel
 
@@ -647,6 +711,8 @@ Affirmation sans source précise identifiée à ce jour : les données français
 
 Un rétroviseur bien réglé laisse toujours un angle mort quelque part, une zone que le conducteur ne voit jamais sans tourner la tête. Les messages de prévention contre les IST fonctionnent sur ce même principe : ils couvrent un large champ, mais laissent dans l'angle mort deux populations bien réelles, chacune pour des raisons différentes. Les hommes ayant des rapports sexuels avec des hommes, sur-représentés dans certaines IST sans que le dépistage suive toujours, et les personnes âgées, dont la vie sexuelle reste un impensé presque total des politiques de prévention.
 
+![Constellation : au centre des taux d'IST plus élevés chez les hommes ayant des rapports avec des hommes, autour cinq facteurs : accueil clinique, couverture santé, stress minoritaire, prévention, éducation sexuelle.](<../assets/schemas/ist-17-hsh-freins.svg> "Plusieurs facteurs convergent, la biologie n'explique pas tout.")
+
 ### 17.1 Le premier angle mort : les hommes ayant des rapports avec des hommes
 
 Les recommandations médicales sont, sur ce point, sans ambiguïté et strictement pratiques. [Les hommes ayant des rapports sexuels avec des hommes doivent bénéficier d'un dépistage régulier du VIH, des hépatites B et C, de la gonorrhée, de la chlamydia et de la syphilis, avec une vaccination proposée contre les hépatites A et B ainsi que contre le papillomavirus](https://www.aafp.org/afp/2024/0400/preventive-care-men-who-have-sex-with-men) (American Academy of Family Physicians, recommandations de soins préventifs ; vérification du 16 septembre 2026). [Les IST qui touchent de façon disproportionnée cette population incluent le VIH, le cancer anal lié au HPV et la syphilis, avec des disparités additionnelles en santé mentale, risque suicidaire, accès aux soins et état de santé perçu](https://www.aafp.org/afp/2024/0400/preventive-care-men-who-have-sex-with-men) (vérification du 16 septembre 2026).
@@ -656,6 +722,8 @@ Ce n'est pas un hasard biologique isolé : [les freins à l'accès aux soins inc
 **Bons réflexes.**
 - Pour un homme ayant des rapports avec des hommes, viser un rythme de dépistage plus rapproché (tous les trois à six mois en cas de partenaires multiples) plutôt que le rythme annuel généralement suffisant en population générale.
 - Chercher, si possible, un praticien ou un centre réputé pour son accueil sans jugement : la qualité de cet accueil influence directement la régularité réelle du suivi dans la durée, davantage qu'une simple recommandation théorique.
+
+![Barres : entre 2010 et 2019, hausse de 383 % pour la gonorrhée, 200 % pour la chlamydia et 92 % pour le VIH chez les 55 ans et plus aux États-Unis.](<../assets/schemas/ist-17-seniors.svg> "Les IST progressent chez les seniors, une population oubliée de la prévention.")
 
 ### 17.2 Le second angle mort : les personnes âgées, une population sexuellement active que la prévention oublie
 
@@ -692,6 +760,8 @@ La chlamydia est, sur le plan strictement médical, l'une des IST les plus béni
 
 **Analogie utile.** C'est un peu comme recevoir une amende pour un stationnement gênant et ressentir la même honte que pour une infraction bien plus grave : l'intensité de la réaction émotionnelle ne se calibre pas sur la gravité réelle des faits, elle se calibre sur ce que le sujet représente socialement. Une IST bactérienne facilement traitée continue de déclencher une charge émotionnelle disproportionnée à sa gravité clinique, précisément parce qu'elle touche à la sexualité, un terrain où la moindre nouvelle négative se charge immédiatement de sens moral.
 
+![Schéma en deux branches : la chlamydia est médicalement bénigne, mais le diagnostic pèse émotionnellement.](<../assets/schemas/ist-18-gravite-ressenti.svg> "Le poids ressenti ne suit pas la gravité clinique.")
+
 ### 18.2 Pourquoi consulter vite, même sans symptôme
 
 Le chapitre 2.1 rappelle que la majorité des infections à chlamydia sont asymptomatiques. C'est précisément ce silence qui rend la consultation nécessaire plutôt que facultative : une infection non traitée peut, chez une femme, évoluer vers une infection pelvienne et affecter la fertilité à long terme, un risque qui ne se manifeste souvent qu'après coup, une fois le lien avec l'infection initiale difficile à établir.
@@ -699,6 +769,8 @@ Le chapitre 2.1 rappelle que la majorité des infections à chlamydia sont asymp
 **Bons réflexes.**
 - Ne jamais attendre un symptôme pour se faire dépister si un partenaire a été diagnostiqué ou si un rapport à risque a eu lieu : le silence de l'infection n'est pas un signe de bénignité.
 - Traiter les deux partenaires en même temps, même si l'un des deux n'a aucun signe : sans ça, l'infection circule en aller-retour entre les deux.
+
+![Trois étapes associées : stigmatisation ressentie forte, moindre dépistage, partenaires moins prévenus.](<../assets/schemas/ist-18-honte-depistage.svg> "Une stigmatisation forte est associée à moins de dépistage.")
 
 ### 18.3 Ce qui aide à traverser l'annonce
 
@@ -725,11 +797,15 @@ Une étiquette collée sur un objet se décolle rarement d'un coup : elle laisse
 
 La gonorrhée n'est pas un vestige du passé : c'est l'une des IST bactériennes en plus forte progression actuellement en France, avec [une hausse du dépistage de 26 % entre 2022 et 2024, plus marquée encore chez les hommes (+37 %), et environ 25 800 personnes diagnostiquées en 2024 selon les données de l'Assurance Maladie](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (Santé publique France, Bulletin national VIH et IST bactériennes, 23 octobre 2025 ; vérification du 16 septembre 2026). C'est une infection qui, contrairement à une idée répandue, touche largement au-delà de tout profil stéréotypé.
 
+![Deux barres : hausse du dépistage de la gonorrhée en France de 26 % entre 2022 et 2024, et de 37 % chez les hommes.](<../assets/schemas/ist-19-hausse-depistage.svg> "Le dépistage progresse davantage chez les hommes.")
+
 ### 19.2 Deux cas de résistance extrême déjà documentés en France
 
 Le chapitre 13 a détaillé la montée mondiale de la résistance aux antibiotiques du gonocoque. La France n'y échappe pas. [Deux cas d'infection à gonocoque combinant une résistance à la ceftriaxone et une résistance de haut niveau à l'azithromycine ont été identifiés en France en novembre 2022 et mai 2023, un profil de résistance étendue (XDR) qui rend le traitement de première intention inefficace](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10687985/) (deux cas de gonocoque extensivement résistant aux antibiotiques en France, étude de cas ; vérification du 16 septembre 2026).
 
 **Nuance nécessaire.** Ces deux cas restent, à ce jour, exceptionnels et pas représentatifs de la majorité des infections traitées en France, qui répondent encore bien à la ceftriaxone. Ils sont un signal d'alerte précoce, pas une description de la situation courante, ce qui justifie de terminer systématiquement son traitement et de refaire un test de contrôle, plutôt qu'une inquiétude disproportionnée à chaque diagnostic.
+
+![Trois étapes : symptôme inhabituel, crainte de l'étiquette sale, consultation retardée.](<../assets/schemas/ist-19-etiquette-retard.svg> "L'étiquette retarde la consultation bien plus que le symptôme.")
 
 ### 19.3 L'étiquette elle-même : le tabou d'une infection perçue comme "sale"
 
@@ -757,11 +833,15 @@ Le chapitre 3 a posé les bases médicales de la syphilis, et le chapitre 15.1 a
 
 🗣️ **Témoignage réel.** [Un médecin hospitalier confronté à la résurgence de la syphilis rappelle qu'elle se transmet bien plus facilement que le VIH lors d'un rapport oral non protégé, et insiste : "il ne faut pas hésiter à se faire dépister"](https://www.pourquoidocteur.fr/Articles/Question-d-actu/14392-Syphilis-une-recrudescence-inquietante) (Dr Bruno Abraham, hôpital de Brive, cité par Pourquoi Docteur, 2015 ; vérification du 16 septembre 2026). Cette recommandation, formulée il y a plus de dix ans, reste d'une actualité totale. [Environ 6 500 personnes ont été diagnostiquées avec une syphilis en France en 2024](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (Santé publique France, Bulletin national VIH et IST bactériennes, 23 octobre 2025 ; vérification du 16 septembre 2026) — soit près de dix-huit nouveaux diagnostics en moyenne chaque jour de l'année, rien qu'en France. [Le dépistage a par ailleurs progressé de 20 % entre 2022 et 2024](https://www.santepubliquefrance.fr/sites/default/files/rdd/document/bullnat_vih_ist_20251023_final.pdf) (même source ; vérification du 16 septembre 2026), preuve que la résurgence amorcée dans les années 2000 ne s'est jamais vraiment arrêtée.
 
+![Quatre étapes : chancre indolore, disparition spontanée, fausse impression de guérison, diagnostic parfois tardif au stade secondaire.](<../assets/schemas/ist-20-faux-soulagement.svg> "Le faux sentiment de guérison retarde le diagnostic.")
+
 ### 20.2 Pourquoi le diagnostic surprend autant
 
 Le chapitre 3.1 a détaillé les trois stades de la syphilis. Le premier d'entre eux, un chancre souvent indolore et localisé, disparaît spontanément en quelques semaines sans traitement, ce qui pousse une part importante des personnes concernées à croire, à tort, que l'infection s'est résolue d'elle-même. C'est précisément ce faux sentiment de guérison, propre à la syphilis parmi les IST bactériennes, qui explique pourquoi le diagnostic arrive parfois tardivement, au stade secondaire, avec une éruption cutanée bien plus visible et bien plus inquiétante pour la personne qui la découvre.
 
 **Analogie utile.** C'est un peu comme une alarme incendie qui sonnerait puis s'arrêterait d'elle-même sans que le feu ne soit éteint : l'absence de symptôme visible donne une fausse impression de sécurité, alors que la bactérie continue sa progression silencieuse dans l'organisme.
+
+![Schéma en trois branches : se faire tester, se traiter par pénicilline, ne pas rester seul avec l'annonce.](<../assets/schemas/ist-20-apres-annonce.svg> "Un traitement simple contraste avec la gravité historique de la maladie.")
 
 ### 20.3 Consulter, traiter, et ne pas rester seul avec l'annonce
 
@@ -781,6 +861,8 @@ Le chapitre 3.1 a détaillé les trois stades de la syphilis. Le premier d'entre
 
 Un fil tendu entre deux points très éloignés dans le temps reste invisible si personne ne le suit d'un bout à l'autre : d'un côté une infection banale contractée des années plus tôt, de l'autre un cancer diagnostiqué bien plus tard, et entre les deux, un fil que presque personne ne relie spontanément. Le chapitre 6 a posé les bases médicales du HPV et de sa vaccination. Ce chapitre suit ce fil précis : le HPV reste l'IST la plus fréquente, mais aussi celle dont on parle le moins comme telle, y compris quand elle débouche sur un cancer.
 
+![Trois étapes : infection banale, cancer des années plus tard, lien rarement fait avec une IST.](<../assets/schemas/ist-21-fil-invisible.svg> "Un fil que presque personne ne relie spontanément.")
+
 ### 21.1 "Quand on me demande où est mon cancer, c'est compliqué"
 
 🗣️ **Témoignage réel.** [Laure Roulle, 49 ans, a reçu un diagnostic de cancer du canal anal invasif en février 2022, une tumeur de 5 centimètres liée au papillomavirus ; après une chimiothérapie et une radiothérapie pelvienne, son dernier bilan ne détecte plus de tumeur, sans que cela signifie une guérison définitive. Elle a fondé l'association "Papillomavirus NO TABOO" pour briser le silence autour des cancers liés au HPV, informer sur la transmission et la prévention, soutenir les patients entre eux, et rappeler que les hommes ne sont pas seulement des vecteurs du virus mais peuvent eux aussi développer des cancers liés au HPV, en particulier des cancers ORL](https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/temoignage-quand-on-me-demande-ou-est-mon-cancer-c-est-complique-elle-veut-briser-le-tabou-lie-aux-cancers-hpv-3035045.html) (témoignage recueilli par France 3 Nouvelle-Aquitaine, 2025 ; vérification du 16 septembre 2026).
@@ -788,6 +870,8 @@ Un fil tendu entre deux points très éloignés dans le temps reste invisible si
 Ce témoignage touche à quelque chose de spécifique au HPV parmi les IST de ce guide : le cancer qui en découle, des années après l'infection initiale, n'est presque jamais spontanément associé par l'entourage à une IST — le fil reste invisible pour presque tout le monde, y compris pour une partie des patients eux-mêmes, ce qui isole la personne concernée d'une conversation qu'elle pourrait pourtant avoir avec d'autres patients touchés par un cancer lié au virus.
 
 **Nuance nécessaire.** Laure Roulle décrit le HPV comme "un virus qui se transmet par les mains", une formulation personnelle qui insiste, à juste titre, sur le fait que le préservatif ne protège pas totalement contre ce virus, très présent sur la peau environnante et pas seulement lors de la pénétration. Le mécanisme précis reste, comme détaillé au chapitre 6.1, une transmission par contact cutané ou muqueux direct, génital dans l'immense majorité des cas, pas seulement manuel.
+
+![Frise en quatre jalons : diagnostic en février 2022, traitements, dernier bilan sans tumeur détectée, création de l'association.](<../assets/schemas/ist-21-parcours-laure.svg> "Du diagnostic à l'association contre le silence.")
 
 ### 21.2 Pourquoi le dépistage et la vaccination restent la meilleure protection
 
@@ -808,6 +892,8 @@ Ce témoignage touche à quelque chose de spécifique au HPV parmi les IST de ce
 
 Un dossier mal classé dans le mauvais tiroir d'une armoire reste introuvable pour quiconque cherche sous la bonne étiquette : il existe bien, mais personne ne pense à le chercher là où il se trouve réellement. L'hépatite B est rangée dans ce mauvais tiroir depuis des décennies, celui du foie plutôt que celui des infections sexuellement transmissibles. C'est révélateur en soi : elle n'apparaît dans aucun autre chapitre de ce guide, alors qu'elle se transmet principalement par voie sexuelle chez l'adulte en France, et ce mauvais rangement retarde souvent la vaccination et le dépistage.
 
+![Quatre étapes : Max porteur chronique inactif, peur d'être rejeté, pas de vaccination pour Hélène, hépatite B aiguë.](<../assets/schemas/ist-22-silence-transmis.svg> "Le silence d'un proche, motivé par la peur, peut exposer.")
+
 ### 22.1 "Comment le dire à sa famille, à ses petits-enfants" : le récit d'un hépatologue
 
 🗣️ **Témoignage réel.** [Un hépatologue raconte le cas d'Hélène, 55 ans, employée de bureau, qui développe en dix jours des symptômes grippaux puis un jaunissement des yeux, avant qu'un bilan sanguin ne révèle une atteinte hépatique sévère et un diagnostic d'hépatite B aiguë. Son compagnon depuis 13 ans, Max, porteur d'une hépatite B chronique inactive découverte quatre ans plus tôt, avait affirmé avoir fait vacciner son foyer sans jamais réellement en parler à Hélène ni organiser sa vaccination, par peur d'être rejeté s'il révélait son diagnostic](https://soshepatites.org/lhistoire-folle-dune-hepatite-b-aigue/) (SOS Hépatites, récit clinique d'un hépatologue ; vérification du 16 septembre 2026). Hélène se retrouve alors confrontée à une double charge : la maladie elle-même, et la question de savoir comment en parler à sa famille, ses petits-enfants, sans savoir comment les protéger.
@@ -815,6 +901,8 @@ Un dossier mal classé dans le mauvais tiroir d'une armoire reste introuvable po
 Ce récit illustre un mécanisme déjà documenté ailleurs dans ce guide (voir 14.3) sous un jour différent : ce n'est pas seulement la personne infectée qui porte la peur de la divulgation, c'est parfois le silence d'un proche, motivé par sa propre peur du rejet, qui finit par transmettre bien plus que ce qu'il redoutait.
 
 **Nuance nécessaire.** Le pronostic d'Hélène reste favorable : une hépatite B aiguë chez l'adulte guérit spontanément dans la grande majorité des cas, contrairement à une infection chronique installée dès l'enfance, dont l'évolution est bien plus incertaine.
+
+![Frise en quatre jalons : symptômes grippaux, jaunissement des yeux, bilan sanguin révélant une atteinte hépatique, diagnostic d'hépatite B aiguë.](<../assets/schemas/ist-22-helene.svg> "Quelques jours suffisent entre les premiers symptômes et le diagnostic.")
 
 ### 22.2 Pourquoi la vaccination change tout, et pourquoi elle reste incomplète
 
@@ -836,6 +924,8 @@ Ce récit illustre un mécanisme déjà documenté ailleurs dans ce guide (voir 
 
 Recevoir un diagnostic sans plan d'action revient à recevoir une carte sans aucune route tracée dessus : le territoire existe, la destination aussi, mais rien n'indique comment y aller. L'hépatite C est longtemps restée associée presque exclusivement à l'usage de drogues injectables. La réalité est plus large : la transmission sexuelle existe, en particulier lors de rapports traumatiques ou en présence d'une autre IST, et reste sous-connue du grand public, ce qui laisse trop souvent les personnes diagnostiquées avec la carte, mais sans la route.
 
+![Schéma en trois branches : drogues injectables longtemps seules associées, rapports traumatiques, présence d'une autre IST.](<../assets/schemas/ist-23-transmission.svg> "La transmission sexuelle existe et reste sous-connue.")
+
 ### 23.1 "Ça m'a rendu sale et prisonnier" : un témoignage du forum SOS Hépatites
 
 🗣️ **Témoignage réel.** [Un employé des Hôpitaux de Paris raconte avoir été invité à se faire dépister après un arrêt de travail de neuf mois, dépistage qui révèle une hépatite C ; il lui est alors annoncé qu'il s'agit d'une hépatite minime ne nécessitant pas de traitement selon les recommandations de l'époque, réservées aux cas sévères. Il décrit le sentiment d'avoir été dépisté sans recevoir aucune option de soin actif, se sentant "sale" et comme "emprisonné" par cette seule connaissance de son infection](https://soshepatites.org/la-parole-des-maldes-temoignage-du-forum/) (témoignage publié sur le forum de SOS Hépatites ; vérification du 16 septembre 2026).
@@ -843,6 +933,8 @@ Recevoir un diagnostic sans plan d'action revient à recevoir une carte sans auc
 Ce témoignage met en lumière un point rarement nommé ailleurs dans ce guide : la souffrance psychologique d'un diagnostic ne dépend pas seulement de la gravité médicale de l'infection, elle dépend aussi de la façon dont l'information est délivrée. Savoir qu'on porte un virus sans recevoir, dans le même temps, un plan d'action concret laisse un vide que le sentiment de honte vient remplir.
 
 **Nuance nécessaire.** La situation décrite dans ce témoignage reflète des recommandations de traitement aujourd'hui dépassées. [Les traitements antiviraux à action directe guérissent aujourd'hui au moins 95 % des personnes traitées, avec des taux dépassant 98 % chez les personnes n'ayant jamais été traitées et sans cirrhose, en huit à douze semaines de traitement](https://www.cdc.gov/mmwr/volumes/71/wr/mm7132e1.htm) (CDC, sur le traitement de l'hépatite C à l'ère des antiviraux à action directe ; vérification du 16 septembre 2026), ce qui change radicalement la situation par rapport à l'époque de ce témoignage.
+
+![Deux barres : les antiviraux à action directe guérissent au moins 95 % des personnes traitées, plus de 98 % de celles jamais traitées et sans cirrhose.](<../assets/schemas/ist-23-guerison.svg> "Une hépatite C se guérit aujourd'hui dans la quasi-totalité des cas traités.")
 
 ### 23.2 La route que le dépistage d'aujourd'hui trace enfin
 
@@ -862,11 +954,15 @@ Ce témoignage met en lumière un point rarement nommé ailleurs dans ce guide :
 
 Un chiffre suffit à poser le problème de ce chapitre : la trichomonase est l'IST curable la plus fréquente au monde, et pourtant elle n'apparaît dans quasiment aucune conversation sur les IST, y compris chez des personnes par ailleurs bien informées sur le VIH ou le HPV.
 
+![Constellation : au centre la trichomonase, autour quatre raisons de son invisibilité : parasite, souvent silencieuse, peu dépistée, peu nommée.](<../assets/schemas/ist-24-invisible.svg> "Quatre raisons pour lesquelles l'IST curable la plus fréquente reste ignorée.")
+
 ### 24.1 Un parasite, pas une bactérie ni un virus, et une fréquence sous-estimée
 
 **La trichomonase est une infection causée non par une bactérie ou un virus, mais par un parasite unicellulaire, Trichomonas vaginalis, qui colonise les voies génito-urinaires.** [Elle est l'infection sexuellement transmissible curable la plus fréquente au monde](https://www.cdc.gov/trichomoniasis/about/index.html) (CDC, à propos de la trichomonase ; vérification du 16 septembre 2026). [Aux États-Unis, le CDC estimait plus de deux millions d'infections en 2018, avec une prévalence observée de 7,5 % dans la population générale étudiée et jusqu'à 16,1 % chez les femmes noires dans une étude urbaine](https://www.cdc.gov/trichomoniasis/about/index.html) (vérification du 16 septembre 2026) — pour donner une échelle à ce chiffre, deux millions d'infections en une seule année représente à peu près la population d'une grande métropole entière, touchée par une infection dont la plupart des gens n'ont jamais entendu le nom.
 
 **Analogie utile.** C'est l'infection la plus fréquente dont "personne n'a jamais entendu parler", pour reprendre la formule utilisée par des associations de santé sexuelle américaines : contrairement à la chlamydia ou au HPV, largement mentionnés dans les campagnes de prévention, la trichomonase reste absente du vocabulaire courant, alors même qu'elle touche davantage de personnes que la chlamydia et la gonorrhée réunies à l'échelle mondiale.
+
+![Cycle de quatre étapes : un partenaire traité, l'autre non traité, qui reste porteur et réinfecte le premier.](<../assets/schemas/ist-24-ping-pong.svg> "Sans traitement des partenaires, l'infection circule en aller-retour.")
 
 ### 24.2 Pourquoi elle passe sous le radar
 
@@ -889,6 +985,8 @@ Affirmation sans source précise identifiée à ce jour : aucun témoignage publ
 
 Ce chapitre couvre une IST qu'une grande partie des professionnels de santé eux-mêmes découvrent encore, tant sa reconnaissance clinique est récente comparée aux IST plus anciennement identifiées de ce guide.
 
+![Trois étapes : culture difficile en laboratoire, sous-dépistage, erreurs de diagnostic et prise en charge inadaptée.](<../assets/schemas/ist-25-sous-diagnostic.svg> "Pourquoi Mycoplasma genitalium passe sous le radar.")
+
 ### 25.1 Une bactérie identifiée tardivement, encore mal dépistée
 
 **Mycoplasma genitalium est une bactérie sexuellement transmissible identifiée bien plus récemment que la chlamydia ou la gonorrhée, ce qui explique le retard pris par sa reconnaissance clinique.** [Elle se situe, en population générale, à une prévalence génitale d'environ 1 %, entre celle du gonocoque (0,4 %) et celle de la chlamydia (4,2 %)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969327/) (revue systématique et méta-analyse sur la prévalence de Mycoplasma genitalium, portant sur plus de 27 000 femmes dépistées à travers le monde ; vérification du 16 septembre 2026). [Ses taux grimpent nettement dans les populations plus exposées (7,3 %) et chez les travailleuses du sexe (15,9 %)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969327/) (même source ; vérification du 16 septembre 2026) — soit une prévalence multipliée par plus de quinze entre la population générale et les travailleuses du sexe, un écart bien supérieur à celui observé pour la plupart des autres IST bactériennes de ce guide.
@@ -896,6 +994,8 @@ Ce chapitre couvre une IST qu'une grande partie des professionnels de santé eux
 Ce qui distingue cette infection des autres IST bactériennes de ce guide, ce n'est pas sa fréquence, comparable à celle de la chlamydia, c'est sa quasi-invisibilité en pratique clinique courante. [Cette IST est probablement sous-diagnostiquée en pratique clinique, parce que sa culture et son isolement en laboratoire posent des difficultés techniques spécifiques qui contribuent au sous-dépistage, aux erreurs de diagnostic et à une prise en charge inadaptée ; un dépistage n'est généralement pas réalisé chez les personnes déjà diagnostiquées avec une autre IST, alors même que la co-occurrence est fréquente](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3102684/) (Mycoplasma genitalium, cause émergente d'infection sexuellement transmissible chez la femme ; vérification du 16 septembre 2026).
 
 **Analogie utile.** C'est un peu comme chercher une clé sous un lampadaire simplement parce que c'est l'endroit le mieux éclairé : les laboratoires et les praticiens testent en priorité ce qu'ils savent bien tester (chlamydia, gonorrhée), pas nécessairement ce qui est le plus probable chez une personne donnée, ce qui laisse Mycoplasma genitalium largement hors du champ de recherche par défaut.
+
+![Barres : prévalence génitale en population générale de 0,4 % pour le gonocoque, environ 1 % pour Mycoplasma genitalium et 4,2 % pour la chlamydia.](<../assets/schemas/ist-25-prevalence.svg> "Mycoplasma genitalium se situe entre le gonocoque et la chlamydia.")
 
 ### 25.2 Les symptômes, quand ils existent, et pourquoi consulter malgré tout
 

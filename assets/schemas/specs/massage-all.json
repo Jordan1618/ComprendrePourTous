@@ -1,0 +1,1087 @@
+[
+ {
+  "name": "massage-01-cercles",
+  "type": "circles",
+  "title": "Le geste vient après tout le reste",
+  "items": [
+   {
+    "label": "Avant le rendez-vous",
+    "detail": "Questionnaire de santé, déroulé annoncé"
+   },
+   {
+    "label": "L'installation",
+    "detail": "22 à 24 °C, mains lavées, linge propre"
+   },
+   {
+    "label": "Le consentement",
+    "detail": "Point avant, vérifications pendant, drapage"
+   },
+   {
+    "label": "Le geste",
+    "detail": "Posé en dernier, sur tout le reste"
+   }
+  ],
+  "alt": "Quatre cercles emboîtés, du plus large au plus petit : avant le rendez-vous, l'installation, le consentement, le geste technique.",
+  "caption": "Le geste technique est le cœur d'un ensemble que le cadre entoure.",
+  "chapter": "1 - Guides/Massage professionnel/01 - Le cadre général.md",
+  "before": "1.4 Pourquoi"
+ },
+ {
+  "name": "massage-01-cadres",
+  "type": "fork",
+  "title": "Trois cadres, trois statuts",
+  "root": "Un même geste de massage",
+  "items": [
+   {
+    "label": "Thérapeutique",
+    "detail": "Acte réservé aux masseurs-kinésithérapeutes diplômés"
+   },
+   {
+    "label": "Bien-être",
+    "detail": "Pas de titre protégé, chartes déontologiques"
+   },
+   {
+    "label": "Geste personnel",
+    "detail": "Entre proches, sans acte réglementé"
+   }
+  ],
+  "alt": "Un tronc se divise en trois branches : massage thérapeutique réservé aux masseurs-kinésithérapeutes, massage bien-être encadré par des chartes, geste personnel entre proches.",
+  "caption": "Ce qu'on a le droit de faire dépend du cadre, pas seulement du geste.",
+  "chapter": "1 - Guides/Massage professionnel/01 - Le cadre général.md",
+  "before": "1.3 Le cadre"
+ },
+ {
+  "name": "massage-02-pression",
+  "type": "layers",
+  "title": "Le curseur de pression, du léger au profond",
+  "items": [
+   {
+    "label": "Drainage lymphatique",
+    "detail": "Extrêmement légère"
+   },
+   {
+    "label": "Californien",
+    "detail": "Très légère"
+   },
+   {
+    "label": "Suédois",
+    "detail": "Légère à moyenne"
+   },
+   {
+    "label": "Deep tissue",
+    "detail": "Forte, ciblée"
+   }
+  ],
+  "alt": "Quatre plaques empilées, de la pression la plus légère à la plus forte : drainage lymphatique, californien, suédois, deep tissue.",
+  "caption": "Une même langue du toucher, réglée par un seul curseur de profondeur.",
+  "chapter": "1 - Guides/Massage professionnel/02 - Les grandes familles de massage.md",
+  "before": "2.3 Suédois"
+ },
+ {
+  "name": "massage-02-orient",
+  "type": "hub",
+  "title": "Les écoles orientales en un coup d'œil",
+  "center": "Écoles orientales",
+  "items": [
+   {
+    "label": "Shiatsu",
+    "detail": "Japon, habillé, au sol"
+   },
+   {
+    "label": "Tuina",
+    "detail": "Chine, médecine traditionnelle chinoise"
+   },
+   {
+    "label": "Nuad Thaï",
+    "detail": "Étirements passifs, UNESCO 2019"
+   },
+   {
+    "label": "Abhyanga",
+    "detail": "Inde, huile chaude"
+   },
+   {
+    "label": "Lomi Lomi",
+    "detail": "Hawaï, avant-bras très fluides"
+   },
+   {
+    "label": "Watsu",
+    "detail": "Piscine à 35 °C"
+   }
+  ],
+  "alt": "Un centre, les écoles orientales, relié à six méthodes : shiatsu, tuina, Nuad Thaï, abhyanga, Lomi Lomi, watsu.",
+  "caption": "Six méthodes, six origines, une même ambition de parler au corps.",
+  "chapter": "1 - Guides/Massage professionnel/02 - Les grandes familles de massage.md",
+  "before": "2.2 Écoles orientales"
+ },
+ {
+  "name": "massage-03-ordre",
+  "type": "flow",
+  "title": "L'ordre d'une zone, du doux au profond",
+  "items": [
+   {
+    "label": "Effleurage",
+    "detail": "Glissé long et léger"
+   },
+   {
+    "label": "Pétrissage léger",
+    "detail": "Muscle saisi entre doigts et paume"
+   },
+   {
+    "label": "Intensité progressive",
+    "detail": "Pression montée peu à peu"
+   }
+  ],
+  "note": "Commencer par un geste profond déclenche une crispation de défense.",
+  "alt": "Trois étapes de gauche à droite : effleurage, pétrissage léger, intensité progressive.",
+  "caption": "Le muscle a besoin d'un signal d'annonce avant d'accepter une pression forte.",
+  "chapter": "1 - Guides/Massage professionnel/03 - Les gestes techniques fondamentaux.md",
+  "before": "3.1 D"
+ },
+ {
+  "name": "massage-03-signaux",
+  "type": "fork",
+  "title": "Deux signaux au système nerveux",
+  "root": "Le message envoyé au corps",
+  "items": [
+   {
+    "label": "Effleurage, pétrissage",
+    "detail": "Tout va bien, tu peux relâcher"
+   },
+   {
+    "label": "Tapotement, vibrations",
+    "detail": "Réveille-toi, prépare-toi à agir"
+   }
+  ],
+  "note": "Les mélanger sans transition claire brouille le message.",
+  "alt": "Un tronc se divise en deux branches : effleurage et pétrissage envoient un signal de relâchement, tapotement et vibrations un signal de réveil.",
+  "caption": "L'ordre des gestes n'est jamais arbitraire : il compose un message.",
+  "chapter": "1 - Guides/Massage professionnel/03 - Les gestes techniques fondamentaux.md",
+  "before": "3.1 bis"
+ },
+ {
+  "name": "massage-04-huiles",
+  "type": "hub",
+  "title": "Choisir son huile selon la peau",
+  "center": "Choisir son huile",
+  "items": [
+   {
+    "label": "Amande douce",
+    "detail": "Riche, tous types, peaux sèches"
+   },
+   {
+    "label": "Jojoba",
+    "detail": "Peaux sensibles, acnéiques, mixtes"
+   },
+   {
+    "label": "Pépins de raisin",
+    "detail": "Très fluide, peaux grasses"
+   },
+   {
+    "label": "Coco fractionnée",
+    "detail": "Base neutre, inodore"
+   },
+   {
+    "label": "Amande + jojoba",
+    "detail": "Le choix sûr par défaut"
+   }
+  ],
+  "alt": "Un centre, choisir son huile, relié à cinq options : amande douce, jojoba, pépins de raisin, coco fractionnée, mélange amande et jojoba.",
+  "caption": "Pas d'huile universelle : le bon choix suit la peau et l'objectif.",
+  "chapter": "1 - Guides/Massage professionnel/04 - Outils et produits.md",
+  "before": "4.2 Pourquoi"
+ },
+ {
+  "name": "massage-04-cupping",
+  "type": "flow",
+  "title": "D'où vient une marque de cupping",
+  "items": [
+   {
+    "label": "Dépression",
+    "detail": "La ventouse décolle les tissus"
+   },
+   {
+    "label": "Capillaires",
+    "detail": "Rupture de petits vaisseaux"
+   },
+   {
+    "label": "Marque circulaire",
+    "detail": "Comme une ecchymose, indolore"
+   },
+   {
+    "label": "Estompée",
+    "detail": "En général en 3 à 10 jours"
+   }
+  ],
+  "alt": "Quatre étapes : dépression sous la ventouse, rupture de petits capillaires, marque circulaire indolore, disparition en trois à dix jours.",
+  "caption": "Expliquer la marque avant la séance évite qu'on la prenne pour une blessure.",
+  "chapter": "1 - Guides/Massage professionnel/04 - Outils et produits.md",
+  "before": "4.4 Les ventouses"
+ },
+ {
+  "name": "massage-05-boucle",
+  "type": "cycle",
+  "title": "La boucle d'une pression bien calibrée",
+  "center": "Pression modérée",
+  "items": [
+   {
+    "label": "Lire le retour du corps"
+   },
+   {
+    "label": "Ajuster la pression"
+   },
+   {
+    "label": "Caler sur l'expiration"
+   },
+   {
+    "label": "Garder le contact"
+   }
+  ],
+  "alt": "Cycle de quatre étapes autour de la pression modérée : lire le retour du corps, ajuster la pression, caler sur l'expiration, garder le contact.",
+  "caption": "On ne règle pas la pression une fois : on la réajuste en continu.",
+  "chapter": "1 - Guides/Massage professionnel/05 - Astuces de pro.md",
+  "before": "5.1 Pourquoi"
+ },
+ {
+  "name": "massage-05-respiration",
+  "type": "fork",
+  "title": "Appuyer avec la respiration",
+  "root": "Un cycle respiratoire",
+  "items": [
+   {
+    "label": "Expiration",
+    "detail": "Corps plus relâché : appuyer davantage"
+   },
+   {
+    "label": "Inspiration",
+    "detail": "Tonus musculaire plus haut : alléger"
+   }
+  ],
+  "alt": "Un tronc, le cycle respiratoire, se divise en deux : expiration, corps relâché, on appuie ; inspiration, tonus plus haut, on allège.",
+  "caption": "Un geste calé sur l'expiration demande moins de force pour le même effet.",
+  "chapter": "1 - Guides/Massage professionnel/05 - Astuces de pro.md",
+  "before": "5.3 Respiration"
+ },
+ {
+  "name": "massage-06-zones",
+  "type": "hub",
+  "title": "Une précaution par zone du corps",
+  "center": "Le corps par zones",
+  "items": [
+   {
+    "label": "Dos",
+    "detail": "Jamais directement sur la colonne"
+   },
+   {
+    "label": "Nuque, épaules",
+    "detail": "Pas de pression forte sur les côtés du cou"
+   },
+   {
+    "label": "Bras, mains",
+    "detail": "Éviter la face interne du coude"
+   },
+   {
+    "label": "Jambes, pieds",
+    "detail": "Effleurage du pied vers la cuisse"
+   },
+   {
+    "label": "Visage, cuir chevelu",
+    "detail": "Pressions très légères"
+   },
+   {
+    "label": "Abdomen",
+    "detail": "Cercles très légers, sens horaire"
+   }
+  ],
+  "alt": "Un centre, le corps par zones, relié à six zones : dos, nuque et épaules, bras et mains, jambes et pieds, visage, abdomen, chacune avec sa précaution.",
+  "caption": "Chaque zone a son relief et sa règle de prudence.",
+  "chapter": "1 - Guides/Massage professionnel/06 - Découpage par zone du corps.md",
+  "before": "6.1 Le dos"
+ },
+ {
+  "name": "massage-06-phlebite",
+  "type": "flow",
+  "title": "Signal d'alerte au mollet",
+  "items": [
+   {
+    "label": "Douleur d'un seul côté",
+    "detail": "Mollet concerné"
+   },
+   {
+    "label": "Chaleur, rougeur",
+    "detail": "Signaux d'une possible phlébite"
+   },
+   {
+    "label": "On arrête",
+    "detail": "Aucun massage"
+   },
+   {
+    "label": "Médecin",
+    "detail": "On oriente la personne"
+   }
+  ],
+  "alt": "Quatre étapes : douleur d'un seul côté, chaleur et rougeur du mollet, arrêt du massage, orientation vers un médecin.",
+  "caption": "Face à ces signes, on ne masse pas pour voir.",
+  "chapter": "1 - Guides/Massage professionnel/06 - Découpage par zone du corps.md",
+  "before": "6.4 Jambes"
+ },
+ {
+  "name": "massage-07-seuils",
+  "type": "bars",
+  "title": "Seuils de douleur : cinq points sur douze",
+  "items": [
+   {
+    "label": "Seuils plus élevés chez les hommes",
+    "value": 5,
+    "display": "5 points"
+   },
+   {
+    "label": "Aucune différence entre les sexes",
+    "value": 7,
+    "display": "7 points"
+   }
+  ],
+  "max": 12,
+  "unit": "points de pression sur 12",
+  "note": "Une seule étude comparative, citée au chapitre 6.8.",
+  "alt": "Diagramme en barres : sur douze points de pression testés, cinq montrent des seuils plus élevés chez les hommes, sept ne montrent aucune différence.",
+  "caption": "Une moyenne statistique ne prédit jamais la tolérance d'une personne.",
+  "chapter": "1 - Guides/Massage professionnel/07 - Différences hommes et femmes.md",
+  "before": "7.2 Sensibilité"
+ },
+ {
+  "name": "massage-07-venn",
+  "type": "venn",
+  "title": "Repères statistiques et personne réelle",
+  "items": [
+   {
+    "label": "Repères statistiques",
+    "detail": "Masse musculaire, seuils de douleur en moyenne"
+   },
+   {
+    "label": "Personne sur la table",
+    "detail": "Personnalité, expérience, objectif du moment"
+   }
+  ],
+  "overlap": "Ajuster en temps réel",
+  "alt": "Deux ensembles qui se recoupent : les repères statistiques et la personne sur la table, avec au centre l'ajustement en temps réel.",
+  "caption": "Connaître les moyennes sans jamais remplacer l'écoute.",
+  "chapter": "1 - Guides/Massage professionnel/07 - Différences hommes et femmes.md",
+  "before": "7.5 Pourquoi"
+ },
+ {
+  "name": "massage-08-trimestres",
+  "type": "timeline",
+  "title": "La grossesse, jalon par jalon",
+  "items": [
+   {
+    "label": "1er trimestre",
+    "detail": "Beaucoup d'obstétriciens conseillent d'attendre la 12e ou 13e semaine"
+   },
+   {
+    "label": "Dès la 13e semaine",
+    "detail": "Placenta formé, massage prénatal avec un praticien qualifié"
+   },
+   {
+    "label": "Après le 1er trimestre",
+    "detail": "Jamais à plat ventre : côté ou semi-assise"
+   },
+   {
+    "label": "Post-partum",
+    "detail": "Accord médical, surtout les six premières semaines"
+   }
+  ],
+  "alt": "Frise de quatre jalons : premier trimestre, à partir de la 13e semaine, après le premier trimestre, post-partum.",
+  "caption": "Le périmètre de sécurité se déplace avec la grossesse puis après la naissance.",
+  "chapter": "1 - Guides/Massage professionnel/08 - Femme enceinte.md",
+  "before": "8.1 Premier"
+ },
+ {
+  "name": "massage-08-exclusions",
+  "type": "hub",
+  "title": "Quand la séance est exclue",
+  "center": "Séance exclue",
+  "items": [
+   {
+    "label": "Prééclampsie",
+    "detail": "Contre-indication principale"
+   },
+   {
+    "label": "Placenta praevia",
+    "detail": "Contre-indication principale"
+   },
+   {
+    "label": "Œdème sévère inexpliqué",
+    "detail": "Contre-indication principale"
+   },
+   {
+    "label": "Saignement vaginal récent",
+    "detail": "S'ajoute à la liste"
+   },
+   {
+    "label": "Hypertension non contrôlée",
+    "detail": "S'ajoute à la liste"
+   },
+   {
+    "label": "Risque d'accouchement prématuré",
+    "detail": "S'ajoute à la liste"
+   }
+  ],
+  "alt": "Un centre, séance exclue, relié à six situations : prééclampsie, placenta praevia, œdème sévère, saignement récent, hypertension non contrôlée, risque d'accouchement prématuré.",
+  "caption": "Une seule de ces situations suffit pour renoncer à la séance.",
+  "chapter": "1 - Guides/Massage professionnel/08 - Femme enceinte.md",
+  "before": "8.4 Les contre"
+ },
+ {
+  "name": "massage-09-feu",
+  "type": "fork",
+  "title": "Le feu de signalisation des risques",
+  "root": "Contre-indications",
+  "items": [
+   {
+    "label": "Élevé",
+    "detail": "Fièvre, phlébite : reporter ou ne pas masser"
+   },
+   {
+    "label": "Modéré",
+    "detail": "Hypertension, diabète : avis médical, toucher léger"
+   },
+   {
+    "label": "Variable",
+    "detail": "Cancer, grossesse à risque : avis médical"
+   }
+  ],
+  "alt": "Un tronc se divise en trois niveaux de risque : élevé, modéré, variable, chacun avec sa conduite à tenir.",
+  "caption": "Chaque couleur encode un niveau de risque et l'action qui va avec.",
+  "chapter": "1 - Guides/Massage professionnel/09 - Risques et contre-indications.md",
+  "before": "9.1 Pourquoi"
+ },
+ {
+  "name": "massage-09-embolie",
+  "type": "flow",
+  "title": "Pourquoi on ne masse pas une phlébite",
+  "items": [
+   {
+    "label": "Caillot",
+    "detail": "Formé dans le mollet"
+   },
+   {
+    "label": "Détaché",
+    "detail": "Par le massage"
+   },
+   {
+    "label": "Migration",
+    "detail": "Vers les poumons"
+   },
+   {
+    "label": "Embolie pulmonaire",
+    "detail": "Potentiellement mortelle"
+   }
+  ],
+  "alt": "Quatre étapes : caillot dans le mollet, détaché par le massage, migration vers les poumons, embolie pulmonaire.",
+  "caption": "La règle n'est pas arbitraire : elle évite une complication potentiellement mortelle.",
+  "chapter": "1 - Guides/Massage professionnel/09 - Risques et contre-indications.md",
+  "before": "9.2 Fréquence"
+ },
+ {
+  "name": "massage-10-pays",
+  "type": "layers",
+  "title": "Du très régulé au peu régulé",
+  "items": [
+   {
+    "label": "Allemagne",
+    "detail": "Pratique médicale, formation en heures imposée"
+   },
+   {
+    "label": "Canada",
+    "detail": "Quatre provinces réglementent, titre protégé"
+   },
+   {
+    "label": "Royaume-Uni",
+    "detail": "Aucune réglementation nationale"
+   },
+   {
+    "label": "Japon",
+    "detail": "Loisir, sans système formel"
+   }
+  ],
+  "note": "Le Québec n'a aucune règle provinciale ; l'ordre du Canada est une lecture du texte.",
+  "alt": "Quatre plaques empilées, de la plus régulée à la moins régulée : Allemagne, Canada, Royaume-Uni, Japon.",
+  "caption": "Le même métier est un acte médical ici et un loisir ailleurs.",
+  "chapter": "1 - Guides/Massage professionnel/10 - Orient et Occident.md",
+  "before": "10.1 Un même"
+ },
+ {
+  "name": "massage-10-traditions",
+  "type": "hub",
+  "title": "Reconnaissance des traditions orientales",
+  "center": "Reconnaissance des traditions",
+  "items": [
+   {
+    "label": "Nuad Thaï",
+    "detail": "UNESCO 2019, diplôme national"
+   },
+   {
+    "label": "Shiatsu et tuina",
+    "detail": "Fédérations, pas de statut médical"
+   },
+   {
+    "label": "Ayurveda",
+    "detail": "Reconnu en Inde, pas à l'international"
+   },
+   {
+    "label": "Lomi Lomi",
+    "detail": "Transmis de façon informelle"
+   }
+  ],
+  "alt": "Un centre, reconnaissance des traditions, relié à quatre : Nuad Thaï, shiatsu et tuina, ayurveda, Lomi Lomi.",
+  "caption": "Moins reconnue ne veut pas dire moins sérieuse : les trajectoires diffèrent.",
+  "chapter": "1 - Guides/Massage professionnel/10 - Orient et Occident.md",
+  "before": "10.2 Ayurveda"
+ },
+ {
+  "name": "massage-11-cadres",
+  "type": "fork",
+  "title": "Un toucher, trois registres",
+  "root": "Le toucher intime",
+  "items": [
+   {
+    "label": "Bien-être professionnel",
+    "detail": "Ne mélange jamais les deux registres"
+   },
+   {
+    "label": "Massage érotique",
+    "detail": "Catégorie à part, autre objectif"
+   },
+   {
+    "label": "Couple",
+    "detail": "Consentement continu, communication, rythme lent"
+   }
+  ],
+  "alt": "Un tronc se divise en trois branches : cadre professionnel bien-être, massage érotique, cadre de couple.",
+  "caption": "Le même toucher change de nature selon le cadre.",
+  "chapter": "1 - Guides/Massage professionnel/11 - Intimité de couple.md",
+  "before": "11.1 Ce que"
+ },
+ {
+  "name": "massage-11-couple",
+  "type": "hub",
+  "title": "Ce qui compte dans le couple",
+  "center": "Toucher en couple",
+  "items": [
+   {
+    "label": "Consentement continu",
+    "detail": "Réévaluable à chaque instant"
+   },
+   {
+    "label": "Communication directe",
+    "detail": "Demander plutôt que deviner"
+   },
+   {
+    "label": "Rythme lent",
+    "detail": "Sans objectif fixé à l'avance"
+   },
+   {
+    "label": "Environnement",
+    "detail": "Température, intimité, temps"
+   },
+   {
+    "label": "Sensibilité variable",
+    "detail": "Pas de carte universelle"
+   }
+  ],
+  "alt": "Un centre, toucher en couple, relié à cinq éléments : consentement continu, communication directe, rythme lent, environnement, sensibilité variable.",
+  "caption": "Pas une liste de gestes : cinq conditions à construire à deux.",
+  "chapter": "1 - Guides/Massage professionnel/11 - Intimité de couple.md",
+  "before": "11.2 Le toucher"
+ },
+ {
+  "name": "massage-12-hierarchie",
+  "type": "layers",
+  "title": "Sécurité, consentement, technique",
+  "items": [
+   {
+    "label": "Sécurité",
+    "detail": "Cadre et contre-indications : chapitres 1 et 9"
+   },
+   {
+    "label": "Consentement",
+    "detail": "Chapitre 20"
+   },
+   {
+    "label": "Technique",
+    "detail": "Les écoles de massage : chapitre 2"
+   }
+  ],
+  "alt": "Trois plaques du haut vers le bas : sécurité, consentement, technique.",
+  "caption": "Cette hiérarchie fixe l'ordre d'apprentissage.",
+  "chapter": "1 - Guides/Massage professionnel/12 - Pour aller plus loin.md",
+  "before": "12.2 Se former"
+ },
+ {
+  "name": "massage-12-retour",
+  "type": "hub",
+  "title": "Par où recommencer selon sa question",
+  "center": "Ma question",
+  "items": [
+   {
+    "label": "J'ai le trac",
+    "detail": "Chapitre 21"
+   },
+   {
+    "label": "Comprendre pourquoi",
+    "detail": "Chapitres 13 et 14"
+   },
+   {
+    "label": "En faire mon métier",
+    "detail": "Chapitres 16, 17 et 18"
+   },
+   {
+    "label": "Masser mon ou ma partenaire",
+    "detail": "Chapitres 1, 3, 11"
+   },
+   {
+    "label": "Un doute médical",
+    "detail": "Chapitre 9, et 8 si grossesse"
+   },
+   {
+    "label": "Situer ma pratique",
+    "detail": "Chapitres 2, 10 et 19"
+   }
+  ],
+  "alt": "Un centre, sa question, relié à six situations avec les chapitres à relire.",
+  "caption": "Un guide se relit par la question qu'on se pose.",
+  "chapter": "1 - Guides/Massage professionnel/12 - Pour aller plus loin.md",
+  "before": "12.5 Récapitulatif"
+ },
+ {
+  "name": "massage-13-vitesses",
+  "type": "fork",
+  "title": "Même pression, deux vitesses",
+  "root": "Une même pression",
+  "items": [
+   {
+    "label": "Lente et douce",
+    "detail": "Fibres C-tactiles, ocytocine"
+   },
+   {
+    "label": "Rapide ou brutale",
+    "detail": "Circuit de l'urgence"
+   }
+  ],
+  "alt": "Un tronc se divise en deux : toucher lent et doux, qui active les fibres C-tactiles, toucher rapide ou brutal, traité par un autre circuit.",
+  "caption": "Le système nerveux distingue les deux vitesses par des circuits différents.",
+  "chapter": "1 - Guides/Massage professionnel/13 - La neurobiologie du toucher.md",
+  "before": "13.1 Les fibres"
+ },
+ {
+  "name": "massage-13-ocytocine",
+  "type": "flow",
+  "title": "Du toucher lent à la douleur atténuée",
+  "items": [
+   {
+    "label": "Toucher lent",
+    "detail": "Perçu comme positif"
+   },
+   {
+    "label": "Fibres C-tactiles",
+    "detail": "Circuit dédié au toucher affectif"
+   },
+   {
+    "label": "Ocytocine",
+    "detail": "Du cerveau à la moelle épinière"
+   },
+   {
+    "label": "Douleur atténuée",
+    "detail": "Toucher plus agréable"
+   }
+  ],
+  "note": "Sans confiance ressentie, la chaîne ne se déclenche pas.",
+  "alt": "Quatre étapes : toucher lent et doux, fibres C-tactiles, libération d'ocytocine, douleur atténuée.",
+  "caption": "Un massage agréable et apaisant passe par un même système nerveux.",
+  "chapter": "1 - Guides/Massage professionnel/13 - La neurobiologie du toucher.md",
+  "before": "13.2 L"
+ },
+ {
+  "name": "massage-14-dossier",
+  "type": "hub",
+  "title": "Le dossier de preuves du massage",
+  "center": "Dossier de preuves",
+  "items": [
+   {
+    "label": "Fibromyalgie",
+    "detail": "Effet réel mais modeste"
+   },
+   {
+    "label": "Cancer",
+    "detail": "Confort, certitude très basse"
+   },
+   {
+    "label": "Prématuré",
+    "detail": "Bénéfices réels, preuve faible"
+   },
+   {
+    "label": "Fascia",
+    "detail": "Mécanisme encore débattu"
+   }
+  ],
+  "alt": "Un centre, dossier de preuves, relié à quatre dossiers : fibromyalgie, cancer, prématuré, fascia.",
+  "caption": "Aucun verdict n'est définitif : la preuve reste modeste ou faible.",
+  "chapter": "1 - Guides/Massage professionnel/14 - Ce que la recherche valide vraiment.md",
+  "before": "14.1 Fibromyalgie"
+ },
+ {
+  "name": "massage-14-vocabulaire",
+  "type": "fork",
+  "title": "Parler de son massage sans promettre",
+  "root": "Parler à un client",
+  "items": [
+   {
+    "label": "Probabilité",
+    "detail": "« peut aider à », « est associé à »"
+   },
+   {
+    "label": "Certitude",
+    "detail": "« soigne », « élimine »"
+   }
+  ],
+  "alt": "Un tronc se divise en deux : vocabulaire de probabilité à privilégier, formules absolues à éviter.",
+  "caption": "Le vocabulaire protège le client et la crédibilité du praticien.",
+  "chapter": "1 - Guides/Massage professionnel/14 - Ce que la recherche valide vraiment.md",
+  "before": "14.5 Ce que"
+ },
+ {
+  "name": "massage-15-venn",
+  "type": "venn",
+  "title": "Auto-massage et massage reçu",
+  "items": [
+   {
+    "label": "Auto-massage",
+    "detail": "Amplitude articulaire, récupération perçue"
+   },
+   {
+    "label": "Massage reçu",
+    "detail": "Lâcher-prise nerveux profond possible"
+   }
+  ],
+  "overlap": "Complémentaires entre deux séances",
+  "alt": "Deux ensembles : auto-massage et massage reçu, avec au centre leur complémentarité entre deux séances.",
+  "caption": "Deux pratiques complémentaires, pas concurrentes.",
+  "chapter": "1 - Guides/Massage professionnel/15 - Auto-massage ce qui est valide.md",
+  "before": "15.2 Les limites"
+ },
+ {
+  "name": "massage-15-frequence",
+  "type": "flow",
+  "title": "Un auto-massage raisonnable",
+  "items": [
+   {
+    "label": "30 à 60 secondes",
+    "detail": "Par passage sur une zone"
+   },
+   {
+    "label": "Répéter",
+    "detail": "Plutôt que prolonger"
+   },
+   {
+    "label": "Un jour d'écart",
+    "detail": "Pour une même zone, séance intense"
+   },
+   {
+    "label": "Douleur vive",
+    "detail": "Arrêter immédiatement"
+   }
+  ],
+  "alt": "Quatre étapes : 30 à 60 secondes par passage, répéter plutôt que prolonger, une journée d'écart par zone, arrêt en cas de douleur vive.",
+  "caption": "Stimuler le tissu sans l'irriter.",
+  "chapter": "1 - Guides/Massage professionnel/15 - Auto-massage ce qui est valide.md",
+  "before": "15.4 Fréquence"
+ },
+ {
+  "name": "massage-16-statuts",
+  "type": "fork",
+  "title": "Trois statuts en France",
+  "root": "Le massage en France",
+  "items": [
+   {
+    "label": "Thérapeutique",
+    "detail": "Réservé aux kinésithérapeutes"
+   },
+   {
+    "label": "Bien-être",
+    "detail": "Pas de diplôme, responsabilité civile"
+   },
+   {
+    "label": "Ligne rouge pénale",
+    "detail": "Tout contact destiné à satisfaire sexuellement"
+   }
+  ],
+  "note": "L'achat de service sexuel est pénalisé depuis la loi du 13 avril 2016.",
+  "alt": "Un tronc se divise en trois : thérapeutique réservé aux kinésithérapeutes, bien-être sans diplôme obligatoire, ligne rouge pénale.",
+  "caption": "Peu de lignes au sol, mais une ligne rouge à connaître.",
+  "chapter": "1 - Guides/Massage professionnel/16 - Statut legal du massage professionnel en France.md",
+  "before": "16.2 La ligne"
+ },
+ {
+  "name": "massage-16-responsabilite",
+  "type": "flow",
+  "title": "Sans diplôme, mais responsable",
+  "items": [
+   {
+    "label": "Dommage",
+    "detail": "Pression inadaptée ou contre-indication ignorée"
+   },
+   {
+    "label": "Responsabilité civile",
+    "detail": "Diplômé ou non"
+   },
+   {
+    "label": "Assurance",
+    "detail": "Non obligatoire, fortement conseillée"
+   }
+  ],
+  "alt": "Trois étapes : un dommage causé à un client, une responsabilité civile engagée, une assurance professionnelle conseillée.",
+  "caption": "L'absence de diplôme ne supprime pas la responsabilité.",
+  "chapter": "1 - Guides/Massage professionnel/16 - Statut legal du massage professionnel en France.md",
+  "before": "16.3 Ce que"
+ },
+ {
+  "name": "massage-17-fondations",
+  "type": "layers",
+  "title": "Des fondations avant les murs",
+  "items": [
+   {
+    "label": "Spécialisation",
+    "detail": "Généraliste ou niche"
+   },
+   {
+    "label": "Stratégie économique",
+    "detail": "Diversifier ses revenus"
+   },
+   {
+    "label": "Assurance",
+    "detail": "Non obligatoire, fortement conseillée"
+   },
+   {
+    "label": "Formation",
+    "detail": "Au moins 200 heures recommandées"
+   }
+  ],
+  "alt": "Quatre plaques du haut vers le bas : spécialisation, stratégie économique, assurance, formation.",
+  "caption": "Formation et assurance d'abord, même sans obligation légale.",
+  "chapter": "1 - Guides/Massage professionnel/17 - Devenir praticien.md",
+  "before": "17.1 Se former"
+ },
+ {
+  "name": "massage-17-niche",
+  "type": "venn",
+  "title": "Généraliste ou spécialiste",
+  "items": [
+   {
+    "label": "Généraliste",
+    "detail": "Flux plus large mais dispersé"
+   },
+   {
+    "label": "Spécialiste",
+    "detail": "Moins de volume, clientèle plus fidèle"
+   }
+  ],
+  "overlap": "Marché local, appétence, temps de formation",
+  "alt": "Deux ensembles, généraliste et spécialiste, avec au centre les critères communs du choix.",
+  "caption": "Pas de réponse universelle : le choix dépend du contexte.",
+  "chapter": "1 - Guides/Massage professionnel/17 - Devenir praticien.md",
+  "before": "17.5 La question"
+ },
+ {
+  "name": "massage-18-signaux",
+  "type": "hub",
+  "title": "Trois signaux d'alerte avant de réserver",
+  "center": "Avant de réserver",
+  "items": [
+   {
+    "label": "Insistance sur le physique",
+    "detail": "Plutôt que sur la formation"
+   },
+   {
+    "label": "Formation invérifiable",
+    "detail": "Aucune information vérifiable"
+   },
+   {
+    "label": "Prix anormalement bas",
+    "detail": "Souvent un manque de formation"
+   }
+  ],
+  "alt": "Un centre, avant de réserver, relié à trois signaux : insistance sur le physique, formation invérifiable, prix anormalement bas.",
+  "caption": "Trois signaux concrets pour lire l'étiquette.",
+  "chapter": "1 - Guides/Massage professionnel/18 - Reperer les derives d un secteur peu regule.md",
+  "before": "18.2 Les signaux"
+ },
+ {
+  "name": "massage-18-gravite",
+  "type": "fork",
+  "title": "Deux niveaux de dérive",
+  "root": "Une dérive constatée",
+  "items": [
+   {
+    "label": "Commerciale",
+    "detail": "Faux avis, promesses : SignalConso"
+   },
+   {
+    "label": "Pénale",
+    "detail": "Prestation sexuelle déguisée : forces de l'ordre"
+   }
+  ],
+  "alt": "Un tronc se divise en deux : dérive commerciale traitée par SignalConso, dérive pénale traitée par les forces de l'ordre.",
+  "caption": "Confondre les deux niveaux dessert le client comme le secteur.",
+  "chapter": "1 - Guides/Massage professionnel/18 - Reperer les derives d un secteur peu regule.md",
+  "before": "18.5 Ce qui"
+ },
+ {
+  "name": "massage-19-frise",
+  "type": "timeline",
+  "title": "Du massage antique à aujourd'hui",
+  "items": [
+   {
+    "label": "Vers 2700 av. J.-C.",
+    "detail": "Chine : médecine traditionnelle"
+   },
+   {
+    "label": "8e s. av. J.-C.",
+    "detail": "Athlètes grecs, avant les compétitions"
+   },
+   {
+    "label": "5e s. av. J.-C.",
+    "detail": "Hippocrate traite par la friction"
+   },
+   {
+    "label": "Vers 1600",
+    "detail": "Déclin en Occident"
+   },
+   {
+    "label": "19e siècle",
+    "detail": "Ling, base du massage suédois"
+   },
+   {
+    "label": "20e siècle",
+    "detail": "Crédibilité, médecine du sport"
+   }
+  ],
+  "alt": "Frise de six jalons : Chine vers 2700 avant notre ère, Grèce au 8e siècle av. J.-C., Hippocrate au 5e, déclin vers 1600, Ling au 19e siècle, médecine du sport au 20e.",
+  "caption": "Une pratique ancienne, presque disparue en Occident, redécouverte.",
+  "chapter": "1 - Guides/Massage professionnel/19 - Histoire et sociologie du massage.md",
+  "before": "19.1 Une pratique"
+ },
+ {
+  "name": "massage-19-pendule",
+  "type": "fork",
+  "title": "Le pendule du massage",
+  "root": "Le statut du massage",
+  "items": [
+   {
+    "label": "Soin médical",
+    "detail": "Hippocrate, Galien, médecine du sport"
+   },
+   {
+    "label": "Loisir de bien-être",
+    "detail": "Statut occidental récent"
+   }
+  ],
+  "alt": "Un tronc se divise en deux pôles : soin médical sérieux et loisir de bien-être.",
+  "caption": "Le massage n'a jamais fini d'osciller entre deux statuts.",
+  "chapter": "1 - Guides/Massage professionnel/19 - Histoire et sociologie du massage.md",
+  "before": "19.4 Ce que"
+ },
+ {
+  "name": "massage-20-poste",
+  "type": "cycle",
+  "title": "Le consentement se revérifie à chaque geste",
+  "center": "Consentement",
+  "items": [
+   {
+    "label": "Annoncer la zone"
+   },
+   {
+    "label": "Toucher"
+   },
+   {
+    "label": "Vérifier le ressenti"
+   },
+   {
+    "label": "Revérifier au geste suivant"
+   }
+  ],
+  "alt": "Cycle de quatre étapes : annoncer la zone, toucher, vérifier le ressenti, revérifier au geste suivant.",
+  "caption": "Rien ne se vérifie une fois pour toutes.",
+  "chapter": "1 - Guides/Massage professionnel/20 - Ethique professionnelle et consentement.md",
+  "before": "20.1 Le consentement"
+ },
+ {
+  "name": "massage-20-ambigu",
+  "type": "flow",
+  "title": "Face à une attente ambiguë",
+  "items": [
+   {
+    "label": "Nommer le cadre",
+    "detail": "Calmement, dès le premier signal"
+   },
+   {
+    "label": "Mettre fin",
+    "detail": "Si insistance, sans culpabilité"
+   },
+   {
+    "label": "Consigner",
+    "detail": "Par écrit, un incident significatif"
+   }
+  ],
+  "alt": "Trois étapes : nommer le cadre calmement, mettre fin à la séance en cas d'insistance, consigner l'incident.",
+  "caption": "Protéger son cadre est une composante du professionnalisme.",
+  "chapter": "1 - Guides/Massage professionnel/20 - Ethique professionnelle et consentement.md",
+  "before": "20.3 La charge"
+ },
+ {
+  "name": "massage-21-trac",
+  "type": "flow",
+  "title": "Comment le trac passe dans les mains",
+  "items": [
+   {
+    "label": "Nervosité",
+    "detail": "Du praticien débutant"
+   },
+   {
+    "label": "Corps tendu",
+    "detail": "Respiration retenue"
+   },
+   {
+    "label": "Perçu par le client",
+    "detail": "Sans le vouloir"
+   },
+   {
+    "label": "Stress transféré",
+    "detail": "Vers la personne massée"
+   }
+  ],
+  "alt": "Quatre étapes : nervosité du praticien, respiration retenue et muscles tendus, tension perçue par le client, stress transféré.",
+  "caption": "Se détendre soi-même fait partie du soin transmis.",
+  "chapter": "1 - Guides/Massage professionnel/21 - Accepter de faire son premier massage.md",
+  "before": "21.1 La nervosité"
+ },
+ {
+  "name": "massage-21-deux-nervosites",
+  "type": "venn",
+  "title": "Deux nervosités à rassurer",
+  "items": [
+   {
+    "label": "Nervosité de masser",
+    "detail": "Trac du praticien débutant"
+   },
+   {
+    "label": "Gêne d'être massé",
+    "detail": "Corps exposé, peur du jugement"
+   }
+  ],
+  "overlap": "Un cadre clair annoncé",
+  "alt": "Deux ensembles : la nervosité de masser et la gêne d'être massé, avec au centre un cadre clair qui rassure.",
+  "caption": "Une rencontre entre deux nervosités, rassurées par un cadre clair.",
+  "chapter": "1 - Guides/Massage professionnel/21 - Accepter de faire son premier massage.md",
+  "before": "21.3 La gêne"
+ }
+]

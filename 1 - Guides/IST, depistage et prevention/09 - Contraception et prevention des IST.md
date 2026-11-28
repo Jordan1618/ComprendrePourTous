@@ -18,6 +18,8 @@ Une méthode contraceptive répond à une question (éviter une grossesse), une 
 
 Imagine deux systèmes de sécurité distincts installés sur une même porte : un verrou qui empêche quelqu'un d'entrer (la grossesse), et un filtre qui empêche un microbe de passer (l'infection). Verrouiller la porte très solidement ne filtre rien du tout, ce sont deux mécanismes différents, et un seul des deux fait les deux à la fois.
 
+![Diagramme de Venn : les méthodes qui évitent la grossesse et celles qui protègent des IST ne se recoupent que pour le préservatif externe et interne.](<../../assets/schemas/ist-09-grossesse-ist.svg> "Une seule famille de méthodes fait les deux à la fois.")
+
 ### 9.2 Ce qui protège des deux : le préservatif, externe et interne
 
 Le préservatif externe (porté sur le pénis) et le préservatif interne (porté dans le vagin ou l'anus) sont, à ce jour, les seules méthodes qui offrent une protection réelle contre la grossesse **et** contre la transmission de la plupart des IST, y compris le VIH, quand ils sont utilisés correctement et systématiquement. [Les préservatifs masculins et féminins jouent un rôle central documenté à la fois dans la prévention des grossesses non désirées et dans celle des IST et du VIH](https://www.sciencedirect.com/science/article/abs/pii/S1521693419301774) (revue sur le rôle des préservatifs dans la prévention combinée grossesse/IST ; vérification du 13 août 2026). Cette protection reste partielle pour les infections qui se transmettent par simple contact cutané en dehors de la zone couverte (herpès, HPV, syphilis au stade du chancre, voir chapitre 1.3), mais elle reste, de loin, la plus large des méthodes disponibles.
@@ -35,6 +37,8 @@ Toutes les autres méthodes contraceptives, aussi efficaces soient-elles contre 
 La double protection consiste à combiner une méthode très efficace contre la grossesse (pilule, stérilet, implant) avec le préservatif pour la partie IST, plutôt que de choisir l'une ou l'autre. [Cette combinaison reste, en pratique, nettement moins utilisée qu'elle ne le devrait, y compris chez les couples qui en connaissent le principe, faute de discussion explicite avec un professionnel de santé sur les deux dimensions à la fois](https://pmc.ncbi.nlm.nih.gov/articles/PMC3320009/) (Sales et coll., *Infectious Diseases in Obstetrics and Gynecology*, 2012 ; vérification du 13 août 2026). Elle a le plus de sens dans deux situations précises : au tout début d'une relation, avant que les deux partenaires n'aient fait un dépistage complet, et dans les relations non exclusives, où le risque IST reste présent quelle que soit l'efficacité de la contraception choisie par ailleurs.
 
 **💑 Dans le couple** : la décision de passer d'une double protection à une contraception seule (sans préservatif) devrait toujours suivre, et non précéder, un dépistage des deux partenaires (voir chapitre 8.1), pas seulement se décider sur la base de la durée de la relation ou d'un sentiment de confiance.
+
+![Quatre étapes : passage à une contraception hormonale ou un stérilet, préservatif abandonné, aucun dépistage préalable, puis l'impression d'être protégé au sens large.](<../../assets/schemas/ist-09-couple-stable.svg> "Un raccourci mental entre protégé de la grossesse et protégé des IST.")
 
 ### 9.5 Le point aveugle le plus fréquent : le couple stable qui se croit "protégé"
 

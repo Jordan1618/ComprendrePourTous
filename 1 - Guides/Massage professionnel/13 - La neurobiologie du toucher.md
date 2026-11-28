@@ -12,11 +12,15 @@ licence: "CC BY 4.0"
 
 Pourquoi un massage lent apaise alors qu'une pression rapide ne produit pas le même effet, ce n'est pas une question de style, c'est une question de câblage nerveux précis.
 
+![Un tronc se divise en deux : toucher lent et doux, qui active les fibres C-tactiles, toucher rapide ou brutal, traité par un autre circuit.](<../../assets/schemas/massage-13-vitesses.svg> "Le système nerveux distingue les deux vitesses par des circuits différents.")
+
 ### 13.1 Les fibres C-tactiles, un circuit dédié au toucher affectif
 
 Il existe, dans la peau, une catégorie de fibres nerveuses spécifiquement réglée pour répondre à un toucher lent et doux plutôt qu'à n'importe quel contact. [La stimulation de ces fibres C-tactiles déclenche une libération d'ocytocine](https://e-space.mmu.ac.uk/618306/3/Walker%20et%20alCTs,OxytocinRevised_Manuscript%20(1).pdf), mais seulement lorsque le toucher est perçu comme distinctement positif (revue sur les fibres C-tactiles et la médiation de l'ocytocine ; vérification du 16 septembre 2026). Ce mécanisme explique pourquoi la même pression, appliquée vite ou lentement, ne produit pas le même effet ressenti : le système nerveux distingue littéralement les deux vitesses par des circuits différents.
 
 **Analogie utile.** Imagine deux lignes téléphoniques séparées, l'une pour les appels urgents (la douleur, la pression brutale), l'autre pour les appels de confiance (le contact lent, affectif) : la seconde ligne ne s'active que si l'appel est reçu comme sincère, pas seulement si le téléphone sonne.
+
+![Quatre étapes : toucher lent et doux, fibres C-tactiles, libération d'ocytocine, douleur atténuée.](<../../assets/schemas/massage-13-ocytocine.svg> "Un massage agréable et apaisant passe par un même système nerveux.")
 
 ### 13.2 L'ocytocine, du cerveau à la moelle épinière
 

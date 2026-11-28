@@ -34,6 +34,8 @@ Le point important est que **l'oscillation entre les deux est le mécanisme sain
 
 **Un deuil qui dure n'est pas nécessairement un deuil qui dysfonctionne.** La durée seule n'alerte pas : c'est l'absence totale d'évolution au-delà d'environ un an, avec une identification qui empêche tout mouvement vers la vie, qui distingue un deuil prolongé à prendre en charge d'un deuil simplement long.
 
+![Deux ensembles, perte et restauration, dont l'intersection est l'oscillation entre les deux.](<../../assets/schemas/pournous-10-double-processus.svg> "Alterner entre pleurer et s'activer est le mécanisme sain.")
+
 ### 10.3 Ce qui est normal et ce qui alerte
 
 **Normal, même si déroutant** : des vagues sans prévenir des mois plus tard ; le soulagement, notamment après une longue maladie, et la culpabilité qui l'accompagne ; la colère contre le défunt ; l'impression de « voir » ou d'entendre la personne dans les premiers temps ; une fatigue physique importante.
@@ -41,6 +43,8 @@ Le point important est que **l'oscillation entre les deux est le mécanisme sain
 **Ce qui justifie de consulter** : au-delà d'une durée prolongée — les repères cliniques évoquent plutôt un an — une douleur qui n'évolue pas du tout, une incapacité persistante à reprendre un fonctionnement, une identification qui empêche tout mouvement vers la vie. On parle alors de deuil prolongé, désormais reconnu comme un trouble à part entière, et qui bénéficie de prises en charge spécifiques.
 
 **Ce qui justifie d'appeler tout de suite** : des idées suicidaires. **3114**, gratuit, en permanence, ouvert aussi aux proches inquiets. [Le deuil prolongé, distinct d'un deuil normal par sa durée et son retentissement, est désormais reconnu comme un trouble à part entière](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2711304/) (Prigerson et al., « Prolonged Grief Disorder: psychometric validation of criteria », *PLOS Medicine*, 2009 ; vérification du 7 août 2026).
+
+![Une racine, trois branches : normal, justifie de consulter, appeler tout de suite.](<../../assets/schemas/pournous-10-alerte.svg> "Le 3114 est gratuit, ouvert en permanence, y compris aux proches inquiets.")
 
 ### 10.4 Deux personnes ne suivent pas la même marée
 

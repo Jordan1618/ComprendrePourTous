@@ -29,11 +29,15 @@ Un feu de signalisation ne demande jamais au conducteur de deviner s'il doit s'a
 
 **Le réflexe numéro un** : dans le doute, on masse plus léger, jamais plus fort, comme on ralentit à l'approche d'un feu orange plutôt que d'accélérer pour le passer. Un massage trop doux ne fait jamais de mal. Un massage trop fort sur la mauvaise zone peut créer un vrai problème (aggravation d'une inflammation, déclenchement d'une douleur nerveuse, etc.).
 
+![Un tronc se divise en trois niveaux de risque : élevé, modéré, variable, chacun avec sa conduite à tenir.](<../../assets/schemas/massage-09-feu.svg> "Chaque couleur encode un niveau de risque et l'action qui va avec.")
+
 ### 9.1 Pourquoi ce tableau plutôt qu'une liste vague de "précautions"
 
 Ce tableau n'est pas une formalité administrative : chaque ligne correspond à un mécanisme physiologique précis qui explique pourquoi la contre-indication existe, pas seulement qu'elle existe, exactement comme un feu rouge n'est jamais arbitraire mais encode un carrefour réellement dangereux. La phlébite, par exemple, n'est pas contre-indiquée par prudence excessive : masser un mollet où un caillot s'est formé risque, mécaniquement, de le détacher et de le faire migrer vers les poumons, une complication potentiellement mortelle appelée embolie pulmonaire. Ce n'est pas un risque théorique lointain, c'est la raison concrète, jamais expliquée aux clients dans le détail, derrière une règle qui peut sinon sembler arbitraire.
 
 De la même façon, le diabète avancé n'est pas listé par précaution générique : une neuropathie diabétique peut réduire la sensibilité d'une zone au point que la personne ne ressente pas une pression excessive en train de créer une lésion tissulaire, ce qui inverse le principe de base du massage sûr (la douleur ressentie comme signal d'alerte fiable) précisément dans les cas où ce signal ferait le plus défaut.
+
+![Quatre étapes : caillot dans le mollet, détaché par le massage, migration vers les poumons, embolie pulmonaire.](<../../assets/schemas/massage-09-embolie.svg> "La règle n'est pas arbitraire : elle évite une complication potentiellement mortelle.")
 
 ### 9.2 Fréquence réelle des effets indésirables : rassurer sans minimiser
 

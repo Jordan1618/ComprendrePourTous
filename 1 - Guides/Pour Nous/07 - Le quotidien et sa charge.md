@@ -36,6 +36,8 @@ Un couple peut avoir une répartition parfaitement égale des **tâches** et une
 
 **Déléguer une tâche n'est pas déléguer un domaine.** « Dis-moi ce que je dois faire » laisse la charge d'y penser intacte chez celui qui demande d'être guidé. Seul le transfert d'un domaine entier, avec la responsabilité d'y penser, déleste réellement, ce que détaille la méthode de la section suivante.
 
+![Trois plaques : les tâches, la charge mentale, la charge émotionnelle.](<../../assets/schemas/pournous-07-trois-charges.svg> "Un partage égal des tâches peut cacher un déséquilibre des deux autres.")
+
 ### 7.3 Ce qui la rend invisible
 
 Trois mécanismes qui n'ont rien à voir avec la mauvaise volonté.
@@ -57,6 +59,8 @@ C'est concret, ça prend une heure, et c'est le seul exercice qui déplace vraim
 **Étape 3.** Redistribuer par **domaines entiers**, pas par tâches. « Tu prends tout ce qui concerne la voiture » signifie : y penser, le prévoir, le faire, en assumer les conséquences. C'est la seule redistribution qui déleste réellement.
 
 **Étape 4.** Accepter le standard de celui qui prend le domaine. C'est la condition de réussite la plus difficile, et sans elle rien ne tient : reprendre derrière l'autre annule le transfert. [Rendre explicite la répartition par un inventoire écrit est une recommandation directement issue des travaux sur le travail cognitif domestique](https://journals.sagepub.com/doi/10.1177/0003122419859007) (Daminger, « The Cognitive Dimension of Household Labor », *American Sociological Review*, 2019 ; vérification du 7 août 2026).
+
+![Frise en quatre étapes : lister, séparer qui fait et qui y pense, redistribuer par domaines, accepter le standard.](<../../assets/schemas/pournous-07-inventaire.svg> "Une heure de travail écrit, le seul exercice qui déplace vraiment la charge.")
 
 ### 7.5 Ce qui use sans conflit
 

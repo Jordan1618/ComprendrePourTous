@@ -27,6 +27,8 @@ Un peintre qui maîtrise parfaitement son geste produit quand même une toile ra
 - [À proscrire pendant la grossesse sans avis d'un professionnel formé en aromathérapie prénatale](https://pubmed.ncbi.nlm.nih.gov/9439282/) (beaucoup d'huiles essentielles sont contre-indiquées, notamment celles à cétones ou emménagogues ; Tiran, *Complementary Therapies in Nursing and Midwifery*, 1996 ; vérification du 8 août 2026).
 - Vérifier systématiquement les allergies avant emploi.
 
+![Un centre, choisir son huile, relié à cinq options : amande douce, jojoba, pépins de raisin, coco fractionnée, mélange amande et jojoba.](<../../assets/schemas/massage-04-huiles.svg> "Pas d'huile universelle : le bon choix suit la peau et l'objectif.")
+
 ### 4.2 Pourquoi le choix de l'huile n'est jamais anodin
 
 Le chapitre 4.1 a posé un comparatif pratique. Il vaut la peine d'expliquer pourquoi ces différences de texture, comme deux peintures de viscosité différente, ne sont pas qu'une question de préférence esthétique. [L'huile de jojoba est en réalité un ester de cire, ce qui explique sa proximité avec le sébum naturel de la peau](https://www.healthline.com/health/carrier-oil) : non grasse et légère, elle s'absorbe facilement sans obstruer les pores (guide sur les huiles végétales de massage ; vérification du 16 septembre 2026). [L'huile d'amande douce, à l'inverse, reste l'une des huiles les plus riches](https://www.healthline.com/health/carrier-oil), ses molécules plus grandes restant plus longtemps en surface de la peau, ce qui verrouille physiquement l'hydratation, un avantage réel pour un massage long mais un inconvénient pour une peau déjà grasse.
@@ -40,6 +42,8 @@ Le chapitre 4.1 a posé un comparatif pratique. Il vaut la peine d'expliquer pou
 ### 4.3 Les pierres chaudes, un outil à manier avec rigueur thermique
 
 - **Pierres chaudes** (basalte, volcaniques) : chauffées à 45-55°C, jamais posées directement sans test sur l'avant-bras du praticien d'abord. Contre-indiqué en cas de troubles de la sensibilité (diabète avancé) ou de problèmes circulatoires. [Le basalte retient exceptionnellement bien la chaleur du fait de sa teneur élevée en fer, ce qui en fait la norme de référence dans cette pratique](https://www.spatheory.com/spa-theory-wellness-beauty-blog/hot-stone-massage/) (guide sur le massage aux pierres chaudes ; vérification du 16 septembre 2026). Le chapitre 2.4 détaille le mécanisme physiologique complet de la thermothérapie qui justifie cette pratique.
+
+![Quatre étapes : dépression sous la ventouse, rupture de petits capillaires, marque circulaire indolore, disparition en trois à dix jours.](<../../assets/schemas/massage-04-cupping.svg> "Expliquer la marque avant la séance évite qu'on la prenne pour une blessure.")
 
 ### 4.4 Les ventouses (cupping) : comprendre la marque avant de l'annoncer
 

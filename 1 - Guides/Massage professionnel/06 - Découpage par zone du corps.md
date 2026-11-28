@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Une carte topographique ne trace jamais un seul type de relief : elle distingue la plaine, la falaise, le marécage, parce que chacun demande un mode de déplacement différent, à pied, en cordée ou en barque. Le corps se découpe de la même façon en zones de relief distinct, chacune avec ses techniques, ses précautions et sa carte propre. Pour chaque zone : techniques adaptées, précautions générales, et notes spécifiques homme/femme/grossesse quand c'est pertinent.
 
+![Un centre, le corps par zones, relié à six zones : dos, nuque et épaules, bras et mains, jambes et pieds, visage, abdomen, chacune avec sa précaution.](<../../assets/schemas/massage-06-zones.svg> "Chaque zone a son relief et sa règle de prudence.")
+
 ### 6.1 Le dos
 - **Techniques** : effleurage large en éventail, pétrissage des trapèzes et lombaires, friction le long de la colonne (jamais directement **sur** les vertèbres, toujours de part et d'autre), tapotements en fin de séquence.
 - **Précaution générale** : ne jamais appuyer directement sur la colonne vertébrale ni sur les côtes flottantes avec une pression forte.
@@ -27,6 +29,8 @@ Une carte topographique ne trace jamais un seul type de relief : elle distingue 
 - **Techniques** : effleurage du poignet vers l'épaule (sens veineux), pétrissage de l'avant-bras, pressions des paumes et mobilisation douce des doigts.
 - **Précaution** : éviter la face interne du coude (zone vasculaire sensible) en pression forte.
 - Zone souvent négligée alors qu'elle est très riche en terminaisons nerveuses (mains), excellente pour une détente rapide et un contact rassurant, [la main figure parmi les zones du corps à plus forte densité de récepteurs tactiles et à plus grande représentation corticale](https://academic.oup.com/brain/article-abstract/60/4/389/332082) (Penfield & Boldrey, *Brain*, 1937 ; vérification du 8 août 2026).
+
+![Quatre étapes : douleur d'un seul côté, chaleur et rougeur du mollet, arrêt du massage, orientation vers un médecin.](<../../assets/schemas/massage-06-phlebite.svg> "Face à ces signes, on ne masse pas pour voir.")
 
 ### 6.4 Jambes et pieds
 - **Techniques** : effleurage toujours du pied vers la cuisse (retour veineux), pétrissage des mollets, réflexologie plantaire sur la voûte.

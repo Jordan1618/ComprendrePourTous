@@ -22,6 +22,8 @@ Ce décalage n'est pas propre aux partenaires : il touche aussi, parfois, la per
 
 🗣️ **Témoignage réel.** [Une médecin parisienne de 48 ans, séropositive depuis 23 ans, mère d'une fille de 20 ans elle-même séronégative, témoigne : "je n'ai plus peur mais je me méfie", et décrit continuer à cacher sa séropositivité, en choisissant avec soin à qui elle en parle. Ce qui l'épuise, dit-elle, "c'est l'énergie déployée au quotidien pour cacher, pour ne pas révéler que je vis avec le VIH depuis si longtemps". Dans son propre cabinet, elle entend des patients tenir des propos dévalorisants sur le VIH sans jamais réagir, convaincue qu'une révélation ferait fuir sa patientèle](https://www.aides.org/actualite/medecin-et-seropositive-je-nai-plus-peur-mais-je-me-mefie-2018-disance-vih) (témoignage recueilli par AIDES à l'occasion de la Journée de la Disance ; vérification du 16 septembre 2026). Ce témoignage, venant d'une professionnelle de santé qui connaît la science mieux que quiconque, illustre à quel point le savoir médical et le poids social de la stigmatisation restent deux choses distinctes : elle sait qu'elle ne transmet rien, et continue malgré tout de se taire.
 
+![Trois niveaux du plus au moins informé : personnes séropositives, hommes ayant des rapports avec des hommes et professionnels de santé, population générale.](<../../assets/schemas/ist-14-connaissance-uu.svg> "La connaissance d'U=U varie selon le public.")
+
 ### 14.2 L'herpès génital : une gestion à vie, pas une urgence permanente
 
 Le chapitre 4 a déjà posé les bases médicales de l'herpès génital. Ce qui manque souvent, c'est la dimension du quotidien sur plusieurs années : la fréquence des poussées tend à diminuer avec le temps chez la majorité des personnes, l'anxiété initiale liée au diagnostic s'atténue généralement à mesure que la personne apprend à reconnaître les signes avant-coureurs d'une poussée (picotement, sensibilité localisée) et à s'organiser en conséquence, plutôt que de vivre dans l'appréhension continue d'un épisode imprévisible.
@@ -34,6 +36,8 @@ Ce témoignage résume, à lui seul, la tension centrale de ce chapitre : trente
 - Tenir, les premiers mois, un carnet des poussées (déclencheurs possibles : stress, fatigue, exposition solaire, règles) pour repérer ses propres facteurs plutôt que de subir l'imprévisibilité.
 - Traitez un diagnostic d'herpès comme une donnée médicale, jamais comme un jugement sur l'hygiène ou le comportement passé : le virus est extrêmement répandu, silencieux dans la majorité des cas, et son acquisition ne dit rien du nombre de partenaires ni de la prudence de la personne.
 - Chercher un groupe de pairs (associations comme PVSQ) en cas de besoin : Rose décrit ce soutien entre personnes concernées comme un espace libérateur, différent de ce qu'un cercle proche non concerné peut offrir.
+
+![Schéma en trois branches autour de la divulgation du statut VIH : ce qui freine, la non-divulgation, la divulgation dans un contexte sécurisant.](<../../assets/schemas/ist-14-divulgation.svg> "Le nœud du problème est la stigmatisation, pas la divulgation.")
 
 ### 14.3 Le poids psychologique de la non-divulgation
 

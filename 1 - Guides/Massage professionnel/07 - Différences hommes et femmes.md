@@ -16,6 +16,8 @@ Il faut être prudent avec les généralités ici, la variabilité individuelle 
 
 [La masse musculaire squelettique est en moyenne plus élevée chez l'homme](https://journals.physiology.org/doi/full/10.1152/jappl.2000.89.1.81) (Janssen et coll., *Journal of Applied Physiology*, 2000 ; vérification du 8 août 2026), ce qui permet souvent, pas systématiquement, une pression de départ un peu plus soutenue sans gêne. Cette même étude documente aussi que la masse musculaire décline avec l'âge chez les deux sexes, ce qui signifie qu'un repère pertinent à 25 ans ne l'est plus forcément à 70, indépendamment du sexe de la personne : l'âge reste, à masse musculaire égale, un facteur au moins aussi déterminant que le sexe pour calibrer une pression de départ.
 
+![Diagramme en barres : sur douze points de pression testés, cinq montrent des seuils plus élevés chez les hommes, sept ne montrent aucune différence.](<../../assets/schemas/massage-07-seuils.svg> "Une moyenne statistique ne prédit jamais la tolérance d'une personne.")
+
 ### 7.2 Sensibilité à la douleur : ce que dit vraiment la recherche, contre l'idée reçue de "pas de différence"
 
 Contrairement à une idée répandue selon laquelle la sensibilité à la pression ne serait pas liée au sexe, la recherche disponible montre l'inverse, avec un niveau de preuve solide. [Les femmes présentent en moyenne une sensibilité à la douleur plus élevée que les hommes, avec des seuils de douleur à la pression mécanique plus bas, un résultat parmi les plus reproduits de la littérature psychophysique](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690315/) (revue sur les différences de sexe dans la douleur, détaillée au chapitre 6.8 ; vérification du 16 septembre 2026). Ce n'est donc pas une règle à ignorer, mais une règle à manier avec la nuance qui s'impose : elle décrit une moyenne de population, pas une prédiction individuelle fiable.
@@ -42,6 +44,8 @@ Un point mérite d'être clarifié, tant la confusion reste fréquente : les dif
 ### 7.4 bis Ce que le chapitre 21 ajoute à ce tableau
 
 Ce chapitre s'est concentré sur les différences physiologiques mesurables entre les sexes. Le chapitre 21.2 aborde un angle complémentaire, de nature sociale plutôt que physiologique : la façon dont le sexe du praticien lui-même, et non celui du client, influence la perception de la séance, avec des données concrètes sur les taux de refus client selon le sexe du praticien. Les deux chapitres se complètent sans se recouper : l'un porte sur le corps massé, l'autre sur le corps qui masse.
+
+![Deux ensembles qui se recoupent : les repères statistiques et la personne sur la table, avec au centre l'ajustement en temps réel.](<../../assets/schemas/massage-07-venn.svg> "Connaître les moyennes sans jamais remplacer l'écoute.")
 
 ### 7.5 Pourquoi ce chapitre existe malgré le risque de généralisation
 

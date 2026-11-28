@@ -12,11 +12,15 @@ licence: "CC BY 4.0"
 
 Une cellule vivante ne survit pas en s'isolant totalement de son environnement : elle s'entoure d'une membrane semi-perméable, qui laisse entrer ce qui la nourrit et tente de filtrer ce qui l'empoisonne, sans jamais pouvoir tout contrôler parfaitement. Un couple fonctionne sur ce même principe : il ne vit jamais en vase clos, et sa propre membrane, plus ou moins bien réglée, laisse passer les réseaux sociaux, la belle-famille, les amitiés, le travail à la maison, chacun pouvant nourrir la relation ou l'user selon ce qui traverse le filtre.
 
+![Cinq satellites autour du couple : réseaux sociaux, belle-famille, voyages, amitiés, télétravail.](<../../assets/schemas/pournous-21-membrane.svg> "La membrane se règle à deux, à chaque étape de la vie.")
+
 ### 21.1 Les réseaux sociaux : ce qui passe la membrane sans qu'on le veuille
 
 Le guide [Réseaux sociaux](<../Reseaux sociaux/README.md>) traite en détail les mécanismes généraux de ces plateformes ; ce chapitre se concentre sur leur effet spécifique au sein du couple. Une étude portant sur des adultes de 18 à 46 ans a mesuré le lien entre l'usage actif de plateformes comme Twitter et Instagram et la satisfaction relationnelle. [Elle a trouvé qu'un usage actif de ces réseaux est négativement associé à la satisfaction relationnelle, un lien qui passe par le stress relationnel que cet usage génère plutôt que par un effet direct](https://digitalcommons.lindenwood.edu/cgi/viewcontent.cgi?article=1026&context=psych_journals) (« How Social Media is Perceived to Affect Romantic Relationships », *Lindenwood University* ; vérification du 28 septembre 2026). Un résultat plus récent distingue deux mécanismes qu'on confond souvent, la surveillance et la jalousie. [Consulter les publications, la liste d'amis et les mentions « j'aime » d'un partenaire, la surveillance électronique proprement dite, n'est pas directement liée à une satisfaction relationnelle plus faible ; le facteur réellement corrosif est la jalousie que suscite le contenu publié par le partenaire, pas le fait de l'avoir consulté](https://phys.org/news/2025-12-jealousy-fueled-social-media-erode.html) (« Jealousy fueled by social media can erode young couples' satisfaction with their relationships over time », *Phys.org* ; vérification du 28 septembre 2026).
 
 Le mécanisme de comparaison sociale, déjà documenté ailleurs dans ce dépôt, joue ici un rôle central : les gens publient une façade de leur vie idéalisée, et à force d'observer constamment celle des autres, on commence à s'y comparer et à se sentir moins bien par rapport à sa propre vie, une pression à se conformer à des attentes irréalistes qui finit par abaisser la satisfaction dans sa propre relation, indépendamment de ce qui s'y passe réellement.
+
+![Trois étapes : contenu publié par le partenaire, jalousie, satisfaction plus faible.](<../../assets/schemas/pournous-21-jalousie.svg> "Le facteur corrosif est la jalousie, pas la consultation.")
 
 ### 21.2 La belle-famille : un flux qui nourrit ou empoisonne selon son dosage
 

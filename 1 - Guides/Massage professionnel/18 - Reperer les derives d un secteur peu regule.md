@@ -16,6 +16,8 @@ Un marché sans étiquetage obligatoire n'est jamais un marché sans faux produi
 
 [Une pratique commerciale est considérée comme trompeuse dès lors qu'elle contient des éléments faux, ou omet une information essentielle pour pousser un consommateur à acheter, ce qui inclut afficher de fausses promotions, utiliser de faux avis clients, créer une fausse urgence, ou imiter une marque ou un label reconnu](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/pratiques-commerciales-trompeuses-les-cles-pour-les-reconnaitre-et-sen-premunir) (DGCCRF, fiche pratique sur les pratiques commerciales trompeuses ; vérification du 16 septembre 2026). Dans le secteur du bien-être, ça se traduit concrètement par : des faux avis clients accumulés artificiellement, des labels de "certification" sans reconnaissance réelle, ou des promesses de résultats médicaux qu'un massage bien-être ne peut légalement pas garantir.
 
+![Un centre, avant de réserver, relié à trois signaux : insistance sur le physique, formation invérifiable, prix anormalement bas.](<../../assets/schemas/massage-18-signaux.svg> "Trois signaux concrets pour lire l'étiquette.")
+
 ### 18.2 Les signaux qui doivent alerter, côté client
 
 Trois signaux concrets méritent une vigilance particulière avant de réserver une séance : une insistance sur les critères physiques du praticien plutôt que sur sa formation ou son expérience, une absence totale d'information vérifiable sur la formation suivie, et un prix anormalement bas par rapport au marché local, souvent révélateur d'un manque de formation réelle plutôt que d'une bonne affaire. Le chapitre 16.2 a détaillé un cas spécifique de dérive, la prostitution déguisée en massage tantrique : les mêmes signaux d'alerte (insistance sur le physique, absence de cadre professionnel clair) s'y retrouvent.
@@ -37,6 +39,8 @@ Le secteur du bien-être se prête particulièrement bien à la manipulation des
 **Bons réflexes.**
 - Interrogez un profil d'avis trop uniformément excellent, sans aucune critique même mineure : c'est un signal souvent associé à des avis achetés ou incités plutôt que spontanés, la même logique qu'une étiquette trop parfaite pour être honnête.
 - Croisez les avis d'une plateforme avec ceux d'une autre plutôt que de vous fier à une seule source, les pratiques de manipulation ciblant généralement une plateforme à la fois plutôt que toutes simultanément.
+
+![Un tronc se divise en deux : dérive commerciale traitée par SignalConso, dérive pénale traitée par les forces de l'ordre.](<../../assets/schemas/massage-18-gravite.svg> "Confondre les deux niveaux dessert le client comme le secteur.")
 
 ### 18.5 Ce qui distingue une dérive commerciale d'une dérive plus grave
 
