@@ -32,6 +32,8 @@ Pourquoi cette étude éclaire-t-elle ? Parce qu'elle montre que la rupture lent
 
 Plus en amont, Argyle et Henderson, déjà cités au chapitre précédent, rattachent la dissolution des amitiés au non-respect de certaines règles. Ce n'est pas toujours un événement : c'est souvent l'accumulation d'écarts, jamais discutés, jusqu'à ce que le coût soit supérieur au bénéfice.
 
+![Flux : voir l'autre moins souvent, répondre plus froidement, espacer les contacts, le lien s'éteint.](<../../assets/schemas/amitie-19-fin-graduelle.svg> "La stratégie la plus fréquente est la fin graduelle (Apostolou).")
+
 ### 19.3 Le ghosting : disparaître sans dire pourquoi
 
 **Le ghosting consiste à couper un lien sans l'annoncer ni l'expliquer, en cessant de répondre.** Dans le vocabulaire de l'étude d'Apostolou, c'est un cas de fin immédiate : la porte n'est pas fermée, elle est tout simplement devenue un mur. Les recherches rigoureuses sur ce sujet portent surtout sur les relations amoureuses. Pour l'amitié, ce qui a été retrouvé se limite à l'étude d'Apostolou et à quelques travaux plus petits.
@@ -49,6 +51,8 @@ Qu'est-ce qui aide à pardonner ? Des chercheurs ont rassemblé des études d'in
 Pour une amitié, la distinction entre pardon et réparation est précieuse : on peut pardonner à quelqu'un qu'on ne fréquentera plus. À l'inverse, vouloir réparer sans pardonner donne des relations de façade. Une porte qu'on rouvre l'est rarement à l'identique : il y a généralement un nouveau mode d'emploi, plus prudent.
 
 > ⚖️ **Nuance.** « Toxique » n'est pas « difficile » : le mot est devenu une étiquette commode qui sert aussi à nommer un ami qui nous a simplement déçu ou dont la vie a pris un autre chemin. Le confondre avec un défaut passager conduit à jeter des amitiés qui auraient tenu, ou à excuser des comportements qui font du mal. Une amitié nocive n'est pas toujours la faute d'un seul : certaines amitiés se dégradent parce que deux personnes ne vont plus ensemble, sans méchant. Une rupture n'est pas un échec : certaines amitiés ont rempli leur rôle pour une période de vie. Le ghosting n'est pas toujours de la cruauté : il vient parfois de la peur du conflit ou du danger (une relation où dire non est impossible), et ne se juge pas de la même manière. Enfin, une amitié où l'on se sent en danger, humilié ou contrôlé relève d'une autre catégorie que la simple amitié ambivalente : c'est une situation où l'on peut demander l'aide d'un professionnel. Les études citées portent sur des échantillons limités, majoritairement occidentaux et jeunes ; elles décrivent des tendances, jamais ce qui arrivera dans une amitié donnée.
+
+![Diagramme de Venn : le pardon est un renoncement au ressentiment, la réparation suppose que l'autre change ; leur croisement est une relation rouverte avec un nouveau mode d'emploi.](<../../assets/schemas/amitie-19-pardon-reparation.svg> "On peut pardonner à quelqu'un qu'on ne fréquentera plus.")
 
 ### 19.5 Retourner l'image : une porte fermée dit quelque chose du couloir
 

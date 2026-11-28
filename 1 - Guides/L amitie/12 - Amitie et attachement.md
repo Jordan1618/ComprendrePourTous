@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un ami ne répond pas à votre message pendant deux jours. Trois personnes, trois lectures. La première pense : « Il est débordé, il répondra. » La deuxième pense : « J'ai dû dire quelque chose de travers, il s'éloigne. » La troisième pense : « Tant mieux, j'avais besoin d'air. » Rien n'a changé dans le message, ni dans le silence : ce qui change, c'est la paire de **lunettes** à travers laquelle chacune lit la situation. Ce chapitre filera cette image : le style d'attachement est une paire de lunettes teintées, ajustée dans l'enfance, qu'on garde sur le nez sans s'en apercevoir. Il se demande ce que ces lunettes font à nos amitiés, d'où elles viennent, et si l'on peut en changer les verres.
 
+![Deux branches : l'anxiété, peur de l'abandon, pousse à donner davantage mais à demander moins ; l'évitement réduit l'investissement et touche aussi l'ami.](<../../assets/schemas/amitie-12-axes.svg> "Les lunettes se révèlent aux frictions : un message sans réponse, un désaccord.")
+
 ### 12.1 Ce qu'est un style d'attachement chez l'adulte
 
 **Le style d'attachement est la façon habituelle dont une personne vit la proximité et la séparation dans une relation proche : à quel point elle redoute d'être abandonnée, et à quel point la proximité l'inquiète.** Ces deux questions forment les deux axes sur lesquels on le mesure, appelés **anxiété** et **évitement** ; la notion est détaillée dans [Style d'attachement](<../../2 - Notions/Style d'attachement.md>) et, côté couple, dans [Les styles d'attachement](<../La rencontre/02 - Les styles d attachement.md>).
@@ -51,6 +53,8 @@ Le sujet est cependant débattu. Une analyse de 504 entretiens d'attachement par
 ⚖️ **Nuance : « attachement » n'est ni « dépendance » ni « diagnostic »**
 
 Dans le langage courant, « attachement » signifie « affection » ; en psychologie, il désigne une façon de gérer la proximité et le stress dans une relation. Confondre les deux conduit à croire qu'« être attaché à ses amis » est un signe de style sûr, alors que le style d'attachement ne mesure pas l'intensité d'une affection mais la manière de réagir à la proximité et à la séparation. Un style d'attachement n'est pas non plus un type de personnalité fixe : il se déplace avec la relation, le moment de vie et le travail fait sur soi. Il n'est pas un diagnostic, et surtout pas une excuse : il explique un comportement, il ne l'autorise pas, et traiter un ami d'« évitant » ou d'« anxieux » pour clore une discussion revient à utiliser un outil de lecture comme une étiquette. Il n'est enfin pas une compatibilité : deux amis à lunettes sûres peuvent ne pas s'entendre. Les études citées ici portent sur des échantillons jeunes, souvent féminins, avec des questionnaires qui distinguent mieux les insécures que les sûrs, et ne tranchent pas la causalité ; elles disent ce qui arrive en moyenne, pas ce qui arrivera dans votre amitié.
+
+![Diagramme en barres : environ 40 pour cent des parents à sécurité acquise dépassent le seuil clinique de symptômes dépressifs, 30 pour cent des insécures, environ 10 pour cent des parents à sécurité continue.](<../../assets/schemas/amitie-12-securite-acquise.svg> "Les verres ont changé, mais la monture garde quelques rayures.")
 
 ### 12.5 Ce qu'on fait avec ses lunettes
 

@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Pourquoi avoir des amis, alors que la vie serait plus simple sans les agendas à synchroniser, les anniversaires à ne pas oublier et les silences à réparer ? La réponse courte tient dans une image : **l'amitié fonctionne comme un compte de dépôts**. Chaque heure passée ensemble, chaque service rendu, chaque confidence est un dépôt. Le compte rapporte des intérêts (du réconfort, de l'aide, de la sécurité) et il se vide si personne n'y met rien. Ce chapitre examine la mécanique de ce compte : pourquoi l'évolution l'a favorisé, comment le cerveau en fait quelque chose d'agréable plutôt qu'une corvée, et ce que la science peut dire (et ne peut pas dire) des hormones et des molécules qu'on associe à ce lien.
 
+![Boucle en quatre étapes : on donne, l'autre s'en souvient, il rend plus tard, le lien se renforce.](<../../assets/schemas/amitie-02-reciprocite.svg> "Chez la chauve-souris vampire, l'aide reçue prédit mieux les dons que la parenté ou le harcèlement.")
+
 Une précaution d'entrée, parce que le sujet attire les raccourcis. Les études citées plus bas portent sur des babouins, des chauves-souris, des singes, et pour les expériences d'imagerie cérébrale sur de petits groupes de volontaires. Elles éclairent un mécanisme probable, elles ne prouvent pas que votre meilleure amie est « une dose d'endorphines ». Chaque étude sera décrite avec ce qu'elle a fait, ce qu'elle a trouvé, et ce qu'on ne peut pas en tirer.
 
 ### 2.1 Un lien, c'est d'abord un avantage de survie
@@ -43,6 +45,8 @@ Chez l'humain, le toilettage est remplacé en grande partie par des gestes plus 
 La seconde étude a cherché à voir directement les opioïdes. Manninen et ses collègues ont utilisé la tomographie par émission de positons, avec un traceur qui se fixe sur les récepteurs opioïdes, chez 12 hommes en bonne santé. Chaque volontaire a passé deux scans, l'un après avoir regardé pendant 30 minutes des extraits comiques avec deux amis proches dans une pièce privée, l'autre après une condition neutre. Les auteurs ont constaté que [le rire social déclenche une libération d'opioïdes endogènes dans le thalamus, le noyau caudé et l'insula antérieure](https://pubmed.ncbi.nlm.nih.gov/28536272/) (Manninen et coll., « Journal of Neuroscience », 2017). Une expérience complémentaire, sur le seuil de douleur, montrait un effet chez les hommes comme chez les femmes. C'est la preuve directe la plus nette chez l'humain, mais elle repose sur 12 personnes, toutes des hommes, et les auteurs formulent le lien avec l'attachement comme une interprétation possible.
 
 Voilà ce qu'on peut dire : le contact chaleureux entre proches, notamment le rire, active un système de récompense qui ressemble à celui des opioïdes, ce qui a probablement pour effet de renforcer l'envie de se revoir. Ce qu'on ne peut pas dire : que l'amitié « est » cette molécule, ni qu'on puisse la fabriquer en prenant quoi que ce soit.
+
+![Trois étapes : le toilettage entre singes, trop long pour de grands groupes, remplacé par le langage qui permet de bavarder à plusieurs.](<../../assets/schemas/amitie-02-langage.svg> "Une hypothèse, discutée, qui rappelle que l'amitié a un coût en temps.")
 
 ### 2.4 Pourquoi parler remplace épouiller : l'hypothèse de Dunbar
 

@@ -24,6 +24,8 @@ La même idée apparaît chez Rebecca Nowland, Elizabeth Necka et John Cacioppo,
 
 L'usage compte autant que la durée. Un message de deux lignes qui dit « Je pense à toi » arrose. Cent « j'aime » distribués au passage n'arrosent personne.
 
+![Barres : 91 % entretiennent le contact avec les amis de toujours, 90 % avec la famille proche, 57 % des adolescents américains ont un ami en ligne, 28 % des amis Facebook sont de vrais amis.](<../../assets/schemas/amitie-23-chiffres-ecrans.svg> "Les réseaux servent d'abord à entretenir l'existant.")
+
 ### 23.2 Amis ou audience ? Le plafond des cercles
 
 Combien d'amis peut-on garder en ligne ? Robin Dunbar a posé la question en 2016, en interrogeant deux grands échantillons tirés au sort de la population britannique, et en comptant les amis Facebook de chaque personne. Résultat : les répondants avaient en moyenne [155 et 183 amis Facebook selon l'enquête, dans la fourchette prévue par l'hypothèse du cerveau social](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736918/), et dans le premier groupe, des utilisateurs réguliers, seuls 28 % de ces amis étaient considérés comme de vrais amis. Dunbar en conclut qu'il existe une contrainte cognitive que même les avantages de la communication en ligne ne dépassent pas ; ce n'est pas le nombre d'amis proches qui augmente, mais le nombre de relations plus lâches (d'après le résumé publié par l'université d'Oxford et la notice de l'article ; le texte complet n'a pas été relu). Ce plafond renvoie aux cercles du [chapitre 1](<01 - Ce qu est un ami.md>) : l'écran élargit l'extérieur de la cible, il ne change pas le centre.
@@ -45,6 +47,8 @@ Ces amitiés valent-elles les autres ? Darius Chan et Grand Cheng, à Hong Kong,
 L'écran est surtout précieux quand l'un des deux déménage. Une thèse de l'université du Tennessee, consacrée aux amitiés féminines à distance, a constaté que ces amies [s'appuient sur des comportements d'entretien semblables à ceux des amies proches géographiquement](https://trace.tennessee.edu/utk_graddiss/751), en citant six : l'ouverture, les assurances, la positivité, les activités communes, le réseau commun et la communication à distance. La thèse conclut que ces amitiés peuvent être durablement satisfaisantes ; elle porte sur des femmes, et n'a pas la force d'une étude à comité de lecture.
 
 Cela se recoupe avec ce que le [chapitre 8](<08 - Apres les etudes se perdre de vue.md>) a dit sur le fait de se perdre de vue : les amitiés se défont par manque de contact plus que par conflit. À distance, le contact ne se fait plus tout seul. Il faut un rendez-vous (un appel le dimanche à 18 heures), un rituel (une série qu'on regarde « ensemble »), un projet (la visite de l'été). Un lien qui n'a pas de date sur l'agenda finit par s'effacer.
+
+![Fourche : un rendez-vous, un rituel ou un projet.](<../../assets/schemas/amitie-23-rituels-distance.svg> "À distance, le contact ne se fait plus tout seul.")
 
 ### 23.5 Quand l'écran remplace
 

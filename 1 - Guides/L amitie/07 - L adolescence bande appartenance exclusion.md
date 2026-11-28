@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un radar de navire a un réglage de sensibilité. Réglé bas, il ne signale que les gros bateaux ; réglé haut, il capte tout : les vagues, les mouettes, des échos qui n'existent pas. À l'adolescence, le radar social du cerveau passe en haut. Les autres deviennent la principale source d'information sur « qui je suis » et « où est ma place ». Ce chapitre suit cette image : pourquoi le radar monte en sensibilité (le cerveau social), ce qu'il capte de bien (l'appartenance, l'entraide), ce qu'il capte de dangereux (la pression du groupe, l'exclusion), et ce qu'il faut faire quand il détecte une menace réelle (le harcèlement).
 
+![Quatre étapes : le cerveau social se réorganise, la présence des pairs augmente la prise de risque, l'exclusion mobilise des circuits proches de la douleur, le harcèlement est répété.](<../../assets/schemas/amitie-07-radar.svg> "Les amis sont le terrain d'apprentissage de l'adolescence, avec ses risques.")
+
 ### 7.1 Pourquoi le radar monte : un cerveau qui se réorganise autour des autres
 
 Beaucoup de parents ont déjà entendu un adolescent dire que l'avis de ses amis compte plus que le leur, et beaucoup y voient une provocation. C'est surtout une conséquence d'une période où le cerveau est en train de se transformer.
@@ -70,6 +72,8 @@ Quand une situation dure, il faut un adulte, et si possible un adulte extérieur
 - **En cas de danger immédiat** : le 17 (police), le 112 (numéro européen) ou le 15 (SAMU).
 
 Le chef d'un établissement qui constate un harcèlement grave et persistant doit, d'après Service-Public, le signaler au procureur de la République. 
+![Constellation de numéros : 3018, 3020, 119, 3114, et 17, 112 ou 15 en cas de danger immédiat.](<../../assets/schemas/amitie-07-qui-appeler.svg> "Quand une situation dure, il faut un adulte, si possible extérieur à la bande.")
+
 ### 7.7 Ce que disent ceux qui l'ont vécu
 
 🗣️ **Témoignage réel.** Le 8 novembre 2018, à l'occasion de la journée nationale de lutte contre le harcèlement scolaire, [Sud Radio a publié les entretiens de trois personnes qui racontent le harcèlement qu'elles ont subi au collège](https://www.sudradio.fr/societe/je-voulais-terminer-ma-vie-des-victimes-de-harcelement-scolaire-temoignent) (Sud Radio, entretiens de Mathilde Choin ; vérification du 28 novembre 2026). Eva, en quatrième au moment des faits, raconte les rumeurs, les insultes et les gestes non désirés qui ont suivi une relation avec un garçon de son collège, jusqu'à une tentative de suicide et deux mois d'hôpital ; elle demande un meilleur suivi des élèves harcelés et des harceleurs. Mathilde, 20 ans à l'époque, décrit un harcèlement durant presque toute sa scolarité et dit surtout que le soutien lui a manqué. Laura, aujourd'hui professeure d'anglais, a elle aussi été harcelée, et explique que les victimes veulent souvent oublier et que les harceleurs ne mesurent pas toujours la gravité de leurs actes. Ce texte est dur ; si vous le lisez en traversant une période difficile, le 3114 existe.

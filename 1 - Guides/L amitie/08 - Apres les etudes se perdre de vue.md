@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un jardin ne meurt pas d'une catastrophe, il se fane faute d'arrosage. Pendant les années d'école, l'arrosage est automatique : on se croise tous les jours, dans la cour, dans le couloir, au même arrêt de bus. Après les études, l'arrosage devient manuel, et il faut penser à sortir l'arrosoir. Certaines plantes tiennent des mois sans eau, d'autres jaunissent vite, et quelques-unes repartent dès la première pluie. Ce chapitre suit cette image : pourquoi l'arrosage automatique s'arrête (les transitions), ce qui fait que certaines plantes se fanent plus que d'autres (le déménagement, le couple, les enfants), comment arroser sans en faire une corvée, et ce qu'il est normal de laisser en jachère.
 
+![Boucle en quatre étapes : le cadre disparaît, plus d'occasions de rencontre, le silence s'installe, on n'ose plus écrire.](<../../assets/schemas/amitie-08-silence.svg> "Ce n'est presque jamais une dispute : le tuyau d'arrosage a été coupé.")
+
 ### 8.1 Ce qui se passe vraiment : un réseau qui rétrécit à partir de l'âge adulte
 
 Vous avez peut-être déjà ouvert un vieux groupe de messagerie ou une photo de classe et réalisé que vous n'aviez pas parlé à la moitié des visages depuis des années, sans vous être disputé avec personne. C'est le sentiment de beaucoup d'adultes, et il correspond à un mouvement général mesuré par les chercheurs.
@@ -43,6 +45,8 @@ Les transitions de ce moment de vie ne coupent pas l'arrosage de la même façon
 **Les enfants** ajoutent une autre contrainte : le temps. Un résumé des travaux de Kalmijn indique que la parentalité tend à orienter les relations vers le voisinage, avec des effets négatifs sur les amitiés au sens large, compensés par des liens locaux plus nombreux. Aucun chiffre n'est cité ici : l'article d'origine de ce résumé n'a pas été retrouvé.
 
 Dans la plupart des cas, aucune de ces transitions ne se fait contre l'ami : elles se font à côté de lui. Ce n'est pas du tout la même chose, et cela change la manière de réagir à ce que l'on ressent. Pour aller plus loin sur la place du couple, voir [Amitié et amour : continuité et frontières](<../L amitie/17 - Amitie et amour.md>).
+
+![Constellation : déménagement et premier emploi, mise en couple, enfants, trois transitions qui réduisent le temps donné aux amis.](<../../assets/schemas/amitie-08-transitions.svg> "Dans la plupart des cas, ces transitions se font à côté de l'ami, pas contre lui.")
 
 ### 8.4 Le coût d'entretien : arroser, mais comment ?
 

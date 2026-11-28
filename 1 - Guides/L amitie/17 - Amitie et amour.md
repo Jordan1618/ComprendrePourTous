@@ -30,11 +30,15 @@ Pourquoi est-ce malin, comme observation ? Parce qu'elle ramène à notre image 
 
 Dans l'autre sens, de l'amitié vers le couple durable, les données publiées retrouvées pour ce chapitre sont moins solides. Beaucoup de couples racontent avoir commencé comme amis, et les recherches sur la rencontre et le réseau social, présentées dans [Homogamie et réseau social](<../La rencontre/10 - Homogamie et reseau social.md>), expliquent pourquoi : on épouse plus souvent quelqu'un qu'on a croisé dans son cercle qu'un parfait inconnu. Mais aucune étude vérifiable retrouvée à cette date ne permet de dire quelle part des couples naît d'une amitié, ni que ces couples durent plus (ou moins) longtemps que les autres. Le dire plutôt que le supposer évite de transformer une impression en règle.
 
+![Flux en quatre étapes : l'attirance, le passage sans négocier, le flou, le malentendu.](<../../assets/schemas/amitie-17-flou-malentendu.svg> "Le flou rend la situation attirante au départ, puis difficile.")
+
 ### 17.3 Quand un partenaire arrive, le réseau d'amis se recompose
 
 Une fois de l'autre côté de la frontière, ou après avoir rencontré quelqu'un, une autre question prend le relais : que deviennent les amis ? Le sociologue Matthijs Kalmijn, à partir d'une enquête néerlandaise menée auprès de **couples dont chacun des deux partenaires a été interrogé**, a comparé les réseaux d'amis avant et après la mise en couple. Résultat : [les réseaux d'amis rétrécissent au fil de la vie, surtout au moment où l'on commence à fréquenter quelqu'un puis où l'on se marie](https://research.tilburguniversity.edu/en/publications/friendship-networks-over-the-life-course-a-test-of-the-dyadic-wit/) (d'après le résumé publié de l'étude). Les changements ultérieurs relèvent surtout de l'âge. Les amis des deux partenaires se recoupent aussi davantage une fois qu'ils vivent ensemble, mais pas pour les amis que chacun nomme comme « meilleur ami » : ceux-là restent plus individuels.
 
 L'intérêt de ces résultats est de nuancer une idée reçue : le couple n'avale pas forcément tous les amis, il en redistribue. L'amitié proche (celle du confident) résiste mieux que l'amitié large (celle des sorties). Le [chapitre sur les années après les études](<08 - Apres les etudes se perdre de vue.md>) a décrit le même mécanisme à l'échelle des transitions de vie : on ne s'éloigne pas contre l'ami, on s'éloigne à côté de lui. Ce n'est qu'une enquête sur un pays à une époque, et les résultats ne disent rien du fait que le couple soit « bon » ou « mauvais » pour les amis. Ils montrent un rétrécissement moyen, avec de grandes variations.
+
+![Cercles emboîtés : le réseau large d'amis rétrécit, l'amitié proche résiste mieux.](<../../assets/schemas/amitie-17-couple-reseau.svg> "Le couple redistribue les amis plus qu'il ne les avale.")
 
 ### 17.4 Le partenaire regarde la frontière : jalousie, rivalité, confiance
 

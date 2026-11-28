@@ -32,6 +32,8 @@ En termes quotidiens : quelqu'un qui se sent seul guette davantage la moindre fr
 
 Le second mécanisme est la **rumination**, qui consiste à ressasser en boucle les mêmes pensées négatives sans avancer : voir [Rumination](<../../2 - Notions/Rumination.md>). Nolen-Hoeksema, Wisco et Lyubomirsky ont dressé en 2008 le bilan de plusieurs décennies de recherche et concluent que [la rumination aggrave la dépression, accentue la pensée négative, gêne la résolution de problèmes et érode le soutien social](https://pubmed.ncbi.nlm.nih.gov/26158958/). Le dernier point intéresse directement ce chapitre : à force de ressasser, on parle de soi de manière qui fatigue, et l'entourage s'éloigne. C'est une revue, d'après le résumé publié : elle ne mesure pas la solitude en elle-même, mais explique comment la rumination peut entretenir le retrait.
 
+![Cycle : se sentir seul, guetter le rejet, se montrer moins ouvert, recevoir moins de chaleur.](<../../assets/schemas/amitie-20-cercle-solitude.svg> "Plus on guette le rejet, plus le signal se confirme.")
+
 ### 20.3 Retrait choisi, retrait subi
 
 Le retrait n'est pas toujours un problème. Se retirer par choix, pour se reposer, travailler ou profiter de sa tranquillité, n'a rien de pathologique, et plusieurs personnalités (voir [le chapitre sur l'introversion](<../Psychologie de la personnalite/05 - Introversion et extraversion.md>)) y trouvent leur équilibre. Le critère n'est pas le nombre d'amis, mais ce que la personne en dit : est-ce que je choisis ce calme, ou est-ce que je le subis ?
@@ -49,6 +51,8 @@ Que faire quand on est seul ? La réponse intuitive est de multiplier les occasi
 Dans l'image de la faim, c'est comme si l'on découvrait que mettre plus de plats sur la table ne suffit pas si l'on trouve tous les plats suspects : il faut aussi apprendre à goûter. Concrètement, cela veut dire repérer les pensées du type « personne ne veut de moi » et les mettre à l'épreuve (voir [Rumination](<../../2 - Notions/Rumination.md>)), souvent avec l'aide d'un psychologue. L'intervention porte sur la manière de lire les situations sociales, pas sur le nombre de rendez-vous. Limites : la méta-analyse est ancienne (études jusqu'à 2009), et elle réclame elle-même des essais mieux contrôlés.
 
 > ⚖️ **Nuance.** La solitude n'est pas un échec personnel : elle touche des personnes sociables, entourées, ou en pleine transition de vie, et la prendre pour un défaut de personnalité retarde la demande d'aide. L'isolement n'est pas la solitude : on peut être entouré et se sentir seul, ou vivre peu entouré sans en souffrir. Un introverti n'est pas un solitaire en détresse : l'introversion est un tempérament, pas un symptôme. Le retrait n'est pas toujours un mal, mais il n'est pas toujours un choix : un changement durable de comportement mérite qu'on s'y arrête. Enfin, la rumination n'est pas de la réflexion : réfléchir fait avancer, ruminer fait tourner. Les chiffres cités sont des moyennes sur des populations, jamais le verdict d'une vie ; une personne seule ne court pas un risque connu pour elle seule.
+
+![Constellation : quatre stratégies d'intervention, dont la correction des pensées sociales inadaptées, la plus efficace.](<../../assets/schemas/amitie-20-quatre-strategies.svg> "Les interventions sur la lecture des situations sociales étaient les plus efficaces (Masi).")
 
 ### 20.5 Retourner l'image : un repas ne suffit pas, il faut la bonne compagnie
 

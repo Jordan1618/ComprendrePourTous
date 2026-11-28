@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Personne n'apprend à danser en se faisant expliquer la danse. On apprend en se tenant dans la même salle que d'autres danseurs, puis en les regardant, puis en essayant de les suivre, puis en construisant un pas à deux, en marchant sur les pieds de son partenaire, en s'excusant et en reprenant la musique. L'amitié des enfants suit à peu près cet ordre. Ce chapitre garde cette image du début à la fin : la salle partagée (jouer côte à côte), le pas à deux (jouer ensemble), le premier partenaire attitré (le meilleur ami), les pieds écrasés (les conflits) et la reprise du pas (la réparation).
 
+![Trois étapes du jeu de l'enfant : parallèle, associatif, coopératif.](<../../assets/schemas/amitie-06-jeu.svg> "Jouer à côté de l'autre est déjà une forme de lien.")
+
 ### 6.1 La salle partagée : du jeu en parallèle au jeu à plusieurs
 
 Quand on regarde des enfants de deux ans dans une salle de jeux, on a souvent l'impression qu'ils ne jouent pas ensemble du tout : chacun a son camion, sa poupée, son tas de cubes. On a raison, et ce n'est pas une anomalie. Dans les années 1930, la chercheuse Mildred Parten a observé des enfants d'âge préscolaire en jeu libre et a distingué plusieurs façons de jouer, du jeu solitaire jusqu'au jeu coopératif. C'est ce classement qu'on enseigne encore aujourd'hui.
@@ -31,6 +33,8 @@ Une petite étude irlandaise a suivi des enfants au moment de passer de la mater
 Une autre étude, sur 114 enfants de 5 à 7 ans, a comparé l'amitié et la popularité. L'équipe d'Elizabeth Fink a évalué, pour chaque enfant, si au moins un autre enfant le désignait comme ami en retour, et sa popularité auprès de l'ensemble de la classe, puis elle a testé sa capacité à comprendre ce que pense l'autre (la théorie de l'esprit, par exemple comprendre qu'une personne peut croire quelque chose de faux). Elle a trouvé que [les enfants de cinq ans qui avaient un ami réciproque réussissaient mieux ces tâches que ceux qui n'en avaient pas](https://ro.uow.edu.au/sspapers/1875) (Fink, Begeer, Peterson, Slaughter et de Rosnay, British Journal of Developmental Psychology, 2015 ; vérification du 28 novembre 2026). Les auteurs ont contrôlé le langage et la popularité. Le chiffre qui dérange l'intuition est que, parmi les enfants que le groupe rejetait, 53 % avaient pourtant un ami réciproque, tandis que 23 % des plus populaires n'en avaient pas. Dans ce travail, l'amitié et la popularité sont donc deux choses différentes. La prudence est de mise : on ne sait pas si c'est l'amitié qui développe la compréhension de l'autre, ou la compréhension de l'autre qui permet de se faire un ami, et très probablement les deux se nourrissent.
 
 L'explication qui rend tout cela plus clair est que s'imaginer dans la tête d'un autre est ce qui permet d'ajuster son pas au sien. Un enfant qui comprend que son ami a peur du noir peut décider de ne pas éteindre la lumière : c'est de la musique partagée.
+
+![Diagramme en barres : 53 pour cent des enfants rejetés par le groupe ont un ami réciproque, 23 pour cent des plus populaires n'en ont pas.](<../../assets/schemas/amitie-06-amis-popularite.svg> "Juger la vie sociale d'un enfant à sa popularité peut faire passer à côté d'une solitude.")
 
 ### 6.3 La réciprocité : donner, recevoir, apprendre à compter sans compter
 

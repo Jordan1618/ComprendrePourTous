@@ -1,0 +1,405 @@
+[
+  {
+    "name": "amitie-01-cercles",
+    "type": "circles",
+    "title": "Les cercles de Dunbar",
+    "subtitle": "Des couches emboîtées, de plus en plus larges",
+    "items": [
+      {"label": "150 personnes", "detail": "Ceux qu'on salue sans embarras"},
+      {"label": "50 personnes", "detail": "Ceux qu'on inviterait à une grande fête"},
+      {"label": "15 personnes", "detail": "Les proches, juste derrière le cercle brûlant"},
+      {"label": "5 personnes", "detail": "Le cercle brûlant : proches, meilleur ami, partenaire"}
+    ],
+    "note": "Chaque couche vaut à peu près trois fois la précédente.",
+    "source": "D'après Sutcliffe, Dunbar, Binder et Arrow, 2012",
+    "alt": "Quatre cercles emboîtés de Dunbar : 5 personnes au centre, puis 15, 50 et 150 personnes, chaque couche valant environ trois fois la précédente.",
+    "caption": "Le feu de camp a plusieurs anneaux : l'intimité exige des heures, et les heures ne se multiplient pas.",
+    "chapter": "1 - Guides/L amitie/01 - Ce qu est un ami.md"
+  },
+  {
+    "name": "amitie-01-heures",
+    "type": "bars",
+    "title": "Combien d'heures pour devenir ami",
+    "items": [
+      {"label": "Ami occasionnel", "value": 40, "display": "40 à 60 h"},
+      {"label": "Ami", "value": 80, "display": "80 à 100 h"},
+      {"label": "Ami proche", "value": 200, "display": "plus de 200 h"}
+    ],
+    "max": 200,
+    "unit": "h",
+    "note": "Le temps de détente compte bien plus que le temps de travail.",
+    "source": "D'après Jeffrey Hall, université du Kansas, 2018",
+    "alt": "Diagramme en barres : environ 40 à 60 heures pour devenir ami occasionnel, 80 à 100 pour devenir ami, plus de 200 pour devenir ami proche.",
+    "caption": "On ne se fait pas d'ami en trois soirées : le sel d'Aristote se compte en heures.",
+    "chapter": "1 - Guides/L amitie/01 - Ce qu est un ami.md",
+    "before": "1.4 Les cercles de Dunbar : pourquoi le feu a plusieurs anneaux"
+  },
+  {
+    "name": "amitie-02-reciprocite",
+    "type": "cycle",
+    "title": "La boucle de la réciprocité",
+    "items": [
+      {"label": "On donne"},
+      {"label": "L'autre s'en souvient"},
+      {"label": "Il rend plus tard"},
+      {"label": "Le lien se renforce"}
+    ],
+    "center": "Compte de dépôts",
+    "alt": "Boucle en quatre étapes : on donne, l'autre s'en souvient, il rend plus tard, le lien se renforce.",
+    "caption": "Chez la chauve-souris vampire, l'aide reçue prédit mieux les dons que la parenté ou le harcèlement.",
+    "chapter": "1 - Guides/L amitie/02 - Le lien dans le cerveau et l evolution.md"
+  },
+  {
+    "name": "amitie-02-langage",
+    "type": "flow",
+    "title": "Du toilettage au langage",
+    "items": [
+      {"label": "Épouiller", "detail": "Les singes tissent des liens, une personne à la fois"},
+      {"label": "Trop long", "detail": "Contraintes de temps intolérables pour un grand groupe"},
+      {"label": "Le langage", "detail": "On bavarde avec plusieurs personnes à la fois"}
+    ],
+    "note": "Hypothèse de Dunbar (1993) : environ 60 % des conversations portent sur les relations.",
+    "alt": "Trois étapes : le toilettage entre singes, trop long pour de grands groupes, remplacé par le langage qui permet de bavarder à plusieurs.",
+    "caption": "Une hypothèse, discutée, qui rappelle que l'amitié a un coût en temps.",
+    "chapter": "1 - Guides/L amitie/02 - Le lien dans le cerveau et l evolution.md",
+    "before": "2.4 Pourquoi parler remplace épouiller : l'hypothèse de Dunbar"
+  },
+  {
+    "name": "amitie-03-frise",
+    "type": "timeline",
+    "title": "Cinq voix sur l'amitié",
+    "items": [
+      {"label": "Aristote", "detail": "Trois amitiés : utilité, plaisir, vertu"},
+      {"label": "Épicure, vers 300 av. J.-C.", "detail": "Le plus grand bien de la vie"},
+      {"label": "Cicéron, 44 av. J.-C.", "detail": "L'amitié comme devoir réciproque"},
+      {"label": "Montaigne, 1563", "detail": "Mort de La Boétie, l'ami unique"},
+      {"label": "Encyclopédie, 1751", "detail": "Un commerce honnête et agréable"}
+    ],
+    "alt": "Frise chronologique : Aristote, Épicure vers 300 avant notre ère, Cicéron en 44 avant notre ère, Montaigne et la mort de La Boétie en 1563, l'Encyclopédie en 1751.",
+    "caption": "Une conversation entre penseurs qui se répondent à travers les siècles.",
+    "chapter": "1 - Guides/L amitie/03 - Une histoire de l amitie.md"
+  },
+  {
+    "name": "amitie-03-montaigne-lumieres",
+    "type": "venn",
+    "title": "Montaigne et les Lumières",
+    "items": [
+      {"label": "Montaigne", "detail": "L'ami unique, deux êtres fondus sans couture"},
+      {"label": "Encyclopédie", "detail": "Une habitude, un commerce honnête et agréable"}
+    ],
+    "overlap": "Un lien avec des personnes précises",
+    "alt": "Diagramme de Venn : Montaigne défend l'ami unique et fusionnel, l'Encyclopédie une habitude ordinaire ; ils se rejoignent sur un lien avec des personnes précises.",
+    "caption": "De l'ami unique à une amitié plus ordinaire, moins fusionnelle.",
+    "chapter": "1 - Guides/L amitie/03 - Une histoire de l amitie.md",
+    "before": "3.6 Quand la table se retourne"
+  },
+  {
+    "name": "amitie-04-survie",
+    "type": "bars",
+    "title": "Mesurer les liens change le résultat",
+    "subtitle": "Rapport de cotes de survie, méta-analyse de 148 études",
+    "items": [
+      {"label": "Intégration sociale complexe", "value": 1.91, "display": "1,91"},
+      {"label": "Relations plus solides", "value": 1.5, "display": "1,50"},
+      {"label": "Vivre seul ou non", "value": 1.19, "display": "1,19"}
+    ],
+    "max": 2,
+    "note": "Ce n'est pas l'adresse qui protège, c'est la richesse du tissu relationnel.",
+    "source": "D'après Holt-Lunstad, Smith et Layton, 2010",
+    "alt": "Diagramme en barres : rapport de cotes de 1,91 pour les mesures complexes d'intégration sociale, 1,50 pour des relations plus solides, 1,19 pour le simple fait de vivre seul.",
+    "caption": "Dans la cordée, ce sont le nombre et la solidité des attaches qui comptent.",
+    "chapter": "1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md"
+  },
+  {
+    "name": "amitie-04-isolement-solitude",
+    "type": "venn",
+    "title": "Isolement et solitude",
+    "items": [
+      {"label": "Isolement social", "detail": "Fait objectif : peu de contacts. Risque de décès plus 29 %"},
+      {"label": "Solitude", "detail": "Sentiment de manquer de liens. Risque de décès plus 26 %"}
+    ],
+    "overlap": "Risque de décès accru dans les deux cas",
+    "note": "Vivre seul : plus 32 %.",
+    "source": "D'après Holt-Lunstad et coll., 2015",
+    "alt": "Diagramme de Venn : l'isolement social augmente le risque de décès de 29 pour cent, la solitude de 26 pour cent ; les deux augmentent le risque.",
+    "caption": "On peut être isolé sans se sentir seul, et se sentir seul au milieu de monde.",
+    "chapter": "1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md",
+    "before": "4.3 Et les amis, spécifiquement ?"
+  },
+  {
+    "name": "amitie-05-vitrine",
+    "type": "flow",
+    "title": "De la vitrine à l'arrière-boutique",
+    "items": [
+      {"label": "Soigner sa vitrine", "detail": "Gestion d'impression : une politesse sociale"},
+      {"label": "Être apprécié", "detail": "Cela dépend de ce qu'on montre"},
+      {"label": "Ouvrir l'arrière-boutique", "detail": "L'autre connaît aussi ce qu'on ne montre pas"},
+      {"label": "Être aimé", "detail": "Un ami est quelqu'un qui reste"}
+    ],
+    "alt": "Quatre étapes : soigner sa vitrine, être apprécié, ouvrir l'arrière-boutique, être aimé.",
+    "caption": "Plaire est une porte d'entrée, pas l'amitié elle-même.",
+    "chapter": "1 - Guides/L amitie/05 - Plaire pourquoi jusqu ou vers quoi.md"
+  },
+  {
+    "name": "amitie-05-deux-reussites",
+    "type": "fork",
+    "title": "Deux réussites sociales à 15 ans",
+    "root": "Suivi de 169 adolescents sur dix ans",
+    "items": [
+      {"label": "Amitiés proches solides", "detail": "Meilleure estime de soi, moins de symptômes dépressifs"},
+      {"label": "Très recherché par le groupe", "detail": "Plus d'anxiété sociale à l'âge adulte"}
+    ],
+    "source": "D'après Narr, Allen, Tan et Loeb, 2019",
+    "alt": "Deux branches : des amitiés proches solides à 15 ans prédisent une meilleure estime de soi ; être très recherché par le groupe prédit plus d'anxiété sociale.",
+    "caption": "Viser quelques liens solides prépare mieux la vie adulte que viser l'approbation générale.",
+    "chapter": "1 - Guides/L amitie/05 - Plaire pourquoi jusqu ou vers quoi.md",
+    "before": "5.7 La vitrine retournée : ce qu'elle ne peut pas faire"
+  },
+  {
+    "name": "amitie-06-jeu",
+    "type": "flow",
+    "title": "Trois façons de jouer ensemble",
+    "items": [
+      {"label": "Jeu parallèle", "detail": "Côte à côte, sans coordonner ce qu'on fait"},
+      {"label": "Jeu associatif", "detail": "On échange et on s'entraide, sans projet commun"},
+      {"label": "Jeu coopératif", "detail": "Rôles ou règles, activité et relation ensemble"}
+    ],
+    "note": "Des repères, pas des échéances : ces formes de jeu coexistent.",
+    "source": "D'après Mildred Parten",
+    "alt": "Trois étapes du jeu de l'enfant : parallèle, associatif, coopératif.",
+    "caption": "Jouer à côté de l'autre est déjà une forme de lien.",
+    "chapter": "1 - Guides/L amitie/06 - L enfance jouer ensemble.md"
+  },
+  {
+    "name": "amitie-06-amis-popularite",
+    "type": "bars",
+    "title": "Ami et populaire : deux choses",
+    "items": [
+      {"label": "Rejetés mais avec un ami réciproque", "value": 53, "display": "53 %"},
+      {"label": "Plus populaires sans ami réciproque", "value": 23, "display": "23 %"}
+    ],
+    "max": 100,
+    "unit": "%",
+    "source": "D'après Fink et coll., 2015, 114 enfants de 5 à 7 ans",
+    "alt": "Diagramme en barres : 53 pour cent des enfants rejetés par le groupe ont un ami réciproque, 23 pour cent des plus populaires n'en ont pas.",
+    "caption": "Juger la vie sociale d'un enfant à sa popularité peut faire passer à côté d'une solitude.",
+    "chapter": "1 - Guides/L amitie/06 - L enfance jouer ensemble.md",
+    "before": "6.3 La réciprocité : donner, recevoir, apprendre à compter sans compter"
+  },
+  {
+    "name": "amitie-07-radar",
+    "type": "flow",
+    "title": "Quand le radar social monte",
+    "items": [
+      {"label": "Cerveau social", "detail": "Restructuré pendant la deuxième décennie de la vie"},
+      {"label": "Regards des pairs", "detail": "Leur seule présence augmente la prise de risque"},
+      {"label": "Exclusion", "detail": "Circuits proches de ceux de la douleur"},
+      {"label": "Harcèlement", "detail": "Violences répétées de la part d'élèves"}
+    ],
+    "alt": "Quatre étapes : le cerveau social se réorganise, la présence des pairs augmente la prise de risque, l'exclusion mobilise des circuits proches de la douleur, le harcèlement est répété.",
+    "caption": "Les amis sont le terrain d'apprentissage de l'adolescence, avec ses risques.",
+    "chapter": "1 - Guides/L amitie/07 - L adolescence bande appartenance exclusion.md"
+  },
+  {
+    "name": "amitie-07-qui-appeler",
+    "type": "hub",
+    "title": "Harcèlement : qui appeler",
+    "center": "Une situation qui dure",
+    "items": [
+      {"label": "3018", "detail": "Harcèlement et violences numériques, 7 jours sur 7"},
+      {"label": "3020", "detail": "Non au harcèlement, ministère de l'Éducation"},
+      {"label": "119", "detail": "Enfance en danger, 24 h sur 24"},
+      {"label": "3114", "detail": "Prévention du suicide, 24 h sur 24"},
+      {"label": "17, 112 ou 15", "detail": "En cas de danger immédiat"}
+    ],
+    "alt": "Constellation de numéros : 3018, 3020, 119, 3114, et 17, 112 ou 15 en cas de danger immédiat.",
+    "caption": "Quand une situation dure, il faut un adulte, si possible extérieur à la bande.",
+    "chapter": "1 - Guides/L amitie/07 - L adolescence bande appartenance exclusion.md",
+    "before": "7.7 Ce que disent ceux qui l'ont vécu"
+  },
+  {
+    "name": "amitie-08-silence",
+    "type": "cycle",
+    "title": "Comment un silence s'installe",
+    "items": [
+      {"label": "Le cadre disparaît"},
+      {"label": "Plus d'occasions de rencontre"},
+      {"label": "Le silence s'installe"},
+      {"label": "On n'ose plus écrire"}
+    ],
+    "center": "Se perdre de vue",
+    "alt": "Boucle en quatre étapes : le cadre disparaît, plus d'occasions de rencontre, le silence s'installe, on n'ose plus écrire.",
+    "caption": "Ce n'est presque jamais une dispute : le tuyau d'arrosage a été coupé.",
+    "chapter": "1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md"
+  },
+  {
+    "name": "amitie-08-transitions",
+    "type": "hub",
+    "title": "Trois façons de couper l'arrosage",
+    "center": "Transitions de vie",
+    "items": [
+      {"label": "Déménagement, premier emploi", "detail": "Hors du cercle d'origine, horaires différents"},
+      {"label": "Mise en couple", "detail": "L'essentiel de la baisse du réseau d'amis"},
+      {"label": "Enfants", "detail": "Les liens s'orientent vers le voisinage"}
+    ],
+    "source": "D'après Kalmijn, 2003, et Bidart",
+    "alt": "Constellation : déménagement et premier emploi, mise en couple, enfants, trois transitions qui réduisent le temps donné aux amis.",
+    "caption": "Dans la plupart des cas, ces transitions se font à côté de l'ami, pas contre lui.",
+    "chapter": "1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md",
+    "before": "8.4 Le coût d'entretien : arroser, mais comment ?"
+  },
+  {
+    "name": "amitie-09-heures",
+    "type": "timeline",
+    "title": "Du premier contact à l'ami proche",
+    "items": [
+      {"label": "Connaissance", "detail": "Le point de départ"},
+      {"label": "40 à 60 heures", "detail": "Ami occasionnel"},
+      {"label": "80 à 100 heures", "detail": "Ami"},
+      {"label": "Plus de 200 heures", "detail": "Très bon ami"}
+    ],
+    "note": "Plaisanter, discuter et jouer comptent plus que travailler ensemble.",
+    "source": "D'après Jeffrey Hall, 355 adultes et 112 étudiants",
+    "alt": "Frise : connaissance, puis 40 à 60 heures pour devenir ami occasionnel, 80 à 100 heures pour devenir ami, plus de 200 heures pour devenir très bon ami.",
+    "caption": "Après trois cafés, on a fait à peine plus de 10 % du chemin vers l'ami occasionnel.",
+    "chapter": "1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md"
+  },
+  {
+    "name": "amitie-09-pessimisme",
+    "type": "hub",
+    "title": "Quand on prévoit trop pessimiste",
+    "center": "Les erreurs de prévision",
+    "items": [
+      {"label": "Fossé de la sympathie", "detail": "On croit avoir moins plu qu'on n'a plu"},
+      {"label": "Inviter", "detail": "On surestime d'environ 50 % les non à affronter"},
+      {"label": "Relancer", "detail": "On sous-estime la joie du destinataire"},
+      {"label": "Creuser", "detail": "La conversation profonde est meilleure que prévu"}
+    ],
+    "alt": "Constellation de quatre erreurs de prévision : le fossé de la sympathie, inviter, relancer, creuser la conversation.",
+    "caption": "L'estimation spontanée de celui qui hésite est biaisée vers le pessimisme.",
+    "chapter": "1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md",
+    "before": "9.7 Ce que ce chapitre change, et sa limite"
+  },
+  {
+    "name": "amitie-10-tri",
+    "type": "fork",
+    "title": "Le temps qui reste change le tri",
+    "root": "Perception du temps devant soi",
+    "items": [
+      {"label": "Avenir ouvert", "detail": "Explorer : rencontrer, apprendre, élargir"},
+      {"label": "Fins proches", "detail": "Privilégier ce qui compte émotionnellement"}
+    ],
+    "source": "D'après Laura Carstensen, 2021",
+    "alt": "Deux branches : quand l'avenir paraît ouvert on explore ; quand les fins paraissent proches on privilégie les liens émotionnellement importants.",
+    "caption": "Ce n'est pas l'âge en lui-même qui resserre le cercle, mais le temps perçu.",
+    "chapter": "1 - Guides/L amitie/10 - Vieillir perdre des amis.md"
+  },
+  {
+    "name": "amitie-10-mort-sociale",
+    "type": "bars",
+    "title": "La « mort sociale » des plus de 60 ans",
+    "subtitle": "Personnes âgées sans quasiment aucun contact",
+    "items": [
+      {"label": "2017", "value": 300000, "display": "300 000"},
+      {"label": "2025", "value": 750000, "display": "750 000"}
+    ],
+    "note": "750 000 personnes, soit 4 % des plus de 60 ans.",
+    "source": "Baromètre Les Petits Frères des Pauvres, 2025",
+    "alt": "Diagramme en barres : 300 000 personnes âgées en situation de mort sociale en 2017, 750 000 en 2025.",
+    "caption": "Chiffres d'une association engagée, à lire comme un ordre de grandeur.",
+    "chapter": "1 - Guides/L amitie/10 - Vieillir perdre des amis.md",
+    "before": "10.5 Garder la table vivante, et repérer les chaises qui vacillent"
+  },
+  {
+    "name": "amitie-11-donne",
+    "type": "flow",
+    "title": "Comment naît une amitié",
+    "items": [
+      {"label": "Le tirage", "detail": "La proximité : on vous place près de quelqu'un"},
+      {"label": "Les mains répétées", "detail": "La simple exposition rend le familier rassurant"},
+      {"label": "Le tri", "detail": "La ressemblance décide de qui reste à la table"}
+    ],
+    "alt": "Trois étapes : le tirage par la proximité, les mains répétées par la simple exposition, le tri par la ressemblance.",
+    "caption": "La première étape est sous-estimée, la dernière surestimée.",
+    "chapter": "1 - Guides/L amitie/11 - Qui devient ami.md"
+  },
+  {
+    "name": "amitie-11-cerveaux",
+    "type": "layers",
+    "title": "Des cerveaux qui réagissent de même",
+    "subtitle": "Similarité des réponses cérébrales aux mêmes vidéos",
+    "items": [
+      {"label": "Entre amis", "detail": "La similarité la plus forte"},
+      {"label": "Entre amis d'amis", "detail": "Une similarité un peu moindre"},
+      {"label": "À trois liens de distance", "detail": "La similarité la plus faible"}
+    ],
+    "source": "D'après Parkinson, Kleinbaum et Wheatley : 42 étudiants sur 280",
+    "alt": "Trois plaques : la similarité des réponses cérébrales est la plus forte entre amis, puis entre amis d'amis, puis entre personnes séparées par trois liens.",
+    "caption": "On peut se rapprocher de gens qui voient le monde comme nous, ou le devenir ensemble.",
+    "chapter": "1 - Guides/L amitie/11 - Qui devient ami.md",
+    "before": "11.5 Changer la donne"
+  },
+  {
+    "name": "amitie-12-axes",
+    "type": "fork",
+    "title": "Les deux axes de l'attachement",
+    "root": "Style d'attachement adulte",
+    "items": [
+      {"label": "Anxiété", "detail": "Peur d'être abandonné : on donne plus, on demande moins"},
+      {"label": "Évitement", "detail": "La proximité inquiète : moins investi, l'ami en pâtit"}
+    ],
+    "source": "D'après Chow et Tan ; Oldeman et coll.",
+    "alt": "Deux branches : l'anxiété, peur de l'abandon, pousse à donner davantage mais à demander moins ; l'évitement réduit l'investissement et touche aussi l'ami.",
+    "caption": "Les lunettes se révèlent aux frictions : un message sans réponse, un désaccord.",
+    "chapter": "1 - Guides/L amitie/12 - Amitie et attachement.md"
+  },
+  {
+    "name": "amitie-12-securite-acquise",
+    "type": "bars",
+    "title": "Symptômes dépressifs selon la sécurité",
+    "subtitle": "Parents dépassant le seuil clinique",
+    "items": [
+      {"label": "Sécurité acquise", "value": 40, "display": "environ 40 %"},
+      {"label": "Insécures", "value": 30, "display": "30 %"},
+      {"label": "Sécurité continue", "value": 10, "display": "environ 10 %"}
+    ],
+    "max": 50,
+    "unit": "%",
+    "source": "D'après Pearson, Cohn, Cowan et Cowan, 1994, 40 parents",
+    "alt": "Diagramme en barres : environ 40 pour cent des parents à sécurité acquise dépassent le seuil clinique de symptômes dépressifs, 30 pour cent des insécures, environ 10 pour cent des parents à sécurité continue.",
+    "caption": "Les verres ont changé, mais la monture garde quelques rayures.",
+    "chapter": "1 - Guides/L amitie/12 - Amitie et attachement.md",
+    "before": "12.5 Ce qu'on fait avec ses lunettes"
+  },
+  {
+    "name": "amitie-13-codes",
+    "type": "fork",
+    "title": "Deux relations, deux règles",
+    "root": "Un service rendu",
+    "items": [
+      {"label": "Relation d'échange", "detail": "Collègue, voisin, commerçant : on rend à peu près à égalité"},
+      {"label": "Relation communautaire", "detail": "Ami proche, conjoint : on donne sans tenir de comptes"}
+    ],
+    "source": "D'après Clark et Mills, 1979",
+    "alt": "Deux branches : dans une relation d'échange on rend à peu près à égalité ; dans une relation communautaire on donne sans tenir de comptes.",
+    "caption": "Entre amis proches, ne pas compter est le signe qu'on se fait confiance.",
+    "chapter": "1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md"
+  },
+  {
+    "name": "amitie-13-confidence",
+    "type": "cycle",
+    "title": "La danse de la confidence",
+    "items": [
+      {"label": "On se confie intimement"},
+      {"label": "On est davantage apprécié"},
+      {"label": "On se confie à ceux qu'on aime"},
+      {"label": "On apprécie ceux à qui l'on s'est confié"}
+    ],
+    "center": "Palier par palier",
+    "source": "D'après Collins et Miller, 1994",
+    "alt": "Boucle en quatre étapes : se confier intimement, être davantage apprécié, se confier à ceux qu'on aime, apprécier ceux à qui l'on s'est confié.",
+    "caption": "Une confidence appelle une confidence : tout dire tout de suite rompt la danse.",
+    "chapter": "1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md",
+    "before": "13.6 Réécrire la notice"
+  }
+]

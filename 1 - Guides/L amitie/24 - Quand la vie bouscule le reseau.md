@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 L'écran maintient ce qui existe : un message, un appel, un groupe de discussion. Mais il y a des moments où ce n'est pas la distance qui menace les amitiés, c'est la vie elle-même. On apprend qu'on est autiste à trente-cinq ans et l'on relit tout son passé social. On change de pays et l'on repart de zéro. Un conjoint meurt et avec lui disparaît la moitié des amis. Un diagnostic tombe et certaines personnes cessent de répondre. Ce chapitre regarde ces secousses, et ce qu'elles font aux liens.
 
+![Constellation : neurodivergence, migration, deuil, maladie.](<../../assets/schemas/amitie-24-quatre-secousses.svg> "Dans les quatre cas, le lien dépendait d'une routine ou d'un code partagé.")
+
 Il suit une image : **le réseau routier avec des travaux**. Les amitiés sont des routes. La plupart du temps, on circule sans y penser. Puis un pont est coupé, une déviation s'impose, un tronçon reste fermé plus longtemps que prévu. Certaines routes se reconstruisent, d'autres sont définitivement abandonnées, et c'est parfois en suivant une déviation qu'on découvre un nouveau quartier.
 
 ### 24.1 Les travaux : quand le réseau se désorganise
@@ -49,6 +51,8 @@ Un deuil peut faire disparaître un réseau. Benjamin Cornwell et Tianyao Qu, de
 La leçon est précise : avoir des amis à soi, en plus de ceux du couple, est une assurance contre le jour où l'un des deux disparaît. Le [chapitre sur le grand âge](<10 - Vieillir perdre des amis.md>) l'illustre, et le guide sur [la rencontre après un deuil](<../La rencontre/13 - Rencontrer apres une rupture un deuil ou apres 50 ans.md>) aborde la suite.
 
 Un autre mécanisme est plus discret : le soutien des amis est massif les premières semaines, puis il s'éteint. Une analyse de l'université Monash relève que [le sentiment de solitude des veufs persiste deux ans après la perte, alors que les contacts s'améliorent](https://lens.monash.edu/2025/01/28/1387285/loneliness-after-loss-the-hidden-public-health-crisis-of-widowhood) (d'après le texte de présentation, non relu dans l'étude d'origine). Et quand c'est un ami qui meurt, son deuil est souvent moins reconnu que celui de la famille : [une thèse de l'université du Maryland décrit la perte d'un ami comme un deuil non reconnu socialement](https://drum.lib.umd.edu/bitstream/1903/24978/2/Sauber_umd_0117E_20008.pdf) (résumé consulté seulement).
+
+![Barres : 28 % de risque de décès à dix ans pour les personnes veuves dont le conjoint ne parlait pas régulièrement aux mêmes amis, contre 5 % pour les autres.](<../../assets/schemas/amitie-24-veuvage-reseau.svg> "Le partenaire servait de pont vers un cercle élargi (Cornwell et Qu).")
 
 ### 24.5 La maladie : ceux qui restent, ceux qui s'éloignent
 

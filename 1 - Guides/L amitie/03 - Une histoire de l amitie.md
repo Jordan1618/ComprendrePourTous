@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Imaginez une longue table de banquet. Aristote y dresse le couvert : il fixe les places et nomme les convives (utilité, plaisir, vertu). Épicure arrive avec la question du menu : de tout ce qui rend une vie heureuse, qu'est-ce qui compte le plus ? Cicéron ajoute les règles de conduite à table, ce qu'on se doit entre convives. Montaigne, lui, quitte la grande salle pour la petite pièce du fond, où il parle d'un seul invité, celui qui est parti. Enfin les auteurs du dix-huitième siècle rouvrent les portes, et la table devient celle d'une société entière. **Cette histoire est une conversation entre des penseurs qui se répondent à travers les siècles**, chacun reprenant ce que le précédent a dit pour le corriger. L'image de la table servira de fil jusqu'à la fin du chapitre, où l'on verra aussi ce qu'elle ne montre pas.
 
+![Frise chronologique : Aristote, Épicure vers 300 avant notre ère, Cicéron en 44 avant notre ère, Montaigne et la mort de La Boétie en 1563, l'Encyclopédie en 1751.](<../../assets/schemas/amitie-03-frise.svg> "Une conversation entre penseurs qui se répondent à travers les siècles.")
+
 Une précaution d'abord : ces textes ont été écrits par un petit nombre de personnes lettrées, dans des milieux précis. Ils ne disent presque rien de ce qu'était l'amitié pour tout le monde. On les lit ici pour les questions qu'ils posent, pas comme un portrait de leur époque.
 
 ### 3.1 Les Grecs : philia, et une frontière floue avec l'amour
@@ -67,6 +69,8 @@ Ce texte garde un grand intérêt. D'abord parce qu'il ancre l'amitié dans le q
 - **Une idée ancienne n'est pas pour autant vraie.** Que Cicéron lie amitié et vertu n'établit pas que seuls les « gens de bien » ont des amis. La recherche moderne se mesure autrement, par des enquêtes comme celles des chapitres 1 et 4.
 
 Ce qui recouvre ces quatre points : l'histoire des idées sert à poser de bonnes questions, pas à fournir des réponses définitives sur ce qu'une amitié « doit » être.
+
+![Diagramme de Venn : Montaigne défend l'ami unique et fusionnel, l'Encyclopédie une habitude ordinaire ; ils se rejoignent sur un lien avec des personnes précises.](<../../assets/schemas/amitie-03-montaigne-lumieres.svg> "De l'ami unique à une amitié plus ordinaire, moins fusionnelle.")
 
 ### 3.6 Quand la table se retourne
 

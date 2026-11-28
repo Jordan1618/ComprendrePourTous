@@ -1,0 +1,617 @@
+[
+ {
+  "name": "amitie-14-asch-chiffres",
+  "type": "bars",
+  "title": "Asch : qui a cédé au groupe ?",
+  "alt": "Barres : 76 % des participants se sont alignés au moins une fois sur la mauvaise réponse, 11 % dix fois ou plus, un quart n'a jamais cédé.",
+  "caption": "Dans l'expérience d'Asch, la majorité a cédé au moins une fois, mais peu ont cédé souvent.",
+  "chapter": "1 - Guides/L amitie/14 - Conformisme statut et hierarchies.md",
+  "before": "14.2",
+  "items": [
+   {
+    "label": "Alignés au moins une fois",
+    "value": 76,
+    "display": "76 %"
+   },
+   {
+    "label": "Alignés dix fois ou plus",
+    "value": 11,
+    "display": "11 %"
+   },
+   {
+    "label": "N'ont jamais cédé",
+    "value": 25,
+    "display": "un quart"
+   }
+  ],
+  "max": 100,
+  "note": "Les participants se trompaient moins d'une fois sur cent quand ils étaient seuls."
+ },
+ {
+  "name": "amitie-14-dominance-prestige",
+  "type": "fork",
+  "title": "Deux voies vers le statut",
+  "alt": "Schéma en fourche : le statut s'obtient par la dominance ou par le prestige.",
+  "caption": "Dominance et prestige donnent de l'influence, mais pas la même qualité de relation.",
+  "chapter": "1 - Guides/L amitie/14 - Conformisme statut et hierarchies.md",
+  "before": "14.4",
+  "root": "Statut dans le groupe",
+  "items": [
+   {
+    "label": "Dominance",
+    "detail": "Imposer ses idées, parfois intimider : on suit par crainte"
+   },
+   {
+    "label": "Prestige",
+    "detail": "Compétences admirées : on suit par envie de ressembler"
+   }
+  ]
+ },
+ {
+  "name": "amitie-15-ecarts-cohen",
+  "type": "bars",
+  "title": "Des écarts petits, pas des frontières",
+  "alt": "Barres : les écarts mesurés en amitié (d = 0,17 et 0,39) comparés aux repères de d de Cohen : 0,2 petit, 0,5 moyen, 0,8 grand.",
+  "caption": "Les écarts entre hommes et femmes sur les attentes d'amitié restent modérés.",
+  "chapter": "1 - Guides/L amitie/15 - Hommes femmes et amitie.md",
+  "before": "15.2",
+  "items": [
+   {
+    "label": "Attentes d'amitié (Hall)",
+    "value": 0.17,
+    "display": "d = 0,17"
+   },
+   {
+    "label": "Repère : écart petit",
+    "value": 0.2,
+    "display": "d = 0,2"
+   },
+   {
+    "label": "Confidence et intimité (Hall)",
+    "value": 0.39,
+    "display": "d = 0,39"
+   },
+   {
+    "label": "Repère : écart moyen",
+    "value": 0.5,
+    "display": "d = 0,5"
+   },
+   {
+    "label": "Repère : écart grand",
+    "value": 0.8,
+    "display": "d = 0,8"
+   }
+  ],
+  "max": 1,
+  "note": "Plus l'indice est proche de zéro, plus les deux groupes se recouvrent."
+ },
+ {
+  "name": "amitie-15-face-cote",
+  "type": "venn",
+  "title": "Face à face, côte à côte",
+  "alt": "Diagramme de Venn : amitiés face à face, amitiés côte à côte, et leur recouvrement.",
+  "caption": "Deux modes d'intimité, dont l'écart reste modéré.",
+  "chapter": "1 - Guides/L amitie/15 - Hommes femmes et amitie.md",
+  "before": "15.4",
+  "items": [
+   {
+    "label": "Face à face",
+    "detail": "On se regarde, on parle de soi"
+   },
+   {
+    "label": "Côte à côte",
+    "detail": "On fait ensemble : bricolage, sport, sorties"
+   }
+  ],
+  "overlap": "Recouvrement massif : l'écart est modéré"
+ },
+ {
+  "name": "amitie-16-age-frequence",
+  "type": "curve",
+  "title": "Voir ses amis chaque semaine, selon l'âge",
+  "alt": "Courbe : 76 % des 16-24 ans voient leurs amis chaque semaine, 46 % des 25-39 ans, 38 % des 40-49 ans, 34 % des 50-64 ans, 38 % des 65 ans et plus.",
+  "caption": "La fréquence des rencontres chute avec l'âge puis se stabilise (Insee, 2022).",
+  "chapter": "1 - Guides/L amitie/16 - Genre classe age la sociologie de l amitie.md",
+  "before": "16.2",
+  "items": [
+   {
+    "x": "16-24 ans",
+    "y": 76,
+    "note": "76 %"
+   },
+   {
+    "x": "25-39 ans",
+    "y": 46,
+    "note": "46 %"
+   },
+   {
+    "x": "40-49 ans",
+    "y": 38,
+    "note": "38 %"
+   },
+   {
+    "x": "50-64 ans",
+    "y": 34,
+    "note": "34 %"
+   },
+   {
+    "x": "65 ans et plus",
+    "y": 38,
+    "note": "38 %"
+   }
+  ],
+  "ylabel": "% voyant leurs amis chaque semaine",
+  "ymin": 0,
+  "ymax": 100,
+  "source": "Insee, Portrait social 2023"
+ },
+ {
+  "name": "amitie-16-isole-seul",
+  "type": "venn",
+  "title": "Isolement et solitude",
+  "alt": "Diagramme de Venn : l'isolement est un fait, la solitude un sentiment, et 62 % des personnes qui se sentent seules ne sont pas isolées.",
+  "caption": "On peut être entouré et se sentir seul, ou voir peu de monde et s'en accommoder.",
+  "chapter": "1 - Guides/L amitie/16 - Genre classe age la sociologie de l amitie.md",
+  "before": "16.4",
+  "items": [
+   {
+    "label": "Isolement",
+    "detail": "Peu de contacts : un fait objectif"
+   },
+   {
+    "label": "Solitude",
+    "detail": "Sentiment de manquer de relations"
+   }
+  ],
+  "overlap": "62 % des personnes seules ne sont pas isolées"
+ },
+ {
+  "name": "amitie-17-flou-malentendu",
+  "type": "flow",
+  "title": "Quand la frontière se franchit sans un mot",
+  "alt": "Flux en quatre étapes : l'attirance, le passage sans négocier, le flou, le malentendu.",
+  "caption": "Le flou rend la situation attirante au départ, puis difficile.",
+  "chapter": "1 - Guides/L amitie/17 - Amitie et amour.md",
+  "before": "17.3",
+  "items": [
+   {
+    "label": "Attirance",
+    "detail": "32 % la citent comme un coût ou une complication"
+   },
+   {
+    "label": "On franchit",
+    "detail": "Les partenaires évitent de négocier les règles"
+   },
+   {
+    "label": "Le flou",
+    "detail": "Plus ou moins d'attentes d'un côté"
+   },
+   {
+    "label": "Malentendu",
+    "detail": "L'amitié paie le prix du doute"
+   }
+  ]
+ },
+ {
+  "name": "amitie-17-couple-reseau",
+  "type": "circles",
+  "title": "Quand un partenaire arrive",
+  "alt": "Cercles emboîtés : le réseau large d'amis rétrécit, l'amitié proche résiste mieux.",
+  "caption": "Le couple redistribue les amis plus qu'il ne les avale.",
+  "chapter": "1 - Guides/L amitie/17 - Amitie et amour.md",
+  "before": "17.4",
+  "items": [
+   {
+    "label": "Amitié large : les sorties",
+    "detail": "Le réseau rétrécit à la mise en couple et au mariage"
+   },
+   {
+    "label": "Amitié proche : le confident",
+    "detail": "Résiste mieux, reste plus individuelle"
+   }
+  ]
+ },
+ {
+  "name": "amitie-18-secret-repete",
+  "type": "fork",
+  "title": "Un secret répété",
+  "alt": "Fourche : un secret répété peut être une étourderie ou un usage pour se faire valoir.",
+  "caption": "Distinguer l'étourderie de l'usage avant de conclure à la trahison.",
+  "chapter": "1 - Guides/L amitie/18 - Trahisons et jalousies.md",
+  "before": "18.3",
+  "root": "Un secret est répété",
+  "items": [
+   {
+    "label": "Étourderie",
+    "detail": "Maladresse : se répare par une explication"
+   },
+   {
+    "label": "Usage",
+    "detail": "Pour se faire valoir : rupture ou réparation longue"
+   }
+  ]
+ },
+ {
+  "name": "amitie-18-boucle-jalousie",
+  "type": "cycle",
+  "title": "La boucle de la jalousie",
+  "alt": "Cycle : peur de manquer, reproches et silence, éloignement de l'ami, perte redoutée.",
+  "caption": "La jalousie peut provoquer la perte qu'elle redoute.",
+  "chapter": "1 - Guides/L amitie/18 - Trahisons et jalousies.md",
+  "before": "18.5",
+  "items": [
+   {
+    "label": "Peur de manquer"
+   },
+   {
+    "label": "Reproches, silence, agressivité passive"
+   },
+   {
+    "label": "L'ami s'éloigne"
+   },
+   {
+    "label": "La perte redoutée arrive"
+   }
+  ],
+  "center": "Jalousie"
+ },
+ {
+  "name": "amitie-19-fin-graduelle",
+  "type": "flow",
+  "title": "La fin graduelle d'une amitié",
+  "alt": "Flux : voir l'autre moins souvent, répondre plus froidement, espacer les contacts, le lien s'éteint.",
+  "caption": "La stratégie la plus fréquente est la fin graduelle (Apostolou).",
+  "chapter": "1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md",
+  "before": "19.3",
+  "items": [
+   {
+    "label": "Voir moins",
+    "detail": "Rencontres plus rares"
+   },
+   {
+    "label": "Répondre froid",
+    "detail": "Réponses plus courtes"
+   },
+   {
+    "label": "Espacer",
+    "detail": "Contacts de plus en plus rares"
+   },
+   {
+    "label": "Le lien s'éteint",
+    "detail": "Personne n'a annoncé la porte fermée"
+   }
+  ]
+ },
+ {
+  "name": "amitie-19-pardon-reparation",
+  "type": "venn",
+  "title": "Pardon et réparation",
+  "alt": "Diagramme de Venn : le pardon est un renoncement au ressentiment, la réparation suppose que l'autre change ; leur croisement est une relation rouverte avec un nouveau mode d'emploi.",
+  "caption": "On peut pardonner à quelqu'un qu'on ne fréquentera plus.",
+  "chapter": "1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md",
+  "before": "19.5",
+  "items": [
+   {
+    "label": "Pardon",
+    "detail": "Renoncer au ressentiment, sans oublier"
+   },
+   {
+    "label": "Réparation",
+    "detail": "L'autre reconnaît, change, la confiance revient"
+   }
+  ],
+  "overlap": "Porte rouverte, avec un nouveau mode d'emploi"
+ },
+ {
+  "name": "amitie-20-cercle-solitude",
+  "type": "cycle",
+  "title": "Le piège de la solitude",
+  "alt": "Cycle : se sentir seul, guetter le rejet, se montrer moins ouvert, recevoir moins de chaleur.",
+  "caption": "Plus on guette le rejet, plus le signal se confirme.",
+  "chapter": "1 - Guides/L amitie/20 - Solitude retrait et isolement.md",
+  "before": "20.3",
+  "items": [
+   {
+    "label": "Se sentir seul"
+   },
+   {
+    "label": "Guetter le rejet"
+   },
+   {
+    "label": "Se montrer moins ouvert"
+   },
+   {
+    "label": "Recevoir moins de chaleur"
+   }
+  ],
+  "center": "Hypervigilance"
+ },
+ {
+  "name": "amitie-20-quatre-strategies",
+  "type": "hub",
+  "title": "Quatre façons de lutter contre la solitude",
+  "alt": "Constellation : quatre stratégies d'intervention, dont la correction des pensées sociales inadaptées, la plus efficace.",
+  "caption": "Les interventions sur la lecture des situations sociales étaient les plus efficaces (Masi).",
+  "chapter": "1 - Guides/L amitie/20 - Solitude retrait et isolement.md",
+  "before": "20.5",
+  "center": "Contre la solitude",
+  "items": [
+   {
+    "label": "Habiletés sociales",
+    "detail": ""
+   },
+   {
+    "label": "Soutien social",
+    "detail": ""
+   },
+   {
+    "label": "Occasions de contact",
+    "detail": ""
+   },
+   {
+    "label": "Pensées sociales inadaptées",
+    "detail": "La plus efficace"
+   }
+  ]
+ },
+ {
+  "name": "amitie-21-cartes-abris",
+  "type": "venn",
+  "title": "La carte de ses abris",
+  "alt": "Diagramme de Venn à trois listes : qui appeler la nuit, qui m'appellerait, avec qui je passe de bons moments. Les noms communs sont les piliers.",
+  "caption": "Les noms présents sur plusieurs listes sont vos piliers.",
+  "chapter": "1 - Guides/L amitie/21 - La valeur des gens.md",
+  "before": "21.5",
+  "items": [
+   {
+    "label": "Qui appeler la nuit",
+    "detail": "Alliés de crise"
+   },
+   {
+    "label": "Qui m'appellerait",
+    "detail": "Réciprocité"
+   },
+   {
+    "label": "Bons moments",
+    "detail": "Compagnons de plaisir"
+   }
+  ],
+  "overlap": "Piliers"
+ },
+ {
+  "name": "amitie-21-bavard-fidele",
+  "type": "fork",
+  "title": "Deux amis, deux talents",
+  "alt": "Fourche : le bavard anime et se réjouit avec vous, l'ami fidèle est là à l'orage.",
+  "caption": "Ne pas demander à l'un ce que l'autre sait faire.",
+  "chapter": "1 - Guides/L amitie/21 - La valeur des gens.md",
+  "before": "21.3",
+  "root": "Deux liens, deux valeurs",
+  "items": [
+   {
+    "label": "Le bavard",
+    "detail": "Anime, se réjouit sincèrement : le beau temps"
+   },
+   {
+    "label": "L'ami fidèle",
+    "detail": "Vient vous chercher à la gare : l'orage"
+   }
+  ]
+ },
+ {
+  "name": "amitie-22-trois-transitions",
+  "type": "flow",
+  "title": "De collègue à quasi meilleur ami",
+  "alt": "Flux : de collègue ou connaissance à ami, puis ami proche, puis quasi meilleur ami.",
+  "caption": "Trois transitions repérées par Sias et Cahill, auprès de 38 personnes.",
+  "chapter": "1 - Guides/L amitie/22 - Amis et travail.md",
+  "before": "22.2",
+  "items": [
+   {
+    "label": "Collègue ou connaissance",
+    "detail": "Premier pas : ressemblance perçue"
+   },
+   {
+    "label": "Ami",
+    "detail": "Confidences de plus en plus nombreuses"
+   },
+   {
+    "label": "Ami proche",
+    "detail": ""
+   },
+   {
+    "label": "Quasi meilleur ami",
+    "detail": ""
+   }
+  ]
+ },
+ {
+  "name": "amitie-22-cinq-causes",
+  "type": "hub",
+  "title": "Pourquoi une amitié de travail se défait",
+  "alt": "Constellation : cinq causes de rupture : personnalité, événements de vie, attentes contradictoires, promotion, trahison.",
+  "caption": "Cinq causes relevées dans des récits d'employés (Sias).",
+  "chapter": "1 - Guides/L amitie/22 - Amis et travail.md",
+  "before": "22.4",
+  "center": "Rupture d'une amitié de travail",
+  "items": [
+   {
+    "label": "Personnalité",
+    "detail": ""
+   },
+   {
+    "label": "Événements de vie perturbants",
+    "detail": ""
+   },
+   {
+    "label": "Attentes contradictoires",
+    "detail": ""
+   },
+   {
+    "label": "Promotion",
+    "detail": ""
+   },
+   {
+    "label": "Trahison",
+    "detail": ""
+   }
+  ]
+ },
+ {
+  "name": "amitie-23-chiffres-ecrans",
+  "type": "bars",
+  "title": "Les écrans en quelques chiffres",
+  "alt": "Barres : 91 % entretiennent le contact avec les amis de toujours, 90 % avec la famille proche, 57 % des adolescents américains ont un ami en ligne, 28 % des amis Facebook sont de vrais amis.",
+  "caption": "Les réseaux servent d'abord à entretenir l'existant.",
+  "chapter": "1 - Guides/L amitie/23 - Ecrans distance et communautes en ligne.md",
+  "before": "23.2",
+  "items": [
+   {
+    "label": "Réseaux : amis de toujours (Crédoc)",
+    "value": 91,
+    "display": "91 %"
+   },
+   {
+    "label": "Réseaux : famille proche (Crédoc)",
+    "value": 90,
+    "display": "90 %"
+   },
+   {
+    "label": "Ados avec un nouvel ami en ligne (Pew)",
+    "value": 57,
+    "display": "57 %"
+   },
+   {
+    "label": "Amis Facebook jugés vrais amis (Dunbar)",
+    "value": 28,
+    "display": "28 %"
+   }
+  ],
+  "max": 100,
+  "note": "Enquêtes différentes, pays et dates différents : à lire séparément."
+ },
+ {
+  "name": "amitie-23-rituels-distance",
+  "type": "fork",
+  "title": "Entretenir une amitié à distance",
+  "alt": "Fourche : un rendez-vous, un rituel ou un projet.",
+  "caption": "À distance, le contact ne se fait plus tout seul.",
+  "chapter": "1 - Guides/L amitie/23 - Ecrans distance et communautes en ligne.md",
+  "before": "23.5",
+  "root": "Un lien sans date s'efface",
+  "items": [
+   {
+    "label": "Un rendez-vous",
+    "detail": "Un appel le dimanche à 18 heures"
+   },
+   {
+    "label": "Un rituel",
+    "detail": "Une série regardée « ensemble »"
+   },
+   {
+    "label": "Un projet",
+    "detail": "La visite de l'été"
+   }
+  ]
+ },
+ {
+  "name": "amitie-24-quatre-secousses",
+  "type": "hub",
+  "title": "Quatre secousses de vie",
+  "alt": "Constellation : neurodivergence, migration, deuil, maladie.",
+  "caption": "Dans les quatre cas, le lien dépendait d'une routine ou d'un code partagé.",
+  "chapter": "1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md",
+  "center": "Secousse de vie",
+  "items": [
+   {
+    "label": "Neurodivergence",
+    "detail": "Un autre code, pas un code absent"
+   },
+   {
+    "label": "Migration",
+    "detail": "Repartir de zéro"
+   },
+   {
+    "label": "Deuil",
+    "detail": "Perdre un proche et son cercle"
+   },
+   {
+    "label": "Maladie",
+    "detail": "Ceux qui restent, ceux qui s'éloignent"
+   }
+  ]
+ },
+ {
+  "name": "amitie-24-veuvage-reseau",
+  "type": "bars",
+  "title": "Veuvage : risque de décès à dix ans",
+  "alt": "Barres : 28 % de risque de décès à dix ans pour les personnes veuves dont le conjoint ne parlait pas régulièrement aux mêmes amis, contre 5 % pour les autres.",
+  "caption": "Le partenaire servait de pont vers un cercle élargi (Cornwell et Qu).",
+  "chapter": "1 - Guides/L amitie/24 - Quand la vie bouscule le reseau.md",
+  "before": "24.5",
+  "items": [
+   {
+    "label": "Conjoint sans amis communs",
+    "value": 28,
+    "display": "28 %"
+   },
+   {
+    "label": "Autres veuves et veufs",
+    "value": 5,
+    "display": "5 %"
+   }
+  ],
+  "max": 100,
+  "note": "Étude observationnelle : elle ne prouve pas que les amis protègent."
+ },
+ {
+  "name": "amitie-25-heures-amitie",
+  "type": "timeline",
+  "title": "Combien d'heures pour faire un ami ?",
+  "alt": "Frise : 40 à 60 heures pour un ami occasionnel, 80 à 100 pour un ami, plus de 200 pour un très bon ami.",
+  "caption": "Repères déclaratifs et américains (Hall), pas une règle.",
+  "chapter": "1 - Guides/L amitie/25 - Construire ses amities.md",
+  "before": "25.2",
+  "items": [
+   {
+    "label": "Connaissance",
+    "detail": ""
+   },
+   {
+    "label": "Ami occasionnel",
+    "detail": "40 à 60 heures"
+   },
+   {
+    "label": "Ami",
+    "detail": "80 à 100 heures"
+   },
+   {
+    "label": "Très bon ami",
+    "detail": "Plus de 200 heures"
+   }
+  ]
+ },
+ {
+  "name": "amitie-25-relance-trois-temps",
+  "type": "flow",
+  "title": "La relance en trois temps",
+  "alt": "Flux : un souvenir, une nouvelle, une proposition.",
+  "caption": "Pas besoin d'explication longue ni d'excuses interminables.",
+  "chapter": "1 - Guides/L amitie/25 - Construire ses amities.md",
+  "before": "25.3",
+  "items": [
+   {
+    "label": "Un souvenir",
+    "detail": "Une affiche du festival de 2019"
+   },
+   {
+    "label": "Une nouvelle",
+    "detail": "J'ai déménagé à Rennes"
+   },
+   {
+    "label": "Une proposition",
+    "detail": "Un café en visio la semaine prochaine ?"
+   }
+  ]
+ }
+]

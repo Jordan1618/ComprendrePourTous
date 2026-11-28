@@ -96,3 +96,8 @@ Une seule couleur par famille, sans variation de teinte (retour de l'utilisateur
 ## Schémas : 20 échantillons montrés le 27/11/2026, en attente du choix de l'utilisateur
 
 Dix styles, deux échantillons chacun, sur fond sombre : 1 courbe annotée (courbe de l'oubli, cycle hormonal), 2 néon (attachement, stress et performance), 3 isométrique (finances en couches, fonds d'urgence), 4 zones et matrice (risques, ce que je contrôle), 5 frise (grossesse, reconversion), 6 trait anatomique (cerveau, corps et stress), 7 radial (Big Five, journée de 24 h), 8 flux (budget, répartition d'une nuit), 9 scène atmosphérique (pont au crépuscule, sentier vers l'aube), 10 constellation (réseau d'amitiés, appartenances). L'utilisateur indiquera quels styles garder ; la règle « Visuels » de `Redaction2Chapitre` sera alors précisée. Les chiffres de ces échantillons sont illustratifs (budget fictif, valeurs typiques du sommeil, repères de suivi de grossesse) : ceux d'un vrai chapitre devront être sourcés.
+
+
+## Chantier schémas sur tous les guides (demande du 28/11/2026)
+
+Demande : au moins 1 ou 2 schémas par chapitre dans chaque guide existant (452 chapitres, aucun schéma au départ). Méthode : générateur à gabarits `tools/schema.py` (mode d'emploi dans `tools/SCHEMAS.md`), un fichier JSON par lot dans `assets/schemas/specs/`, des agents Sonnet qui lisent le chapitre et rédigent les specs (chiffres uniquement tirés du chapitre), insertion automatique par `--insert`. Pilote fait sur L'amitié : 50 schémas (2 par chapitre). Reste : 14 guides, soit 427 chapitres.

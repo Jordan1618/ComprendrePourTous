@@ -34,6 +34,8 @@ Ce n'est pas une critique du bavard. Il remplit une fonction que les Grecs recon
 
 Le piège est de demander au bavard ce qu'il ne promet pas. Quelqu'un dont le talent est d'animer une soirée n'a pas forcément le talent de s'asseoir deux heures à côté d'une personne qui pleure. Il peut l'acquérir ; il peut aussi avoir peur de ce silence. Ce n'est pas un défaut, c'est une spécialité. Et l'inverse vaut : l'ami fidèle de la nuit est parfois piètre compagnon de soirée. L'important est de ne pas mélanger les deux demandes.
 
+![Fourche : le bavard anime et se réjouit avec vous, l'ami fidèle est là à l'orage.](<../../assets/schemas/amitie-21-bavard-fidele.svg> "Ne pas demander à l'un ce que l'autre sait faire.")
+
 ### 21.3 L'orage : ce que le mauvais temps révèle
 
 **Le modèle dit du tampon, proposé par Sheldon Cohen et Thomas Wills, affirme que le soutien social protège surtout quand la vie devient difficile.** Leur revue de 1985, qui compare deux explications possibles de l'effet du soutien, distingue [un effet direct, présent en temps normal, et un effet de tampon, qui n'apparaît que sous stress](https://pubmed.ncbi.nlm.nih.gov/3901065/). Les auteurs ajoutent que le tampon se retrouve quand la mesure porte sur la disponibilité perçue d'une aide qui correspond au besoin : un ami qui vous aide à déménager ne vous aide pas pour un deuil. Une revue ultérieure a noté que le résultat n'est pas constant d'une étude à l'autre. Retenons surtout l'idée : tant qu'il fait beau, on ne distingue pas la valeur des abris.
@@ -55,6 +57,8 @@ D'abord, **il y a des amis de plusieurs saisons**. Les cercles de Dunbar, prése
 Ce qu'on peut faire, c'est **dresser une carte honnête de ses abris**. Prenez trois listes courtes. Qui pourrais-je appeler la nuit ? Qui m'appellerait, moi ? Avec qui je passe de vrais bons moments ? Les noms qui reviennent sur plusieurs listes sont vos piliers ; ceux qui n'apparaissent que sur la troisième sont des compagnons de plaisir, ce qui est très bien ; ceux qui ne figurent que sur la première sont des alliés de crise, qu'on gagnerait à voir plus souvent. Un nom absent des trois n'est pas un ennemi : c'est peut-être simplement un lien qui s'éteint, et le chapitre sur [la rupture amicale](<19 - L ami toxique et la rupture amicale.md>) en parle.
 
 Il reste à répartir le temps. Le [chapitre 9](<09 - Se faire des amis a l age adulte.md>) rappelle que passer de connaissance à ami demande des dizaines d'heures de temps partagé : le temps est donc la vraie monnaie, et il est limité. Une règle simple pour ne pas devenir cynique : **donner sa régularité aux piliers, sa curiosité aux nouveaux, sa gratitude aux compagnons de plaisir**, et ne jamais conditionner son aide à ce qu'on a reçu. Les [normes de réciprocité](<13 - Groupes codes reciprocite et limites.md>) existent, mais elles ne servent pas à tenir un compte courant.
+
+![Diagramme de Venn à trois listes : qui appeler la nuit, qui m'appellerait, avec qui je passe de bons moments. Les noms communs sont les piliers.](<../../assets/schemas/amitie-21-cartes-abris.svg> "Les noms présents sur plusieurs listes sont vos piliers.")
 
 ### 21.5 Retourner l'image : on ne vit pas sous un toit
 

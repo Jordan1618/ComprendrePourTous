@@ -26,6 +26,8 @@ Les formules qui marchent sont **précises** (une activité, un jour, une heure)
 
 Ce qui ne marche pas, c'est la formule vague : « Il faudrait qu'on se voie un jour. » Elle ne coûte rien à écrire, et elle ne mène nulle part. Quant au volume de temps, rappelons le repère de Jeffrey Hall : [environ 40 à 60 heures pour passer de connaissance à ami occasionnel, 80 à 100 pour un ami, plus de 200 pour un très bon ami](https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend). Ces durées sont déclaratives et américaines ; elles servent de repère de grandeur, pas de règle. Ce qui compte pour la suite : l'invitation ne se fait pas une fois, elle se répète.
 
+![Frise : 40 à 60 heures pour un ami occasionnel, 80 à 100 pour un ami, plus de 200 pour un très bon ami.](<../../assets/schemas/amitie-25-heures-amitie.svg> "Repères déclaratifs et américains (Hall), pas une règle.")
+
 ### 25.2 Relancer : le message qui paraît dérangeant et ne l'est pas
 
 Relancer est la peur la plus répandue : « Cela fait trop longtemps, il va croire que je n'ai que ça à faire. » L'expérience de Liu, Rim, Min et Min montre l'inverse : dans plus de dix expériences (plus de 5 900 participants), [ceux qui prenaient l'initiative de se manifester sous-estimaient systématiquement l'appréciation de leurs destinataires](https://www.eurekalert.org/news-releases/958120). L'explication avancée est que l'expéditeur pense « je dérange » et le destinataire « quelle bonne surprise ». Les auteurs précisent qu'ils n'ont pas étudié les retrouvailles après une brouille.
@@ -37,6 +39,8 @@ Une relance qui fonctionne tient en trois temps : un souvenir, une nouvelle, une
 - « Je ne t'ai pas donné de nouvelles depuis des mois, désolé. Un café en visio la semaine prochaine ? »
 
 Pas besoin d'explication longue ni d'excuses interminables. Les amitiés s'éteignent par défaut de contact plus que par conflit : le [chapitre 8](<08 - Apres les etudes se perdre de vue.md>) l'a montré. Le meilleur geste est donc souvent le plus simple.
+
+![Flux : un souvenir, une nouvelle, une proposition.](<../../assets/schemas/amitie-25-relance-trois-temps.svg> "Pas besoin d'explication longue ni d'excuses interminables.")
 
 ### 25.3 Dire non : un refus court, une proposition de remplacement
 

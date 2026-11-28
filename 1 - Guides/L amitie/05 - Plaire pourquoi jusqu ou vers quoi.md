@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un commerce a deux espaces : la vitrine, que tout le monde voit depuis la rue, et l'arrière-boutique, où l'on range ce qui ne se montre pas. Une vitrine soignée n'a rien de honteux : c'est elle qui donne envie d'entrer. Le problème commence quand le commerçant passe ses journées à refaire la vitrine pour plaire à des passants qui ne rentreront jamais, ou quand il n'ouvre l'arrière-boutique à personne, pas même à ses clients de dix ans. Ce chapitre suit cette image de bout en bout : pourquoi on soigne sa vitrine, jusqu'où on peut la soigner sans se perdre, et vers quoi elle devrait servir, c'est-à-dire des gens à qui on finit par ouvrir l'arrière-boutique.
 
+![Quatre étapes : soigner sa vitrine, être apprécié, ouvrir l'arrière-boutique, être aimé.](<../../assets/schemas/amitie-05-vitrine.svg> "Plaire est une porte d'entrée, pas l'amitié elle-même.")
+
 ### 5.1 Pourquoi on veut plaire : un besoin, pas un défaut
 
 Presque tout le monde a déjà ressenti la petite gêne de se demander si l'on a fait bonne impression, et presque tout le monde s'en est un peu reproché. Cette gêne n'est pas une faiblesse de caractère, c'est un réflexe très ancien.
@@ -75,6 +77,8 @@ Un suivi sur dix ans donne un repère précieux sur ce qui compte pour la suite.
 Pour la partie « se dépasser », que beaucoup demandent (devenir meilleur au contact de ses amis), aucune étude vérifiée ne l'établit spécifiquement pour l'amitié. Le cadre théorique le plus cité s'appelle l'auto-expansion : [il décrit l'inclusion de l'autre dans le soi, notion qui a surtout été étudiée dans les couples](https://frontiersin.org/articles/10.3389/fpsyg.2019.02399/pdf) (Branand, Frontiers in Psychology, 2019, revue de littérature sur le lien de couple ; vérification du 28 novembre 2026). La phrase suivante est donc donnée comme une piste, pas comme un résultat : si l'on cherche à progresser avec ses amis, mieux vaut des amis qui acceptent que l'on change que des amis qui veulent un public.
 
 On peut aussi se tromper de destination par effet de halo : on prête à quelqu'un de séduisant ou de brillant toutes sortes de qualités qu'il n'a pas forcément (voir [Effet de halo](<../../2 - Notions/Effet de halo.md>) et [Les biais qui font choisir de travers](<../La rencontre/03 - Les biais qui font choisir de travers.md>)). Celui qui soigne sa vitrine profite de ce biais, et celui qui s'y fie risque d'être déçu. Les amitiés de long terme se jouent sur ce que la vitrine n'annonçait pas.
+
+![Deux branches : des amitiés proches solides à 15 ans prédisent une meilleure estime de soi ; être très recherché par le groupe prédit plus d'anxiété sociale.](<../../assets/schemas/amitie-05-deux-reussites.svg> "Viser quelques liens solides prépare mieux la vie adulte que viser l'approbation générale.")
 
 ### 5.7 La vitrine retournée : ce qu'elle ne peut pas faire
 
