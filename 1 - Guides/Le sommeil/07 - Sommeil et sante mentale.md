@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un pont à deux voies laisse circuler le trafic dans les deux sens à la fois : un ralentissement d'un côté finit toujours par créer un bouchon de l'autre, et inversement. Le lien entre sommeil et santé mentale fonctionne sur ce même principe : un mauvais sommeil ne se contente pas d'accompagner une dépression ou une anxiété, il peut aussi bien la précéder que la nourrir. Ce chapitre traverse ce pont dans les deux sens, puis s'arrête sur deux situations où sa structure même change : le trauma, qui bloque une des deux voies en permanence, et la neuroatypie, où le pont est construit différemment dès le départ.
 
+![Cycle de quatre étapes : mauvais sommeil, stress et émotions moins contrôlées, dépression ou anxiété, sommeil encore plus perturbé.](<../../assets/schemas/sommeil-07-pont.svg> "Chacun peut déclencher ou aggraver l'autre, sans point de départ unique.")
+
 ### 7.1 Dépression et anxiété : un pont où le trafic circule dans les deux sens
 
 **La relation entre sommeil et dépression est bidirectionnelle : chacun peut déclencher ou aggraver l'autre, sans qu'il y ait de point de départ unique.** [Le développement d'une dépression contribue aux troubles du sommeil, et inversement, les troubles du sommeil contribuent au développement d'une dépression](https://pubmed.ncbi.nlm.nih.gov/37116584/?dopt=Abstract) — la voie qui va du sommeil vers l'humeur est aussi chargée que celle qui va de l'humeur vers le sommeil.
@@ -25,6 +27,8 @@ Un paradoxe vient compliquer une lecture trop simple de ce pont à double sens. 
 **Bons réflexes.**
 - Face à une dépression ou une anxiété qui s'installe, traitez le sommeil comme un levier à part entière, pas comme un simple symptôme secondaire : agir dessus peut ralentir la circulation dans les deux sens à la fois.
 - Ne vous inquiétez pas d'un mieux-être ressenti après une seule nuit blanche en contexte dépressif : c'est un effet transitoire documenté, pas un signe qu'il faille moins dormir sur la durée.
+
+![Barres : l'insomnie multiplie par 17 le risque d'anxiété et par 10 celui de dépression ; l'apnée multiplie par environ 3 le risque des deux troubles.](<../../assets/schemas/sommeil-07-risques.svg> "L'insomnie figure parmi les facteurs de risque les plus puissants de la dépression.")
 
 ### 7.2 Traumatisme : une barrière qui ne se relève jamais
 

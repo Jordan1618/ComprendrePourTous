@@ -24,6 +24,8 @@ Le chapitre 9 a détaillé le prix individuel payé par chacun (ennui, identité
 
 ⚖️ **Nuance nécessaire.** Ces chiffres agrègent l'ensemble du fardeau de la santé mentale, pas seulement la part attribuable aux réseaux sociaux, dont la contribution précise reste difficile à isoler tant les causes de la santé mentale sont multifactorielles. C'est précisément ce qui permet aux plateformes de ne jamais avoir à intégrer cette part de coût dans leur propre bilan financier : l'absence de lien de causalité unique et isolable, contrairement à un déversement de pollution identifiable, rend la responsabilité diffuse et non opposable juridiquement de la même manière.
 
+![Trois barres : 3,3 milliards de dollars de coûts indirects, 708,5 millions de coûts directs de santé, 185,4 millions de coûts non liés aux soins.](<../../assets/schemas/reseaux-15-indiana.svg> "Trois catégories de coûts, pour un total de 4,2 milliards de dollars par an dans un seul État américain.")
+
 ### 15.3 Pourquoi ce coût reste une externalité, au sens économique du terme
 
 Ce que ce chapitre décrit correspond précisément à ce que les économistes appellent une externalité négative : un coût réel, généré par une activité économique, mais supporté par la société dans son ensemble plutôt que par l'entreprise qui en est à l'origine. Le chapitre 11 a détaillé le modèle économique des plateformes, entièrement construit sur la maximisation du temps d'engagement ; ce chapitre 15 en documente l'envers comptable, jamais intégré au prix payé (ou plutôt, non payé) par l'utilisateur ni au bilan financier de l'entreprise.
@@ -31,6 +33,8 @@ Ce que ce chapitre décrit correspond précisément à ce que les économistes a
 **Bons réflexes.**
 - En tant qu'utilisateur, gardez en tête que le coût réel d'un usage intensif des réseaux sociaux ne se limite jamais au temps consciemment ressenti comme "perdu" : une part de ce coût se loge dans des effets cumulatifs sur la santé mentale, documentés à l'échelle populationnelle même s'ils restent peu visibles individuellement.
 - Si vous vous intéressez aux politiques publiques, retenez que l'absence d'obligation légale d'internaliser ce coût, contrairement à une pollution industrielle réglementée, reste un choix politique réversible, pas une fatalité économique.
+
+![Chaîne en quatre étapes : un modèle fondé sur l'engagement, des effets cumulatifs sur la santé mentale, un coût supporté par la société, une absence du bilan de l'entreprise.](<../../assets/schemas/reseaux-15-externalite.svg> "Un coût réel, généré par l'activité, mais porté par la collectivité plutôt que par l'entreprise.")
 
 ### 15.4 Le doublement projeté, un signal à prendre au sérieux
 

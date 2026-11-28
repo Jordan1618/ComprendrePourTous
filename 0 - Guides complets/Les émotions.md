@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Les émotions"
 sujet: "commun"
 chapitres: 20
-mots: 47529
+mots: 48501
 verifie_le: 2026-09-15
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Les emotions"
@@ -103,6 +103,8 @@ Pour fixer les idées, voici la séquence, avec des ordres de grandeur.
 
 Deux erreurs classiques se logent dans ce déroulé. À l'étape 4, croire que le sentiment est la cause de ce qui s'est passé avant. À l'étape 5, croire que l'explication trouvée est la vraie : le cerveau produit des justifications plausibles avec une facilité déconcertante, et il les produit **après** coup. [Ce déroulé en plusieurs temps reprend la structure du modèle de régulation émotionnelle de James Gross, qui distingue les étapes de génération d'une émotion](https://emotion.wisc.edu/wp-content/uploads/sites/1353/2021/11/Gross-1998-The-Emerging-Field-of-Emotion-Regulation-An-Integrative-Review.pdf) (Gross, « The emerging field of emotion regulation: an integrative review », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
 
+![Cinq étapes de gauche à droite : détection, évaluation, réponse corporelle, sentiment conscient, interprétation.](<../assets/schemas/emotions-01-cinq-temps.svg> "Le sentiment arrive après trois étapes déjà jouées, et l'explication encore après.")
+
 ### 1.6 L'interoception : le corps qui s'écoute lui-même
 
 Le cerveau ne se contente pas de recevoir des informations sur le monde extérieur — vue, ouïe, toucher. Il reçoit en continu des informations sur l'état interne du corps : rythme cardiaque, pression artérielle, remplissage des poumons, tension digestive, température. Ce sens, moins connu que les cinq autres, s'appelle l'**interoception**.
@@ -118,6 +120,8 @@ Donner des ordres de grandeur précis aide à sortir de l'abstraction, à condit
 [Des expériences de présentation masquée — un visage effrayé montré si brièvement qu'il n'est pas consciemment perçu, environ 33 millisecondes — ont montré que l'amygdale s'active malgré l'absence de perception consciente du stimulus](https://www.jneurosci.org/content/18/1/411) (Whalen et coll., « Masked presentations of emotional facial expressions modulate amygdala activity without explicit knowledge », *The Journal of Neuroscience*, 1998 ; vérification du 14 août 2026). Le corps peut donc réagir à une menace que la conscience n'a jamais vue.
 
 En aval, les changements physiologiques — accélération du rythme cardiaque, tension musculaire — se mettent en place en une seconde ou deux. Le sentiment conscient, lui, prend plusieurs secondes à se former pleinement, et l'explication verbale qui l'accompagne — pourquoi je me sens ainsi — arrive encore après. Entre le stimulus et le récit qu'on s'en fait, il peut s'écouler un temps que la plupart des gens sous-estiment largement, persuadés d'avoir immédiatement su ce qu'ils ressentaient et pourquoi.
+
+![Frise : 33 millisecondes pour l'activation de l'amygdale, une à deux secondes pour le corps, plusieurs secondes pour le sentiment, puis l'explication verbale.](<../assets/schemas/emotions-01-vitesse.svg> "Entre le stimulus et le récit qu'on s'en fait, le temps écoulé est largement sous-estimé.")
 
 ### 1.8 Affect, émotion, sentiment : trois étages qu'on confond
 
@@ -168,6 +172,8 @@ La vie émotionnelle s'apprend de la même façon. Avant de savoir parler, vous 
 
 Ce chapitre remonte les trois sources de cet apprentissage, de la plus intime à la plus abstraite. [Les règles d'affichage émotionnel, propres à chaque culture, ont été formalisées par Paul Ekman et Wallace Friesen](https://www.researchgate.net/publication/17640481_Constants_across_cultures_in_the_face_and_emotion) (Ekman & Friesen, « Constants across cultures in the face and emotion », *Journal of Personality and Social Psychology*, 1971 ; vérification du 7 août 2026).
 
+![Trois cercles emboîtés, des institutions à la famille, qui façonnent l'accent émotionnel.](<../assets/schemas/emotions-02-trois-sources.svg> "On remonte des sources les plus abstraites jusqu'à la plus intime.")
+
 ### 2.2 La famille : ce qui s'apprend sans être enseigné
 
 Trois mécanismes, tous documentés en psychologie du développement.
@@ -177,6 +183,8 @@ Trois mécanismes, tous documentés en psychologie du développement.
 **La validation ou l'invalidation.** C'est le mécanisme le plus lourd de conséquences. Un enfant qui dit avoir peur et qui s'entend répondre « mais non, il n'y a pas de raison » apprend quelque chose de précis : **ce que je ressens n'est pas fiable**. Répété, cela produit une difficulté durable à identifier ses propres états — ce qui rejoint l'[alexithymie](<../2 - Notions/Alexithymie.md>). Le contraire de l'invalidation n'est pas l'approbation : c'est l'accueil. « Tu as peur » n'engage pas à trouver la peur justifiée.
 
 **La parentification.** Un enfant qui doit gérer l'état émotionnel d'un adulte — consoler un parent, désamorcer les conflits, surveiller les humeurs — développe une hypervigilance aux émotions d'autrui et une méconnaissance des siennes. C'est fréquent, rarement identifié, et cela produit à l'âge adulte des personnes très compétentes pour les autres et démunies pour elles-mêmes. [John Gottman a montré que la façon dont les parents accueillent les émotions de leurs enfants — leur « philosophie méta-émotionnelle » — prédit la régulation émotionnelle ultérieure de l'enfant](https://www.researchgate.net/publication/232602696_Parental_Meta-Emotion_Philosophy_and_the_Emotional_Life_of_Families_Theoretical_Models_and_Preliminary_Data) (Gottman, Katz & Hooven, « Parental meta-emotion philosophy and the emotional life of families », *Journal of Family Psychology*, 1996 ; vérification du 7 août 2026).
+
+![Un enfant dit qu'il a peur : deux réponses possibles, l'invalidation et l'accueil, aux effets opposés.](<../assets/schemas/emotions-02-invalidation.svg> "Le contraire de l'invalidation n'est pas l'approbation, c'est l'accueil.")
 
 ### 2.3 La société : les règles d'affichage
 
@@ -312,6 +320,8 @@ Concrète, testable, et qui ne demande aucun matériel.
 
 Une remarque sur les « roues des émotions » qui circulent partout. Elles sont utiles comme aide-mémoire pour cette troisième étape. Elles n'ont pas la valeur scientifique qu'on leur prête souvent : ce sont des propositions de classement, pas des cartographies validées. Utilisez-les comme un dictionnaire, pas comme un diagnostic. [Le fait de nommer une émotion réduit l'activité de l'amygdale et augmente celle du cortex préfrontal, un effet mesuré en imagerie cérébrale](https://pubmed.ncbi.nlm.nih.gov/17576282/) (Lieberman et coll., « Putting feelings into words », *Psychological Science*, 2007 ; vérification du 7 août 2026).
 
+![Trois étapes pour nommer une émotion : le corps, la famille, la nuance.](<../assets/schemas/emotions-03-trois-etapes.svg> "Une méthode concrète qui ne demande aucun matériel.")
+
 ### 3.6 Distinguer l'émotion primaire de l'émotion secondaire
 
 Distinction très utile en pratique clinique. L'émotion **primaire** est la première réponse à la situation. L'émotion **secondaire** est la réponse à cette première émotion.
@@ -327,6 +337,8 @@ La « roue des émotions » qui circule sur les affiches et les applications a u
 [Le psychologue Robert Plutchik l'a conçue en 1980 dans le cadre de sa théorie psychoévolutionniste des émotions, qui postule huit émotions de base organisées en quatre paires d'opposés — joie et tristesse, confiance et dégoût, peur et colère, surprise et anticipation —, combinables entre elles comme des couleurs primaires pour produire des émotions plus complexes](https://www.americanscientist.org/article/the-nature-of-emotions) (Plutchik, « The Nature of Emotions », *American Scientist*, 2001 ; vérification du 14 août 2026). L'image de la roue, avec ses pétales qui s'assombrissent vers le centre pour marquer l'intensité, vient directement de cette théorie : la déception serait un mélange de surprise et de tristesse, le mépris un mélange de dégoût et de colère.
 
 C'est une théorie parmi d'autres, pas une cartographie validée du cerveau. Le tableau de Plutchik est une proposition organisée, utile comme point de départ pour chercher le mot juste — c'est son usage légitime, décrit à l'étape 3 de la méthode ci-dessus. Il devient trompeur dès qu'on le prend pour une preuve que ces huit émotions et seulement elles seraient câblées séparément dans le cerveau : c'est précisément le point que conteste la thèse constructiviste développée au chapitre 1. Utilisez la roue comme un dictionnaire de mots possibles, jamais comme un test qui validerait ou invaliderait ce que vous ressentez réellement.
+
+![Quatre paires d'émotions opposées autour de la roue de Plutchik.](<../assets/schemas/emotions-03-plutchik.svg> "La roue est un dictionnaire de mots possibles, pas une cartographie du cerveau.")
 
 ### 3.8 Le journal structuré et le suivi de l'humeur
 
@@ -401,6 +413,8 @@ Deux distinctions valent le détour, parce qu'elles évitent des années d'erreu
 
 **Peur et anxiété.** La peur a un objet identifiable et présent. L'anxiété est diffuse et tournée vers un futur possible. La première se traite en agissant sur l'objet ; la seconde résiste précisément parce qu'il n'y a rien sur quoi agir. [Ce découpage en familles reprend la classification des émotions dites de base proposée par Paul Ekman](http://www.gruberpeplab.com/3131/1.2_Ekman1992_Basic%20Emotions.pdf) (Ekman, « An argument for basic emotions », *Cognition and Emotion*, 1992 ; vérification du 7 août 2026).
 
+![Six émotions autour d'un voyant : chacune signale quelque chose et appelle une action.](<../assets/schemas/emotions-04-six-familles.svg> "Décoder, c'est passer du voyant à l'information, puis à l'action.")
+
 ### 4.3 La méthode en quatre questions
 
 Applicable à n'importe quelle émotion, dans l'ordre.
@@ -443,6 +457,8 @@ Individuellement, la tristesse ralentit : moins d'énergie disponible, attention
 ### 4.9 Honte et culpabilité : deux régulateurs sociaux différents
 
 Le 4.2 a distingué leur logique individuelle. Leur fonction sociale diverge tout autant. La culpabilité signale à l'entourage qu'on reconnaît un tort et qu'on est disposé à réparer : elle maintient le lien. La honte, elle, signale un risque d'exclusion — un écart qu'on redoute que le groupe sanctionne — et pousse à se dissimuler plutôt qu'à réparer, ce qui l'empêche de jouer ce rôle réparateur. Un groupe qui répond à une erreur par l'humiliation publique obtient en général plus de dissimulation que de changement réel de comportement.
+
+![Deux branches : la culpabilité appelle la réparation, la honte pousse à se cacher.](<../assets/schemas/emotions-04-honte-culpabilite.svg> "Un groupe qui humilie obtient en général plus de dissimulation que de changement.")
 
 ### 4.10 Le dégoût, en profondeur
 
@@ -503,6 +519,8 @@ Du plus précoce au plus tardif — et l'ordre correspond assez bien à l'effica
 
 **5. Moduler la réponse.** Agir une fois l'émotion là : respiration, activité physique, et — cas particulier — la **suppression expressive**, c'est-à-dire ne rien montrer. [Ces cinq points d'intervention constituent le modèle de régulation émotionnelle de James Gross, organisé selon le moment où chaque stratégie agit dans la séquence émotionnelle](https://emotion.wisc.edu/wp-content/uploads/sites/1353/2021/11/Gross-1998-The-Emerging-Field-of-Emotion-Regulation-An-Integrative-Review.pdf) (Gross, « The emerging field of emotion regulation: an integrative review », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
 
+![Cinq plaques du plus précoce au plus tardif : choisir, modifier la situation, déplacer l'attention, changer l'évaluation, moduler la réponse.](<../assets/schemas/emotions-05-cinq-points.svg> "Plus l'intervention est précoce, moins elle demande d'effort.")
+
 ### 5.3 Le point le plus important : la suppression ne marche pas
 
 C'est le résultat le plus solide et le plus contre-intuitif du champ, et il contredit frontalement ce que la plupart des gens ont appris.
@@ -550,6 +568,8 @@ La réévaluation cognitive est la stratégie la mieux documentée, mais ce n'es
 [Gal Sheppes et son équipe ont montré que les participants préfèrent spontanément la réévaluation face à une intensité faible à modérée, mais basculent vers la distraction quand l'intensité devient forte](https://pubmed.ncbi.nlm.nih.gov/21960251/) (Sheppes, Scheibe, Suri & Gross, « Emotion-regulation choice », *Psychological Science*, 2011 ; vérification du 14 août 2026). [La réévaluation demande de rester en contact avec l'information émotionnelle pour la réinterpréter, ce qui devient trop coûteux cognitivement quand cette information est trop intense](https://pubmed.ncbi.nlm.nih.gov/21960251/), alors que la distraction bloque l'information d'entrée en la court-circuitant.
 
 La conséquence pratique corrige une idée reçue répandue dans la vulgarisation : chercher à « relativiser » une émotion au sommet de son intensité n'est pas un manque de volonté, c'est une tâche cognitive pour laquelle le cerveau n'est, à ce moment précis, pas disponible. Se distraire d'abord — changer de pièce, marcher, décaler la conversation — pour redescendre en intensité, puis réévaluer une fois le pic passé, respecte l'ordre dans lequel ces deux stratégies fonctionnent réellement.
+
+![Selon l'intensité de l'émotion, on réévalue d'abord ou on se distrait d'abord.](<../assets/schemas/emotions-05-intensite.svg> "Se distraire pour redescendre, puis réévaluer une fois le pic passé.")
 
 ### 5.8 La pleine conscience : ce que les données montrent, et ce qu'elles ne montrent pas
 
@@ -611,6 +631,8 @@ Ce chapitre liste ce qui a le meilleur rapport effet/effort. Rien n'y est specta
 
 **Le lien social.** Les données sur l'isolement sont parmi les plus solides de la santé publique : il est associé à une surmortalité et à une dégradation de la santé mentale, avec des effets comparables à ceux de facteurs de risque classiques. Ce n'est pas un supplément d'âme, c'est un facteur de santé. Voir [Pour Lui](<../1 - Guides/Pour Lui/README.md>) sur le désert relationnel masculin. [L'activité physique a un effet antidépresseur et anxiolytique documenté par une méta-analyse portant sur de nombreux essais contrôlés](https://www.sciencedirect.com/science/article/abs/pii/S0022395616300383) (Schuch et coll., « Exercise as a treatment for depression: A meta-analysis », *Journal of Psychiatric Research*, 2016 ; vérification du 7 août 2026). [Une méta-analyse et méta-régression récente confirme que les effets antidépresseurs de l'exercice supervisé sont significativement plus marqués à partir de douze semaines de pratique qu'en deçà de six semaines](https://pmc.ncbi.nlm.nih.gov/articles/PMC12821582/) (Ramos-Jiménez et coll., « An Update on the Effect of Physical Exercise on Depressive Disorder », *Journal of Functional Morphology and Kinesiology*, 2025 ; vérification du 14 août 2026).
 
+![Quatre étapes : dette de sommeil, amygdale plus réactive, préfrontal déconnecté, réaction plus forte.](<../assets/schemas/emotions-06-dette-sommeil.svg> "Un déséquilibre entre l'accélérateur et le frein, dès une nuit courte.")
+
 ### 6.2 bis L'alimentation et l'hydratation, fondations sous-estimées
 
 Deux mécanismes méritent d'être détaillés, parce qu'ils sont réels sans être aussi simples que le discours ambiant sur la nutrition et l'humeur le laisse croire.
@@ -628,6 +650,8 @@ L'horloge biologique interne ne règle pas seulement le sommeil : elle module di
 Le point pratique le plus actionnable est la **régularité des horaires**, plus que leur durée exacte : se coucher et se lever à des heures qui varient peu d'un jour à l'autre stabilise ce rythme, alors qu'un sommeil récupéré uniquement le week-end après des nuits courtes en semaine — le « décalage social » — entretient un état proche du jet-lag chronique. La lumière du matin, reçue tôt et si possible en extérieur, aide à recaler l'horloge sur le cycle réel jour-nuit. [Les perturbations du rythme circadien sont associées à une moins bonne résilience, à une dysrégulation émotionnelle et à un risque accru de symptômes dépressifs dans une revue de la littérature sur le sujet](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10333695/) (Francis & Porcu, « Emotionally clocked out: cell-type specific regulation of mood and anxiety by the circadian clock system in the brain », *Frontiers in Molecular Neuroscience*, 2023 ; vérification du 14 août 2026).
 
 ⚖️ **Nuance.** Parler de « fondations » (sommeil, mouvement, alimentation, lien social) comme leviers émotionnels ne signifie pas que tout mal-être se réduit à une hygiène de vie insuffisante, une confusion fréquente qui vire vite au reproche moral. Un sommeil régulier ne guérit pas une dépression clinique, un trouble anxieux ou un deuil, il en améliore le terrain sur lequel ces épreuves se traversent. Suggérer « dors mieux » à quelqu'un en détresse psychique réelle, comme unique conseil, revient à confondre un facteur parmi d'autres avec une solution complète, ce que le chapitre 9 sur le parcours de soin détaille plus loin.
+
+![Six fondations autour de la régulation émotionnelle : sommeil, activité, alcool, lien social, alimentation, rythmes.](<../assets/schemas/emotions-06-fondations.svg> "Rien de spectaculaire, mais le meilleur rapport effet sur effort.")
 
 ### 6.3 Trois pratiques qui tiennent
 
@@ -697,6 +721,8 @@ L'hypothyroïdie et l'hyperthyroïdie donnent des tableaux quasiment inversés, 
 
 Les deux se dépistent par un simple dosage sanguin de la TSH (thyréostimuline), l'examen le plus rentable de cette liste : peu coûteux, remboursé, largement accessible en médecine générale, et un résultat anormal oriente immédiatement vers un traitement qui, une fois équilibré, fait disparaître le tableau thymique dans la grande majorité des cas. [L'hypothyroïdie et l'hyperthyroïdie sont toutes deux associées à des symptômes thymiques significatifs, réversibles avec le traitement de la cause](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3246784/) (Hage & Azar, « The Link between Thyroid Function and Depression », *Journal of Thyroid Research*, 2012 ; vérification du 7 août 2026).
 
+![Deux ensembles, hypothyroïdie et hyperthyroïdie, dont l'intersection est un tableau proche d'un trouble de l'humeur.](<../assets/schemas/emotions-07-thyroide.svg> "Un simple dosage de TSH dépiste les deux.")
+
 ### 7.3 Le fer, avec ou sans anémie
 
 Point souvent mal compris : il n'est pas nécessaire d'être anémique pour ressentir les effets d'une carence en fer. La **carence en fer sans anémie** — des réserves basses (ferritine basse) alors que l'hémoglobine reste dans la norme — produit déjà de la fatigue, une baisse de concentration et une irritabilité mesurables, avant même que la numération sanguine ne signale quoi que ce soit d'anormal. C'est pour cette raison qu'un bilan qui se limite à une numération formule sanguine normale ne suffit pas toujours à écarter le fer : demander explicitement un dosage de la ferritine est ce qui fait la différence.
@@ -716,6 +742,8 @@ Le diabète, de type 1 comme de type 2, retentit sur l'humeur par plusieurs voie
 ### 7.6 La douleur chronique
 
 Elle dégrade l'humeur de façon directe, et l'inverse est vrai également : les deux s'entretiennent dans une boucle où la douleur limite l'activité et le sommeil, ce qui dégrade l'humeur, ce qui abaisse à son tour le seuil de perception de la douleur.
+
+![Boucle de quatre nœuds : douleur chronique, activité et sommeil limités, humeur dégradée, seuil de douleur abaissé.](<../assets/schemas/emotions-07-boucle-douleur.svg> "Les deux s'entretiennent mutuellement.")
 
 ### 7.7 Les hormones : périménopause, post-partum, andropause
 
@@ -806,6 +834,8 @@ Il sert à autre chose, de plus modeste et de plus utile : **savoir où passe la
 
 **L'écart avec l'état habituel.** Ce n'est pas une norme extérieure qui compte, c'est le changement par rapport à votre fonctionnement ordinaire. [Ces trois critères — durée, retentissement, écart avec l'état habituel — recoupent les critères diagnostiques employés dans les classifications cliniques](https://pubmed.ncbi.nlm.nih.gov/12813115/) (Kessler et coll., « The epidemiology of major depressive disorder », *JAMA*, 2003 ; vérification du 7 août 2026).
 
+![Trois ensembles, durée, retentissement et écart avec l'état habituel, dont l'intersection relève d'un accompagnement.](<../assets/schemas/emotions-08-trois-criteres.svg> "Ces critères valent mieux que n'importe quelle liste de symptômes.")
+
 ### 8.2 La dépression, et ses sous-types
 
 Ce n'est pas de la tristesse intense. Le marqueur le plus caractéristique est l'**anhédonie** : la perte de l'intérêt et du plaisir, y compris pour ce qu'on aimait. Beaucoup de personnes déprimées ne se décrivent pas comme tristes mais comme vides, éteintes, ou fatiguées.
@@ -841,6 +871,8 @@ Alternance d'épisodes dépressifs et de phases d'élévation de l'humeur, mais 
 **Le type II** se définit par l'alternance d'épisodes dépressifs et d'épisodes hypomaniaques — une version atténuée de la manie, d'une durée d'au moins quatre jours, sans hospitalisation ni altération majeure du fonctionnement, et où la personne garde généralement conscience que son état est inhabituel. Ce qui rend le type II plus difficile à repérer : l'hypomanie est souvent vécue comme une période de forme, de productivité ou de créativité, jamais comme un problème en soi, alors que les épisodes dépressifs, eux, sont fréquents, prolongés et souvent plus sévères que dans le type I. Le trouble bipolaire de type II est donc fréquemment diagnostiqué à tort comme une dépression récurrente simple, l'hypomanie n'étant jamais mentionnée en consultation parce qu'elle n'a jamais été vécue comme un motif de plainte.
 
 Dans les deux cas, le diagnostic est fréquemment retardé de plusieurs années, parce que ce sont les phases dépressives qui amènent à consulter. Enjeu concret : les antidépresseurs prescrits seuls, sans stabilisateur de l'humeur, peuvent aggraver la situation ou précipiter un virage maniaque ou hypomaniaque en l'absence de repérage du trouble bipolaire sous-jacent. [Le trouble bipolaire de type II se caractérise par une prédominance et une sévérité des épisodes dépressifs supérieures à celles du type I, ce qui retarde fréquemment son diagnostic](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10349025/) (Brancati et coll., « Differential characteristics of bipolar I and II disorders », *International Journal of Bipolar Disorders*, 2023 ; vérification du 14 août 2026). [Le retard diagnostique du trouble bipolaire, souvent repéré seulement lors des phases dépressives, est documenté dans la littérature clinique](https://pubmed.ncbi.nlm.nih.gov/12633125/) (Hirschfeld, « Perceptions and impact of bipolar disorder », *Journal of Clinical Psychiatry*, 2003 ; vérification du 7 août 2026).
+
+![Deux branches : le type I avec manie complète, le type II avec hypomanie.](<../assets/schemas/emotions-08-bipolaire.svg> "Le type II est souvent diagnostiqué à tort comme une dépression simple.")
 
 ### 8.5 Le trouble de stress post-traumatique
 
@@ -917,6 +949,8 @@ Le point le plus utile de ce chapitre, parce que la confusion des titres fait pe
 
 **Le médecin généraliste** reste souvent la meilleure porte d'entrée : il écarte les causes organiques (chapitre 7), peut prescrire un premier traitement et orienter. [Les titres de psychologue et de psychiatre sont protégés par la loi, à la différence de nombreuses appellations voisines](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000022244482) (décret n° 2010-534 du 20 mai 2010 relatif au titre de psychothérapeute ; vérification du 7 août 2026).
 
+![Cinq professionnels autour de la question : qui fait quoi.](<../assets/schemas/emotions-09-qui-fait-quoi.svg> "Le titre seul ne garantit rien : il faut regarder la formation.")
+
 ### 9.3 Les grandes approches thérapeutiques, et ce que dit vraiment la preuve
 
 Le champ des psychothérapies est traversé de débats d'école, souvent présentés au public comme des vérités tranchées alors que le niveau de preuve varie sensiblement d'une approche à l'autre et selon le trouble traité. Voici un état honnête, sans hiérarchie de principe.
@@ -932,6 +966,8 @@ Le champ des psychothérapies est traversé de débats d'école, souvent présen
 **Les thérapies psychodynamiques.** Issues de la tradition psychanalytique mais distinctes d'une psychanalyse classique, en général plus courtes et plus structurées. Une revue générale de synthèse publiée en 2023 conclut à une efficacité comparable à d'autres traitements validés pour la dépression, certains troubles anxieux, les troubles alimentaires et les troubles somatiques, avec un effet particulièrement robuste et durable — supérieur à d'autres approches à long terme dans certaines études — pour les troubles dépressifs traités en format bref. En revanche, les preuves manquent pour le trouble de stress post-traumatique, le trouble obsessionnel-compulsif ou les addictions, où d'autres approches sont mieux établies. C'est l'approche la plus soutenue pour le traitement au long cours de certains troubles de la personnalité, notamment le trouble borderline.
 
 Un constat transversal, qui traverse toutes ces approches : le meilleur prédicteur du résultat n'est presque jamais la méthode elle-même mais l'alliance thérapeutique, développée en 9.6. [Les thérapies cognitivo-comportementales produisent des améliorations significatives sur les symptômes dépressifs et anxieux, avec des tailles d'effet modérées à importantes selon les populations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9834105/) (Bhattacharya et coll., « Efficacy of Cognitive Behavioral Therapy for Anxiety-Related Disorders: A Meta-Analysis of Recent Literature », *Current Psychiatry Reports*, 2022 ; vérification du 14 août 2026). [Une étude en contexte de pratique réelle montre des effets petits à moyens de la thérapie centrée sur l'émotion, maintenus à trois et six mois de suivi](https://pubmed.ncbi.nlm.nih.gov/39871440/) (Kramer et coll., « Effectiveness of emotion-focused therapy: Main results of a practice-research network study », *Psychotherapy Research*, 2025 ; vérification du 14 août 2026). [L'EMDR est efficace dans le traitement du trouble de stress post-traumatique, sans différence significative avec les thérapies cognitivo-comportementales centrées sur le trauma, bien que le niveau de certitude des preuves reste variable](https://pubmed.ncbi.nlm.nih.gov/37882423/) (Rasines-Laudes & Serrano-Pintado, « Efficacy of EMDR in post-traumatic stress disorder: A systematic review and meta-analysis of randomized clinical trials », *Psicothema*, 2023 ; vérification du 14 août 2026). [Une revue générale actualisée conclut à un statut de traitement empiriquement soutenu pour la psychothérapie psychodynamique dans la dépression, certains troubles anxieux et les troubles somatiques, avec des preuves plus limitées pour le trauma et les addictions](https://onlinelibrary.wiley.com/doi/full/10.1002/wps.21104) (Leichsenring et coll., « The status of psychodynamic psychotherapy as an empirically supported treatment for common mental disorders », *World Psychiatry*, 2023 ; vérification du 14 août 2026).
+
+![Quatre branches : TCC, thérapie centrée sur l'émotion, EMDR, thérapies psychodynamiques.](<../assets/schemas/emotions-09-approches.svg> "Le meilleur prédicteur du résultat reste l'alliance thérapeutique.")
 
 ### 9.4 La téléconsultation : essor, limites, ce que montrent les comparaisons
 
@@ -1053,6 +1089,8 @@ Les deux sont souvent confondues alors qu'elles répondent à des logiques diff�
 
 Le tabou tient à ce que les deux émotions ont mauvaise réputation morale — l'envie compte parmi les péchés capitaux classiques, la jalousie est associée à la possessivité et au contrôle. Résultat : la plupart des gens les ressentent en silence, avec une couche de honte supplémentaire par-dessus l'émotion elle-même, ce qui les empêche justement d'être régulées plutôt qu'agies. Nommer l'envie sans se juger de la ressentir — « je suis envieux de sa situation, ça ne dit rien de mal sur moi » — désamorce une bonne partie de sa charge. Il en va de même pour la jalousie amoureuse ordinaire, qui n'a rien de pathologique tant qu'elle reste proportionnée et ne débouche pas sur du contrôle : c'est sa version disproportionnée et sur-interprétative qui pose problème, pas son existence. [L'envie et la jalousie se distinguent par leur structure — deux personnes et un manque pour l'une, trois personnes et une peur de perte pour l'autre — et par les émotions associées qu'elles mobilisent, documentées expérimentalement](https://pubmed.ncbi.nlm.nih.gov/8326472/) (Parrott & Smith, « Distinguishing the experiences of envy and jealousy », *Journal of Personality and Social Psychology*, 1993 ; vérification du 14 août 2026).
 
+![Deux ensembles, envie et jalousie, qui partagent le silence et la honte.](<../assets/schemas/emotions-10-envie-jalousie.svg> "Confondre les deux brouille leur traitement.")
+
 ### 10.7 L'ambivalence face à la parentalité
 
 Un sujet longtemps resté hors du champ de la recherche, tant il heurtait la représentation attendue de l'amour parental inconditionnel. Des travaux ont depuis documenté ce que beaucoup de parents vivent sans oser le formuler : il est possible d'aimer son enfant et, simultanément, de regretter certains aspects — parfois la parentalité elle-même — sans que l'un annule l'autre.
@@ -1074,6 +1112,8 @@ Quatre situations fréquentes l'illustrent. Le **deuil périnatal** — une faus
 Le point commun à ces quatre situations : ce n'est pas l'intensité du chagrin qui varie selon leur reconnaissance sociale, c'est le soutien disponible pour le traverser. Nommer explicitement un deuil non reconnu — se le dire à soi-même, ou le dire à l'entourage — restaure une partie de ce qui a été retiré par le silence social : le droit d'être triste sans avoir à se justifier. [Le concept de deuil non reconnu décrit une perte qui ne peut être ouvertement reconnue, socialement soutenue ou publiquement pleurée, incluant explicitement les pertes périnatales, animales, professionnelles et relationnelles non officialisées](https://search.worldcat.org/title/Disenfranchised-grief-:-recognizing-hidden-sorrow/oclc/1483116648) (Doka, *Disenfranchised Grief: Recognizing Hidden Sorrow*, Lexington Books, 1989 ; vérification du 14 août 2026).
 
 👁️ **Vu de l'autre côté.** Une étude qualitative menée auprès de femmes ayant vécu une fausse couche documente précisément ce silence social vécu de l'intérieur. [Les femmes interrogées décrivent une absence quasi systématique de reconnaissance de leur perte par leur entourage, un sujet dont personne ne semble parler spontanément autour d'elles](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206670/) (étude qualitative sur le soutien social après une fausse couche, *BMC Women's Health*, 2018 ; vérification du 25 septembre 2026). Ce que ça fait concrètement, au-delà de l'absence de mots : *je rentrais du travail comme si de rien n'était, alors que je venais de perdre quelqu'un que personne d'autre n'avait jamais rencontré, et donc que personne ne pleurerait avec moi.* Les femmes ayant vécu la même expérience, quand elles se trouvent, sont décrites comme la principale source de compréhension réelle, précisément parce qu'elles n'ont pas besoin qu'on leur explique pourquoi c'est une perte.
+
+![Quatre situations de deuil non reconnu autour du concept central.](<../assets/schemas/emotions-10-deuil-non-reconnu.svg> "Ce n'est pas l'intensité du chagrin qui varie, c'est le soutien disponible.")
 
 ### 10.9 « Aimer quelqu'un, c'est ne jamais lui en vouloir »
 
@@ -1144,6 +1184,8 @@ Sa thèse tient en deux volets. D'abord, une continuité entre les espèces : le
 
 Ce livre reste sans descendance directe pendant près d'un siècle, éclipsé par les débats behavioristes qui dominent la psychologie de la première moitié du vingtième siècle et qui se méfient de tout ce qui touche à l'intériorité difficilement observable. Il faut attendre les années 1960 pour qu'un jeune psychologue américain, Paul Ekman, reprenne le programme de recherche que Darwin avait esquissé et le pousse jusqu'au terrain, en allant photographier et interroger des populations isolées en Papouasie-Nouvelle-Guinée n'ayant jamais eu de contact avec l'Occident. [Ekman construit explicitement ses recherches sur les expressions faciales dans le prolongement direct des travaux de Darwin](https://www.paulekman.com/blog/darwins-claim-universals-facial-expression-challenged/) (Paul Ekman Group, note sur l'héritage de Darwin ; vérification du 14 août 2026). Un siècle sépare l'intuition et sa vérification empirique systématique — un délai qui rappelle qu'une bonne idée scientifique ne suffit pas à elle seule, elle a aussi besoin d'une méthode et d'une génération de chercheurs prête à la tester.
 
+![Frise de l'Antiquité aux années 1960 : Épictète, Descartes, Darwin, Ellis, Ekman.](<../assets/schemas/emotions-11-fil-tendu.svg> "Un fil qui court des stoïciens aux thérapies actuelles.")
+
 ### 11.5 La guerre des théories, vue depuis l'histoire longue
 
 Le chapitre 1 de ce guide a présenté le débat contemporain entre Paul Ekman et Lisa Feldman Barrett sous son angle mécanique : émotions discrètes et universelles contre émotions construites au moment même par le cerveau. Vu depuis l'histoire longue, ce débat rejoue une tension bien plus ancienne que les deux chercheurs eux-mêmes.
@@ -1151,6 +1193,8 @@ Le chapitre 1 de ce guide a présenté le débat contemporain entre Paul Ekman e
 Ekman prolonge la ligne Darwin : des programmes affectifs relativement fixes, façonnés par la sélection naturelle, qui s'expriment de façon reconnaissable à travers les cultures. Barrett, à l'inverse, retrouve sans le citer l'intuition stoïcienne : l'émotion n'est pas une réaction automatique à un événement, elle est construite, activement, par une interprétation — chez les stoïciens un jugement moral, chez Barrett une prédiction du cerveau à partir de l'expérience passée et du contexte. [La théorie de l'émotion construite conteste l'existence de signatures neurales, faciales ou physiologiques fixes pour chaque émotion](https://pmc.ncbi.nlm.nih.gov/articles/PMC12065949/) (revue sur les émotions de base et les émotions construites dans une perspective évolutionniste ; vérification du 14 août 2026).
 
 Le point à retenir n'est pas de trancher qui a raison — la question reste ouverte et les deux camps s'accordent sur davantage de terrain commun qu'on ne le croit. Le point est que la même question fondamentale — l'émotion est-elle donnée ou construite — traverse l'histoire de la pensée occidentale depuis les stoïciens, se reformule à chaque époque avec le vocabulaire disponible, et n'a jamais reçu de réponse définitive. Ce n'est pas un échec de la science : c'est le signe qu'on touche à quelque chose de réellement complexe.
+
+![Deux lignées de pensée : l'émotion donnée, héritée de Darwin, et l'émotion construite, proche des stoïciens.](<../assets/schemas/emotions-11-donne-construite.svg> "La question n'a jamais reçu de réponse définitive.")
 
 ### 11.6 La filiation directe : d'Épictète à la thérapie cognitivo-comportementale
 
@@ -1220,6 +1264,8 @@ Le mot allemand schadenfreude, littéralement "joie du dommage", désigne le pla
 
 Ce que révèle ce mot n'est pas une spécificité allemande — l'émotion elle-même semble universelle, documentée dans de nombreuses cultures — mais une aisance particulière à la nommer sans détour, quand le français préfère souvent la périphrase gênée ("j'avoue que ça m'a fait un peu plaisir"). La disponibilité du mot ne crée pas l'émotion, mais elle facilite sa reconnaissance consciente plutôt que son déni.
 
+![Cinq mots d'émotion issus de cultures différentes autour d'un centre commun.](<../assets/schemas/emotions-12-cinq-mots.svg> "Un mot facilite la reconnaissance d'une émotion, il ne la crée pas.")
+
 ### 12.6 Sociétés de honte, sociétés de culpabilité : un modèle utile et daté
 
 En 1946, l'anthropologue américaine Ruth Benedict publie "Le Chrysanthème et le Sabre", où elle propose une distinction devenue classique : les cultures de la honte régulent le comportement par la sanction extérieure et le regard d'autrui, tandis que les cultures de la culpabilité s'appuient sur une conviction intériorisée de faute, indépendante du regard extérieur. Elle rangeait le Japon dans la première catégorie et les sociétés protestantes occidentales dans la seconde.
@@ -1227,6 +1273,8 @@ En 1946, l'anthropologue américaine Ruth Benedict publie "Le Chrysanthème et l
 Ce modèle a rendu service pendant des décennies pour comprendre pourquoi une même situation — être découvert en faute — produit des réactions émotionnelles différentes selon les cultures : chercher à réparer une faute intérieure d'un côté, restaurer sa face sociale de l'autre. Mais il a aussi été largement critiqué. [Des analyses ultérieures ont montré que Benedict a rédigé son étude sans jamais se rendre au Japon, pendant la guerre, à partir d'entretiens avec des Japonais-Américains et de sources littéraires, et qu'elle traite le Japon comme une culture statique et homogène, ce qui simplifie excessivement une société stratifiée et changeante](https://apjjf.org/c-douglas-lummis/2474/article) (« Ruth Benedict's Obituary for Japanese Culture », *The Asia-Pacific Journal: Japan Focus* ; vérification du 14 août 2026).
 
 ⚖️ **Nuance.** « Culture de la honte » et « culture de la culpabilité » ne sont pas des étiquettes qu'on colle à un pays entier une fois pour toutes, même si le modèle de Benedict invite presque à le faire. Ce ne sont pas deux catégories qui s'excluent : la plupart des cultures combinent en réalité les deux registres, dans des proportions qui varient selon les contextes sociaux à l'intérieur d'un même pays, parfois d'une famille à l'autre. Ce n'est pas non plus un jugement de valeur, une société de la honte n'étant ni plus primitive ni moins morale qu'une société de la culpabilité : ce sont deux mécanismes de régulation sociale différents, pas un classement de maturité. Le modèle de Benedict reste utile comme point de départ pédagogique, dangereux comme grille définitive appliquée à une personne réelle.
+
+![Deux ensembles, culture de la honte et culture de la culpabilité, qui se recouvrent dans la plupart des sociétés.](<../assets/schemas/emotions-12-benedict.svg> "Utile comme point de départ, dangereux comme grille définitive.")
 
 ### 12.7 Le deuil : des rites qui organisent l'émotion plutôt que de la contenir
 
@@ -1277,6 +1325,8 @@ Longtemps avant l'existence de l'imagerie cérébrale, les peintres, les musicie
 
 Ce chapitre suit quatre de ces laboratoires, dans l'ordre : la peinture, la musique, le cinéma et le conte. Aucun de ces quatre domaines n'a attendu la science pour fonctionner — ils ont fait leurs preuves bien avant elle, par tâtonnement et transmission — mais la science permet aujourd'hui de comprendre plus précisément pourquoi ils marchent, ce qui ouvre la porte à des usages plus délibérés, en thérapie comme dans l'éducation des enfants.
 
+![Quatre domaines artistiques autour du thème de l'art comme laboratoire de l'émotion.](<../assets/schemas/emotions-13-quatre-laboratoires.svg> "Ils ont fait leurs preuves avant la science, par tâtonnement.")
+
 ### 13.2 La peinture : apprendre à peindre un visage qui ressent
 
 Représenter une émotion sur un visage peint n'a rien d'une évidence technique. Dans l'art religieux du haut Moyen Âge, les visages des icônes byzantines restent volontairement figés, hiératiques, presque sans expression individuelle — l'enjeu n'est pas de montrer un état intérieur mais une présence sacrée intemporelle, et l'émotion personnelle du sujet représenté n'est simplement pas le propos.
@@ -1286,6 +1336,8 @@ Le basculement se produit avec la Renaissance italienne, où les peintres se met
 Le cas du sourire est particulièrement révélateur de la dimension culturelle et non seulement technique de cette évolution. [Une analyse historique montre que le sourire ouvert, dents visibles, a longtemps été jugé vulgaire ou associé à l'ivresse et à la folie dans la peinture occidentale, réservé aux figures populaires ou comiques, avant de devenir progressivement acceptable puis valorisé dans le portrait, notamment sous l'influence de nouvelles normes de politesse et, plus tard, de la photographie](https://aeon.co/essays/a-history-of-the-smile-through-art-culture-and-etiquette) (Aeon, "A history of the smile through art, culture and etiquette" ; vérification du 14 août 2026). Ce n'est donc pas seulement la technique picturale qui a changé : c'est la légitimité même de montrer certaines émotions qui a bougé avec les siècles, un rappel utile que les règles d'affichage évoquées au chapitre 2 de ce guide ne sont pas propres à notre époque.
 
 Le portrait moderne, à partir du dix-neuvième siècle, va encore plus loin en cherchant à capter un instant fugace plutôt qu'une pose figée — un souci que la photographie va ensuite pousser à l'extrême, en capturant littéralement une fraction de seconde d'expression, avant que le cinéma ne rende cette expression mobile et narrative. Trois siècles séparent l'icône hiératique du gros plan cinématographique sur un visage qui pleure, mais la question posée par l'artiste reste identique d'un bout à l'autre : comment rendre visible, sur une surface immobile ou en mouvement, ce qui se passe à l'intérieur d'une personne.
+
+![Frise du haut Moyen Âge au cinéma : de l'icône figée au visage mobile.](<../assets/schemas/emotions-13-visage-peint.svg> "Trois siècles séparent l'icône du gros plan, la question reste la même.")
 
 ### 13.3 La musique comme régulation, seul et en groupe
 
@@ -1353,6 +1405,8 @@ Hochschild distingue deux stratégies pour produire cette émotion commandée, e
 
 Le jeu de surface est celui qui produit le plus de coût psychologique à long terme, parce qu'il crée un écart permanent entre l'intérieur et l'extérieur : c'est ce qu'Hochschild appelle la dissonance émotionnelle. Maintenir cet écart, heure après heure, jour après jour, use un mécanisme d'autorégulation qui n'est pas conçu pour fonctionner en continu — c'est un peu la version émotionnelle de la suppression expressive déjà décrite au chapitre 10 de ce guide, mais rendue obligatoire par un contrat de travail plutôt que choisie ponctuellement.
 
+![Deux branches : le jeu de surface et le jeu en profondeur selon Hochschild.](<../assets/schemas/emotions-14-jeu-emotion.svg> "Le jeu de surface coûte le plus cher à long terme.")
+
 ### 14.3 Quels métiers, et pour qui
 
 Le travail émotionnel n'est pas réparti au hasard dans l'économie. Il concentre trois catégories de métiers en particulier : les métiers de service en contact direct avec le public — vente, hôtellerie, restauration, transport aérien — où il faut afficher une amabilité constante quel que soit le comportement du client ; les métiers du soin — infirmières, aides-soignantes, personnel de crèche — où il faut maintenir une présence rassurante face à la souffrance ou l'urgence ; et les métiers d'encadrement, où il faut afficher confiance et sérénité même en période d'incertitude réelle pour ne pas déstabiliser une équipe.
@@ -1378,6 +1432,8 @@ Le travail émotionnel décrit dans ce chapitre est l'un des mécanismes les mie
 Moins documenté mais tout aussi réel, le bore-out est en quelque sorte l'inverse du burn-out : non pas l'épuisement par la surcharge, mais l'épuisement par le vide. [Le concept a été formalisé en 2007 par deux consultants suisses, qui estimaient qu'une part significative des salariés de bureau se trouvait en situation d'ennui chronique et de démotivation, occupée à simuler une activité qu'elle n'a plus vraiment à accomplir](https://en.wikipedia.org/wiki/Boreout) (Rothlin & Werder, *Diagnose Boreout*, 2007 ; vérification du 14 août 2026).
 
 Le bore-out se construit autour de trois crises combinées : une crise de sens — le travail ne semble plus avoir de raison d'être —, une crise de progression — l'absence de défi ou d'évolution — et une crise de temps — des heures à occuper sans matière réelle pour les remplir. Ce n'est pas un caprice de salarié trop gâté : les symptômes rapportés, selon des observations cliniques, recoupent largement ceux du burn-out — troubles du sommeil, irritabilité, perte de sens — tout en restant beaucoup moins reconnus socialement, parce qu'un salarié qui s'ennuie inspire moins de compassion spontanée qu'un salarié débordé, alors que le coût psychologique peut être comparable.
+
+![Deux ensembles, burn-out et bore-out, aux symptômes en partie communs.](<../assets/schemas/emotions-14-burnout-boreout.svg> "Le bore-out est moins reconnu, alors que le coût peut être comparable.")
 
 ### 14.7 La reconnaissance comme facteur de santé, pas comme bonus
 
@@ -1429,6 +1485,8 @@ Le bousculement du Halloween de Séoul en 2022, dans le quartier d'Itaewon, illu
 
 Ce que cela change concrètement : dans une foule dense qui se resserre, le réflexe utile n'est pas de résister frontalement au mouvement (ce qui augmente la compression) mais de suivre le flux tout en cherchant les bords, où la densité chute plus vite qu'au centre. Comprendre que le danger est mécanique, pas comportemental, aide aussi à ne pas juger les autres présents dans la panique comme des menaces supplémentaires.
 
+![Quatre étapes : densité critique, mouvements amplifiés, compression, étouffement puis panique.](<../assets/schemas/emotions-15-physique-foule.svg> "La panique est la conséquence de l'étouffement, pas sa cause.")
+
 ### 15.2 La liesse collective : le concert, le stade, et ce que le corps synchronise vraiment
 
 À l'opposé du registre de la peur, la liesse de foule obéit à une mécanique tout aussi réelle. Le sociologue Émile Durkheim a proposé, au début du vingtième siècle, le concept d'effervescence collective pour décrire l'état d'exaltation qui saisit un groupe rassemblé autour d'un même objet d'attention et d'une même action rythmée. Ce mécanisme, décrit à l'origine pour des rituels religieux, s'applique directement à un stade qui explose au moment d'un but ou à un public qui chante à l'unisson lors d'un concert.
@@ -1446,6 +1504,8 @@ Ce chapitre ne réexplique pas ce que fait un algorithme de recommandation au ni
 [Une équipe de chercheurs de Yale a analysé plus de 12,7 millions de tweets et mené des expériences comportementales, établissant qu'un retour social positif, likes et partages, reçu après l'expression d'indignation morale augmente la probabilité d'exprimer à nouveau de l'indignation par la suite, conformément aux principes de l'apprentissage par renforcement, et que les utilisateurs ajustent également leur niveau d'indignation exprimée aux normes perçues de leur propre réseau social](https://www.science.org/doi/10.1126/sciadv.abe5641) (Brady, McLoughlin, Doan & Crockett, "How social learning amplifies moral outrage expression in online social networks", *Science Advances*, 2021 ; vérification du 14 août 2026). L'indignation n'est donc pas seulement suscitée par un événement choquant : elle est entraînée, dans le sens le plus littéral du terme, par un système de récompense sociale qui apprend à chacun à s'indigner plus fort et plus souvent.
 
 Le résultat collectif de ce mécanisme individuel est une escalade progressive et largement invisible pour ceux qui y participent : chacun croit réagir à la gravité réelle d'un événement, alors qu'une partie de l'intensité affichée répond aussi à ce que le réseau a appris à récompenser. ⚖️ **Nuance.** L'indignation n'est pas illégitime en soi, elle sert historiquement de moteur à des mobilisations réelles contre des injustices réelles. Ce que ce mécanisme documente, c'est sa dérive possible vers un geste devenu plus performatif que fonctionnel, indépendamment de la cause défendue.
+
+![Boucle : indignation exprimée, retour social positif, indignation plus probable, escalade invisible.](<../assets/schemas/emotions-15-indignation.svg> "Chacun croit réagir à la gravité, en partie il répond à ce que le réseau récompense.")
 
 ### 15.4 L'humiliation publique à l'ère numérique : ce que le bad buzz fait vraiment à une personne
 
@@ -1499,6 +1559,8 @@ Ce mécanisme produit ce que la même recherche nomme un piège de la pauvreté 
 
 Ce qui débloque concrètement une conversation bloquée par la honte financière, en couple ou en famille, n'est presque jamais un conseil budgétaire immédiat : la personne en difficulté connaît déjà, la plupart du temps, les grandes lignes de ce qu'il faudrait faire, et l'entendre répéter renforce le sentiment d'échec plutôt qu'il ne le résout. Une question qui rouvre la parole plutôt que de la refermer : **« qu'est-ce qui te ferait le plus de bien là, tout de suite : qu'on regarde les chiffres ensemble, ou juste que je sache où tu en es sans qu'on décide de rien encore ? »** — une question qui sépare explicitement le besoin d'être entendu du besoin d'agir, deux choses que la honte a tendance à confondre.
 
+![Boucle : honte, silence et évitement, démarches non faites, difficultés aggravées.](<../assets/schemas/emotions-16-honte-financiere.svg> "Le silence devient un mécanisme d'aggravation de la précarité.")
+
 ### 16.2 Le marketing de la peur et de l'urgence : la rareté rend désirable, même fabriquée
 
 Le compte à rebours, le "plus que 3 exemplaires en stock", la promotion qui expire dans une heure : ces dispositifs ne sont pas de simples habillages, ils s'appuient sur un mécanisme psychologique documenté depuis longtemps. [Une expérience de référence a fait évaluer à des participantes la valeur de biscuits identiques, présentés soit en abondance soit en quantité limitée : les biscuits rares ont systématiquement été jugés plus désirables que les biscuits abondants, l'effet étant renforcé quand la rareté résultait d'un changement récent (une offre abondante devenue rare) plutôt que d'une rareté constante](https://www.researchgate.net/publication/232477790_Effects_of_supply_and_demand_on_ratings_of_object_value) (Worchel, Lee & Adewole, "Effects of supply and demand on ratings of object value", *Journal of Personality and Social Psychology*, 1975 ; vérification du 14 août 2026). Cette expérience est devenue l'une des bases empiriques du principe de rareté popularisé ensuite par le psychologue Robert Cialdini dans ses travaux sur la persuasion.
@@ -1514,6 +1576,8 @@ La preuve sociale, souvent mobilisée en même temps que l'urgence ("12 autres p
 Une idée reçue oppose émotion et raison en politique, comme si l'électeur idéal votait sans émotion aucune. Les politologues George Marcus, W. Russell Neuman et Michael MacKuen ont formalisé une théorie différente. [Leur théorie de l'intelligence affective identifie trois systèmes émotionnels distincts qui interagissent avec le jugement politique : l'enthousiasme, qui évalue le succès des comportements habituels ; l'anxiété, qui signale la nouveauté ou la menace et déclenche l'attention et l'apprentissage ; la colère, qui répond à la perception d'une violation des normes sociales](https://philpapers.org/rec/MARAIA-10) (Marcus, Neuman & MacKuen, *Affective Intelligence and Political Judgment*, University of Chicago Press, 2000 ; vérification du 14 août 2026). Selon cette théorie, l'anxiété n'affaiblit pas le jugement politique, elle le rend au contraire plus attentif et plus disposé à réviser une opinion établie.
 
 Cette distinction entre émotions a des effets de mobilisation opposés. La peur tend à faire se retirer un électorat, la colère au contraire tend à le mobiliser vers l'action. [Le politologue Christopher Weber montre que si la peur et la colère affectent toutes deux le comportement électoral, la première encourage le retrait et l'abstention tandis que la seconde pousse à l'action, ce qui explique pourquoi certaines campagnes cherchent délibérément à générer de la colère chez leurs partisans plutôt que de la crainte, plus utile pour décourager l'électorat adverse](https://www.orfonline.org/research/emotions-and-vote-choice-perspectives-from-the-us-and-india) (synthèse sur les émotions et le choix de vote, Observer Research Foundation ; vérification du 14 août 2026).
+
+![Deux branches : la peur pousse au retrait, la colère mobilise.](<../assets/schemas/emotions-16-peur-colere.svg> "Certaines campagnes cherchent à générer de la colère chez leurs partisans.")
 
 ### 16.4 Le vote émotionnel, par opposition au vote purement rationnel
 
@@ -1569,6 +1633,8 @@ Ce qui distingue l'éco-anxiété d'un trouble anxieux au sens clinique classiqu
 
 Un point de repère utile pour situer le terme : [l'éco-anxiété, popularisée notamment par un rapport conjoint de l'Association américaine de psychologie et de l'association environnementale ecoAmerica en 2017, n'est répertoriée dans aucune classification diagnostique officielle comme le DSM-5, ce qui signifie qu'elle n'est pas reconnue comme un trouble à part entière malgré son usage courant chez les praticiens de l'écopsychologie, discipline consacrée aux liens entre la santé psychique et l'environnement](https://www.apa.org/news/podcasts/speaking-of-psychology/eco-anxiety) (American Psychological Association & ecoAmerica, rapport sur l'éco-anxiété et la santé mentale climatique, 2017 ; vérification du 14 août 2026). L'absence de statut diagnostique ne retire rien à sa réalité clinique : elle signale simplement qu'il s'agit d'une réponse à un contexte, pas d'une pathologie individuelle isolée de ce contexte.
 
+![Deux barres : 75 % des jeunes jugent l'avenir effrayant, 59 % sont très ou extrêmement inquiets du climat.](<../assets/schemas/emotions-17-jeunes-climat.svg> "Enquête auprès de 10 000 jeunes de 16 à 25 ans dans dix pays.")
+
 ### 17.2 Ce qui aide réellement : l'action collective, pas l'évitement
 
 Deux réponses spontanées à l'éco-anxiété s'opposent frontalement : l'évitement (ne plus y penser, se détourner de l'information) et l'engagement dans une action collective. La recherche tranche assez nettement en faveur de la seconde. [Une étude a établi que le sentiment d'efficacité personnelle et collective face au changement climatique, soit la confiance en sa capacité à contribuer à une réponse, individuellement ou avec d'autres, agit comme un facteur protecteur contre la détérioration du bien-être mental associée à la détresse climatique, tandis que les actions strictement individuelles (trier ses déchets, réduire sa consommation d'énergie) n'offraient pas la même protection que l'engagement associatif ou militant collectif](https://link.springer.com/article/10.1007/s12144-022-02735-6) (étude sur l'anxiété climatique et l'activisme environnemental comme facteur protecteur, *Current Psychology*, 2022 ; vérification du 14 août 2026).
@@ -1578,6 +1644,8 @@ Le mécanisme proposé pour expliquer cet écart tient à trois éléments réun
 Cela ne signifie pas, cela dit, que les gestes individuels sont inutiles ou à abandonner : cela signifie qu'ils ne suffisent pas, seuls, à protéger la santé mentale de la personne qui les accomplit, contrairement à une croyance répandue selon laquelle "faire sa part" individuellement suffirait à apaiser l'inquiétude.
 
 Ce constat a des conséquences concrètes sur ce qu'un accompagnement utile ressemble : orienter quelqu'un vers une réduction encore plus poussée de son empreinte individuelle, sans jamais évoquer une dimension collective, risque de renforcer le sentiment d'impuissance plutôt que de le réduire, précisément parce que le poids de la responsabilité reste entièrement porté seul. Un accompagnement qui fonctionne cherche au contraire à identifier un collectif accessible, même modeste à l'échelle d'un quartier ou d'un établissement scolaire, plutôt qu'à multiplier les prescriptions individuelles.
+
+![Trois branches : l'évitement, les gestes individuels et l'action collective, qui ne protègent pas de la même façon.](<../assets/schemas/emotions-17-ce-qui-protege.svg> "Se sentir moins seul dans son inquiétude en facilite la gestion.")
 
 ### 17.3 Le deuil d'un mode de vie : la solastalgie, ou la nostalgie d'un lieu qu'on n'a pas quitté
 
@@ -1633,6 +1701,8 @@ Le terme anglais "choking" désigne, en psychologie du sport, l'effondrement sou
 
 Le mécanisme documenté n'a rien de mystérieux : sous anxiété accrue, l'attention se reporte sur les détails mécaniques d'un geste normalement automatisé, un batteur au baseball se met à analyser sa mécanique de swing, un golfeur surveille consciemment son geste de putt en plein mouvement, ce qui interrompt précisément l'automatisme qui rendait le geste fiable. La loi de Yerkes-Dodson, ancienne mais toujours validée, décrit ce lien entre activation et performance sous la forme d'une courbe en U inversé : la performance est optimale à un niveau d'activation modéré, et décline aussi bien en dessous qu'au-dessus de ce point. Des données de terrain corroborent ce modèle : des joueurs de tennis professionnels commettent statistiquement plus d'erreurs dans les jeux décisifs, et des basketteurs réussissent un pourcentage de lancers francs plus élevé à l'entraînement qu'en match.
 
+![Deux barres : 77 % des athlètes ont vécu du choking en un an, 39,4 % estiment avoir été freinés dans leur carrière.](<../assets/schemas/emotions-18-choking.svg> "Une moyenne de 18,25 épisodes rapportés sur l'année.")
+
 ### 18.2 Le trac et l'anxiété de performance au-delà de la scène : un même mécanisme, des contextes différents
 
 Le trac n'est pas réservé aux artistes ni aux sportifs. Prendre la parole en public ou passer un examen active un mécanisme physiologique commun, largement étudié sous le nom d'anxiété de la prise de parole en public. [Une revue de synthèse portant sur l'ensemble de la littérature disponible évalue que 75 % de la population mondiale ressent un niveau notable de peur ou d'anxiété face à la prise de parole en public, avec une forme sévère et invalidante touchant entre 5 et 10 % des personnes, et documente une intensité subjective souvent jugée supérieure à celle de la peur de la mort dans les enquêtes déclaratives](https://www.tandfonline.com/doi/abs/10.1080/03634520903443849) (Bodie, G. D., "A Racing Heart, Rattling Knees, and Ruminative Thoughts: Defining, Explaining, and Treating Public Speaking Anxiety", *Communication Education*, 2010 ; vérification du 14 août 2026).
@@ -1650,6 +1720,8 @@ Face à ces mécanismes, la recherche en psychologie du sport documente l'effica
 La respiration occupe une place particulière dans ces routines, parce qu'elle est le seul levier du système nerveux autonome directement accessible à un contrôle volontaire. La majorité des études se concentre sur une respiration lente, autour de six cycles par minute, dont l'effet régulateur sur l'état physiologique précompétitif est le mieux établi dans la littérature actuelle. Pour un athlète débutant, une routine standardisée (toujours les mêmes gestes, dans le même ordre) aide davantage qu'une routine improvisée ; pour un athlète expérimenté, une routine individualisée, ajustée à ses propres signaux corporels, prend le relais avec des bénéfices comparables ou supérieurs.
 
 Ce même principe d'ancrage corporel, respirer lentement, répéter un geste connu, se relie à ce que le corps sait déjà faire, s'applique bien au-delà du sport : avant une prise de parole, un examen ou un entretien, reproduire volontairement une séquence courte et familière (une respiration comptée, un geste répété) donne au système nerveux un signal de sécurité relative, indépendamment du contenu de ce qui va suivre.
+
+![Quatre éléments autour de la routine avant la performance : imagerie mentale, discours interne, respiration, étirements.](<../assets/schemas/emotions-18-routine.svg> "Routine standardisée pour le débutant, individualisée pour l'expérimenté.")
 
 ### 18.4 La gestion des émotions en situation de crise : ce que la formation change vraiment chez les urgentistes
 
@@ -1703,6 +1775,8 @@ Le plaisir immédiat et le sentiment d'une vie qui a du sens ne sont pas la mêm
 
 Un exemple concret rend la distinction plus parlante : terminer un marathon procure très peu de plaisir hédonique dans l'instant, la douleur physique domine largement, mais mobilise fortement les six dimensions eudaimoniques. Une soirée de divertissement pur produit l'inverse : beaucoup de plaisir immédiat, peu de sentiment de sens ou de progression. Aucun des deux registres n'est supérieur à l'autre, une vie équilibrée cherche généralement les deux, mais un chapitre sur les émotions positives ne parle pas seulement de plaisir : la joie durable d'un projet mené à bien relève de l'eudaimonie autant que de l'hédonie.
 
+![Deux ensembles, bien-être hédonique et eudaimonique, dont l'intersection est une vie équilibrée.](<../assets/schemas/emotions-19-hedonie-eudaimonie.svg> "Aucun des deux registres n'est supérieur à l'autre.")
+
 ### 19.3 L'adaptation hédonique : pourquoi la joie s'estompe presque toujours
 
 Une des découvertes les plus contre-intuitives de la recherche sur le bonheur porte sur la vitesse à laquelle un changement de circonstances, même très favorable, cesse de produire un effet mesurable. [Une étude de référence a comparé des gagnants majeurs de loterie, des accidentés devenus paraplégiques ou tétraplégiques, et un groupe témoin de voisins : sur une échelle de bonheur de 0 à 5, les gagnants de loterie obtenaient 4,00, les accidentés 2,96 et les témoins 3,82, un écart bien plus faible qu'attendu entre gagnants et accidentés, et les gagnants de loterie tiraient significativement moins de plaisir des petits événements ordinaires du quotidien que les deux autres groupes](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0022-3514.36.8.917) (Brickman, Coates & Janoff-Bulman, « Lottery Winners and Accident Victims: Is Happiness Relative? », *Journal of Personality and Social Psychology*, 1978 ; vérification du 15 septembre 2026).
@@ -1710,6 +1784,8 @@ Une des découvertes les plus contre-intuitives de la recherche sur le bonheur p
 Le mécanisme proposé combine deux effets. Le contraste : après un pic de plaisir intense, les plaisirs ordinaires paraissent fades par comparaison. L'habituation : un même stimulus produit un effet de moins en moins fort à mesure qu'il se répète. Les deux jouent contre la personne qui espère qu'une augmentation de salaire, une nouvelle maison ou une promotion produira un bonheur stable : l'effet existe, mais son intensité redescend vers un niveau proche du point de départ, souvent en quelques mois.
 
 ⚖️ **Nuance.** Ce résultat ne dit pas que rien ne change jamais durablement le bonheur ressenti, ni que les accidents graves ou les gains importants n'ont aucun effet réel sur la vie d'une personne. Il dit que l'intensité subjective du bonheur rapportée s'ajuste plus vite qu'on ne l'imagine spontanément, dans les deux sens, ce qui devrait tempérer aussi bien l'espoir qu'un événement heureux réglera tout que la crainte qu'un coup dur détruira tout pour toujours.
+
+![Trois barres : gagnants de loterie 4,00, témoins 3,82, accidentés paralysés 2,96.](<../assets/schemas/emotions-19-loterie.svg> "Un écart bien plus faible qu'attendu entre gagnants et accidentés.")
 
 ### 19.4 Ralentir l'adaptation : ce qui augmente durablement le bonheur
 
@@ -1786,6 +1862,8 @@ Classer des pays par niveau de bonheur suppose de faire répondre des millions d
 
 Ce chiffre ne mesure pas la joie ressentie au jour le jour, mais un jugement réfléchi porté sur l'ensemble de sa vie, ce qui explique des écarts parfois contre-intuitifs entre pays réputés festifs et pays mieux classés mais culturellement plus réservés dans l'expression émotionnelle quotidienne. La méthode a des limites documentées : la formulation d'une question influence la réponse, et une culture qui valorise la modestie répond différemment d'une culture qui valorise l'auto-affirmation, à niveau de bien-être comparable.
 
+![Six facteurs explicatifs autour du rapport mondial sur le bonheur.](<../assets/schemas/emotions-20-facteurs-rapport.svg> "Le classement repose sur une auto-évaluation de la vie de 0 à 10.")
+
 ### 20.2 Le Bhoutan et le bonheur national brut : mesurer autre chose que la richesse
 
 Le petit royaume himalayen du Bhoutan a proposé, dès la fin des années 1970, une alternative frontale à l'usage du seul PIB pour juger de la réussite d'une société. [Le concept de bonheur national brut, formulé par le quatrième roi du Bhoutan qui affirmait que le bonheur national brut compte plus que le produit national brut, s'est structuré en un indice officiel couvrant neuf domaines : le bien-être psychologique, l'usage du temps, la vitalité communautaire, la culture, la santé, l'éducation, la diversité environnementale, la bonne gouvernance et le niveau de vie](https://www.mfa.gov.bt/rbedelhi/bhutan-at-glance/gross-national-happiness/) (Gross National Happiness, gouvernement du Bhoutan ; vérification du 15 septembre 2026).
@@ -1797,6 +1875,8 @@ Ce n'est pas un solde comptable unique mais un tableau de bord multidimensionnel
 Le Bhoutan n'est plus un cas isolé. [L'Organisation de coopération et de développement économiques publie un indicateur du vivre mieux qui compare les pays membres sur onze dimensions concrètes : le logement, le revenu, l'emploi, le lien social, l'éducation, l'environnement, l'engagement civique, la santé, la satisfaction de vie, la sécurité et l'équilibre entre vie professionnelle et vie privée](https://www.oecd.org/en/data/tools/oecd-better-life-index.html) (OECD Better Life Index ; vérification du 15 septembre 2026).
 
 Le point commun entre ces initiatives : aucune ne remplace le PIB, qui reste utile pour ce qu'il mesure (la production), mais toutes signalent qu'un pays peut être riche et mal classé sur le bien-être ressenti de sa population, ou l'inverse. Le fait même que des institutions économiques classiques (OCDE, Nations unies) publient désormais ce type d'indice, plutôt qu'un institut marginal isolé, marque un changement réel dans la manière dont le bonheur est pris au sérieux comme objet de politique publique, et pas seulement comme sujet de développement personnel individuel.
+
+![Deux branches : le bonheur national brut du Bhoutan et l'indicateur du vivre mieux de l'OCDE.](<../assets/schemas/emotions-20-au-dela-pib.svg> "Aucun ne remplace le PIB, qui mesure la production.")
 
 ### 20.4 Joie affichée, joie vécue : ce que les réseaux sociaux changent
 

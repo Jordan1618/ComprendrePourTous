@@ -40,6 +40,8 @@ Sa thèse tient en deux volets. D'abord, une continuité entre les espèces : le
 
 Ce livre reste sans descendance directe pendant près d'un siècle, éclipsé par les débats behavioristes qui dominent la psychologie de la première moitié du vingtième siècle et qui se méfient de tout ce qui touche à l'intériorité difficilement observable. Il faut attendre les années 1960 pour qu'un jeune psychologue américain, Paul Ekman, reprenne le programme de recherche que Darwin avait esquissé et le pousse jusqu'au terrain, en allant photographier et interroger des populations isolées en Papouasie-Nouvelle-Guinée n'ayant jamais eu de contact avec l'Occident. [Ekman construit explicitement ses recherches sur les expressions faciales dans le prolongement direct des travaux de Darwin](https://www.paulekman.com/blog/darwins-claim-universals-facial-expression-challenged/) (Paul Ekman Group, note sur l'héritage de Darwin ; vérification du 14 août 2026). Un siècle sépare l'intuition et sa vérification empirique systématique — un délai qui rappelle qu'une bonne idée scientifique ne suffit pas à elle seule, elle a aussi besoin d'une méthode et d'une génération de chercheurs prête à la tester.
 
+![Frise de l'Antiquité aux années 1960 : Épictète, Descartes, Darwin, Ellis, Ekman.](<../../assets/schemas/emotions-11-fil-tendu.svg> "Un fil qui court des stoïciens aux thérapies actuelles.")
+
 ### 11.5 La guerre des théories, vue depuis l'histoire longue
 
 Le chapitre 1 de ce guide a présenté le débat contemporain entre Paul Ekman et Lisa Feldman Barrett sous son angle mécanique : émotions discrètes et universelles contre émotions construites au moment même par le cerveau. Vu depuis l'histoire longue, ce débat rejoue une tension bien plus ancienne que les deux chercheurs eux-mêmes.
@@ -47,6 +49,8 @@ Le chapitre 1 de ce guide a présenté le débat contemporain entre Paul Ekman e
 Ekman prolonge la ligne Darwin : des programmes affectifs relativement fixes, façonnés par la sélection naturelle, qui s'expriment de façon reconnaissable à travers les cultures. Barrett, à l'inverse, retrouve sans le citer l'intuition stoïcienne : l'émotion n'est pas une réaction automatique à un événement, elle est construite, activement, par une interprétation — chez les stoïciens un jugement moral, chez Barrett une prédiction du cerveau à partir de l'expérience passée et du contexte. [La théorie de l'émotion construite conteste l'existence de signatures neurales, faciales ou physiologiques fixes pour chaque émotion](https://pmc.ncbi.nlm.nih.gov/articles/PMC12065949/) (revue sur les émotions de base et les émotions construites dans une perspective évolutionniste ; vérification du 14 août 2026).
 
 Le point à retenir n'est pas de trancher qui a raison — la question reste ouverte et les deux camps s'accordent sur davantage de terrain commun qu'on ne le croit. Le point est que la même question fondamentale — l'émotion est-elle donnée ou construite — traverse l'histoire de la pensée occidentale depuis les stoïciens, se reformule à chaque époque avec le vocabulaire disponible, et n'a jamais reçu de réponse définitive. Ce n'est pas un échec de la science : c'est le signe qu'on touche à quelque chose de réellement complexe.
+
+![Deux lignées de pensée : l'émotion donnée, héritée de Darwin, et l'émotion construite, proche des stoïciens.](<../../assets/schemas/emotions-11-donne-construite.svg> "La question n'a jamais reçu de réponse définitive.")
 
 ### 11.6 La filiation directe : d'Épictète à la thérapie cognitivo-comportementale
 

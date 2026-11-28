@@ -21,6 +21,8 @@ La segmentation du marché révèle où se concentre la demande, et donc l'anxi�
 **Bons réflexes.**
 - Gardez à l'esprit qu'un marché en croissance aussi rapide reflète une vraie demande, mais aussi un intérêt commercial fort à entretenir l'anxiété autour du sommeil, pas seulement à la résoudre.
 
+![Barres : le marché mondial des technologies du sommeil est estimé à 29,3 milliards de dollars en 2025, 34,6 en 2026 et projeté à 160,6 en 2035.](<../../assets/schemas/sommeil-12-marche.svg> "Un marché projeté à plus que quintupler en une décennie.")
+
 ### 12.2 L'orthosomnie : quand le miroir déformant devient obsédant
 
 **L'orthosomnie est un trouble décrit en 2017, où la recherche obsessionnelle d'un score de sommeil parfait sur un tracker finit par créer, elle-même, de l'anxiété et de l'insomnie.** La fiabilité technique de ces miroirs numériques reste limitée, un point rarement mis en avant par le marketing qui les vend. [Les objets connectés grand public détectent le sommeil par rapport à l'éveil avec une précision d'environ 85 à 95 %, mais la classification des stades de sommeil tombe à 60-80 % de précision comparée à la polysomnographie clinique](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) — le miroir déforme donc davantage le détail des stades que la simple question de savoir si l'on dormait ou non. [La plupart des appareils surestiment le sommeil profond et sous-estiment les brefs réveils](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) ; [la précision chute particulièrement chez les personnes souffrant d'insomnie, chez qui rester allongé éveillé est facilement interprété à tort comme du sommeil](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) — le miroir déforme le plus, précisément, pour les personnes qui en ont le plus besoin d'une image fidèle.
@@ -30,6 +32,8 @@ Pour nommer et documenter ce que cette imprécision provoque chez certains utili
 ⚖️ **Nuance : un tracker de sommeil n'est ni inutile ni un diagnostic**
 
 Deux excès opposés circulent sur ces appareils. Le premier : les rejeter en bloc comme des gadgets sans intérêt, alors qu'un indicateur de tendance générale (dort-on globalement plus ou moins que la semaine précédente) reste une information utile pour la plupart des gens. Le second, plus fréquent et plus documenté ici : les traiter comme un diagnostic médical fiable au score près, alors que leur précision sur le détail des stades de sommeil reste, au mieux, approximative. Le miroir déformant reste un miroir : il donne une idée générale de la silhouette, jamais une mesure exacte.
+
+![Cycle de quatre étapes : suivi du sommeil au tracker, quête d'un score parfait, anxiété, sommeil dégradé et insomnie, qui relance le suivi.](<../../assets/schemas/sommeil-12-orthosomnie.svg> "Un objet censé rassurer devient, chez certains, la source du trouble.")
 
 ### 12.3 Compléments du sommeil : le stand voisin, sans aucun contrôle sur les flacons
 

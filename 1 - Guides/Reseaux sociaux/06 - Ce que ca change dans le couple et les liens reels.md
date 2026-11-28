@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un dîner à deux prévu depuis longtemps peut être totalement gâché par un invité surprise qui s'installe sans y être convié, capte l'attention, interrompt les silences, et repart sans jamais s'excuser. Le téléphone, posé sur la table entre deux personnes en couple, joue exactement ce rôle d'invité fantôme : personne ne l'a formellement invité à la conversation, et pourtant il finit par y prendre toute la place.
 
+![Constellation : autour du téléphone, invité fantôme, six effets : phubbing, consumérisation, empathie en recul, relations parasociales, anxiété d'évaluation, évitement de la friction.](<../../assets/schemas/reseaux-06-effets.svg> "Six mécanismes par lesquels le téléphone s'invite dans le couple et les liens réels.")
+
 ### 6.1 Le phubbing : quand le téléphone devient un tiers dans la conversation
 
 Le mot phubbing, contraction de "phone" et "snubbing" (snober), désigne le fait de se laisser distraire par son téléphone pendant une interaction en face à face avec quelqu'un. Ce n'est pas qu'une gêne ponctuelle : [une étude menée auprès de 145 adultes en couple montre que le phubbing perçu par le partenaire réduit la satisfaction conjugale, en partie parce qu'il génère des conflits directement liés à l'usage du téléphone, et que cette baisse de satisfaction est elle-même associée à davantage de dépression et une moindre satisfaction de vie chez le partenaire qui la subit](https://kellercenter.hankamer.baylor.edu/news/story/2017/partner-phubbing-how-cell-phones-impact-romantic-partnerships) (Roberts, J. A. & David, M. E., "My Life Has Become a Major Distraction From My Cell Phone", *Computers in Human Behavior*, 2016 ; vérification du 13 août 2026).
@@ -19,6 +21,8 @@ Le mot phubbing, contraction de "phone" et "snubbing" (snober), désigne le fait
 Ce qui rend le phubbing particulièrement corrosif n'est pas seulement le temps qu'il prend, c'est le message implicite qu'il envoie : la personne en face comprend, sans qu'on ait besoin de le dire, qu'un contenu inconnu sur un écran l'emporte à cet instant sur la conversation en cours. C'est un message répété, souvent inconscient chez celui qui l'émet.
 
 💑 **Dans le couple.** L'invité fantôme ne s'installe presque jamais d'un coup : il grignote d'abord les silences (le moment où on attendait autrefois que l'autre parle), puis les repas, puis le lit. Un couple qui n'a jamais nommé explicitement sa place autour de la table finit par négocier son existence en silence, chacun l'acceptant un peu plus que l'autre ne le voudrait, sans jamais avoir posé la question à voix haute.
+
+![Chaîne en quatre étapes : phubbing perçu, conflits liés au téléphone, satisfaction conjugale en baisse, dépression en hausse et satisfaction de vie en baisse.](<../../assets/schemas/reseaux-06-phubbing.svg> "Le phubbing perçu réduit la satisfaction conjugale, en partie par les conflits qu'il génère.")
 
 ### 6.2 La consumérisation des relations : choisir un partenaire comme un produit
 

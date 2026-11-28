@@ -28,6 +28,8 @@ Le nom donné à cette pratique porte en lui-même un malentendu qu'il vaut la p
 - Ne présentez pas le fait de dormir séparément comme un signe automatique de désamour : dans la plupart des cas documentés, c'est une stratégie pragmatique face à un ronflement, un décalage de chronotype ou des enfants, pas un symptôme de rupture.
 - Gardez à l'esprit la nuance de l'étude taïwanaise : ce choix n'est pas neutre pour tout le monde, en particulier chez les couples âgés, où le contact physique nocturne peut jouer un rôle de sécurité affective distinct du simple repos.
 
+![Un tronc, dormir séparément, et trois branches : la fréquence de la pratique, l'amélioration du sommeil rapportée par 53 % des personnes, et un bien-être psychologique plus bas dans une étude de couples âgés taïwanais.](<../../assets/schemas/sommeil-13-separes.svg> "Le « divorce de sommeil » n'est ni une rupture ni une solution universelle.")
+
 ### 13.2 La charge nocturne : un retrait prélevé presque toujours du même côté
 
 Le réveil pour s'occuper d'un enfant la nuit reste massivement assumé par les mères, y compris dans des configurations où l'on pourrait attendre un partage plus équilibré. [86 % des réveils nocturnes sont gérés par les mères, contre seulement 6 à 7 % par le père ou le partenaire ; ces écarts persistent même lorsque les deux parents travaillent à temps plein ou que l'enfant n'est plus allaité](https://news.umich.edu/wake-up-mom-study-shows-gender-differences-in-sleep-interruptions/) — pour donner une échelle à cet écart, cela représente environ treize fois plus de retraits effectués par les mères que par les pères, sur un compte pourtant ouvert au nom des deux parents.
@@ -47,6 +49,8 @@ Le déséquilibre documenté ici persiste rarement parce qu'un couple l'a choisi
 **Bons réflexes.**
 - En couple avec de jeunes enfants, mettez à plat explicitement qui se lève la nuit et sur quelle logique (allaitement, disponibilité professionnelle du lendemain) plutôt que de laisser le déséquilibre s'installer par défaut faute d'en avoir discuté.
 - Reconnaissez que l'écart documenté persiste même à temps de travail égal des deux parents : ce n'est donc pas qu'une question d'emploi du temps, mais souvent une répartition implicite des rôles à interroger directement.
+
+![Barres : 86 % des réveils nocturnes sont gérés par les mères, contre 6 à 7 % par le père ou le partenaire.](<../../assets/schemas/sommeil-13-reveils.svg> "Environ treize fois plus de retraits d'un côté que de l'autre.")
 
 ### 13.3 Les écrans dans le lit : un retrait qui n'apparaît même pas sur le relevé
 

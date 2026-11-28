@@ -26,6 +26,8 @@ Le ghosting doit sa prévalence à une facilité structurelle propre aux canaux 
 
 🗣️ **Témoignage réel.** [Umber Bhatti, 29 ans, fréquentait quelqu'un depuis environ huit mois pendant la pandémie et prévoyait de le présenter à ses amis lors de son anniversaire ; il n'est jamais venu, et n'a plus jamais répondu](https://www.npr.org/2025/02/14/nx-s1-5277169/listeners-share-their-experiences-with-ghosting) (Umber Bhatti, témoignage publié sur NPR ; vérification du 25 septembre 2026). Elle raconte s'être appuyée sur ses amis et sa communauté pour traverser cette période, et précise que si elle a avancé depuis, l'épisode est resté marquant.
 
+![Deux barres : 72 % des participants déclarent avoir déjà été ghostés, 64,5 % avoir déjà ghosté un partenaire.](<../../assets/schemas/reseaux-07-ghosting.svg> "Dans une étude de 333 adultes américains, le ghosting est vécu des deux côtés.")
+
 ### 7.3 Le breadcrumbing : entretenir sans jamais engager
 
 Le breadcrumbing (littéralement "semer des miettes de pain") désigne l'envoi de signaux ambigus, flatteurs ou flirteurs, à intervalles espacés, sans intention réelle de faire avancer la relation, dans le seul but de maintenir l'intérêt de l'autre personne. [La recherche le définit comme un ensemble de messages suggestifs mais non engageants envoyés à un partenaire potentiel pour l'attirer, sans réel projet de développer la relation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7037474/) (Koessler et coll., 2019, même étude ; vérification du 13 août 2026).
@@ -45,6 +47,8 @@ Les deux comportements s'appuient sur la même infrastructure que le FOBO du 7.1
 Le love bombing désigne une stratégie relationnelle qui consiste à submerger une personne, très tôt dans la relation, d'attention, d'affection et de déclarations disproportionnées, dans le but d'accélérer artificiellement l'attachement et la confiance. [Ce comportement est fréquemment associé aux profils narcissiques dans la littérature clinique, où il fonctionne comme la première phase d'un cycle en trois temps, idéalisation puis dévaluation puis rejet, mais peut aussi survenir de façon moins délibérée chez une personne simplement en manque de repères relationnels](https://www.choosingtherapy.com/love-bombing/) (Choosing Therapy, synthèse clinique sur le love bombing ; vérification du 13 août 2026).
 
 Le signal d'alerte le plus fiable n'est pas l'intensité en elle-même, mais sa vitesse rapportée à la durée réelle de la relation : des déclarations d'amour, des projets d'avenir ou des cadeaux disproportionnés dans les premiers jours ou premières semaines, avant qu'aucune connaissance réelle et réciproque de l'autre n'ait eu le temps de se construire. Voir la notion [Renforcement intermittent](<../../2 - Notions/Renforcement intermittent.md>) : l'intensité ressentie comme irrésistible n'est pas nécessairement un signe de compatibilité, elle peut être le produit mécanique d'un schéma d'attachement anxieux activé par une alternance d'excès et de retrait.
+
+![Cycle en trois étapes : idéalisation, dévaluation, rejet.](<../../assets/schemas/reseaux-07-love-bombing.svg> "Le love bombing est décrit comme la première phase d'un cycle en trois temps.")
 
 ### 7.6 Un dénominateur commun : la friction retirée, des deux côtés
 

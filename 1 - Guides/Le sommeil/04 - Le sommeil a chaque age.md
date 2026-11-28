@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Le thermostat qui règle le sommeil, décrit au chapitre 1, n'est pas calé une fois pour toutes à la naissance : il est reprogrammé à chaque grande étape de la vie, souvent sans prévenir son propriétaire. Ce chapitre suit ce même thermostat à quatre âges où ses réglages diffèrent le plus de ceux de l'adulte moyen : le nourrisson qui n'a pas encore de programmation jour-nuit stable, l'adolescent dont le thermostat se recale de deux heures, la personne de plus de 60 ans dont l'amplitude de réglage se réduit, et la grossesse qui dérègle le thermostat trimestre par trimestre. À chaque fois, un écart net entre ce que l'entourage croit savoir et ce que la recherche établit réellement.
 
+![Frise de quatre âges : nourrisson, adolescent, grossesse et post-partum, après 60 ans, avec la particularité du sommeil à chaque étape.](<../../assets/schemas/sommeil-04-ages.svg> "Le même thermostat biologique, reprogrammé à chaque grande étape de la vie.")
+
 ### 4.1 Le nourrisson : un thermostat pas encore programmé
 
 **Chez le nourrisson, l'alternance jour-nuit du thermostat biologique n'est pas encore installée : elle se construit progressivement dans les premiers mois.** C'est ce qui explique des nuits fragmentées qui n'ont rien d'anormal à cet âge, bien avant toute question de méthode d'endormissement.
@@ -70,6 +72,8 @@ Ce même thermostat, biologique et non choisi, traverse les quatre âges de ce c
 - Anticipez, avant la naissance, que la qualité du sommeil se dégradera prévisiblement au troisième trimestre puis durant le premier mois post-partum : nommez cette réalité à l'avance en couple plutôt que de la découvrir dans l'épuisement.
 - Surveillez activement les symptômes d'insomnie pendant la grossesse elle-même, pas seulement après l'accouchement : ils sont eux-mêmes un facteur de risque pour la dépression post-partum.
 - Face à ce qui ressemble à un problème de volonté ou de discipline (le bébé qui ne dort pas seul, l'adolescent qui ne se lève pas, la personne âgée qui se réveille la nuit, la mère épuisée), cherchez d'abord l'explication biologique documentée avant de chercher une explication comportementale.
+
+![Courbe : 34 % des femmes rapportent une mauvaise qualité de sommeil au premier trimestre, 46 % au troisième, 71 % le premier mois après l'accouchement.](<../../assets/schemas/sommeil-04-grossesse.svg> "La dégradation n'est pas linéaire : elle s'accélère après l'accouchement.")
 
 ## Sources vérifiables
 

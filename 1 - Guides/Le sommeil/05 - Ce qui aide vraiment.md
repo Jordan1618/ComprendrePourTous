@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Une boîte à outils bien rangée contient rarement un seul instrument par réparation : elle contient l'outil de précision qu'on hésite à sortir parce qu'il demande un peu d'apprentissage, la clé qu'on peut serrer fort mais jamais trop longtemps sous peine d'arracher le filetage, et le lubrifiant qu'on croit bon pour tout alors qu'il ne sert que dans des cas précis. Le chapitre 3 a montré que l'insomnie chronique reste rarement traitée par l'outil le plus efficace disponible. Ce chapitre ouvre cette boîte à outils dans l'ordre de leur efficacité documentée, pas dans l'ordre de leur popularité : l'outil de précision qu'on n'ose pas sortir (la TCC-I), la clé à ne jamais serrer longtemps (les somnifères), et le lubrifiant mal compris (la mélatonine).
 
+![Trois plaques empilées, de la plus efficace à la plus ciblée : la TCC-I, les somnifères limités à quatre semaines, la mélatonine à usage ciblé.](<../../assets/schemas/sommeil-05-outils.svg> "Trois outils pour trois pannes différentes, jamais un outil unique.")
+
 ### 5.1 La TCC-I : l'outil de précision qu'on n'ose pas sortir
 
 **La thérapie cognitivo-comportementale de l'insomnie, ou TCC-I, est un protocole structuré en plusieurs séances qui s'attaque directement aux pensées et aux comportements qui entretiennent l'insomnie, plutôt qu'à ses seuls symptômes.** Concrètement, ce n'est pas une discussion générale sur le stress : [c'est un traitement multi-composant qui cible les difficultés à initier et à maintenir le sommeil, délivré sur six à huit séances, associant thérapie cognitive, contrôle du stimulus, restriction du temps passé au lit, techniques de relaxation et hygiène du sommeil](https://pmc.ncbi.nlm.nih.gov/articles/PMC10002474/) — cinq réglages distincts sur le même outil, pas un simple conseil unique.
@@ -28,6 +30,8 @@ Malgré cette limite claire, l'usage prolongé reste une réalité mesurée à g
 - Demandez une TCC-I avant d'accepter un traitement pharmacologique pour une insomnie chronique : c'est l'outil de référence, pas une alternative marginale plus lente.
 - Considérez un somnifère comme une clé à serrer quatre semaines maximum, jamais comme une réparation de fond : au-delà, discutez avec votre médecin d'un relais vers la TCC-I plutôt que d'un renouvellement automatique.
 - N'interrompez jamais brutalement un traitement pris depuis plus de trois à quatre semaines sans avis médical : un sevrage encadré réduit le risque de symptômes de rebond.
+
+![Trois étapes : dès la première ordonnance, 4,5 % des usagers de benzodiazépines et 7,4 % des usagers de Z-drugs passent au long terme ; au-delà de 3 à 4 semaines, le sevrage devient possible ; l'usage prolongé accroît le risque lié aux opioïdes.](<../../assets/schemas/sommeil-05-derive.svg> "La dérive vers l'usage chronique commence dès la première ordonnance.")
 
 ### 5.3 La mélatonine en vente libre : le lubrifiant mal compris
 

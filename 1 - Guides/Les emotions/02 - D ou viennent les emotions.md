@@ -18,6 +18,8 @@ La vie émotionnelle s'apprend de la même façon. Avant de savoir parler, vous 
 
 Ce chapitre remonte les trois sources de cet apprentissage, de la plus intime à la plus abstraite. [Les règles d'affichage émotionnel, propres à chaque culture, ont été formalisées par Paul Ekman et Wallace Friesen](https://www.researchgate.net/publication/17640481_Constants_across_cultures_in_the_face_and_emotion) (Ekman & Friesen, « Constants across cultures in the face and emotion », *Journal of Personality and Social Psychology*, 1971 ; vérification du 7 août 2026).
 
+![Trois cercles emboîtés, des institutions à la famille, qui façonnent l'accent émotionnel.](<../../assets/schemas/emotions-02-trois-sources.svg> "On remonte des sources les plus abstraites jusqu'à la plus intime.")
+
 ### 2.2 La famille : ce qui s'apprend sans être enseigné
 
 Trois mécanismes, tous documentés en psychologie du développement.
@@ -27,6 +29,8 @@ Trois mécanismes, tous documentés en psychologie du développement.
 **La validation ou l'invalidation.** C'est le mécanisme le plus lourd de conséquences. Un enfant qui dit avoir peur et qui s'entend répondre « mais non, il n'y a pas de raison » apprend quelque chose de précis : **ce que je ressens n'est pas fiable**. Répété, cela produit une difficulté durable à identifier ses propres états — ce qui rejoint l'[alexithymie](<../../2 - Notions/Alexithymie.md>). Le contraire de l'invalidation n'est pas l'approbation : c'est l'accueil. « Tu as peur » n'engage pas à trouver la peur justifiée.
 
 **La parentification.** Un enfant qui doit gérer l'état émotionnel d'un adulte — consoler un parent, désamorcer les conflits, surveiller les humeurs — développe une hypervigilance aux émotions d'autrui et une méconnaissance des siennes. C'est fréquent, rarement identifié, et cela produit à l'âge adulte des personnes très compétentes pour les autres et démunies pour elles-mêmes. [John Gottman a montré que la façon dont les parents accueillent les émotions de leurs enfants — leur « philosophie méta-émotionnelle » — prédit la régulation émotionnelle ultérieure de l'enfant](https://www.researchgate.net/publication/232602696_Parental_Meta-Emotion_Philosophy_and_the_Emotional_Life_of_Families_Theoretical_Models_and_Preliminary_Data) (Gottman, Katz & Hooven, « Parental meta-emotion philosophy and the emotional life of families », *Journal of Family Psychology*, 1996 ; vérification du 7 août 2026).
+
+![Un enfant dit qu'il a peur : deux réponses possibles, l'invalidation et l'accueil, aux effets opposés.](<../../assets/schemas/emotions-02-invalidation.svg> "Le contraire de l'invalidation n'est pas l'approbation, c'est l'accueil.")
 
 ### 2.3 La société : les règles d'affichage
 

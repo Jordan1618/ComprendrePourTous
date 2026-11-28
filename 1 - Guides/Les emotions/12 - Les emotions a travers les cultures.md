@@ -42,6 +42,8 @@ Le mot allemand schadenfreude, littéralement "joie du dommage", désigne le pla
 
 Ce que révèle ce mot n'est pas une spécificité allemande — l'émotion elle-même semble universelle, documentée dans de nombreuses cultures — mais une aisance particulière à la nommer sans détour, quand le français préfère souvent la périphrase gênée ("j'avoue que ça m'a fait un peu plaisir"). La disponibilité du mot ne crée pas l'émotion, mais elle facilite sa reconnaissance consciente plutôt que son déni.
 
+![Cinq mots d'émotion issus de cultures différentes autour d'un centre commun.](<../../assets/schemas/emotions-12-cinq-mots.svg> "Un mot facilite la reconnaissance d'une émotion, il ne la crée pas.")
+
 ### 12.6 Sociétés de honte, sociétés de culpabilité : un modèle utile et daté
 
 En 1946, l'anthropologue américaine Ruth Benedict publie "Le Chrysanthème et le Sabre", où elle propose une distinction devenue classique : les cultures de la honte régulent le comportement par la sanction extérieure et le regard d'autrui, tandis que les cultures de la culpabilité s'appuient sur une conviction intériorisée de faute, indépendante du regard extérieur. Elle rangeait le Japon dans la première catégorie et les sociétés protestantes occidentales dans la seconde.
@@ -49,6 +51,8 @@ En 1946, l'anthropologue américaine Ruth Benedict publie "Le Chrysanthème et l
 Ce modèle a rendu service pendant des décennies pour comprendre pourquoi une même situation — être découvert en faute — produit des réactions émotionnelles différentes selon les cultures : chercher à réparer une faute intérieure d'un côté, restaurer sa face sociale de l'autre. Mais il a aussi été largement critiqué. [Des analyses ultérieures ont montré que Benedict a rédigé son étude sans jamais se rendre au Japon, pendant la guerre, à partir d'entretiens avec des Japonais-Américains et de sources littéraires, et qu'elle traite le Japon comme une culture statique et homogène, ce qui simplifie excessivement une société stratifiée et changeante](https://apjjf.org/c-douglas-lummis/2474/article) (« Ruth Benedict's Obituary for Japanese Culture », *The Asia-Pacific Journal: Japan Focus* ; vérification du 14 août 2026).
 
 ⚖️ **Nuance.** « Culture de la honte » et « culture de la culpabilité » ne sont pas des étiquettes qu'on colle à un pays entier une fois pour toutes, même si le modèle de Benedict invite presque à le faire. Ce ne sont pas deux catégories qui s'excluent : la plupart des cultures combinent en réalité les deux registres, dans des proportions qui varient selon les contextes sociaux à l'intérieur d'un même pays, parfois d'une famille à l'autre. Ce n'est pas non plus un jugement de valeur, une société de la honte n'étant ni plus primitive ni moins morale qu'une société de la culpabilité : ce sont deux mécanismes de régulation sociale différents, pas un classement de maturité. Le modèle de Benedict reste utile comme point de départ pédagogique, dangereux comme grille définitive appliquée à une personne réelle.
+
+![Deux ensembles, culture de la honte et culture de la culpabilité, qui se recouvrent dans la plupart des sociétés.](<../../assets/schemas/emotions-12-benedict.svg> "Utile comme point de départ, dangereux comme grille définitive.")
 
 ### 12.7 Le deuil : des rites qui organisent l'émotion plutôt que de la contenir
 

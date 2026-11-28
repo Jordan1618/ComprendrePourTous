@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un casino n'a ni horloge ni fenêtre, ses machines à sous sont réglées pour espacer les petites victoires juste assez pour donner envie de rejouer, et la sortie est toujours plus loin que l'entrée : rien de tout cela n'arrive par accident, chaque détail est le fruit d'un design délibéré, testé et affiné pour retenir le joueur le plus longtemps possible. Les grandes fonctionnalités des réseaux sociaux ont, elles aussi, chacune une date de naissance, un inventeur identifiable et, souvent, un regret exprimé après coup par celui qui l'a conçue.
 
+![Constellation : au centre le design de l'attention, autour le bouton j'aime, le scroll infini, les stories, les notifications push et les streaks.](<../../assets/schemas/reseaux-02-mecanismes.svg> "Chaque fonctionnalité a une date, un inventeur et une logique de rétention.")
+
 ### 2.1 Le bouton "j'aime" : une brique sociale devenue métrique
 
 Le bouton "j'aime" de Facebook est déployé sur l'ensemble du site le 9 février 2009, après avoir été prototypé en interne dès 2007 par l'ingénieur Justin Rosenstein et la responsable produit Leah Pearlman, dans l'idée de faire circuler ce qu'ils décrivaient comme de "petites doses de positivité" entre utilisateurs. [Rosenstein a par la suite exprimé un regret explicite sur l'usage qu'en a fait l'écosystème publicitaire, évoquant une économie de l'attention qu'il juge nocive](https://www.timesofisrael.com/years-on-creators-of-facebook-like-button-give-idea-thumbs-down/) (Times of Israel, entretien avec Rosenstein et Pearlman ; vérification du 13 août 2026).
@@ -33,6 +35,8 @@ Le format "story", contenu visible 24 heures puis disparu, est introduit par Sna
 Contrairement au bouton et au scroll, la notification push ne demande aucune action de l'utilisateur pour se déclencher : elle interrompt, en dehors de l'application, sur l'écran verrouillé. Elle transforme une plateforme d'usage volontaire en flux qui vient chercher l'attention plutôt que l'inverse.
 
 La recherche sur l'effet de ces interruptions distingue deux régimes : les notifications constantes et celles regroupées à heures fixes. [Une expérience contrôlée a montré qu'un regroupement des notifications trois fois par jour réduisait le stress et augmentait le sentiment de contrôle sur son téléphone](https://www.sciencedirect.com/science/article/abs/pii/S0747563219302596), par rapport à un flux continu (Fitz, Kushlev et coll., "Batching smartphone notifications can improve well-being", *Computers in Human Behavior*, 2019 ; vérification du 13 août 2026). À l'inverse, [une coupure totale des notifications augmentait l'anxiété et la peur de rater quelque chose](https://www.sciencedirect.com/science/article/abs/pii/S0747563219302596). Ce résultat nuance d'emblée toute lecture binaire du sujet : ni la sollicitation permanente ni la coupure totale ne sont la réponse, un point repris en détail dans la boîte à outils du chapitre 10.
+
+![Schéma en arbre : trois régimes de notifications. Le flux continu sert de référence, le regroupement trois fois par jour réduit le stress, la coupure totale augmente l'anxiété.](<../../assets/schemas/reseaux-02-notifications.svg> "Selon une expérience contrôlée, ni la sollicitation permanente ni la coupure totale ne sont la réponse.")
 
 ### 2.5 La captologie : quand la persuasion devient une discipline d'ingénierie
 

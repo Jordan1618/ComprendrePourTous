@@ -60,6 +60,8 @@ Concrète, testable, et qui ne demande aucun matériel.
 
 Une remarque sur les « roues des émotions » qui circulent partout. Elles sont utiles comme aide-mémoire pour cette troisième étape. Elles n'ont pas la valeur scientifique qu'on leur prête souvent : ce sont des propositions de classement, pas des cartographies validées. Utilisez-les comme un dictionnaire, pas comme un diagnostic. [Le fait de nommer une émotion réduit l'activité de l'amygdale et augmente celle du cortex préfrontal, un effet mesuré en imagerie cérébrale](https://pubmed.ncbi.nlm.nih.gov/17576282/) (Lieberman et coll., « Putting feelings into words », *Psychological Science*, 2007 ; vérification du 7 août 2026).
 
+![Trois étapes pour nommer une émotion : le corps, la famille, la nuance.](<../../assets/schemas/emotions-03-trois-etapes.svg> "Une méthode concrète qui ne demande aucun matériel.")
+
 ### 3.6 Distinguer l'émotion primaire de l'émotion secondaire
 
 Distinction très utile en pratique clinique. L'émotion **primaire** est la première réponse à la situation. L'émotion **secondaire** est la réponse à cette première émotion.
@@ -75,6 +77,8 @@ La « roue des émotions » qui circule sur les affiches et les applications a u
 [Le psychologue Robert Plutchik l'a conçue en 1980 dans le cadre de sa théorie psychoévolutionniste des émotions, qui postule huit émotions de base organisées en quatre paires d'opposés — joie et tristesse, confiance et dégoût, peur et colère, surprise et anticipation —, combinables entre elles comme des couleurs primaires pour produire des émotions plus complexes](https://www.americanscientist.org/article/the-nature-of-emotions) (Plutchik, « The Nature of Emotions », *American Scientist*, 2001 ; vérification du 14 août 2026). L'image de la roue, avec ses pétales qui s'assombrissent vers le centre pour marquer l'intensité, vient directement de cette théorie : la déception serait un mélange de surprise et de tristesse, le mépris un mélange de dégoût et de colère.
 
 C'est une théorie parmi d'autres, pas une cartographie validée du cerveau. Le tableau de Plutchik est une proposition organisée, utile comme point de départ pour chercher le mot juste — c'est son usage légitime, décrit à l'étape 3 de la méthode ci-dessus. Il devient trompeur dès qu'on le prend pour une preuve que ces huit émotions et seulement elles seraient câblées séparément dans le cerveau : c'est précisément le point que conteste la thèse constructiviste développée au chapitre 1. Utilisez la roue comme un dictionnaire de mots possibles, jamais comme un test qui validerait ou invaliderait ce que vous ressentez réellement.
+
+![Quatre paires d'émotions opposées autour de la roue de Plutchik.](<../../assets/schemas/emotions-03-plutchik.svg> "La roue est un dictionnaire de mots possibles, pas une cartographie du cerveau.")
 
 ### 3.8 Le journal structuré et le suivi de l'humeur
 

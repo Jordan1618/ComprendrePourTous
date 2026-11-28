@@ -1,0 +1,1017 @@
+[
+ {
+  "name": "reseaux-01-dates",
+  "type": "timeline",
+  "title": "Des plateformes en six dates",
+  "items": [
+   {
+    "label": "1997 SixDegrees",
+    "detail": "Profil, amis, messagerie ; 3,5 millions de comptes"
+   },
+   {
+    "label": "2004 Facebook",
+    "detail": "Né à Harvard, ouvert au grand public en 2006"
+   },
+   {
+    "label": "2006 Twitter",
+    "detail": "Texte court, 140 caractères au départ"
+   },
+   {
+    "label": "2010 Instagram",
+    "detail": "Photo carrée et filtres"
+   },
+   {
+    "label": "2011 Snapchat",
+    "detail": "Le contenu disparaît après consultation"
+   },
+   {
+    "label": "2017 TikTok",
+    "detail": "Fil Pour toi piloté par algorithme"
+   }
+  ],
+  "alt": "Frise de six jalons : SixDegrees en 1997, Facebook en 2004, Twitter en 2006, Instagram en 2010, Snapchat en 2011, TikTok en 2017.",
+  "caption": "Six lancements qui jalonnent le passage du web de lecture au web de participation.",
+  "chapter": "1 - Guides/Reseaux sociaux/01 - Une histoire courte mais dense.md",
+  "before": "1.5 Pourquoi"
+ },
+ {
+  "name": "reseaux-01-consequences",
+  "type": "fork",
+  "title": "Trois conséquences de la bascule",
+  "root": "Lecture vers participation",
+  "items": [
+   {
+    "label": "Attention monétisée",
+    "detail": "La ressource rare devient le temps de cerveau disponible"
+   },
+   {
+    "label": "Public et scène",
+    "detail": "On consulte et on est consulté : représentation de soi"
+   },
+   {
+    "label": "Contenu calculé",
+    "detail": "Un algorithme remplace l'éditeur, optimisé sur le temps passé"
+   }
+  ],
+  "alt": "Schéma en arbre : du passage de la lecture à la participation découlent trois conséquences, l'attention monétisée, chacun à la fois public et scène, un contenu calculé par algorithme.",
+  "caption": "Le passage de la lecture à la participation a trois conséquences qui traversent tout le guide.",
+  "chapter": "1 - Guides/Reseaux sociaux/01 - Une histoire courte mais dense.md",
+  "before": "1.5 bis"
+ },
+ {
+  "name": "reseaux-02-mecanismes",
+  "type": "hub",
+  "title": "Cinq mécanismes de rétention",
+  "center": "Design de l'attention",
+  "items": [
+   {
+    "label": "Bouton j'aime (2009)",
+    "detail": "De signe social à métrique publique"
+   },
+   {
+    "label": "Scroll infini (2006)",
+    "detail": "Plus aucun point d'arrêt naturel"
+   },
+   {
+    "label": "Stories (2013)",
+    "detail": "Un contenu qui expire en 24 heures"
+   },
+   {
+    "label": "Notifications push",
+    "detail": "Elles viennent chercher l'attention"
+   },
+   {
+    "label": "Streaks (2015)",
+    "detail": "Un compteur remplace l'échange"
+   }
+  ],
+  "alt": "Constellation : au centre le design de l'attention, autour le bouton j'aime, le scroll infini, les stories, les notifications push et les streaks.",
+  "caption": "Chaque fonctionnalité a une date, un inventeur et une logique de rétention.",
+  "chapter": "1 - Guides/Reseaux sociaux/02 - Comment c est fabrique et pourquoi.md",
+  "before": "2.1 Le bouton"
+ },
+ {
+  "name": "reseaux-02-notifications",
+  "type": "fork",
+  "title": "Notifications : ni flux continu, ni coupure",
+  "root": "Notifications du téléphone",
+  "items": [
+   {
+    "label": "Flux continu",
+    "detail": "Point de comparaison de l'expérience"
+   },
+   {
+    "label": "Regroupées 3 fois par jour",
+    "detail": "Moins de stress, plus de contrôle sur son téléphone"
+   },
+   {
+    "label": "Coupure totale",
+    "detail": "Plus d'anxiété et de peur de rater quelque chose"
+   }
+  ],
+  "source": "D'après Fitz, Kushlev et coll., 2019, chapitre 2",
+  "alt": "Schéma en arbre : trois régimes de notifications. Le flux continu sert de référence, le regroupement trois fois par jour réduit le stress, la coupure totale augmente l'anxiété.",
+  "caption": "Selon une expérience contrôlée, ni la sollicitation permanente ni la coupure totale ne sont la réponse.",
+  "chapter": "1 - Guides/Reseaux sociaux/02 - Comment c est fabrique et pourquoi.md",
+  "before": "2.5 La captologie"
+ },
+ {
+  "name": "reseaux-03-incertitude",
+  "type": "cycle",
+  "title": "La boucle de l'incertitude",
+  "center": "Renforcement intermittent",
+  "items": [
+   {
+    "label": "Ouvrir l'application"
+   },
+   {
+    "label": "Récompense incertaine"
+   },
+   {
+    "label": "Anticipation : circuit de récompense"
+   },
+   {
+    "label": "Comportement difficile à arrêter"
+   }
+  ],
+  "note": "Le système dopaminergique répond à l'anticipation d'une récompense incertaine.",
+  "alt": "Cycle en quatre étapes : ouvrir l'application, récompense incertaine, anticipation par le circuit de récompense, comportement difficile à arrêter.",
+  "caption": "Ce n'est pas le contenu qui accroche le plus, c'est l'incertitude de ce qu'on va trouver.",
+  "chapter": "1 - Guides/Reseaux sociaux/03 - Le cerveau face a l ecran.md",
+  "before": "3.2 "
+ },
+ {
+  "name": "reseaux-03-sommeil",
+  "type": "venn",
+  "title": "Deux mécanismes, un sommeil entamé",
+  "items": [
+   {
+    "label": "Lumière bleue",
+    "detail": "Mélatonine retardée"
+   },
+   {
+    "label": "Procrastination du coucher",
+    "detail": "On repousse l'heure de dormir"
+   }
+  ],
+  "overlap": "Moins de sommeil",
+  "note": "Dix minutes de réseaux en plus avant le coucher : sept minutes de sommeil en moins (Huiberts et coll., 2022).",
+  "alt": "Diagramme de Venn : la lumière bleue, mécanisme physiologique, et la procrastination du coucher, mécanisme comportemental, se recoupent dans la perte de sommeil.",
+  "caption": "Lumière bleue et procrastination du coucher se superposent, et la seconde est probablement la plus déterminante.",
+  "chapter": "1 - Guides/Reseaux sociaux/03 - Le cerveau face a l ecran.md",
+  "before": "3.5 "
+ },
+ {
+  "name": "reseaux-04-objectif",
+  "type": "flow",
+  "title": "Pourquoi le fil montre ce qui indigne",
+  "items": [
+   {
+    "label": "Objectif fixé",
+    "detail": "Temps passé, taux de clic, interactions"
+   },
+   {
+    "label": "Contenu qui indigne ou inquiète",
+    "detail": "Plus d'interactions qu'un contenu neutre"
+   },
+   {
+    "label": "L'algorithme apprend",
+    "detail": "Sans intention explicite de nuire"
+   },
+   {
+    "label": "Il en montre davantage",
+    "detail": "Le fil se remplit de ce contenu"
+   }
+  ],
+  "alt": "Chaîne en quatre étapes : un objectif mesurable, un contenu qui indigne ou inquiète, un algorithme qui apprend, davantage de ce contenu montré.",
+  "caption": "Montrer davantage de contenus indignants est la conséquence mécanique de l'objectif fixé, pas un biais idéologique.",
+  "chapter": "1 - Guides/Reseaux sociaux/04 - Ce que les algorithmes font de nous.md",
+  "before": "4.2 "
+ },
+ {
+  "name": "reseaux-04-bulle-echo",
+  "type": "venn",
+  "title": "Bulle de filtre et chambre d'écho",
+  "items": [
+   {
+    "label": "Bulle de filtre",
+    "detail": "Produite par l'algorithme"
+   },
+   {
+    "label": "Chambre d'écho",
+    "detail": "Produite par nos choix sociaux"
+   }
+  ],
+  "overlap": "Amplification",
+  "alt": "Diagramme de Venn : la bulle de filtre est produite par l'algorithme, la chambre d'écho par les choix sociaux ; l'algorithme amplifie la sélection déjà partiale.",
+  "caption": "Deux mécanismes voisins mais distincts : l'un vient de l'algorithme, l'autre de nos choix humains.",
+  "chapter": "1 - Guides/Reseaux sociaux/04 - Ce que les algorithmes font de nous.md",
+  "before": "4.3 "
+ },
+ {
+  "name": "reseaux-05-reperes",
+  "type": "timeline",
+  "title": "Cinq repères sur l'image de soi",
+  "items": [
+   {
+    "label": "1954 Festinger",
+    "detail": "Théorie de la comparaison sociale"
+   },
+   {
+    "label": "1959 Goffman",
+    "detail": "Scène et coulisses de la présentation de soi"
+   },
+   {
+    "label": "1997 Fredrickson et Roberts",
+    "detail": "Théorie de l'objectification"
+   },
+   {
+    "label": "2016 Sherman et coll.",
+    "detail": "Les likes activent les circuits de récompense"
+   },
+   {
+    "label": "2018 Esho",
+    "detail": "Expression Snapchat dysmorphia proposée"
+   }
+  ],
+  "alt": "Frise de cinq jalons : Festinger 1954, Goffman 1959, Fredrickson et Roberts 1997, Sherman et coll. 2016, Snapchat dysmorphia en 2018.",
+  "caption": "De la comparaison sociale aux filtres, cinq travaux et notions qui éclairent le chapitre.",
+  "chapter": "1 - Guides/Reseaux sociaux/05 - L image de soi a l ere du feed.md",
+  "before": "5.1 "
+ },
+ {
+  "name": "reseaux-05-scene-coulisses",
+  "type": "fork",
+  "title": "Scène et coulisses : une comparaison inégale",
+  "root": "Notre image en ligne",
+  "items": [
+   {
+    "label": "Scène",
+    "detail": "Permanente et documentée : meilleur moment, meilleur angle"
+   },
+   {
+    "label": "Coulisses",
+    "detail": "Brouillon, échec, ennui ordinaire : jamais montrés"
+   }
+  ],
+  "note": "Le temps passé en coulisses diminue face à celui passé sur scène.",
+  "alt": "Schéma en arbre : l'image en ligne se partage entre la scène, permanente et documentée, et les coulisses, jamais montrées.",
+  "caption": "On compare ses propres coulisses à la scène des autres, une asymétrie presque toujours défavorable.",
+  "chapter": "1 - Guides/Reseaux sociaux/05 - L image de soi a l ere du feed.md",
+  "before": "5.3 "
+ },
+ {
+  "name": "reseaux-06-effets",
+  "type": "hub",
+  "title": "Six effets du téléphone sur les liens",
+  "center": "Le téléphone",
+  "items": [
+   {
+    "label": "Phubbing",
+    "detail": "Le téléphone prend la place de l'autre"
+   },
+   {
+    "label": "Consumérisation",
+    "detail": "Choisir un partenaire comme un produit"
+   },
+   {
+    "label": "Empathie en recul",
+    "detail": "Baisse mesurée de 1979 à 2009"
+   },
+   {
+    "label": "Relations parasociales",
+    "detail": "Proximité à sens unique"
+   },
+   {
+    "label": "Anxiété d'évaluation",
+    "detail": "Du virtuel à la rencontre réelle"
+   },
+   {
+    "label": "Évitement de la friction",
+    "detail": "Rompre ou refuser sans face à face"
+   }
+  ],
+  "alt": "Constellation : autour du téléphone, invité fantôme, six effets : phubbing, consumérisation, empathie en recul, relations parasociales, anxiété d'évaluation, évitement de la friction.",
+  "caption": "Six mécanismes par lesquels le téléphone s'invite dans le couple et les liens réels.",
+  "chapter": "1 - Guides/Reseaux sociaux/06 - Ce que ca change dans le couple et les liens reels.md",
+  "before": "6.1 "
+ },
+ {
+  "name": "reseaux-06-phubbing",
+  "type": "flow",
+  "title": "Comment le phubbing abîme le couple",
+  "items": [
+   {
+    "label": "Phubbing perçu par le partenaire"
+   },
+   {
+    "label": "Conflits liés au téléphone"
+   },
+   {
+    "label": "Satisfaction conjugale en baisse"
+   },
+   {
+    "label": "Plus de dépression, moins de satisfaction de vie"
+   }
+  ],
+  "source": "D'après Roberts et David, 2016, chapitre 6",
+  "alt": "Chaîne en quatre étapes : phubbing perçu, conflits liés au téléphone, satisfaction conjugale en baisse, dépression en hausse et satisfaction de vie en baisse.",
+  "caption": "Le phubbing perçu réduit la satisfaction conjugale, en partie par les conflits qu'il génère.",
+  "chapter": "1 - Guides/Reseaux sociaux/06 - Ce que ca change dans le couple et les liens reels.md",
+  "before": "6.2 "
+ },
+ {
+  "name": "reseaux-07-ghosting",
+  "type": "bars",
+  "title": "Ghosting : une pratique très répandue",
+  "items": [
+   {
+    "label": "Déjà ghosté par un partenaire",
+    "value": 72,
+    "display": "72 %"
+   },
+   {
+    "label": "A déjà ghosté un partenaire",
+    "value": 64.5,
+    "display": "64,5 %"
+   }
+  ],
+  "max": 100,
+  "note": "Une seule étude : 333 adultes américains (Koessler et coll., 2019).",
+  "alt": "Deux barres : 72 % des participants déclarent avoir déjà été ghostés, 64,5 % avoir déjà ghosté un partenaire.",
+  "caption": "Dans une étude de 333 adultes américains, le ghosting est vécu des deux côtés.",
+  "chapter": "1 - Guides/Reseaux sociaux/07 - Les nouvelles derives amoureuses numeriques.md",
+  "before": "7.3 "
+ },
+ {
+  "name": "reseaux-07-love-bombing",
+  "type": "cycle",
+  "title": "Le cycle en trois temps du love bombing",
+  "center": "Love bombing",
+  "items": [
+   {
+    "label": "Idéalisation"
+   },
+   {
+    "label": "Dévaluation"
+   },
+   {
+    "label": "Rejet"
+   }
+  ],
+  "note": "Fréquent chez les profils narcissiques, mais parfois moins délibéré.",
+  "alt": "Cycle en trois étapes : idéalisation, dévaluation, rejet.",
+  "caption": "Le love bombing est décrit comme la première phase d'un cycle en trois temps.",
+  "chapter": "1 - Guides/Reseaux sociaux/07 - Les nouvelles derives amoureuses numeriques.md",
+  "before": "7.6 "
+ },
+ {
+  "name": "reseaux-08-mailles",
+  "type": "layers",
+  "title": "Les mailles du filet",
+  "items": [
+   {
+    "label": "Modération des plateformes",
+    "detail": "Automatisée et humaine, la plus trouée"
+   },
+   {
+    "label": "RGPD (2018)",
+    "detail": "Consentement, minimisation, accès, effacement"
+   },
+   {
+    "label": "Digital Services Act",
+    "detail": "Modération et transparence des plateformes"
+   },
+   {
+    "label": "Droit pénal français",
+    "detail": "Prescription de 3 à 6 ans en ligne"
+   },
+   {
+    "label": "Majorité numérique",
+    "detail": "Autorisation parentale en dessous de 15 ans"
+   }
+  ],
+  "alt": "Cinq niveaux superposés : modération des plateformes, RGPD, Digital Services Act, droit pénal français, majorité numérique à 15 ans.",
+  "caption": "Chaque maille réduit la surface non couverte sans jamais l'annuler.",
+  "chapter": "1 - Guides/Reseaux sociaux/08 - Cyberintimidation moderation et cadre legal.md",
+  "before": "8.1 "
+ },
+ {
+  "name": "reseaux-08-tendance",
+  "type": "bars",
+  "title": "Cyberharcèlement : la tendance",
+  "items": [
+   {
+    "label": "2023",
+    "value": 18,
+    "display": "18 %"
+   },
+   {
+    "label": "2024",
+    "value": 23,
+    "display": "23 %"
+   }
+  ],
+  "max": 30,
+  "note": "Enfants et adolescents de 6 à 18 ans, au moins une fois (e-Enfance et Caisse d'Épargne).",
+  "alt": "Deux barres : 18 % des 6 à 18 ans confrontés au cyberharcèlement en 2023, 23 % en 2024.",
+  "caption": "La part de jeunes confrontés au cyberharcèlement a augmenté d'une année sur l'autre.",
+  "chapter": "1 - Guides/Reseaux sociaux/08 - Cyberintimidation moderation et cadre legal.md",
+  "before": "8.2 "
+ },
+ {
+  "name": "reseaux-09-slacktivisme",
+  "type": "fork",
+  "title": "Le geste de soutien visible ou discret",
+  "root": "Premier acte de soutien symbolique",
+  "items": [
+   {
+    "label": "Visible par d'autres",
+    "detail": "Réduit l'engagement ultérieur plus coûteux : licence morale"
+   },
+   {
+    "label": "Discret",
+    "detail": "Pas d'effet inhibiteur sur la suite"
+   }
+  ],
+  "source": "D'après Kristofferson, White et Peloza, 2014, chapitre 9",
+  "alt": "Schéma en arbre : un premier acte de soutien visible réduit l'engagement ultérieur, un acte discret n'a pas cet effet.",
+  "caption": "Ce qui compte n'est pas le geste, mais qu'il soit observable ou non.",
+  "chapter": "1 - Guides/Reseaux sociaux/09 - Le prix cache ennui identite engagement.md",
+  "before": "9.4 bis"
+ },
+ {
+  "name": "reseaux-09-ennui",
+  "type": "cycle",
+  "title": "Le cercle de l'intolérance à l'ennui",
+  "items": [
+   {
+    "label": "Stimulation immédiate fréquente"
+   },
+   {
+    "label": "Seuil de tolérance abaissé"
+   },
+   {
+    "label": "Moments creux inconfortables"
+   },
+   {
+    "label": "Recours au téléphone"
+   }
+  ],
+  "note": "Effet documenté surtout de façon qualitative : prudence sur son ampleur.",
+  "alt": "Cycle en quatre étapes : stimulation fréquente, seuil de tolérance abaissé, moments creux inconfortables, recours au téléphone.",
+  "caption": "Plus la stimulation est fréquente, moins on supporte son absence.",
+  "chapter": "1 - Guides/Reseaux sociaux/09 - Le prix cache ennui identite engagement.md",
+  "before": "9.3 "
+ },
+ {
+  "name": "reseaux-10-outils",
+  "type": "hub",
+  "title": "Un outil pour chaque mécanisme",
+  "center": "Reprendre la main",
+  "items": [
+   {
+    "label": "Scroll infini",
+    "detail": "Limites de temps, niveaux de gris"
+   },
+   {
+    "label": "Algorithme",
+    "detail": "Désabonner, masquer activement"
+   },
+   {
+    "label": "Love bombing",
+    "detail": "Délai de vingt-quatre heures"
+   },
+   {
+    "label": "Ennui",
+    "detail": "Plages sans téléphone à portée"
+   },
+   {
+    "label": "Notifications",
+    "detail": "Regroupement plutôt que coupure"
+   },
+   {
+    "label": "Sommeil",
+    "detail": "Mode nuit, téléphone hors de la chambre"
+   }
+  ],
+  "alt": "Constellation : au centre reprendre la main, autour six outils : limites pour le scroll infini, désabonnement pour l'algorithme, délai pour le love bombing, plages d'ennui, regroupement des notifications, hygiène de sommeil.",
+  "caption": "Chaque levier répond à un mécanisme précis décrit dans un chapitre antérieur.",
+  "chapter": "1 - Guides/Reseaux sociaux/10 - La boite a outils reprendre la main.md",
+  "before": "10.1 "
+ },
+ {
+  "name": "reseaux-10-detox",
+  "type": "fork",
+  "title": "Détox numérique : pour qui ça marche",
+  "root": "Détox numérique : 26 études",
+  "items": [
+   {
+    "label": "Personnes déjà en difficulté",
+    "detail": "Symptômes dépressifs réduits de façon significative"
+   },
+   {
+    "label": "Ensemble des utilisateurs",
+    "detail": "Pas d'effet significatif démontré sur bien-être, satisfaction de vie ou stress"
+   }
+  ],
+  "note": "Revue systématique de plus de 8 000 participants, 2024.",
+  "alt": "Schéma en arbre : la détox numérique réduit les symptômes dépressifs chez les personnes en difficulté, sans effet significatif démontré sur l'ensemble des utilisateurs.",
+  "caption": "Une suppression radicale aide surtout les profils déjà vulnérables.",
+  "chapter": "1 - Guides/Reseaux sociaux/10 - La boite a outils reprendre la main.md",
+  "before": "10.2 "
+ },
+ {
+  "name": "reseaux-11-trois-temps",
+  "type": "flow",
+  "title": "Capter, collecter, vendre",
+  "items": [
+   {
+    "label": "Capter",
+    "detail": "L'attention de l'utilisateur, son temps"
+   },
+   {
+    "label": "Collecter",
+    "detail": "Les données comportementales générées"
+   },
+   {
+    "label": "Vendre",
+    "detail": "L'accès à cette attention, par la publicité ciblée"
+   }
+  ],
+  "note": "Le vrai produit vendu est l'utilisateur, regardé par l'annonceur.",
+  "alt": "Chaîne en trois étapes : capter l'attention, collecter les données comportementales, vendre l'accès à cette attention par la publicité ciblée.",
+  "caption": "Le modèle économique de l'attention suit un échange en trois temps.",
+  "chapter": "1 - Guides/Reseaux sociaux/11 - Le modele economique reel des plateformes.md",
+  "before": "11.2 "
+ },
+ {
+  "name": "reseaux-11-revenus",
+  "type": "fork",
+  "title": "Quatre sources de revenus",
+  "root": "Revenus d'une plateforme",
+  "items": [
+   {
+    "label": "Publicité",
+    "detail": "Domine largement le modèle"
+   },
+   {
+    "label": "Abonnements premium"
+   },
+   {
+    "label": "Commerce",
+    "detail": "Frais de transaction sur les achats dans l'application"
+   },
+   {
+    "label": "Licence de données",
+    "detail": "Informations agrégées revendues à des tiers"
+   }
+  ],
+  "alt": "Schéma en arbre : les plateformes tirent leurs revenus de la publicité, des abonnements premium, du commerce et de la licence de données.",
+  "caption": "La publicité domine largement ; la licence de données est la moins visible pour l'utilisateur.",
+  "chapter": "1 - Guides/Reseaux sociaux/11 - Le modele economique reel des plateformes.md",
+  "before": "11.3 "
+ },
+ {
+  "name": "reseaux-12-niveaux",
+  "type": "layers",
+  "title": "Trois niveaux d'imprévisibilité",
+  "items": [
+   {
+    "label": "Les marchés",
+    "detail": "Goûts du public, attentes des annonceurs"
+   },
+   {
+    "label": "Les industries",
+    "detail": "Évolution des écosystèmes de plateformes"
+   },
+   {
+    "label": "Fonctionnalités et algorithmes",
+    "detail": "Changements tantôt transparents, tantôt opaques"
+   }
+  ],
+  "alt": "Trois niveaux superposés : les marchés, les industries, les fonctionnalités et algorithmes des plateformes.",
+  "caption": "Le créateur de contenu cumule trois niveaux d'incertitude, là où un salarié en subit en général un seul.",
+  "chapter": "1 - Guides/Reseaux sociaux/12 - Createurs de contenu un nouveau salariat precaire.md",
+  "before": "12.2 "
+ },
+ {
+  "name": "reseaux-12-visibilite",
+  "type": "flow",
+  "title": "Quand la visibilité baisse",
+  "items": [
+   {
+    "label": "Baisse de visibilité algorithmique",
+    "detail": "Invisible pour le spectateur"
+   },
+   {
+    "label": "Perte de revenu directe"
+   },
+   {
+    "label": "Pression à publier plus, plus vite"
+   },
+   {
+    "label": "Qualité et repos sacrifiés"
+   }
+  ],
+  "note": "Le public y voit parfois, à tort, un simple choix éditorial.",
+  "alt": "Chaîne en quatre étapes : baisse de visibilité algorithmique, perte de revenu, pression à publier plus, qualité et repos sacrifiés.",
+  "caption": "Une baisse invisible pour le public peut peser directement sur le revenu du créateur.",
+  "chapter": "1 - Guides/Reseaux sociaux/12 - Createurs de contenu un nouveau salariat precaire.md",
+  "before": "12.3 "
+ },
+ {
+  "name": "reseaux-13-tiktok",
+  "type": "timeline",
+  "title": "TikTok aux États-Unis : trois dates",
+  "items": [
+   {
+    "label": "Avril 2024",
+    "detail": "Le Congrès impose à ByteDance de céder TikTok ou d'être interdit"
+   },
+   {
+    "label": "21 janvier 2025",
+    "detail": "La Cour suprême confirme la loi"
+   },
+   {
+    "label": "22 janvier 2026",
+    "detail": "Coentreprise américaine close, conseil de sept membres"
+   }
+  ],
+  "note": "Entre les deux, un accord de cession avec un consortium mené par Oracle.",
+  "alt": "Frise de trois jalons : avril 2024, loi du Congrès ; 21 janvier 2025, décision de la Cour suprême ; 22 janvier 2026, coentreprise américaine close.",
+  "caption": "De la loi à la cession négociée, trois jalons du dossier TikTok.",
+  "chapter": "1 - Guides/Reseaux sociaux/13 - Geopolitique des reseaux sociaux.md",
+  "before": "13.2 Un précédent"
+ },
+ {
+  "name": "reseaux-13-capital",
+  "type": "bars",
+  "title": "Capital de la nouvelle entité américaine",
+  "items": [
+   {
+    "label": "Consortium Oracle, Silver Lake, MGX",
+    "value": 45,
+    "display": "45 %"
+   },
+   {
+    "label": "ByteDance",
+    "value": 19.9,
+    "display": "19,9 %"
+   }
+  ],
+  "max": 100,
+  "note": "Le reste du capital n'est pas détaillé dans le chapitre.",
+  "alt": "Deux barres : le consortium Oracle, Silver Lake et MGX détient 45 %, ByteDance conserve 19,9 %.",
+  "caption": "La cession s'est faite par une restructuration capitalistique avec des investisseurs privés et souverains.",
+  "chapter": "1 - Guides/Reseaux sociaux/13 - Geopolitique des reseaux sociaux.md",
+  "before": "13.3 "
+ },
+ {
+  "name": "reseaux-14-dsa",
+  "type": "circles",
+  "title": "Le champ d'application du DSA",
+  "items": [
+   {
+    "label": "Services intermédiaires dans l'UE",
+    "detail": "Quel que soit le pays du fournisseur"
+   },
+   {
+    "label": "Facebook, YouTube, TikTok, X",
+    "detail": "Doivent faire davantage contre les contenus illégaux"
+   },
+   {
+    "label": "Très grandes plateformes",
+    "detail": "Plus de 45 millions d'utilisateurs mensuels dans l'UE : règles spécifiques"
+   }
+  ],
+  "alt": "Cercles emboîtés : les services intermédiaires dans l'UE, puis les plateformes comme Facebook, YouTube, TikTok et X, puis les très grandes plateformes de plus de 45 millions d'utilisateurs.",
+  "caption": "Le DSA s'applique quel que soit le pays du fournisseur, avec des règles renforcées pour les plus grandes plateformes.",
+  "chapter": "1 - Guides/Reseaux sociaux/14 - Regulation comparee Europe Etats-Unis Chine.md",
+  "before": "14.2 "
+ },
+ {
+  "name": "reseaux-14-trois-modeles",
+  "type": "fork",
+  "title": "Trois philosophies de régulation",
+  "root": "Réseaux sociaux",
+  "items": [
+   {
+    "label": "Europe",
+    "detail": "Systémique et préventive : le DSA"
+   },
+   {
+    "label": "États-Unis",
+    "detail": "Fragmentée et réactive : lois ciblées, procès, pression politique"
+   },
+   {
+    "label": "Chine",
+    "detail": "Contrôle étatique direct des plateformes"
+   }
+  ],
+  "alt": "Schéma en arbre : l'Europe régule de façon systémique et préventive, les États-Unis de façon fragmentée et réactive, la Chine par un contrôle étatique direct.",
+  "caption": "Chaque modèle répond à une philosophie politique cohérente en interne.",
+  "chapter": "1 - Guides/Reseaux sociaux/14 - Regulation comparee Europe Etats-Unis Chine.md",
+  "before": "14.4 "
+ },
+ {
+  "name": "reseaux-15-indiana",
+  "type": "bars",
+  "title": "Maladie mentale non traitée : l'exemple de l'Indiana",
+  "items": [
+   {
+    "label": "Coûts indirects",
+    "value": 3300,
+    "display": "3,3 Md $"
+   },
+   {
+    "label": "Coûts directs de santé",
+    "value": 708.5,
+    "display": "708,5 M $"
+   },
+   {
+    "label": "Coûts non liés aux soins",
+    "value": 185.4,
+    "display": "185,4 M $"
+   }
+  ],
+  "note": "Fardeau de la santé mentale entière, pas seulement la part des réseaux sociaux.",
+  "alt": "Trois barres : 3,3 milliards de dollars de coûts indirects, 708,5 millions de coûts directs de santé, 185,4 millions de coûts non liés aux soins.",
+  "caption": "Trois catégories de coûts, pour un total de 4,2 milliards de dollars par an dans un seul État américain.",
+  "chapter": "1 - Guides/Reseaux sociaux/15 - Le cout social jamais compte.md",
+  "before": "15.3 "
+ },
+ {
+  "name": "reseaux-15-externalite",
+  "type": "flow",
+  "title": "Pourquoi le coût reste une externalité",
+  "items": [
+   {
+    "label": "Modèle fondé sur l'engagement",
+    "detail": "Voir le chapitre 11"
+   },
+   {
+    "label": "Effets cumulatifs sur la santé mentale"
+   },
+   {
+    "label": "Coût supporté par la société"
+   },
+   {
+    "label": "Absent du bilan de l'entreprise"
+   }
+  ],
+  "alt": "Chaîne en quatre étapes : un modèle fondé sur l'engagement, des effets cumulatifs sur la santé mentale, un coût supporté par la société, une absence du bilan de l'entreprise.",
+  "caption": "Un coût réel, généré par l'activité, mais porté par la collectivité plutôt que par l'entreprise.",
+  "chapter": "1 - Guides/Reseaux sociaux/15 - Le cout social jamais compte.md",
+  "before": "15.4 "
+ },
+ {
+  "name": "reseaux-16-longitudinale",
+  "type": "timeline",
+  "title": "Une étude longitudinale sur deux ans",
+  "items": [
+   {
+    "label": "Avant la puberté",
+    "detail": "Hyperréactivité au retour social positif"
+   },
+   {
+    "label": "Pendant la puberté",
+    "detail": "Réactivité cérébrale en baisse"
+   },
+   {
+    "label": "Deux ans plus tard",
+    "detail": "Symptômes d'usage addictif plus élevés"
+   }
+  ],
+  "alt": "Frise de trois jalons : avant la puberté hyperréactivité au retour social, pendant la puberté baisse de réactivité, deux ans plus tard symptômes d'usage addictif plus élevés.",
+  "caption": "Une trajectoire cérébrale précoce est liée à un risque d'usage addictif mesuré deux ans plus tard.",
+  "chapter": "1 - Guides/Reseaux sociaux/16 - Le cerveau adolescent face au design addictif.md",
+  "before": "16.3 "
+ },
+ {
+  "name": "reseaux-16-fenetre",
+  "type": "hub",
+  "title": "Pourquoi l'adolescence est une fenêtre sensible",
+  "center": "Cerveau adolescent",
+  "items": [
+   {
+    "label": "Cortex préfrontal",
+    "detail": "Encore en construction : freins incomplets"
+   },
+   {
+    "label": "Retour social",
+    "detail": "Sensibilité accrue, rejet plus dur à gérer"
+   },
+   {
+    "label": "Circuits de récompense",
+    "detail": "Plastiques, sursollicitation possible"
+   },
+   {
+    "label": "Filles",
+    "detail": "Changements souvent plus précoces et intenses"
+   },
+   {
+    "label": "Design d'interface",
+    "detail": "Défilement, notifications, compteurs de likes"
+   }
+  ],
+  "alt": "Constellation : autour du cerveau adolescent, le cortex préfrontal en construction, la sensibilité au retour social, la plasticité des circuits de récompense, des changements plus précoces chez les filles, le design d'interface.",
+  "caption": "Plusieurs facteurs développementaux se combinent face à un design conçu pour l'engagement.",
+  "chapter": "1 - Guides/Reseaux sociaux/16 - Le cerveau adolescent face au design addictif.md",
+  "before": "16.4 "
+ },
+ {
+  "name": "reseaux-17-ages",
+  "type": "bars",
+  "title": "Réseaux sociaux chez les 65 ans et plus",
+  "items": [
+   {
+    "label": "2005",
+    "value": 3,
+    "display": "3 %"
+   },
+   {
+    "label": "2021",
+    "value": 45,
+    "display": "45 %"
+   }
+  ],
+  "max": 100,
+  "note": "Personnes âgées américaines utilisant au moins un réseau social.",
+  "alt": "Deux barres : 3 % des Américains de 65 ans et plus utilisaient un réseau social en 2005, 45 % en 2021.",
+  "caption": "Un rattrapage rapide qui contredit l'image d'une population absente du numérique.",
+  "chapter": "1 - Guides/Reseaux sociaux/17 - Populations specifiques.md",
+  "before": "17.2 "
+ },
+ {
+  "name": "reseaux-17-terrain",
+  "type": "venn",
+  "title": "Deux populations, un même facteur",
+  "items": [
+   {
+    "label": "Personnes âgées",
+    "detail": "Risque : le sous-usage"
+   },
+   {
+    "label": "Jeunes LGBTQ+",
+    "detail": "Risque : sous-usage ou contenu hostile"
+   }
+  ],
+  "overlap": "Entourage et contexte",
+  "alt": "Diagramme de Venn : les personnes âgées risquent surtout le sous-usage, les jeunes LGBTQ+ le sous-usage et le contenu hostile ; point commun, l'entourage et le contexte.",
+  "caption": "Dans les deux cas, l'effet dépend de l'accompagnement plus que de l'outil.",
+  "chapter": "1 - Guides/Reseaux sociaux/17 - Populations specifiques.md",
+  "before": "17.4 "
+ },
+ {
+  "name": "reseaux-18-partage",
+  "type": "bars",
+  "title": "Sharenting : ce que disent les chiffres",
+  "items": [
+   {
+    "label": "Ont déjà partagé des images de leur enfant",
+    "value": 75,
+    "display": "Plus de 75 %"
+   },
+   {
+    "label": "Demandent toujours la permission",
+    "value": 25,
+    "display": "Moins de 25 %"
+   },
+   {
+    "label": "Ne la demandent jamais",
+    "value": 33,
+    "display": "Environ un tiers"
+   }
+  ],
+  "max": 100,
+  "note": "Seuils tirés du chapitre, pas des valeurs exactes ; même étude.",
+  "alt": "Trois barres de seuils : plus de 75 % des parents ont déjà partagé, moins de 25 % demandent toujours la permission, environ un tiers ne la demandent jamais.",
+  "caption": "Un phénomène massif, avec un consentement rarement demandé à l'enfant.",
+  "chapter": "1 - Guides/Reseaux sociaux/18 - Sharenting et image de l enfant en ligne.md",
+  "before": "18.2 "
+ },
+ {
+  "name": "reseaux-18-loi",
+  "type": "flow",
+  "title": "Ce que change la loi du 19 février 2024",
+  "items": [
+   {
+    "label": "Vie privée dans l'autorité parentale",
+    "detail": "Obligation de vigilance et de protection"
+   },
+   {
+    "label": "Accord des deux parents",
+    "detail": "Pour diffuser l'image de l'enfant"
+   },
+   {
+    "label": "Saisine du juge",
+    "detail": "Si atteinte grave à la dignité de l'enfant"
+   }
+  ],
+  "alt": "Chaîne en trois étapes : la vie privée entre dans l'autorité parentale, l'accord des deux parents devient nécessaire, le juge aux affaires familiales peut être saisi.",
+  "caption": "Le droit à l'image de l'enfant devient une obligation légale avec un recours judiciaire.",
+  "chapter": "1 - Guides/Reseaux sociaux/18 - Sharenting et image de l enfant en ligne.md",
+  "before": "18.4 "
+ },
+ {
+  "name": "reseaux-19-mouvements",
+  "type": "fork",
+  "title": "Deux rôles dans le changement social",
+  "root": "Réseaux et mouvements sociaux",
+  "items": [
+   {
+    "label": "Printemps arabe",
+    "detail": "Coordination et diffusion, rôle débattu"
+   },
+   {
+    "label": "#MeToo",
+    "detail": "Espace de parole collectif, source de données"
+   }
+  ],
+  "alt": "Schéma en arbre : le Printemps arabe, outil de coordination et de diffusion au rôle débattu, et #MeToo, espace de parole collectif et source de données.",
+  "caption": "Deux mécanismes différents plutôt qu'un rôle unique des réseaux dans les mouvements sociaux.",
+  "chapter": "1 - Guides/Reseaux sociaux/19 - Usages detournes deuil sante mentale mouvements sociaux.md",
+  "before": "19.4 "
+ },
+ {
+  "name": "reseaux-19-vide",
+  "type": "venn",
+  "title": "Trois usages, un même vide comblé",
+  "items": [
+   {
+    "label": "Deuil",
+    "detail": "Comptes commémorés"
+   },
+   {
+    "label": "Santé mentale",
+    "detail": "Espace de parole"
+   },
+   {
+    "label": "Mouvements sociaux",
+    "detail": "Mobilisation"
+   }
+  ],
+  "overlap": "Vide comblé",
+  "alt": "Diagramme de Venn à trois ensembles : le deuil, la santé mentale et les mouvements sociaux, qui comblent tous un vide laissé par des structures traditionnelles affaiblies.",
+  "caption": "Les réseaux occupent un espace laissé vacant par des structures traditionnelles affaiblies.",
+  "chapter": "1 - Guides/Reseaux sociaux/19 - Usages detournes deuil sante mentale mouvements sociaux.md",
+  "before": "19.5 "
+ },
+ {
+  "name": "reseaux-20-leviers",
+  "type": "hub",
+  "title": "Une éducation aux médias qui marche",
+  "center": "Éducation aux médias",
+  "items": [
+   {
+    "label": "Ciblée",
+    "detail": "Une seule compétence à la fois"
+   },
+   {
+    "label": "Avant l'exposition",
+    "detail": "Avant l'âge des premiers comptes"
+   },
+   {
+    "label": "Répétée",
+    "detail": "À intervalles réguliers"
+   },
+   {
+    "label": "Participative",
+    "detail": "Adolescents impliqués dans la conception"
+   },
+   {
+    "label": "Relayée",
+    "detail": "Par les parents, pas seulement l'école"
+   }
+  ],
+  "alt": "Constellation : au centre l'éducation aux médias, autour cinq conditions : ciblée, avant l'exposition, répétée, participative, relayée par les parents.",
+  "caption": "Cinq conditions que la recherche et le chapitre associent à une éducation aux médias efficace.",
+  "chapter": "1 - Guides/Reseaux sociaux/20 - Education aux medias ce qui marche vraiment.md",
+  "before": "20.5 "
+ },
+ {
+  "name": "reseaux-20-eleves",
+  "type": "flow",
+  "title": "Ce que les élèves rapportent",
+  "items": [
+   {
+    "label": "Programme simple et ciblé",
+    "detail": "Moins de composantes, plus d'efficacité"
+   },
+   {
+    "label": "Conscience plus élevée",
+    "detail": "De l'influence des médias"
+   },
+   {
+    "label": "Confiance accrue",
+    "detail": "Pour y faire face, face aux groupes témoins"
+   }
+  ],
+  "note": "Revue systématique de 119 études.",
+  "alt": "Chaîne en trois étapes : un programme simple et ciblé, une conscience plus élevée de l'influence des médias, une confiance accrue pour y faire face.",
+  "caption": "Le but est la maîtrise face à des mécanismes subis passivement, pas la fuite des réseaux.",
+  "chapter": "1 - Guides/Reseaux sociaux/20 - Education aux medias ce qui marche vraiment.md",
+  "before": "20.4 "
+ }
+]

@@ -28,6 +28,8 @@ L'hypothyroïdie et l'hyperthyroïdie donnent des tableaux quasiment inversés, 
 
 Les deux se dépistent par un simple dosage sanguin de la TSH (thyréostimuline), l'examen le plus rentable de cette liste : peu coûteux, remboursé, largement accessible en médecine générale, et un résultat anormal oriente immédiatement vers un traitement qui, une fois équilibré, fait disparaître le tableau thymique dans la grande majorité des cas. [L'hypothyroïdie et l'hyperthyroïdie sont toutes deux associées à des symptômes thymiques significatifs, réversibles avec le traitement de la cause](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3246784/) (Hage & Azar, « The Link between Thyroid Function and Depression », *Journal of Thyroid Research*, 2012 ; vérification du 7 août 2026).
 
+![Deux ensembles, hypothyroïdie et hyperthyroïdie, dont l'intersection est un tableau proche d'un trouble de l'humeur.](<../../assets/schemas/emotions-07-thyroide.svg> "Un simple dosage de TSH dépiste les deux.")
+
 ### 7.3 Le fer, avec ou sans anémie
 
 Point souvent mal compris : il n'est pas nécessaire d'être anémique pour ressentir les effets d'une carence en fer. La **carence en fer sans anémie** — des réserves basses (ferritine basse) alors que l'hémoglobine reste dans la norme — produit déjà de la fatigue, une baisse de concentration et une irritabilité mesurables, avant même que la numération sanguine ne signale quoi que ce soit d'anormal. C'est pour cette raison qu'un bilan qui se limite à une numération formule sanguine normale ne suffit pas toujours à écarter le fer : demander explicitement un dosage de la ferritine est ce qui fait la différence.
@@ -47,6 +49,8 @@ Le diabète, de type 1 comme de type 2, retentit sur l'humeur par plusieurs voie
 ### 7.6 La douleur chronique
 
 Elle dégrade l'humeur de façon directe, et l'inverse est vrai également : les deux s'entretiennent dans une boucle où la douleur limite l'activité et le sommeil, ce qui dégrade l'humeur, ce qui abaisse à son tour le seuil de perception de la douleur.
+
+![Boucle de quatre nœuds : douleur chronique, activité et sommeil limités, humeur dégradée, seuil de douleur abaissé.](<../../assets/schemas/emotions-07-boucle-douleur.svg> "Les deux s'entretiennent mutuellement.")
 
 ### 7.7 Les hormones : périménopause, post-partum, andropause
 

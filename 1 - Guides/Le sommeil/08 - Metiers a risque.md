@@ -28,6 +28,8 @@ Le personnel infirmier reste, dans la plupart des pays, un métier majoritaireme
 - Dans un service de soin, traitez la durée des gardes et le respect des temps de repos comme un enjeu de sécurité patient à part entière, pas seulement comme une question de bien-être du personnel.
 - Un soignant en poste de nuit devrait pouvoir signaler une fatigue extrême sans que cela soit perçu comme un manque d'engagement : les données montrent que la performance clinique s'effondre, pas seulement le ressenti subjectif.
 
+![Quatre étapes : gardes longues, sommeil raccourci, performance clinique réduite après 24 à 30 heures sans sommeil, davantage d'erreurs au-delà de 12 heures de service.](<../../assets/schemas/sommeil-08-chaine.svg> "La fatigue d'un maillon se répercute jusqu'au patient en bout de chaîne.")
+
 ### 8.2 L'épigénétique du sommeil : la trace que la fatigue laisse sur la machine elle-même
 
 **L'épigénétique est l'ensemble des modifications chimiques qui déterminent quels gènes s'expriment sans changer la séquence de l'ADN elle-même** — l'équivalent d'étiquettes collées sur certaines pièces de la chaîne de production, qui indiquent lesquelles doivent tourner à plein régime et lesquelles doivent rester au repos, sans jamais modifier le plan de la machine. Le manque de sommeil ne se contente pas de fatiguer : il colle de nouvelles étiquettes, mesurables, sur cette machine. [La privation de sommeil affecte significativement le profil de méthylation de l'ADN, indépendamment et en interaction avec la composition des monocytes ; des études ont détecté une méthylation différentielle sur 269 sondes, avec un enrichissement des voies de signalisation Notch et Wnt parmi les gènes différentiellement méthylés](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4926204/).
@@ -41,6 +43,8 @@ La chaîne de production de ce chapitre a une limite que le corps humain n'a pas
 **Bons réflexes, en synthèse de ce chapitre.**
 - Ne banalisez pas une nuit blanche isolée comme un événement sans trace : des modifications épigénétiques mesurables apparaissent dès une seule nuit de privation.
 - Dans un métier posté sur la durée, considérez les troubles de sommeil persistants comme relevant potentiellement d'un trouble du travail posté diagnosticable, et pas seulement d'un manque de discipline personnelle.
+
+![Quatre plaques empilées : une nuit blanche hyperméthyle CLOCK et CRY1, la privation modifie la méthylation de 269 sondes, les neurones changent au niveau ADN et ARN, le travail posté durable peut devenir un trouble reconnu.](<../../assets/schemas/sommeil-08-traces.svg> "Le corps garde une trace mesurable du manque de sommeil, jusque dans l'expression des gènes.")
 
 ## Sources vérifiables
 

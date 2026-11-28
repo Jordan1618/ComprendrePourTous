@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Le sommeil"
 sujet: "commun"
 chapitres: 16
-mots: 24836
+mots: 26173
 verifie_le: 2026-09-25
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Le sommeil"
@@ -57,6 +57,8 @@ Chaque stade a sa propre affectation, comme un employé qui change de rayon selo
 
 Ce qui restait flou jusqu'ici, c'est le mécanisme qui déclenche la relève entre ces deux équipes. Des chercheurs ont voulu savoir ce qui, précisément dans le tronc cérébral, commande le passage du sommeil lent au sommeil paradoxal. [Des chercheurs de l'Université de Pennsylvanie et de la Fondation Champalimaud ont observé, en 2026, que ce passage est précédé de fluctuations lentes et distinctives dans l'activité de neurones du tronc cérébral, qui semblent déterminer le moment où l'organisme entre en sommeil paradoxal](https://medicalxpress.com/news/2026-06-brainstem-rem.html). L'intérêt de cette trouvaille : elle déplace la question de « quels sont les stades », déjà connue depuis des décennies, vers « qui sonne la cloche du changement de poste », une question restée ouverte bien après la description initiale des stades eux-mêmes.
 
+![Cycle de trois étapes : stades 1 et 2 du sommeil lent, stade 3 profond, puis sommeil paradoxal ; un cycle dure 90 à 110 minutes et se répète 4 à 6 fois par nuit.](<../assets/schemas/sommeil-01-cycle.svg> "Une nuit est une rotation de postes, pas un bloc homogène.")
+
 ### 1.2 Le système glymphatique : le poste de ménage
 
 **Le système glymphatique est le réseau qui évacue les déchets toxiques accumulés dans le cerveau pendant la journée, à l'aide du liquide céphalo-rachidien.** C'est l'équipe de nettoyage du magasin, celle qui passe la serpillière une fois les clients partis. Sa découverte est récente au regard de celle des stades du sommeil. [En 2012, la neuroscientifique Maiken Nedergaard, de l'Université de Rochester, et son équipe ont découvert ce réseau jusque-là inconnu, qui évacue des protéines comme le bêta-amyloïde et la protéine tau, associées à la maladie d'Alzheimer et à d'autres maladies neurodégénératives](https://www.rochester.edu/newscenter/why-is-sleep-important-brain-glymphatic-system-692222/).
@@ -76,6 +78,8 @@ Ce planning se dérègle avec l'âge, un point qui prépare le chapitre 4 sur le
 Le poste le plus chargé de l'équipe de nuit reste celui du réassort : transformer ce qui a été vécu la veille en souvenir qui tient dans la durée. [Le sommeil lent profond est particulièrement important pour consolider les mémoires à long terme ; cette consolidation se produit principalement pendant le sommeil, lorsque les traces mnésiques dans l'hippocampe sont réactivées, ce qui conduit à leur intégration dans le stockage à long terme du cortex](https://www.news-medical.net/health/Role-of-Sleep-in-Memory-Consolidation.aspx). Le mécanisme précis commence à être bien cartographié. [Les motifs d'oscillations lentes dans le cortex sont influencés par les « sharp-wave ripples » de l'hippocampe ; la réactivation pendant le sommeil de séquences neuronales liées à une expérience récente est considérée comme le substrat neuronal de la consolidation mnésique](https://pmc.ncbi.nlm.nih.gov/articles/PMC4829648/) — l'équipe de nuit ne se contente pas de ranger les articles de la veille au bon endroit, elle repasse littéralement la journée en revue pour décider ce qui mérite un emplacement permanent en rayon.
 
 Un résultat expérimental donne une échelle concrète à ce travail de réassort. Comment mesurer l'effet du sommeil sur un souvenir précis ? En associant un apprentissage à un signal sensoriel, puis en réactivant ce signal pendant le sommeil. [Associer un apprentissage à un son ou une odeur, puis représenter ce signal sensoriel pendant le sommeil lent profond, peut renforcer la mémoire ; des études publiées rapportent des améliorations de mémoire d'environ 30 % chez de jeunes adultes en bonne santé](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4428077/) — soit un tiers de rétention en plus pour le même effort d'apprentissage de départ, un gain que ni la caféine ni la relecture répétée n'atteignent en solo.
+
+![Constellation autour du cerveau endormi : relève des cycles, ménage glymphatique, planning hormonal, réassort de la mémoire et raisons évolutives de dormir.](<../assets/schemas/sommeil-01-equipe.svg> "Le sommeil est une équipe de nuit aux postes multiples, pas une mise en veille.")
 
 ### 1.5 Le paradoxe évolutionniste : pourquoi accepter de fermer boutique chaque nuit
 
@@ -114,6 +118,8 @@ Deux idées reçues circulent sur le sommeil, et l'équipe de nuit permet de les
 
 Une maison ancienne a souvent plusieurs horloges, une par pièce, toutes censées suivre l'horloge maîtresse du couloir d'entrée. Dans une maison bien réglée, elles sonnent midi à la seconde près, les unes après les autres. Ce chapitre traite ce qui arrive quand cette synchronisation, décrite au chapitre 1, est contrariée : par une horloge maîtresse réglée un peu en avance ou en retard dès la fabrication (le chronotype), par un déménagement soudain qui oblige chaque horloge de la maison à rattraper le décalage à son propre rythme (le décalage horaire), ou par un emploi du temps qui force les habitants à vivre la nuit pendant que l'horloge maîtresse s'obstine à dire qu'il fait jour (le travail posté).
 
+![Un tronc, l'horloge maîtresse contrariée, et trois branches : le chronotype, le décalage horaire et le travail posté, avec un chiffre pour chacun.](<../assets/schemas/sommeil-02-horloge.svg> "Réglée dès la fabrication, déplacée par un voyage ou forcée par un planning : trois causes de désynchronisation.")
+
 ### 2.1 Le chronotype : une horloge maîtresse réglée dès la fabrication, pas un manque de discipline
 
 **Le chronotype est la tendance individuelle, en partie génétique, à préférer se coucher et se lever tôt ou tard.** Être « du matin » ou « du soir » n'est pas qu'une préférence culturelle ou un manque de volonté — c'est en partie inscrit dans les gènes, comme une horloge maîtresse qui sort d'usine déjà réglée un peu en avance ou en retard.
@@ -143,6 +149,8 @@ L'ampleur de ce phénomène dépasse largement le cas isolé. [Environ 80 % de l
 **Bons réflexes.**
 - Limiter l'écart entre l'heure de coucher en semaine et le week-end, même de manière imparfaite : c'est cet écart, pas seulement la durée totale de sommeil, qui est associé à un risque accru de troubles de l'humeur.
 - Ne jamais traiter la « grasse matinée » du week-end comme un rattrapage neutre et sans coût : elle signale souvent, en creux, une dette de sommeil accumulée en semaine, plus utile à corriger à la source qu'à compenser après coup.
+
+![Barres : environ 80 % de la population décale ses horaires entre semaine et week-end ; 69 % des actifs perdent au moins une heure de sommeil, un tiers en perd deux ou plus.](<../assets/schemas/sommeil-02-decalage-social.svg> "Le week-end n'efface pas la dette : la majorité vit en léger décalage permanent.")
 
 ### 2.4 Le travail posté : forcer les habitants à vivre la nuit
 
@@ -181,6 +189,8 @@ La maison de ce chapitre a toutefois une limite : une vraie maison peut rester v
 
 Une maison peut avoir plusieurs systèmes d'alarme distincts, chacun réagissant à un problème différent : l'un qui refuse de s'éteindre une fois déclenché, l'un qui coupe l'alimentation en air par intermittence sans que personne s'en aperçoive, l'un qui fait vibrer les câbles au sol sans raison apparente, l'un qui coupe le courant général de façon imprévisible en pleine journée. Ce chapitre traite quatre troubles du sommeil sur ce modèle, du plus courant au plus rare : l'insomnie qui ne s'éteint pas, l'apnée qui coupe l'air en silence, les jambes sans repos qui vibrent sans raison, la narcolepsie qui coupe le courant en pleine journée. Ce qui les définit cliniquement, leur fréquence réelle, et pourquoi une partie d'entre eux reste largement sous-diagnostiquée malgré leur prévalence.
 
+![Constellation de quatre troubles du sommeil : insomnie chronique, apnée, syndrome des jambes sans repos et narcolepsie, chacun avec sa description courte.](<../assets/schemas/sommeil-03-alarmes.svg> "Quatre alarmes différentes, qui ne préviennent presque jamais leur propriétaire.")
+
 ### 3.1 L'insomnie chronique : l'alarme qui refuse de s'éteindre
 
 **L'insomnie chronique n'est pas une succession de mauvaises nuits mais un trouble défini par des critères précis.** [Elle est définie par le DSM-5 comme des difficultés à initier ou maintenir le sommeil, ou un réveil précoce non désiré, au moins trois jours par semaine pendant au moins trois mois, malgré une occasion adéquate de dormir ; ces difficultés doivent aussi entraîner une détresse ou une altération cliniquement significative du fonctionnement social, professionnel ou dans d'autres domaines importants](https://www.tandfonline.com/doi/full/10.1080/13696998.2024.2407631). Cette définition exclut donc, par construction, les mauvaises nuits ponctuelles liées à un stress passager, où l'alarme sonne une fois puis se tait.
@@ -213,6 +223,8 @@ L'apnée du sommeil est décrite dans la plupart des formations médicales à pa
 
 **Le syndrome des jambes sans repos est un trouble neurologique qui provoque un besoin impérieux de bouger les jambes, souvent accompagné de sensations désagréables, surtout au repos et le soir.** [Sa prévalence mondiale était estimée à 7,12 % chez les adultes de 20 à 79 ans en 2019 ; l'Europe affiche la prévalence régionale la plus élevée, à 7,60 %, contre 6,48 % en Afrique, la région la plus basse](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11156251/) — soit environ une personne sur quatorze en Europe, un taux qui place ce trouble largement au-dessus de celui de la narcolepsie décrite juste après. Ce trouble, souvent traité comme une simple gêne, entretient un lien étroit et documenté avec un autre trouble neurologique du sommeil : [il est significativement plus fréquent chez les patients atteints de narcolepsie avec cataplexie (14,7 %) que chez des témoins (3,0 %) ; dans une étude portant spécifiquement sur des patients narcoleptiques, sa prévalence atteint même 24 %](https://academic.oup.com/sleep/article-abstract/33/5/689/2454653) — près d'un narcoleptique sur quatre, comme si les deux alarmes de la maison, celle des jambes et celle du courant général, avaient tendance à se déclencher ensemble plus souvent que le hasard ne le voudrait.
 
+![Barres de prévalence : apnée 34 % chez les hommes d'âge moyen et 17 % chez les femmes, jambes sans repos 7,12 %, insomnie chronique 6,0 % en Europe.](<../assets/schemas/sommeil-03-frequences.svg> "Des chiffres de sources différentes, à lire comme des ordres de grandeur.")
+
 ### 3.4 La narcolepsie : l'alarme qui coupe le courant en plein jour
 
 **La narcolepsie est un trouble neurologique qui provoque une somnolence diurne excessive et incontrôlable, avec parfois des attaques soudaines de perte de tonus musculaire.** [Elle touche entre 20 et 56,3 personnes sur 100 000 dans la population générale](https://pmc.ncbi.nlm.nih.gov/articles/PMC3943657/) — soit l'alarme la plus rare des quatre présentées ici, environ dix fois moins fréquente que le syndrome des jambes sans repos, mais avec un mécanisme biologique aujourd'hui bien identifié. [La narcolepsie de type 1 est causée par un déficit du neurotransmetteur hypocrétine (orexine) ; l'hypocrétine, également appelée orexine, est une hormone produite dans l'hypothalamus qui agit sur de multiples régions du cerveau et maintient l'état de vigilance](https://sleepeducation.org/sleep-disorders/narcolepsy/). [La cataplexie, une attaque soudaine de perte de tonus musculaire déclenchée par les émotions, touche 64 à 90 % des patients narcoleptiques](https://sleepeducation.org/sleep-disorders/narcolepsy/) — un symptôme spectaculaire qui contribue à mieux faire reconnaître la maladie que ses formes sans cataplexie, plus discrètes et donc plus difficiles à diagnostiquer.
@@ -240,6 +252,8 @@ Les quatre alarmes de ce chapitre partagent un même point faible : elles ne pr�
 ## 4. Le sommeil à chaque âge : nourrisson, adolescent, senior
 
 Le thermostat qui règle le sommeil, décrit au chapitre 1, n'est pas calé une fois pour toutes à la naissance : il est reprogrammé à chaque grande étape de la vie, souvent sans prévenir son propriétaire. Ce chapitre suit ce même thermostat à quatre âges où ses réglages diffèrent le plus de ceux de l'adulte moyen : le nourrisson qui n'a pas encore de programmation jour-nuit stable, l'adolescent dont le thermostat se recale de deux heures, la personne de plus de 60 ans dont l'amplitude de réglage se réduit, et la grossesse qui dérègle le thermostat trimestre par trimestre. À chaque fois, un écart net entre ce que l'entourage croit savoir et ce que la recherche établit réellement.
+
+![Frise de quatre âges : nourrisson, adolescent, grossesse et post-partum, après 60 ans, avec la particularité du sommeil à chaque étape.](<../assets/schemas/sommeil-04-ages.svg> "Le même thermostat biologique, reprogrammé à chaque grande étape de la vie.")
 
 ### 4.1 Le nourrisson : un thermostat pas encore programmé
 
@@ -300,6 +314,8 @@ Ce même thermostat, biologique et non choisi, traverse les quatre âges de ce c
 - Surveillez activement les symptômes d'insomnie pendant la grossesse elle-même, pas seulement après l'accouchement : ils sont eux-mêmes un facteur de risque pour la dépression post-partum.
 - Face à ce qui ressemble à un problème de volonté ou de discipline (le bébé qui ne dort pas seul, l'adolescent qui ne se lève pas, la personne âgée qui se réveille la nuit, la mère épuisée), cherchez d'abord l'explication biologique documentée avant de chercher une explication comportementale.
 
+![Courbe : 34 % des femmes rapportent une mauvaise qualité de sommeil au premier trimestre, 46 % au troisième, 71 % le premier mois après l'accouchement.](<../assets/schemas/sommeil-04-grossesse.svg> "La dégradation n'est pas linéaire : elle s'accélère après l'accouchement.")
+
 ## Sources vérifiables
 
 - Today.com, [How To Get Baby To Sleep: New Study Suggests A Walk-Sit Routine](https://www.today.com/today/amp/rcna47292) ; vérification du 22 septembre 2026.
@@ -322,6 +338,8 @@ Ce même thermostat, biologique et non choisi, traverse les quatre âges de ce c
 
 Une boîte à outils bien rangée contient rarement un seul instrument par réparation : elle contient l'outil de précision qu'on hésite à sortir parce qu'il demande un peu d'apprentissage, la clé qu'on peut serrer fort mais jamais trop longtemps sous peine d'arracher le filetage, et le lubrifiant qu'on croit bon pour tout alors qu'il ne sert que dans des cas précis. Le chapitre 3 a montré que l'insomnie chronique reste rarement traitée par l'outil le plus efficace disponible. Ce chapitre ouvre cette boîte à outils dans l'ordre de leur efficacité documentée, pas dans l'ordre de leur popularité : l'outil de précision qu'on n'ose pas sortir (la TCC-I), la clé à ne jamais serrer longtemps (les somnifères), et le lubrifiant mal compris (la mélatonine).
 
+![Trois plaques empilées, de la plus efficace à la plus ciblée : la TCC-I, les somnifères limités à quatre semaines, la mélatonine à usage ciblé.](<../assets/schemas/sommeil-05-outils.svg> "Trois outils pour trois pannes différentes, jamais un outil unique.")
+
 ### 5.1 La TCC-I : l'outil de précision qu'on n'ose pas sortir
 
 **La thérapie cognitivo-comportementale de l'insomnie, ou TCC-I, est un protocole structuré en plusieurs séances qui s'attaque directement aux pensées et aux comportements qui entretiennent l'insomnie, plutôt qu'à ses seuls symptômes.** Concrètement, ce n'est pas une discussion générale sur le stress : [c'est un traitement multi-composant qui cible les difficultés à initier et à maintenir le sommeil, délivré sur six à huit séances, associant thérapie cognitive, contrôle du stimulus, restriction du temps passé au lit, techniques de relaxation et hygiène du sommeil](https://pmc.ncbi.nlm.nih.gov/articles/PMC10002474/) — cinq réglages distincts sur le même outil, pas un simple conseil unique.
@@ -338,6 +356,8 @@ Malgré cette limite claire, l'usage prolongé reste une réalité mesurée à g
 - Demandez une TCC-I avant d'accepter un traitement pharmacologique pour une insomnie chronique : c'est l'outil de référence, pas une alternative marginale plus lente.
 - Considérez un somnifère comme une clé à serrer quatre semaines maximum, jamais comme une réparation de fond : au-delà, discutez avec votre médecin d'un relais vers la TCC-I plutôt que d'un renouvellement automatique.
 - N'interrompez jamais brutalement un traitement pris depuis plus de trois à quatre semaines sans avis médical : un sevrage encadré réduit le risque de symptômes de rebond.
+
+![Trois étapes : dès la première ordonnance, 4,5 % des usagers de benzodiazépines et 7,4 % des usagers de Z-drugs passent au long terme ; au-delà de 3 à 4 semaines, le sevrage devient possible ; l'usage prolongé accroît le risque lié aux opioïdes.](<../assets/schemas/sommeil-05-derive.svg> "La dérive vers l'usage chronique commence dès la première ordonnance.")
 
 ### 5.3 La mélatonine en vente libre : le lubrifiant mal compris
 
@@ -374,6 +394,8 @@ La boîte à outils de ce chapitre a une limite qu'aucun de ses trois instrument
 
 Le tableau de bord d'une voiture affiche plusieurs jauges indépendantes : la jauge de carburant, le voyant moteur, et le témoin de freinage. Un manque de sommeil ne fait jamais clignoter une seule de ces jauges à la fois : il dérègle simultanément la jauge d'appétit, le voyant de défense immunitaire, et le temps de réaction aux freins. Ce chapitre rassemble trois conséquences corporelles du manque de sommeil, rarement reliées entre elles dans le discours courant, mais qui s'allument toujours ensemble sur le même tableau de bord.
 
+![Un tronc, le manque de sommeil, et trois branches : appétit dérégulé, immunité affaiblie, conduite dégradée, chacune avec un chiffre.](<../assets/schemas/sommeil-06-tableau.svg> "Le manque de sommeil ne dérègle jamais une seule jauge à la fois.")
+
 ### 6.1 Le poids et le métabolisme : la jauge d'appétit qui se dérègle
 
 **La leptine et la ghréline sont les deux hormones opposées qui signalent au cerveau la satiété et la faim ; le manque de sommeil dérègle les deux dans le même mauvais sens.** [Il diminue la sécrétion de leptine, l'hormone de la satiété, et augmente celle de la ghréline, l'hormone qui stimule l'appétit, ce qui accroît la faim et la prise alimentaire ; concrètement, la privation de sommeil peut entraîner une hausse de la ghréline et une baisse de la leptine, produisant une sensation de faim constante](https://onlinelibrary.wiley.com/doi/full/10.1002/oby.23616). L'ampleur de cet effet, mesurée à l'échelle d'une population, est considérable : [une durée de sommeil courte et constante (moins de 7 heures par nuit) influence la santé métabolique, affecte le fonctionnement des hormones de l'appétit, augmente les envies alimentaires, et est associée à une hausse de 38 % de l'obésité chez l'adulte](https://lifestylemedicine.stanford.edu/how-sleep-deprivation-affects-your-metabolic-health).
@@ -383,6 +405,8 @@ Le lien avec le diabète suit un mécanisme distinct, mais tout aussi direct. [U
 ⚖️ **Nuance : une jauge qui réagit vite, pas seulement sur des mois**
 
 L'idée reçue veut que seule une privation de sommeil chronique, étalée sur des mois, finisse par abîmer le métabolisme. Les jauges de ce tableau de bord réagissent en réalité beaucoup plus vite : quelques nuits courtes suffisent à faire basculer la leptine et la ghréline, sans qu'il soit nécessaire d'accumuler des mois de dette de sommeil pour voir l'effet apparaître.
+
+![Quatre étapes : moins de 7 heures de sommeil par nuit, leptine en baisse et ghréline en hausse, faim et envies accrues, hausse de 38 % de l'obésité chez l'adulte.](<../assets/schemas/sommeil-06-appetit.svg> "Une jauge d'appétit déréglée, qui réagit en quelques nuits.")
 
 ### 6.2 L'immunité : le voyant de défense qui s'allume
 
@@ -427,6 +451,8 @@ Un tableau de bord a toutefois une limite que le corps n'a pas : une voiture peu
 
 Un pont à deux voies laisse circuler le trafic dans les deux sens à la fois : un ralentissement d'un côté finit toujours par créer un bouchon de l'autre, et inversement. Le lien entre sommeil et santé mentale fonctionne sur ce même principe : un mauvais sommeil ne se contente pas d'accompagner une dépression ou une anxiété, il peut aussi bien la précéder que la nourrir. Ce chapitre traverse ce pont dans les deux sens, puis s'arrête sur deux situations où sa structure même change : le trauma, qui bloque une des deux voies en permanence, et la neuroatypie, où le pont est construit différemment dès le départ.
 
+![Cycle de quatre étapes : mauvais sommeil, stress et émotions moins contrôlées, dépression ou anxiété, sommeil encore plus perturbé.](<../assets/schemas/sommeil-07-pont.svg> "Chacun peut déclencher ou aggraver l'autre, sans point de départ unique.")
+
 ### 7.1 Dépression et anxiété : un pont où le trafic circule dans les deux sens
 
 **La relation entre sommeil et dépression est bidirectionnelle : chacun peut déclencher ou aggraver l'autre, sans qu'il y ait de point de départ unique.** [Le développement d'une dépression contribue aux troubles du sommeil, et inversement, les troubles du sommeil contribuent au développement d'une dépression](https://pubmed.ncbi.nlm.nih.gov/37116584/?dopt=Abstract) — la voie qui va du sommeil vers l'humeur est aussi chargée que celle qui va de l'humeur vers le sommeil.
@@ -440,6 +466,8 @@ Un paradoxe vient compliquer une lecture trop simple de ce pont à double sens. 
 **Bons réflexes.**
 - Face à une dépression ou une anxiété qui s'installe, traitez le sommeil comme un levier à part entière, pas comme un simple symptôme secondaire : agir dessus peut ralentir la circulation dans les deux sens à la fois.
 - Ne vous inquiétez pas d'un mieux-être ressenti après une seule nuit blanche en contexte dépressif : c'est un effet transitoire documenté, pas un signe qu'il faille moins dormir sur la durée.
+
+![Barres : l'insomnie multiplie par 17 le risque d'anxiété et par 10 celui de dépression ; l'apnée multiplie par environ 3 le risque des deux troubles.](<../assets/schemas/sommeil-07-risques.svg> "L'insomnie figure parmi les facteurs de risque les plus puissants de la dépression.")
 
 ### 7.2 Traumatisme : une barrière qui ne se relève jamais
 
@@ -501,6 +529,8 @@ Le personnel infirmier reste, dans la plupart des pays, un métier majoritaireme
 - Dans un service de soin, traitez la durée des gardes et le respect des temps de repos comme un enjeu de sécurité patient à part entière, pas seulement comme une question de bien-être du personnel.
 - Un soignant en poste de nuit devrait pouvoir signaler une fatigue extrême sans que cela soit perçu comme un manque d'engagement : les données montrent que la performance clinique s'effondre, pas seulement le ressenti subjectif.
 
+![Quatre étapes : gardes longues, sommeil raccourci, performance clinique réduite après 24 à 30 heures sans sommeil, davantage d'erreurs au-delà de 12 heures de service.](<../assets/schemas/sommeil-08-chaine.svg> "La fatigue d'un maillon se répercute jusqu'au patient en bout de chaîne.")
+
 ### 8.2 L'épigénétique du sommeil : la trace que la fatigue laisse sur la machine elle-même
 
 **L'épigénétique est l'ensemble des modifications chimiques qui déterminent quels gènes s'expriment sans changer la séquence de l'ADN elle-même** — l'équivalent d'étiquettes collées sur certaines pièces de la chaîne de production, qui indiquent lesquelles doivent tourner à plein régime et lesquelles doivent rester au repos, sans jamais modifier le plan de la machine. Le manque de sommeil ne se contente pas de fatiguer : il colle de nouvelles étiquettes, mesurables, sur cette machine. [La privation de sommeil affecte significativement le profil de méthylation de l'ADN, indépendamment et en interaction avec la composition des monocytes ; des études ont détecté une méthylation différentielle sur 269 sondes, avec un enrichissement des voies de signalisation Notch et Wnt parmi les gènes différentiellement méthylés](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4926204/).
@@ -514,6 +544,8 @@ La chaîne de production de ce chapitre a une limite que le corps humain n'a pas
 **Bons réflexes, en synthèse de ce chapitre.**
 - Ne banalisez pas une nuit blanche isolée comme un événement sans trace : des modifications épigénétiques mesurables apparaissent dès une seule nuit de privation.
 - Dans un métier posté sur la durée, considérez les troubles de sommeil persistants comme relevant potentiellement d'un trouble du travail posté diagnosticable, et pas seulement d'un manque de discipline personnelle.
+
+![Quatre plaques empilées : une nuit blanche hyperméthyle CLOCK et CRY1, la privation modifie la méthylation de 269 sondes, les neurones changent au niveau ADN et ARN, le travail posté durable peut devenir un trouble reconnu.](<../assets/schemas/sommeil-08-traces.svg> "Le corps garde une trace mesurable du manque de sommeil, jusque dans l'expression des gènes.")
 
 ## Sources vérifiables
 
@@ -535,6 +567,8 @@ Un contrat de travail signé un jour donné peut être renégocié des années p
 ⚖️ **Nuance : le sommeil biphasique n'est pas la sieste**
 
 Le terme « sommeil biphasique » prête souvent à confusion avec la sieste méridienne encore pratiquée dans certaines cultures aujourd'hui. Ce dont il est question dans ce chapitre est différent : non pas une nuit complète suivie d'une sieste diurne, mais une seule nuit divisée en deux blocs de sommeil séparés par une période de veille nocturne, un ancien contrat de sommeil disparu presque entièrement de la mémoire collective avant que l'histoire n'en retrouve la trace.
+
+![Frise de six jalons : Virgile au premier siècle avant notre ère, le sommeil segmenté au Moyen Âge et à la Renaissance, le premier réveil en 1787, sa production en masse en 1876, la disparition du sommeil segmenté dans les années 1920, l'expérience de Wehr dans les années 1990.](<../assets/schemas/sommeil-09-frise.svg> "Le sommeil en un seul bloc est une renégociation récente, pas une donnée biologique immuable.")
 
 ### 9.1 Le sommeil segmenté : la clause d'origine du contrat
 
@@ -568,6 +602,8 @@ Le contrat renégocié par l'électricité et l'usine a toutefois une limite que
 - Ne paniquez pas face à un réveil nocturne d'une heure suivi d'un rendormissement : l'histoire longue du sommeil suggère que ce schéma a été la norme pendant des siècles, et non une anomalie moderne.
 - Gardez à l'esprit que la norme actuelle du sommeil « en un seul bloc » est une construction sociale récente, liée à l'éclairage artificiel et à la productivité industrielle, pas une donnée biologique immuable, sans pour autant nier la réalité clinique de l'insomnie chronique traitée au chapitre 3.
 
+![Quatre étapes : 14 heures d'obscurité par jour pendant un mois, 11 heures de sommeil la première nuit, un sommeil en deux phases dès la quatrième semaine, soit 4 heures de sommeil, 1 à 3 heures de veille, puis 4 heures de sommeil.](<../assets/schemas/sommeil-09-wehr.svg> "Rendu à l'obscurité, le corps retrouve spontanément deux blocs de sommeil.")
+
 ## Sources vérifiables
 
 - Roger Ekirch, [Segmented Sleep](https://sites.google.com/vt.edu/roger-ekirch/sleep-research/segmented-sleep) ; vérification du 22 septembre 2026.
@@ -591,6 +627,8 @@ Sa persistance en Espagne reste réelle sans être universelle, y compris sur so
 
 D'autres cultures ont tracé des itinéraires très différents pour légitimer la même pause biologique. [Le Japon connaît l'« inemuri », littéralement « dormir en étant présent », une façon culturellement acceptée de faire de brèves siestes en public ou au travail](https://bearaby.com/blogs/the-lay-low/napping-culture-around-the-globe) ; [ce comportement traduit un rapport différent au repos, où la sieste peut même être perçue comme un signe de dévouement, comme si la personne avait tant travaillé qu'elle a besoin de récupérer](https://bearaby.com/blogs/the-lay-low/napping-culture-around-the-globe) — la même carte, avec un itinéraire allemand ou français qui verrait dans cette même sieste publique un signe de paresse plutôt que de dévouement. En Chine, un troisième itinéraire s'appuie directement sur l'institution scolaire. [De nombreuses écoles imposent une sieste de 20 à 30 minutes après le déjeuner, une pratique dont les études montrent qu'elle améliore les performances scolaires et les niveaux d'attention](https://bearaby.com/blogs/the-lay-low/napping-culture-around-the-globe).
 
+![Barres : 58,6 % des Espagnols ne font jamais la sieste, 22 % parfois, 16,2 % chaque jour, 3,2 % le week-end seulement.](<../assets/schemas/sommeil-10-sieste.svg> "Même dans son berceau historique, la sieste quotidienne reste minoritaire.")
+
 ### 10.2 Le cosleeping : la route la plus fréquentée du monde, pas l'exception occidentale
 
 **Le cosleeping désigne le fait, pour un enfant, de dormir à proximité immédiate ou au contact d'un ou plusieurs adultes de sa famille, plutôt que seul dans une pièce séparée.** Le sommeil solitaire de l'enfant, présenté comme allant de soi dans une grande partie de l'Occident, constitue en réalité une pratique minoritaire à l'échelle mondiale. Pour le mesurer, un anthropologue a comparé les pratiques de sommeil dans près de deux cents sociétés non industrialisées. [Dans une étude portant sur 186 cultures non industrialisées, l'anthropologue John Whiting a constaté que 67 % des enfants dormaient en compagnie d'autres personnes](https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1150&context=socssp) — soit deux enfants sur trois dans le monde non industrialisé, l'itinéraire du lit individuel apparaissant, à cette échelle, comme la route la moins fréquentée plutôt que la plus naturelle. [La plupart des cultures actuelles du monde pratiquent des formes de cosleeping, et il existe très peu de cultures où il serait jugé acceptable ou souhaitable qu'un bébé dorme seul](https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1150&context=socssp).
@@ -611,6 +649,8 @@ La carte de ce chapitre a une limite qu'il faut nommer avant de la refermer : un
 - Ne présentez pas une pratique de sommeil occidentale contemporaine (lit individuel, sieste jugée paresseuse) comme la norme biologique de l'espèce humaine : à l'échelle mondiale et historique, c'est plutôt l'exception.
 - Face à une famille qui partage le sommeil ou fait la sieste au travail, ne lisez pas ces choix comme un manque de discipline ou d'autonomie : ce sont des itinéraires majoritaires ailleurs dans le monde, avec leur propre logique culturelle cohérente.
 - Distinguez toujours le cosleeping culturel encadré du partage de lit non préparé : le second, pas le premier, est le facteur de risque documenté au chapitre 4.
+
+![Diagramme de Venn : le cosleeping culturel encadré et le partage de lit non préparé à risque ont en commun de faire dormir l'enfant au contact d'un adulte, mais leurs conditions diffèrent.](<../assets/schemas/sommeil-10-lit.svg> "Le risque documenté vise des conditions précises, pas le principe du sommeil partagé.")
 
 ## Sources vérifiables
 
@@ -639,11 +679,15 @@ Dans le monde du travail, la fatigue liée au sommeil est encore souvent confond
 - Face à une entreprise qui valorise les horaires à rallonge comme preuve d'engagement, gardez à l'esprit que les données économiques macro vont dans le sens inverse : le manque de sommeil chronique coûte plus qu'il ne rapporte, y compris du strict point de vue de la productivité.
 - Demandez, si vous encadrez une équipe, si les horaires pratiqués respectent les seuils légaux de repos plutôt que de présumer qu'ils le font par défaut : la partie suivante de ce chapitre détaille ces seuils précisément.
 
+![Barres de la perte annuelle de productivité liée au manque de sommeil : États-Unis 411 milliards de dollars, Japon 138, Allemagne environ 60, Royaume-Uni environ 50, Canada 21,4.](<../assets/schemas/sommeil-11-facture.svg> "Une facture nationale que personne ne reçoit par courrier.")
+
 ### 11.2 Le droit du travail : le montant précis de la facture, souvent ignoré
 
 Le droit encadre le sommeil au travail de façon plus concrète qu'on ne l'imagine, en particulier pour les métiers à garde. Aux États-Unis, [lorsqu'un salarié est tenu d'être en service pendant 24 heures ou plus, l'employeur et le salarié peuvent convenir d'exclure du temps de travail rémunéré une période de sommeil régulièrement programmée n'excédant pas 8 heures, à condition que l'employeur fournisse des installations de sommeil adéquates et que le salarié puisse généralement bénéficier d'une nuit de sommeil ininterrompue ; toutefois, aucune réduction n'est permise si moins de 5 heures de sommeil ne sont effectivement prises](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked). Une protection complémentaire encadre les interruptions : [si la période de sommeil est interrompue par un appel de service, cette interruption doit être comptée comme du temps de travail effectif](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked).
 
 En Europe, le cadre légal protège le sommeil de façon plus générale, pour l'ensemble des travailleurs et pas seulement ceux en garde. [La directive européenne sur le temps de travail établit un repos quotidien minimal de 11 heures sur 24 heures, ainsi qu'un repos hebdomadaire ininterrompu d'au moins 24 heures, en plus de ce repos quotidien](https://europa.eu/youreurope/business/human-resources/general-employment-terms-conditions/working-hours/index_en.htm). [En France, l'aménagement du temps de travail doit respecter des périodes minimales de repos incluant 11 heures consécutives de repos quotidien et 35 heures consécutives de repos hebdomadaire ; les salariés ne peuvent en principe pas travailler plus de 10 heures par jour ni 44 heures par semaine en moyenne sur 12 semaines, sauf dispositions conventionnelles contraires](https://boundlesshq.com/guides/france/hours-of-work/).
+
+![Trois cercles emboîtés : la directive européenne impose 11 heures de repos quotidien et 24 heures par semaine ; la France exige 11 heures quotidiennes et 35 heures hebdomadaires ; elle plafonne à 10 heures par jour et 44 heures par semaine en moyenne.](<../assets/schemas/sommeil-11-seuils.svg> "Des seuils précis existent : encore faut-il les connaître pour repérer ce qui est hors des clous.")
 
 ### 11.3 Qui paie la facture en cas d'accident
 
@@ -682,6 +726,8 @@ La segmentation du marché révèle où se concentre la demande, et donc l'anxi�
 **Bons réflexes.**
 - Gardez à l'esprit qu'un marché en croissance aussi rapide reflète une vraie demande, mais aussi un intérêt commercial fort à entretenir l'anxiété autour du sommeil, pas seulement à la résoudre.
 
+![Barres : le marché mondial des technologies du sommeil est estimé à 29,3 milliards de dollars en 2025, 34,6 en 2026 et projeté à 160,6 en 2035.](<../assets/schemas/sommeil-12-marche.svg> "Un marché projeté à plus que quintupler en une décennie.")
+
 ### 12.2 L'orthosomnie : quand le miroir déformant devient obsédant
 
 **L'orthosomnie est un trouble décrit en 2017, où la recherche obsessionnelle d'un score de sommeil parfait sur un tracker finit par créer, elle-même, de l'anxiété et de l'insomnie.** La fiabilité technique de ces miroirs numériques reste limitée, un point rarement mis en avant par le marketing qui les vend. [Les objets connectés grand public détectent le sommeil par rapport à l'éveil avec une précision d'environ 85 à 95 %, mais la classification des stades de sommeil tombe à 60-80 % de précision comparée à la polysomnographie clinique](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) — le miroir déforme donc davantage le détail des stades que la simple question de savoir si l'on dormait ou non. [La plupart des appareils surestiment le sommeil profond et sous-estiment les brefs réveils](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) ; [la précision chute particulièrement chez les personnes souffrant d'insomnie, chez qui rester allongé éveillé est facilement interprété à tort comme du sommeil](https://myessentia.com/blogs/under-the-covers/orthosomnia-sleep-tracker-anxiety) — le miroir déforme le plus, précisément, pour les personnes qui en ont le plus besoin d'une image fidèle.
@@ -691,6 +737,8 @@ Pour nommer et documenter ce que cette imprécision provoque chez certains utili
 ⚖️ **Nuance : un tracker de sommeil n'est ni inutile ni un diagnostic**
 
 Deux excès opposés circulent sur ces appareils. Le premier : les rejeter en bloc comme des gadgets sans intérêt, alors qu'un indicateur de tendance générale (dort-on globalement plus ou moins que la semaine précédente) reste une information utile pour la plupart des gens. Le second, plus fréquent et plus documenté ici : les traiter comme un diagnostic médical fiable au score près, alors que leur précision sur le détail des stades de sommeil reste, au mieux, approximative. Le miroir déformant reste un miroir : il donne une idée générale de la silhouette, jamais une mesure exacte.
+
+![Cycle de quatre étapes : suivi du sommeil au tracker, quête d'un score parfait, anxiété, sommeil dégradé et insomnie, qui relance le suivi.](<../assets/schemas/sommeil-12-orthosomnie.svg> "Un objet censé rassurer devient, chez certains, la source du trouble.")
 
 ### 12.3 Compléments du sommeil : le stand voisin, sans aucun contrôle sur les flacons
 
@@ -735,6 +783,8 @@ Le nom donné à cette pratique porte en lui-même un malentendu qu'il vaut la p
 - Ne présentez pas le fait de dormir séparément comme un signe automatique de désamour : dans la plupart des cas documentés, c'est une stratégie pragmatique face à un ronflement, un décalage de chronotype ou des enfants, pas un symptôme de rupture.
 - Gardez à l'esprit la nuance de l'étude taïwanaise : ce choix n'est pas neutre pour tout le monde, en particulier chez les couples âgés, où le contact physique nocturne peut jouer un rôle de sécurité affective distinct du simple repos.
 
+![Un tronc, dormir séparément, et trois branches : la fréquence de la pratique, l'amélioration du sommeil rapportée par 53 % des personnes, et un bien-être psychologique plus bas dans une étude de couples âgés taïwanais.](<../assets/schemas/sommeil-13-separes.svg> "Le « divorce de sommeil » n'est ni une rupture ni une solution universelle.")
+
 ### 13.2 La charge nocturne : un retrait prélevé presque toujours du même côté
 
 Le réveil pour s'occuper d'un enfant la nuit reste massivement assumé par les mères, y compris dans des configurations où l'on pourrait attendre un partage plus équilibré. [86 % des réveils nocturnes sont gérés par les mères, contre seulement 6 à 7 % par le père ou le partenaire ; ces écarts persistent même lorsque les deux parents travaillent à temps plein ou que l'enfant n'est plus allaité](https://news.umich.edu/wake-up-mom-study-shows-gender-differences-in-sleep-interruptions/) — pour donner une échelle à cet écart, cela représente environ treize fois plus de retraits effectués par les mères que par les pères, sur un compte pourtant ouvert au nom des deux parents.
@@ -754,6 +804,8 @@ Le déséquilibre documenté ici persiste rarement parce qu'un couple l'a choisi
 **Bons réflexes.**
 - En couple avec de jeunes enfants, mettez à plat explicitement qui se lève la nuit et sur quelle logique (allaitement, disponibilité professionnelle du lendemain) plutôt que de laisser le déséquilibre s'installer par défaut faute d'en avoir discuté.
 - Reconnaissez que l'écart documenté persiste même à temps de travail égal des deux parents : ce n'est donc pas qu'une question d'emploi du temps, mais souvent une répartition implicite des rôles à interroger directement.
+
+![Barres : 86 % des réveils nocturnes sont gérés par les mères, contre 6 à 7 % par le père ou le partenaire.](<../assets/schemas/sommeil-13-reveils.svg> "Environ treize fois plus de retraits d'un côté que de l'autre.")
 
 ### 13.3 Les écrans dans le lit : un retrait qui n'apparaît même pas sur le relevé
 
@@ -794,6 +846,8 @@ Ce déficit de sommeil ne reste jamais isolé : il alimente directement les diff
 - Face à une personne sans domicile stable, n'interprétez pas un sommeil erratique ou une somnolence diurne comme un manque de volonté : c'est une conséquence directe et documentée de l'absence d'espace sûr, pas un trait de caractère.
 - Considérez le logement stable non seulement comme une solution au manque d'abri, mais aussi, très concrètement, comme une intervention de santé publique sur le sommeil et la santé mentale.
 
+![Barres : 30,7 % des personnes sans domicile dormant sans hébergement rapportent un sommeil insuffisant, contre 15,3 % de celles hébergées en structure.](<../assets/schemas/sommeil-14-sans-domicile.svg> "Sans territoire sûr, le risque de manquer de sommeil double.")
+
 ### 14.2 Le contrôle coercitif : le territoire envahi par celui qui devait le garder
 
 Le sommeil peut devenir, dans une relation de couple abusive, un levier délibéré de domination plutôt qu'un simple dommage collatéral du conflit : le territoire que le partenaire devrait aider à protéger devient, au contraire, le terrain même de l'invasion. Voir la notion [Contrôle coercitif](<../2 - Notions/Contrôle coercitif.md>) pour le mécanisme général ; ce chapitre en détaille une forme spécifique. [La privation de sommeil est une tactique d'abus délibérée utilisée pour contrôler, désorienter et affaiblir les victimes ; les auteurs de violences l'utilisent comme une forme de pouvoir et de contrôle](https://www.domesticshelters.org/articles/identifying-abuse/sleep-deprivation-as-abuse). Ce constat est confirmé par la recherche qualitative : [une étude qualitative a montré que la privation de sommeil était une stratégie directe d'abus utilisée par les agresseurs, qui minait également, de façon indirecte, la résilience mentale et physique des femmes concernées ; elle constitue une méthode puissante de coercition et de contrôle, avec des impacts significatifs à court terme sur la santé physique et mentale](https://eprints.worc.ac.uk/11475/1/Final%20Submission%20Dissertation_.pdf).
@@ -811,6 +865,8 @@ Tous les couples connaissent des tensions ordinaires autour du sommeil : l'un se
 - Le 3919 (violences faites aux femmes, anonyme et gratuit, ouvert aussi aux proches) reste disponible pour évaluer une situation, y compris quand aucune violence physique n'est encore survenue : voir la notion [Contrôle coercitif](<../2 - Notions/Contrôle coercitif.md>) pour le rappel des numéros d'urgence.
 - Face à une personne sans domicile stable ou sous contrôle coercitif, rappelez-vous que dans les deux cas le sommeil a cessé d'être un droit acquis pour devenir un territoire à défendre, ce qui devrait alerter sur la gravité de la situation plutôt que d'être banalisé comme un simple inconfort.
 
+![Un tronc, un sommeil perturbé en couple, et deux branches : le désaccord de rythme, tension ordinaire, et le contrôle coercitif, qui se reconnaît à l'intention et à la répétition.](<../assets/schemas/sommeil-14-rythme-controle.svg> "Ce qui distingue les deux, c'est l'intention et la répétition systématique.")
+
 ## Sources vérifiables
 
 - Sleep Foundation, [Unhoused Americans Struggle For Their Sleep, Health](https://www.sleepfoundation.org/sleep-news/sleep-crisis-unhoused-americans-struggle-for-health) ; vérification du 22 septembre 2026.
@@ -827,6 +883,8 @@ Tous les couples connaissent des tensions ordinaires autour du sommeil : l'un se
 
 Une même mélodie de fond, transmise de génération en génération, change de paroles selon la langue qui la chante mais reste reconnaissable d'une culture à l'autre. Ce que l'humanité ne comprend pas entièrement, elle le raconte, et le sommeil, expérience universelle restée mystérieuse jusqu'à des découvertes scientifiques récentes (voir le chapitre 1), a inspiré cette même mélodie sous trois formes : les dieux et créatures du folklore qui lui donnent un visage, le cinéma qui la rejoue en images, et la berceuse qui l'incarne littéralement, note pour note, depuis l'Antiquité.
 
+![Un tronc, raconter le sommeil, et trois branches : le folklore avec ses dieux et le marchand de sable, le cinéma avec Inception et La Belle au bois dormant, la berceuse dont la plus ancienne connue date de Babylone.](<../assets/schemas/sommeil-15-formes.svg> "Ce que l'humanité ne comprend pas entièrement, elle le raconte.")
+
 ### 15.1 Le folklore : des dieux du sommeil au marchand de sable
 
 **Le folklore du sommeil regroupe les figures mythologiques et légendaires créées, avant la science, pour expliquer pourquoi et comment les humains s'endorment.** Avant que le chapitre 1 de ce guide ne décrive le système glymphatique ou les cycles du sommeil, c'est la mythologie qui a expliqué le sommeil, en lui donnant un visage. [Dans la mythologie grecque, Hypnos est le fils de Nyx (déesse primordiale de la Nuit) et d'Érèbe (personnification des Ténèbres), le plaçant parmi les forces les plus anciennes et fondamentales du cosmos](https://yawnder.com/sleep-gods-in-various-religions/) ; [dans la mythologie romaine, Morphée était au service de Somnus, le dieu du sommeil](https://yawnder.com/sleep-gods-in-various-religions/) — deux couplets différents de la même mélodie, l'un grec et l'autre romain, chantant tous deux l'idée d'un sommeil personnifié et gouverné par des forces primordiales.
@@ -838,6 +896,8 @@ Le folklore plus récent a produit une figure toujours vivante dans la culture p
 Le cinéma s'est emparé du sommeil et des rêves comme d'un espace narratif à part entière, avec un intérêt particulier pour la frontière entre les deux mondes — le refrain mythologique du sommeil personnifié, rejoué sur un nouveau support. [Dès l'apparition du cinéma, celui-ci a cherché à capturer la qualité ésotérique semblant exclusive au monde des rêves](https://scholar.colorado.edu/downloads/ww72bb951) ; [il existe une relation particulière entre le cinéma et l'inconscient dans les interprétations cinématographiques du rêve](https://scholar.colorado.edu/downloads/ww72bb951).
 
 « Inception » en constitue l'exemple contemporain le plus abouti. [Dans « Inception », le personnage de Dom Cobb, joué par Leonardo DiCaprio, est un voleur spécialisé dans le vol d'informations depuis le subconscient d'une personne pendant qu'elle rêve](https://scholar.colorado.edu/downloads/ww72bb951) — un descendant direct du marchand de sable, qui entre lui aussi dans le sommeil d'autrui, mais pour y voler plutôt que pour y déposer des rêves. [L'une des principales menaces pour les personnages du film est la perte potentielle de leur emprise sur la réalité, la conscience d'être à la fois dans le rêve et dans le monde réel devenant problématique lorsqu'ils perdent la capacité à distinguer un rêve de la réalité](https://scholar.colorado.edu/downloads/ww72bb951). Un conte plus ancien a, de son côté, fait du sommeil une malédiction plutôt qu'un refuge, retrouvant le mode mineur déjà entendu chez le marchand de sable sinistre. [Dans « La Belle au bois dormant », le rouet symbolise les révolutions inarrêtables des années, et renvoie littéralement à l'expression « jeter un sort », qui signifie maudire quelqu'un](https://www.sparknotes.com/film/sleepingbeauty/symbols/).
+
+![Diagramme de Venn : le sommeil refuge et le sommeil menace se recouvrent dans la figure du marchand de sable, tour à tour bienveillant et sinistre.](<../assets/schemas/sommeil-15-refuge-menace.svg> "Les deux traditions coexistent depuis l'Antiquité, sans que l'une efface l'autre.")
 
 ### 15.3 La berceuse : la mélodie elle-même, chantée depuis l'Antiquité
 
@@ -868,6 +928,8 @@ La comparaison filée dans ce chapitre a une limite qu'il faut nommer : une vrai
 
 Un avion ne passe jamais directement de la vitesse de croisière au sol : il amorce une descente progressive, suit une checklist d'approche identique à chaque atterrissage, et évite les turbulences qui rendraient la manœuvre plus rude. S'endormir suit la même logique de descente progressive. Le chapitre 5 a détaillé les traitements de référence pour l'insomnie déjà installée. Ce dernier chapitre redescend au niveau du quotidien, celui de la piste d'atterrissage elle-même : ce que le sport, l'alimentation et un rituel du coucher changent réellement dans cette descente, avant même d'en arriver à un trouble diagnostiqué.
 
+![Frise de quatre repères avant le coucher : arrêter la caféine 6 à 8 heures avant, éviter alcool et repas copieux 2 à 3 heures avant, finir tout exercice vigoureux 1 heure avant, commencer le rituel 30 minutes à 2 heures avant.](<../assets/schemas/sommeil-16-soiree.svg> "La descente vers le sommeil se prépare dès l'après-midi.")
+
 ### 16.1 Le sport : une aide réelle qui dépend de l'heure du vol
 
 **L'activité physique améliore le sommeil, mais le moment où elle est pratiquée dans la journée détermine si elle facilite ou complique la descente vers le sommeil.** [L'exercice matinal régulier est associé à des niveaux de cortisol plus bas et à une meilleure qualité de sommeil sur la durée](https://www.sleepfoundation.org/physical-activity/best-time-of-day-to-exercise-for-sleep) ; [l'exercice aérobique pratiqué le matin ou l'après-midi stimule une libération plus précoce de mélatonine et avance le rythme circadien](https://www.sleepfoundation.org/physical-activity/best-time-of-day-to-exercise-for-sleep) — un vol qui décolle tôt a toute la journée pour amorcer sa descente en douceur.
@@ -896,6 +958,8 @@ Le malentendu le plus répandu, souvent associé à la dinde de fêtes de fin d'
 - Arrêtez la caféine au moins six à huit heures avant le coucher, en tenant compte de sa demi-vie longue plutôt que de son seul effet ressenti immédiat.
 - Ne vous fiez pas à l'alcool comme aide au sommeil malgré l'endormissement rapide qu'il procure : le sommeil qui suit est mesurablement moins réparateur.
 - Évitez un repas copieux dans les deux à trois heures précédant le coucher, et privilégiez, si besoin d'une collation, un aliment riche en tryptophane plutôt qu'un aliment sucré ou gras.
+
+![Diagramme de Venn : la caféine retarde l'endormissement, l'alcool l'accélère mais fragmente la nuit ; tous deux réduisent la qualité du sommeil, surtout dans les deux à trois heures avant le coucher.](<../assets/schemas/sommeil-16-cafe-alcool.svg> "Deux mécanismes opposés au départ, le même résultat sur la qualité de la nuit.")
 
 ### 16.3 Le rituel du coucher : la checklist qui compte plus que son contenu précis
 

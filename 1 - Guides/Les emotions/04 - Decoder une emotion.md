@@ -38,6 +38,8 @@ Deux distinctions valent le détour, parce qu'elles évitent des années d'erreu
 
 **Peur et anxiété.** La peur a un objet identifiable et présent. L'anxiété est diffuse et tournée vers un futur possible. La première se traite en agissant sur l'objet ; la seconde résiste précisément parce qu'il n'y a rien sur quoi agir. [Ce découpage en familles reprend la classification des émotions dites de base proposée par Paul Ekman](http://www.gruberpeplab.com/3131/1.2_Ekman1992_Basic%20Emotions.pdf) (Ekman, « An argument for basic emotions », *Cognition and Emotion*, 1992 ; vérification du 7 août 2026).
 
+![Six émotions autour d'un voyant : chacune signale quelque chose et appelle une action.](<../../assets/schemas/emotions-04-six-familles.svg> "Décoder, c'est passer du voyant à l'information, puis à l'action.")
+
 ### 4.3 La méthode en quatre questions
 
 Applicable à n'importe quelle émotion, dans l'ordre.
@@ -80,6 +82,8 @@ Individuellement, la tristesse ralentit : moins d'énergie disponible, attention
 ### 4.9 Honte et culpabilité : deux régulateurs sociaux différents
 
 Le 4.2 a distingué leur logique individuelle. Leur fonction sociale diverge tout autant. La culpabilité signale à l'entourage qu'on reconnaît un tort et qu'on est disposé à réparer : elle maintient le lien. La honte, elle, signale un risque d'exclusion — un écart qu'on redoute que le groupe sanctionne — et pousse à se dissimuler plutôt qu'à réparer, ce qui l'empêche de jouer ce rôle réparateur. Un groupe qui répond à une erreur par l'humiliation publique obtient en général plus de dissimulation que de changement réel de comportement.
+
+![Deux branches : la culpabilité appelle la réparation, la honte pousse à se cacher.](<../../assets/schemas/emotions-04-honte-culpabilite.svg> "Un groupe qui humilie obtient en général plus de dissimulation que de changement.")
 
 ### 4.10 Le dégoût, en profondeur
 

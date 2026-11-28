@@ -22,6 +22,8 @@ Ce déficit de sommeil ne reste jamais isolé : il alimente directement les diff
 - Face à une personne sans domicile stable, n'interprétez pas un sommeil erratique ou une somnolence diurne comme un manque de volonté : c'est une conséquence directe et documentée de l'absence d'espace sûr, pas un trait de caractère.
 - Considérez le logement stable non seulement comme une solution au manque d'abri, mais aussi, très concrètement, comme une intervention de santé publique sur le sommeil et la santé mentale.
 
+![Barres : 30,7 % des personnes sans domicile dormant sans hébergement rapportent un sommeil insuffisant, contre 15,3 % de celles hébergées en structure.](<../../assets/schemas/sommeil-14-sans-domicile.svg> "Sans territoire sûr, le risque de manquer de sommeil double.")
+
 ### 14.2 Le contrôle coercitif : le territoire envahi par celui qui devait le garder
 
 Le sommeil peut devenir, dans une relation de couple abusive, un levier délibéré de domination plutôt qu'un simple dommage collatéral du conflit : le territoire que le partenaire devrait aider à protéger devient, au contraire, le terrain même de l'invasion. Voir la notion [Contrôle coercitif](<../../2 - Notions/Contrôle coercitif.md>) pour le mécanisme général ; ce chapitre en détaille une forme spécifique. [La privation de sommeil est une tactique d'abus délibérée utilisée pour contrôler, désorienter et affaiblir les victimes ; les auteurs de violences l'utilisent comme une forme de pouvoir et de contrôle](https://www.domesticshelters.org/articles/identifying-abuse/sleep-deprivation-as-abuse). Ce constat est confirmé par la recherche qualitative : [une étude qualitative a montré que la privation de sommeil était une stratégie directe d'abus utilisée par les agresseurs, qui minait également, de façon indirecte, la résilience mentale et physique des femmes concernées ; elle constitue une méthode puissante de coercition et de contrôle, avec des impacts significatifs à court terme sur la santé physique et mentale](https://eprints.worc.ac.uk/11475/1/Final%20Submission%20Dissertation_.pdf).
@@ -38,6 +40,8 @@ Tous les couples connaissent des tensions ordinaires autour du sommeil : l'un se
 - Si un partenaire empêche systématiquement le sommeil (réveils provoqués, reproches sur l'heure du coucher, sollicitations nocturnes répétées), nommez-le comme ce que c'est, une forme de contrôle coercitif documentée, pas une simple incompatibilité de rythme.
 - Le 3919 (violences faites aux femmes, anonyme et gratuit, ouvert aussi aux proches) reste disponible pour évaluer une situation, y compris quand aucune violence physique n'est encore survenue : voir la notion [Contrôle coercitif](<../../2 - Notions/Contrôle coercitif.md>) pour le rappel des numéros d'urgence.
 - Face à une personne sans domicile stable ou sous contrôle coercitif, rappelez-vous que dans les deux cas le sommeil a cessé d'être un droit acquis pour devenir un territoire à défendre, ce qui devrait alerter sur la gravité de la situation plutôt que d'être banalisé comme un simple inconfort.
+
+![Un tronc, un sommeil perturbé en couple, et deux branches : le désaccord de rythme, tension ordinaire, et le contrôle coercitif, qui se reconnaît à l'intention et à la répétition.](<../../assets/schemas/sommeil-14-rythme-controle.svg> "Ce qui distingue les deux, c'est l'intention et la répétition systématique.")
 
 ## Sources vérifiables
 

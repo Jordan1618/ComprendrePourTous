@@ -1,0 +1,539 @@
+[
+  {
+    "name": "sommeil-01-cycle",
+    "type": "cycle",
+    "title": "Un cycle de sommeil, 4 à 6 fois par nuit",
+    "items": [
+      {"label": "Stades 1 et 2 du sommeil lent"},
+      {"label": "Stade 3 : ondes delta, mémoire"},
+      {"label": "Sommeil paradoxal, muscles paralysés"}
+    ],
+    "center": "90 à 110 min",
+    "note": "La plupart des adultes enchaînent 4 à 6 cycles par nuit.",
+    "source": "D'après le chapitre 1",
+    "alt": "Cycle de trois étapes : stades 1 et 2 du sommeil lent, stade 3 profond, puis sommeil paradoxal ; un cycle dure 90 à 110 minutes et se répète 4 à 6 fois par nuit.",
+    "caption": "Une nuit est une rotation de postes, pas un bloc homogène.",
+    "chapter": "1 - Guides/Le sommeil/01 - Ce que le sommeil fait vraiment.md",
+    "before": "1.2 Le système"
+  },
+  {
+    "name": "sommeil-01-equipe",
+    "type": "hub",
+    "title": "Ce que fait le cerveau endormi",
+    "center": "Le cerveau endormi",
+    "items": [
+      {"label": "Relève des postes", "detail": "4 à 6 cycles de sommeil lent puis paradoxal par nuit"},
+      {"label": "Ménage", "detail": "Le système glymphatique est près de dix fois plus actif"},
+      {"label": "Planning hormonal", "detail": "Mélatonine et cortisol ouvrent et ferment la fenêtre de nuit"},
+      {"label": "Réassort de la mémoire", "detail": "Le sommeil profond consolide les souvenirs dans le cortex"},
+      {"label": "Pourquoi fermer boutique", "detail": "Énergie, ménage, réassort : des théories complémentaires"}
+    ],
+    "source": "D'après le chapitre 1",
+    "alt": "Constellation autour du cerveau endormi : relève des cycles, ménage glymphatique, planning hormonal, réassort de la mémoire et raisons évolutives de dormir.",
+    "caption": "Le sommeil est une équipe de nuit aux postes multiples, pas une mise en veille.",
+    "chapter": "1 - Guides/Le sommeil/01 - Ce que le sommeil fait vraiment.md",
+    "before": "1.5 Le paradoxe"
+  },
+  {
+    "name": "sommeil-02-horloge",
+    "type": "fork",
+    "title": "Trois façons de contrarier l'horloge",
+    "root": "Une horloge maîtresse contrariée",
+    "items": [
+      {"label": "Chronotype", "detail": "En partie génétique : 351 loci identifiés"},
+      {"label": "Décalage horaire", "detail": "Chaque horloge d'organe se recale à son rythme"},
+      {"label": "Travail posté", "detail": "Environ 30 millions de personnes aux États-Unis"}
+    ],
+    "source": "D'après le chapitre 2",
+    "alt": "Un tronc, l'horloge maîtresse contrariée, et trois branches : le chronotype, le décalage horaire et le travail posté, avec un chiffre pour chacun.",
+    "caption": "Réglée dès la fabrication, déplacée par un voyage ou forcée par un planning : trois causes de désynchronisation.",
+    "chapter": "1 - Guides/Le sommeil/02 - L horloge interne.md",
+    "before": "2.1 Le chronotype"
+  },
+  {
+    "name": "sommeil-02-decalage-social",
+    "type": "bars",
+    "title": "Le décalage social en chiffres",
+    "items": [
+      {"label": "Horaires décalés (population)", "value": 80, "display": "environ 80 %"},
+      {"label": "1 h perdue ou plus (actifs)", "value": 69, "display": "69 %"},
+      {"label": "2 h perdues ou plus (actifs)", "value": 33, "display": "un tiers"}
+    ],
+    "max": 100,
+    "unit": "%",
+    "note": "80 % concerne la population générale ; 69 % et un tiers, la population active. La barre d'un tiers est tracée à 33.",
+    "source": "D'après Roenneberg, chapitre 2",
+    "alt": "Barres : environ 80 % de la population décale ses horaires entre semaine et week-end ; 69 % des actifs perdent au moins une heure de sommeil, un tiers en perd deux ou plus.",
+    "caption": "Le week-end n'efface pas la dette : la majorité vit en léger décalage permanent.",
+    "chapter": "1 - Guides/Le sommeil/02 - L horloge interne.md",
+    "before": "2.4 Le travail posté"
+  },
+  {
+    "name": "sommeil-03-alarmes",
+    "type": "hub",
+    "title": "Quatre troubles, quatre alarmes",
+    "center": "Troubles du sommeil",
+    "items": [
+      {"label": "Insomnie", "detail": "L'alarme qui ne s'éteint pas : 3 nuits par semaine, 3 mois"},
+      {"label": "Apnée", "detail": "Coupe l'air en silence, sans réveiller la personne"},
+      {"label": "Jambes sans repos", "detail": "Vibre sans raison : besoin impérieux de bouger le soir"},
+      {"label": "Narcolepsie", "detail": "Coupe le courant en plein jour : somnolence incontrôlable"}
+    ],
+    "source": "D'après le chapitre 3",
+    "alt": "Constellation de quatre troubles du sommeil : insomnie chronique, apnée, syndrome des jambes sans repos et narcolepsie, chacun avec sa description courte.",
+    "caption": "Quatre alarmes différentes, qui ne préviennent presque jamais leur propriétaire.",
+    "chapter": "1 - Guides/Le sommeil/03 - Les troubles les plus frequents.md",
+    "before": "3.1 L'insomnie"
+  },
+  {
+    "name": "sommeil-03-frequences",
+    "type": "bars",
+    "title": "Quelle fréquence pour chaque trouble",
+    "items": [
+      {"label": "Apnée, hommes d'âge moyen", "value": 34, "display": "34 %"},
+      {"label": "Apnée, femmes d'âge moyen", "value": 17, "display": "17 %"},
+      {"label": "Jambes sans repos, adultes", "value": 7.12, "display": "7,12 %"},
+      {"label": "Insomnie chronique, Europe", "value": 6.0, "display": "6,0 %"}
+    ],
+    "max": 40,
+    "unit": "%",
+    "note": "Populations et méthodes différentes. Narcolepsie : 20 à 56,3 pour 100 000, trop rare pour figurer ici.",
+    "source": "D'après le chapitre 3",
+    "alt": "Barres de prévalence : apnée 34 % chez les hommes d'âge moyen et 17 % chez les femmes, jambes sans repos 7,12 %, insomnie chronique 6,0 % en Europe.",
+    "caption": "Des chiffres de sources différentes, à lire comme des ordres de grandeur.",
+    "chapter": "1 - Guides/Le sommeil/03 - Les troubles les plus frequents.md",
+    "before": "3.4 La narcolepsie"
+  },
+  {
+    "name": "sommeil-04-ages",
+    "type": "timeline",
+    "title": "Le thermostat du sommeil à quatre âges",
+    "items": [
+      {"label": "Nourrisson", "detail": "Alternance jour-nuit pas encore installée"},
+      {"label": "Adolescent", "detail": "Retard de phase pouvant atteindre deux heures"},
+      {"label": "Grossesse et post-partum", "detail": "Dérèglement différent à chaque trimestre, puis après la naissance"},
+      {"label": "Après 60 ans", "detail": "Amplitude réduite : réveil précoce, nuits fragmentées"}
+    ],
+    "source": "D'après le chapitre 4",
+    "alt": "Frise de quatre âges : nourrisson, adolescent, grossesse et post-partum, après 60 ans, avec la particularité du sommeil à chaque étape.",
+    "caption": "Le même thermostat biologique, reprogrammé à chaque grande étape de la vie.",
+    "chapter": "1 - Guides/Le sommeil/04 - Le sommeil a chaque age.md",
+    "before": "4.1 Le nourrisson"
+  },
+  {
+    "name": "sommeil-04-grossesse",
+    "type": "curve",
+    "title": "Mauvais sommeil : de la grossesse au post-partum",
+    "items": [
+      {"x": "1er trimestre", "y": 34, "note": "34 %"},
+      {"x": "3e trimestre", "y": 46, "note": "46 %"},
+      {"x": "1er mois après la naissance", "y": 71, "note": "71 %"}
+    ],
+    "ylabel": "Mauvaise qualité de sommeil rapportée (%)",
+    "ymin": 0,
+    "ymax": 80,
+    "note": "C'est surtout la continuité du sommeil qui s'effondre après une naissance.",
+    "source": "D'après le chapitre 4",
+    "alt": "Courbe : 34 % des femmes rapportent une mauvaise qualité de sommeil au premier trimestre, 46 % au troisième, 71 % le premier mois après l'accouchement.",
+    "caption": "La dégradation n'est pas linéaire : elle s'accélère après l'accouchement.",
+    "chapter": "1 - Guides/Le sommeil/04 - Le sommeil a chaque age.md",
+    "before": "Sources vérifiables"
+  },
+  {
+    "name": "sommeil-05-outils",
+    "type": "layers",
+    "title": "La boîte à outils, par ordre d'efficacité",
+    "items": [
+      {"label": "TCC-I", "detail": "Première intention, effet durable, 6 à 8 séances"},
+      {"label": "Somnifères", "detail": "Quatre semaines maximum : tolérance et dépendance au-delà"},
+      {"label": "Mélatonine", "detail": "Usage ciblé : décalage horaire, personnes âgées, faible dose"}
+    ],
+    "source": "D'après le chapitre 5",
+    "alt": "Trois plaques empilées, de la plus efficace à la plus ciblée : la TCC-I, les somnifères limités à quatre semaines, la mélatonine à usage ciblé.",
+    "caption": "Trois outils pour trois pannes différentes, jamais un outil unique.",
+    "chapter": "1 - Guides/Le sommeil/05 - Ce qui aide vraiment.md",
+    "before": "5.1 La TCC-I"
+  },
+  {
+    "name": "sommeil-05-derive",
+    "type": "flow",
+    "title": "Du somnifère à la dépendance",
+    "items": [
+      {"label": "Première ordonnance", "detail": "4,5 % (benzodiazépines) et 7,4 % (Z-drugs) passent au long terme"},
+      {"label": "Au-delà de 3 à 4 semaines", "detail": "Symptômes de sevrage possibles en cas d'arrêt brutal"},
+      {"label": "Usage prolongé", "detail": "Risque accru de trouble lié à l'usage d'opioïdes"}
+    ],
+    "source": "D'après le chapitre 5",
+    "alt": "Trois étapes : dès la première ordonnance, 4,5 % des usagers de benzodiazépines et 7,4 % des usagers de Z-drugs passent au long terme ; au-delà de 3 à 4 semaines, le sevrage devient possible ; l'usage prolongé accroît le risque lié aux opioïdes.",
+    "caption": "La dérive vers l'usage chronique commence dès la première ordonnance.",
+    "chapter": "1 - Guides/Le sommeil/05 - Ce qui aide vraiment.md",
+    "before": "5.3 La mélatonine"
+  },
+  {
+    "name": "sommeil-06-tableau",
+    "type": "fork",
+    "title": "Trois jauges qui s'allument ensemble",
+    "root": "Le manque de sommeil",
+    "items": [
+      {"label": "Appétit", "detail": "Leptine en baisse, ghréline en hausse"},
+      {"label": "Immunité", "detail": "Moins de 6 h : moins de 50 % de la réponse anticorps"},
+      {"label": "Conduite", "detail": "Après 29 h sans sommeil : risque de quasi-accident multiplié par 11"}
+    ],
+    "source": "D'après le chapitre 6",
+    "alt": "Un tronc, le manque de sommeil, et trois branches : appétit dérégulé, immunité affaiblie, conduite dégradée, chacune avec un chiffre.",
+    "caption": "Le manque de sommeil ne dérègle jamais une seule jauge à la fois.",
+    "chapter": "1 - Guides/Le sommeil/06 - Sommeil et corps.md",
+    "before": "6.1 Le poids"
+  },
+  {
+    "name": "sommeil-06-appetit",
+    "type": "flow",
+    "title": "Du sommeil court à l'obésité",
+    "items": [
+      {"label": "Moins de 7 h par nuit", "detail": "Durée courte et constante"},
+      {"label": "Hormones dérégulées", "detail": "Leptine en baisse, ghréline en hausse"},
+      {"label": "Faim et envies accrues", "detail": "Sensation de faim constante"},
+      {"label": "Obésité", "detail": "Hausse de 38 % chez l'adulte"}
+    ],
+    "note": "Deux autres voies jouent aussi : le glucose et la dépense énergétique.",
+    "source": "D'après le chapitre 6",
+    "alt": "Quatre étapes : moins de 7 heures de sommeil par nuit, leptine en baisse et ghréline en hausse, faim et envies accrues, hausse de 38 % de l'obésité chez l'adulte.",
+    "caption": "Une jauge d'appétit déréglée, qui réagit en quelques nuits.",
+    "chapter": "1 - Guides/Le sommeil/06 - Sommeil et corps.md",
+    "before": "6.2 L'immunité"
+  },
+  {
+    "name": "sommeil-07-pont",
+    "type": "cycle",
+    "title": "Sommeil et humeur : un pont à double sens",
+    "items": [
+      {"label": "Mauvais sommeil"},
+      {"label": "Stress, émotions moins contrôlées"},
+      {"label": "Dépression ou anxiété"},
+      {"label": "Sommeil encore plus perturbé"}
+    ],
+    "center": "Double sens",
+    "source": "D'après le chapitre 7",
+    "alt": "Cycle de quatre étapes : mauvais sommeil, stress et émotions moins contrôlées, dépression ou anxiété, sommeil encore plus perturbé.",
+    "caption": "Chacun peut déclencher ou aggraver l'autre, sans point de départ unique.",
+    "chapter": "1 - Guides/Le sommeil/07 - Sommeil et sante mentale.md",
+    "before": "7.1 Dépression"
+  },
+  {
+    "name": "sommeil-07-risques",
+    "type": "bars",
+    "title": "Le risque associé aux troubles du sommeil",
+    "items": [
+      {"label": "Insomnie : anxiété", "value": 17, "display": "17 fois plus"},
+      {"label": "Insomnie : dépression", "value": 10, "display": "10 fois plus"},
+      {"label": "Apnée : dépression et anxiété", "value": 3, "display": "environ 3 fois plus"}
+    ],
+    "max": 17,
+    "unit": "x",
+    "note": "Risque comparé à celui de la population générale.",
+    "source": "D'après Stanford, chapitre 7",
+    "alt": "Barres : l'insomnie multiplie par 17 le risque d'anxiété et par 10 celui de dépression ; l'apnée multiplie par environ 3 le risque des deux troubles.",
+    "caption": "L'insomnie figure parmi les facteurs de risque les plus puissants de la dépression.",
+    "chapter": "1 - Guides/Le sommeil/07 - Sommeil et sante mentale.md",
+    "before": "7.2 Traumatisme"
+  },
+  {
+    "name": "sommeil-08-chaine",
+    "type": "flow",
+    "title": "De la garde longue à l'erreur",
+    "items": [
+      {"label": "Gardes longues", "detail": "55 % des infirmiers travaillent plus de 40 h par semaine"},
+      {"label": "Sommeil raccourci", "detail": "30 à 70 % dorment moins de six heures"},
+      {"label": "Après 24 à 30 h sans sommeil", "detail": "Performance clinique réduite de plus d'un écart-type et demi"},
+      {"label": "Risque pour le patient", "detail": "Plus d'erreurs infirmières au-delà de 12 heures de service"}
+    ],
+    "note": "Chiffres issus de revues différentes, mis en série pour montrer la chaîne.",
+    "source": "D'après le chapitre 8",
+    "alt": "Quatre étapes : gardes longues, sommeil raccourci, performance clinique réduite après 24 à 30 heures sans sommeil, davantage d'erreurs au-delà de 12 heures de service.",
+    "caption": "La fatigue d'un maillon se répercute jusqu'au patient en bout de chaîne.",
+    "chapter": "1 - Guides/Le sommeil/08 - Metiers a risque.md",
+    "before": "8.2 L'épigénétique"
+  },
+  {
+    "name": "sommeil-08-traces",
+    "type": "layers",
+    "title": "Les étiquettes que laisse la fatigue",
+    "items": [
+      {"label": "Une seule nuit blanche", "detail": "Hyperméthylation des gènes CLOCK et CRY1"},
+      {"label": "Privation de sommeil", "detail": "Méthylation différente sur 269 sondes d'ADN"},
+      {"label": "Les neurones", "detail": "Changements sur ADN et ARN : plasticité, mémoire"},
+      {"label": "Travail posté durable", "detail": "Trouble du travail posté : somnolence ou insomnie"}
+    ],
+    "source": "D'après le chapitre 8",
+    "alt": "Quatre plaques empilées : une nuit blanche hyperméthyle CLOCK et CRY1, la privation modifie la méthylation de 269 sondes, les neurones changent au niveau ADN et ARN, le travail posté durable peut devenir un trouble reconnu.",
+    "caption": "Le corps garde une trace mesurable du manque de sommeil, jusque dans l'expression des gènes.",
+    "chapter": "1 - Guides/Le sommeil/08 - Metiers a risque.md",
+    "before": "Sources vérifiables"
+  },
+  {
+    "name": "sommeil-09-frise",
+    "type": "timeline",
+    "title": "Du premier sommeil au réveil-matin",
+    "items": [
+      {"label": "Ier siècle av. J.-C.", "detail": "Virgile évoque « l'heure qui termine le premier sommeil »"},
+      {"label": "Moyen Âge, Renaissance", "detail": "Deux sommeils séparés par une heure ou plus de veille"},
+      {"label": "1787", "detail": "Levi Hutchins fabrique le premier réveil mécanique"},
+      {"label": "1876", "detail": "Seth E. Thomas en produit une version en masse"},
+      {"label": "Années 1920", "detail": "Plus aucune trace du sommeil segmenté"},
+      {"label": "Années 1990", "detail": "Wehr retrouve le sommeil en deux phases en laboratoire"}
+    ],
+    "source": "D'après le chapitre 9",
+    "alt": "Frise de six jalons : Virgile au premier siècle avant notre ère, le sommeil segmenté au Moyen Âge et à la Renaissance, le premier réveil en 1787, sa production en masse en 1876, la disparition du sommeil segmenté dans les années 1920, l'expérience de Wehr dans les années 1990.",
+    "caption": "Le sommeil en un seul bloc est une renégociation récente, pas une donnée biologique immuable.",
+    "chapter": "1 - Guides/Le sommeil/09 - Une histoire longue du sommeil.md",
+    "before": "9.1 Le sommeil segmenté"
+  },
+  {
+    "name": "sommeil-09-wehr",
+    "type": "flow",
+    "title": "L'expérience de Wehr, un mois dans le noir",
+    "items": [
+      {"label": "14 h d'obscurité", "detail": "Par jour au lieu de 8, pendant un mois"},
+      {"label": "Première nuit", "detail": "11 h de sommeil en moyenne : dette remboursée"},
+      {"label": "Quatrième semaine", "detail": "Un sommeil en deux phases apparaît"},
+      {"label": "Le schéma obtenu", "detail": "4 h de sommeil, 1 à 3 h de veille, 4 h de sommeil"}
+    ],
+    "source": "D'après le chapitre 9",
+    "alt": "Quatre étapes : 14 heures d'obscurité par jour pendant un mois, 11 heures de sommeil la première nuit, un sommeil en deux phases dès la quatrième semaine, soit 4 heures de sommeil, 1 à 3 heures de veille, puis 4 heures de sommeil.",
+    "caption": "Rendu à l'obscurité, le corps retrouve spontanément deux blocs de sommeil.",
+    "chapter": "1 - Guides/Le sommeil/09 - Une histoire longue du sommeil.md",
+    "before": "Sources vérifiables"
+  },
+  {
+    "name": "sommeil-10-sieste",
+    "type": "bars",
+    "title": "Les Espagnols et la sieste",
+    "items": [
+      {"label": "Jamais", "value": 58.6, "display": "58,6 %"},
+      {"label": "Parfois", "value": 22, "display": "22 %"},
+      {"label": "Chaque jour", "value": 16.2, "display": "16,2 %"},
+      {"label": "Le week-end seulement", "value": 3.2, "display": "3,2 %"}
+    ],
+    "max": 60,
+    "unit": "%",
+    "note": "Sondage de 2009 : moins d'un Espagnol sur six fait la sieste chaque jour.",
+    "source": "D'après le chapitre 10",
+    "alt": "Barres : 58,6 % des Espagnols ne font jamais la sieste, 22 % parfois, 16,2 % chaque jour, 3,2 % le week-end seulement.",
+    "caption": "Même dans son berceau historique, la sieste quotidienne reste minoritaire.",
+    "chapter": "1 - Guides/Le sommeil/10 - Le sommeil ailleurs.md",
+    "before": "10.2 Le cosleeping"
+  },
+  {
+    "name": "sommeil-10-lit",
+    "type": "venn",
+    "title": "Deux pratiques, un seul mot",
+    "items": [
+      {"label": "Cosleeping culturel", "detail": "Pratique organisée, règles de sécurité transmises"},
+      {"label": "Partage de lit non préparé", "detail": "Tabagisme, alcool, literie molle, vigilance absente"}
+    ],
+    "overlap": "Dormir au contact d'un adulte",
+    "source": "D'après le chapitre 10",
+    "alt": "Diagramme de Venn : le cosleeping culturel encadré et le partage de lit non préparé à risque ont en commun de faire dormir l'enfant au contact d'un adulte, mais leurs conditions diffèrent.",
+    "caption": "Le risque documenté vise des conditions précises, pas le principe du sommeil partagé.",
+    "chapter": "1 - Guides/Le sommeil/10 - Le sommeil ailleurs.md",
+    "before": "Sources vérifiables"
+  },
+  {
+    "name": "sommeil-11-facture",
+    "type": "bars",
+    "title": "La facture du manque de sommeil, par pays",
+    "items": [
+      {"label": "États-Unis", "value": 411, "display": "411 Md$"},
+      {"label": "Japon", "value": 138, "display": "138 Md$"},
+      {"label": "Allemagne", "value": 60, "display": "environ 60 Md$"},
+      {"label": "Royaume-Uni", "value": 50, "display": "environ 50 Md$"},
+      {"label": "Canada", "value": 21.4, "display": "21,4 Md$"}
+    ],
+    "max": 420,
+    "unit": "Md$",
+    "note": "Perte de productivité annuelle estimée, en milliards de dollars.",
+    "source": "D'après RAND, chapitre 11",
+    "alt": "Barres de la perte annuelle de productivité liée au manque de sommeil : États-Unis 411 milliards de dollars, Japon 138, Allemagne environ 60, Royaume-Uni environ 50, Canada 21,4.",
+    "caption": "Une facture nationale que personne ne reçoit par courrier.",
+    "chapter": "1 - Guides/Le sommeil/11 - Ce que le manque de sommeil coute.md",
+    "before": "11.2 Le droit"
+  },
+  {
+    "name": "sommeil-11-seuils",
+    "type": "circles",
+    "title": "Les seuils de repos en Europe",
+    "items": [
+      {"label": "Directive européenne", "detail": "Repos de 11 h par jour et 24 h par semaine"},
+      {"label": "France", "detail": "11 h quotidiennes, 35 h hebdomadaires consécutives"},
+      {"label": "Plafonds français", "detail": "10 h par jour, 44 h par semaine en moyenne"}
+    ],
+    "source": "D'après le chapitre 11",
+    "alt": "Trois cercles emboîtés : la directive européenne impose 11 heures de repos quotidien et 24 heures par semaine ; la France exige 11 heures quotidiennes et 35 heures hebdomadaires ; elle plafonne à 10 heures par jour et 44 heures par semaine en moyenne.",
+    "caption": "Des seuils précis existent : encore faut-il les connaître pour repérer ce qui est hors des clous.",
+    "chapter": "1 - Guides/Le sommeil/11 - Ce que le manque de sommeil coute.md",
+    "before": "11.3 Qui paie"
+  },
+  {
+    "name": "sommeil-12-marche",
+    "type": "bars",
+    "title": "Le marché des technologies du sommeil",
+    "items": [
+      {"label": "2025", "value": 29.3, "display": "29,3 Md$"},
+      {"label": "2026", "value": 34.6, "display": "34,6 Md$"},
+      {"label": "2035 (projection)", "value": 160.6, "display": "160,6 Md$"}
+    ],
+    "max": 170,
+    "unit": "Md$",
+    "note": "Croissance annuelle composée attendue : 18,6 %.",
+    "source": "D'après GMI Insights, chapitre 12",
+    "alt": "Barres : le marché mondial des technologies du sommeil est estimé à 29,3 milliards de dollars en 2025, 34,6 en 2026 et projeté à 160,6 en 2035.",
+    "caption": "Un marché projeté à plus que quintupler en une décennie.",
+    "chapter": "1 - Guides/Le sommeil/12 - L industrie du sommeil.md",
+    "before": "12.2 L'orthosomnie"
+  },
+  {
+    "name": "sommeil-12-orthosomnie",
+    "type": "cycle",
+    "title": "La boucle de l'orthosomnie",
+    "items": [
+      {"label": "Suivi du sommeil au tracker"},
+      {"label": "Quête d'un score parfait"},
+      {"label": "Anxiété"},
+      {"label": "Sommeil dégradé, insomnie"}
+    ],
+    "center": "Orthosomnie",
+    "note": "Plus de 30 % des adultes qui suivent leur sommeil en rapportent des symptômes.",
+    "source": "D'après le chapitre 12",
+    "alt": "Cycle de quatre étapes : suivi du sommeil au tracker, quête d'un score parfait, anxiété, sommeil dégradé et insomnie, qui relance le suivi.",
+    "caption": "Un objet censé rassurer devient, chez certains, la source du trouble.",
+    "chapter": "1 - Guides/Le sommeil/12 - L industrie du sommeil.md",
+    "before": "12.3 Compléments"
+  },
+  {
+    "name": "sommeil-13-separes",
+    "type": "fork",
+    "title": "Les lits séparés : des effets contrastés",
+    "root": "Dormir séparément",
+    "items": [
+      {"label": "Fréquence", "detail": "31 % des adultes américains, 16,5 % des couples brésiliens"},
+      {"label": "Côté positif", "detail": "53 % dorment mieux, environ 37 minutes de plus"},
+      {"label": "Côté réserve", "detail": "Bien-être psychologique plus bas dans 860 couples taïwanais âgés"}
+    ],
+    "source": "D'après le chapitre 13",
+    "alt": "Un tronc, dormir séparément, et trois branches : la fréquence de la pratique, l'amélioration du sommeil rapportée par 53 % des personnes, et un bien-être psychologique plus bas dans une étude de couples âgés taïwanais.",
+    "caption": "Le « divorce de sommeil » n'est ni une rupture ni une solution universelle.",
+    "chapter": "1 - Guides/Le sommeil/13 - Le sommeil en couple et en famille.md",
+    "before": "13.2 La charge"
+  },
+  {
+    "name": "sommeil-13-reveils",
+    "type": "bars",
+    "title": "Qui se lève la nuit pour l'enfant",
+    "items": [
+      {"label": "Mères", "value": 86, "display": "86 %"},
+      {"label": "Père ou partenaire", "value": 6.5, "display": "6 à 7 %"}
+    ],
+    "max": 100,
+    "unit": "%",
+    "note": "Écart persistant même si les deux parents travaillent à temps plein. Barre tracée à 6,5.",
+    "source": "D'après l'Université du Michigan, chapitre 13",
+    "alt": "Barres : 86 % des réveils nocturnes sont gérés par les mères, contre 6 à 7 % par le père ou le partenaire.",
+    "caption": "Environ treize fois plus de retraits d'un côté que de l'autre.",
+    "chapter": "1 - Guides/Le sommeil/13 - Le sommeil en couple et en famille.md",
+    "before": "13.3 Les écrans"
+  },
+  {
+    "name": "sommeil-14-sans-domicile",
+    "type": "bars",
+    "title": "Sommeil insuffisant chez les personnes sans domicile",
+    "items": [
+      {"label": "Sans hébergement", "value": 30.7, "display": "30,7 %"},
+      {"label": "Hébergées en structure", "value": 15.3, "display": "15,3 %"}
+    ],
+    "max": 40,
+    "unit": "%",
+    "note": "Part des personnes rapportant un sommeil insuffisant.",
+    "source": "D'après le chapitre 14",
+    "alt": "Barres : 30,7 % des personnes sans domicile dormant sans hébergement rapportent un sommeil insuffisant, contre 15,3 % de celles hébergées en structure.",
+    "caption": "Sans territoire sûr, le risque de manquer de sommeil double.",
+    "chapter": "1 - Guides/Le sommeil/14 - Sommeil precarite et controle coercitif.md",
+    "before": "14.2 Le contrôle"
+  },
+  {
+    "name": "sommeil-14-rythme-controle",
+    "type": "fork",
+    "title": "Désaccord de rythme ou contrôle coercitif",
+    "root": "Un sommeil perturbé en couple",
+    "items": [
+      {"label": "Désaccord de rythme", "detail": "Coucher décalé, lumière tardive, ronflement : tension ordinaire"},
+      {"label": "Contrôle coercitif", "detail": "Réveils provoqués, reproches sur le coucher : intention, répétition"}
+    ],
+    "source": "D'après le chapitre 14",
+    "alt": "Un tronc, un sommeil perturbé en couple, et deux branches : le désaccord de rythme, tension ordinaire, et le contrôle coercitif, qui se reconnaît à l'intention et à la répétition.",
+    "caption": "Ce qui distingue les deux, c'est l'intention et la répétition systématique.",
+    "chapter": "1 - Guides/Le sommeil/14 - Sommeil precarite et controle coercitif.md",
+    "before": "Sources vérifiables"
+  },
+  {
+    "name": "sommeil-15-formes",
+    "type": "fork",
+    "title": "Trois façons de raconter le sommeil",
+    "root": "Raconter le sommeil",
+    "items": [
+      {"label": "Folklore", "detail": "Hypnos, Morphée, Somnus, marchand de sable"},
+      {"label": "Cinéma", "detail": "« Inception », « La Belle au bois dormant »"},
+      {"label": "Berceuse", "detail": "La plus ancienne connue : Babylone, 2000 avant notre ère"}
+    ],
+    "source": "D'après le chapitre 15",
+    "alt": "Un tronc, raconter le sommeil, et trois branches : le folklore avec ses dieux et le marchand de sable, le cinéma avec Inception et La Belle au bois dormant, la berceuse dont la plus ancienne connue date de Babylone.",
+    "caption": "Ce que l'humanité ne comprend pas entièrement, elle le raconte.",
+    "chapter": "1 - Guides/Le sommeil/15 - Le sommeil dans l art et la culture.md",
+    "before": "15.1 Le folklore"
+  },
+  {
+    "name": "sommeil-15-refuge-menace",
+    "type": "venn",
+    "title": "Le sommeil, refuge ou menace",
+    "items": [
+      {"label": "Le sommeil refuge", "detail": "Rêves apportés aux enfants, berceuse apaisante"},
+      {"label": "Le sommeil menace", "detail": "Cauchemars, rouet maudit, perte de prise sur la réalité"}
+    ],
+    "overlap": "Le marchand de sable, aux deux visages",
+    "source": "D'après le chapitre 15",
+    "alt": "Diagramme de Venn : le sommeil refuge et le sommeil menace se recouvrent dans la figure du marchand de sable, tour à tour bienveillant et sinistre.",
+    "caption": "Les deux traditions coexistent depuis l'Antiquité, sans que l'une efface l'autre.",
+    "chapter": "1 - Guides/Le sommeil/15 - Le sommeil dans l art et la culture.md",
+    "before": "15.3 La berceuse"
+  },
+  {
+    "name": "sommeil-16-soiree",
+    "type": "timeline",
+    "title": "Les repères du soir avant le coucher",
+    "items": [
+      {"label": "6 à 8 h avant", "detail": "Dernière caféine, demi-vie de 5 à 6 heures"},
+      {"label": "2 à 3 h avant", "detail": "Ni alcool ni repas copieux"},
+      {"label": "1 h avant", "detail": "Fin de tout exercice vigoureux"},
+      {"label": "30 min à 2 h avant", "detail": "Début du rituel, mêmes gestes chaque soir"}
+    ],
+    "source": "D'après le chapitre 16",
+    "alt": "Frise de quatre repères avant le coucher : arrêter la caféine 6 à 8 heures avant, éviter alcool et repas copieux 2 à 3 heures avant, finir tout exercice vigoureux 1 heure avant, commencer le rituel 30 minutes à 2 heures avant.",
+    "caption": "La descente vers le sommeil se prépare dès l'après-midi.",
+    "chapter": "1 - Guides/Le sommeil/16 - Rituels sport et alimentation.md",
+    "before": "16.1 Le sport"
+  },
+  {
+    "name": "sommeil-16-cafe-alcool",
+    "type": "venn",
+    "title": "Caféine et alcool : deux turbulences",
+    "items": [
+      {"label": "Caféine", "detail": "Retarde la descente : système nerveux en alerte"},
+      {"label": "Alcool", "detail": "Endort vite, mais supprime le sommeil paradoxal en fin de nuit"}
+    ],
+    "overlap": "Sommeil de moindre qualité, surtout 2 à 3 h avant",
+    "source": "D'après le chapitre 16",
+    "alt": "Diagramme de Venn : la caféine retarde l'endormissement, l'alcool l'accélère mais fragmente la nuit ; tous deux réduisent la qualité du sommeil, surtout dans les deux à trois heures avant le coucher.",
+    "caption": "Deux mécanismes opposés au départ, le même résultat sur la qualité de la nuit.",
+    "chapter": "1 - Guides/Le sommeil/16 - Rituels sport et alimentation.md",
+    "before": "16.3 Le rituel"
+  }
+]

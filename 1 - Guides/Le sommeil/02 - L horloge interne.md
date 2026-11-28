@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Une maison ancienne a souvent plusieurs horloges, une par pièce, toutes censées suivre l'horloge maîtresse du couloir d'entrée. Dans une maison bien réglée, elles sonnent midi à la seconde près, les unes après les autres. Ce chapitre traite ce qui arrive quand cette synchronisation, décrite au chapitre 1, est contrariée : par une horloge maîtresse réglée un peu en avance ou en retard dès la fabrication (le chronotype), par un déménagement soudain qui oblige chaque horloge de la maison à rattraper le décalage à son propre rythme (le décalage horaire), ou par un emploi du temps qui force les habitants à vivre la nuit pendant que l'horloge maîtresse s'obstine à dire qu'il fait jour (le travail posté).
 
+![Un tronc, l'horloge maîtresse contrariée, et trois branches : le chronotype, le décalage horaire et le travail posté, avec un chiffre pour chacun.](<../../assets/schemas/sommeil-02-horloge.svg> "Réglée dès la fabrication, déplacée par un voyage ou forcée par un planning : trois causes de désynchronisation.")
+
 ### 2.1 Le chronotype : une horloge maîtresse réglée dès la fabrication, pas un manque de discipline
 
 **Le chronotype est la tendance individuelle, en partie génétique, à préférer se coucher et se lever tôt ou tard.** Être « du matin » ou « du soir » n'est pas qu'une préférence culturelle ou un manque de volonté — c'est en partie inscrit dans les gènes, comme une horloge maîtresse qui sort d'usine déjà réglée un peu en avance ou en retard.
@@ -41,6 +43,8 @@ L'ampleur de ce phénomène dépasse largement le cas isolé. [Environ 80 % de l
 **Bons réflexes.**
 - Limiter l'écart entre l'heure de coucher en semaine et le week-end, même de manière imparfaite : c'est cet écart, pas seulement la durée totale de sommeil, qui est associé à un risque accru de troubles de l'humeur.
 - Ne jamais traiter la « grasse matinée » du week-end comme un rattrapage neutre et sans coût : elle signale souvent, en creux, une dette de sommeil accumulée en semaine, plus utile à corriger à la source qu'à compenser après coup.
+
+![Barres : environ 80 % de la population décale ses horaires entre semaine et week-end ; 69 % des actifs perdent au moins une heure de sommeil, un tiers en perd deux ou plus.](<../../assets/schemas/sommeil-02-decalage-social.svg> "Le week-end n'efface pas la dette : la majorité vit en léger décalage permanent.")
 
 ### 2.4 Le travail posté : forcer les habitants à vivre la nuit
 

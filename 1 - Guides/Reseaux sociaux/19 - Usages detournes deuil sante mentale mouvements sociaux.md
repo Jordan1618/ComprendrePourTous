@@ -40,6 +40,8 @@ Le mouvement #MeToo illustre un usage différent, moins tourné vers l'organisat
 - Gardez en tête qu'un mouvement social visible sur les réseaux sociaux ne s'y résume jamais entièrement : les facteurs hors ligne (contexte économique, politique, historique) restent déterminants aux côtés de la mobilisation numérique.
 - Distinguer, face à un mouvement en ligne, la fonction d'organisation logistique de la fonction de témoignage collectif : les deux ne demandent pas le même type d'engagement de la part de qui souhaite y participer.
 
+![Schéma en arbre : le Printemps arabe, outil de coordination et de diffusion au rôle débattu, et #MeToo, espace de parole collectif et source de données.](<../../assets/schemas/reseaux-19-mouvements.svg> "Deux mécanismes différents plutôt qu'un rôle unique des réseaux dans les mouvements sociaux.")
+
 ### 19.4 Le fil commun entre ces trois usages détournés
 
 Deuil, santé mentale, mobilisation collective : ces trois usages n'ont pas été prévus par les concepteurs des plateformes, et pourtant les trois s'y sont installés durablement. Le fil commun qui les relie tient en une observation simple : les réseaux sociaux comblent, chacun à leur manière, un vide laissé par l'affaiblissement de structures traditionnelles (rituels collectifs de deuil, accès au soin psychique, organisations militantes classiques). Ce n'est pas tant que les réseaux sociaux auraient "inventé" ces usages que le fait qu'ils occupent un espace qui, auparavant, était rempli autrement, avec plus ou moins d'efficacité selon les époques et les contextes.
@@ -49,6 +51,8 @@ Deuil, santé mentale, mobilisation collective : ces trois usages n'ont pas ét�
 **Bons réflexes.**
 - Reconnaître la légitimité de ces usages détournés plutôt que de les traiter comme des dévoiements à corriger systématiquement : ils répondent souvent à un vrai besoin, imparfaitement comblé ailleurs.
 - Rester attentif, dans chacun de ces trois contextes, à la limite entre un usage qui complète une ressource traditionnelle (le soin, le deuil accompagné, l'engagement civique) et un usage qui viendrait s'y substituer entièrement, avec les risques documentés dans ce chapitre.
+
+![Diagramme de Venn à trois ensembles : le deuil, la santé mentale et les mouvements sociaux, qui comblent tous un vide laissé par des structures traditionnelles affaiblies.](<../../assets/schemas/reseaux-19-vide.svg> "Les réseaux occupent un espace laissé vacant par des structures traditionnelles affaiblies.")
 
 ### 19.5 Ce que cette eau révèle sur les manques qu'elle comble
 

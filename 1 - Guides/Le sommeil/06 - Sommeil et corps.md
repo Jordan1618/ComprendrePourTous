@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Le tableau de bord d'une voiture affiche plusieurs jauges indépendantes : la jauge de carburant, le voyant moteur, et le témoin de freinage. Un manque de sommeil ne fait jamais clignoter une seule de ces jauges à la fois : il dérègle simultanément la jauge d'appétit, le voyant de défense immunitaire, et le temps de réaction aux freins. Ce chapitre rassemble trois conséquences corporelles du manque de sommeil, rarement reliées entre elles dans le discours courant, mais qui s'allument toujours ensemble sur le même tableau de bord.
 
+![Un tronc, le manque de sommeil, et trois branches : appétit dérégulé, immunité affaiblie, conduite dégradée, chacune avec un chiffre.](<../../assets/schemas/sommeil-06-tableau.svg> "Le manque de sommeil ne dérègle jamais une seule jauge à la fois.")
+
 ### 6.1 Le poids et le métabolisme : la jauge d'appétit qui se dérègle
 
 **La leptine et la ghréline sont les deux hormones opposées qui signalent au cerveau la satiété et la faim ; le manque de sommeil dérègle les deux dans le même mauvais sens.** [Il diminue la sécrétion de leptine, l'hormone de la satiété, et augmente celle de la ghréline, l'hormone qui stimule l'appétit, ce qui accroît la faim et la prise alimentaire ; concrètement, la privation de sommeil peut entraîner une hausse de la ghréline et une baisse de la leptine, produisant une sensation de faim constante](https://onlinelibrary.wiley.com/doi/full/10.1002/oby.23616). L'ampleur de cet effet, mesurée à l'échelle d'une population, est considérable : [une durée de sommeil courte et constante (moins de 7 heures par nuit) influence la santé métabolique, affecte le fonctionnement des hormones de l'appétit, augmente les envies alimentaires, et est associée à une hausse de 38 % de l'obésité chez l'adulte](https://lifestylemedicine.stanford.edu/how-sleep-deprivation-affects-your-metabolic-health).
@@ -21,6 +23,8 @@ Le lien avec le diabète suit un mécanisme distinct, mais tout aussi direct. [U
 ⚖️ **Nuance : une jauge qui réagit vite, pas seulement sur des mois**
 
 L'idée reçue veut que seule une privation de sommeil chronique, étalée sur des mois, finisse par abîmer le métabolisme. Les jauges de ce tableau de bord réagissent en réalité beaucoup plus vite : quelques nuits courtes suffisent à faire basculer la leptine et la ghréline, sans qu'il soit nécessaire d'accumuler des mois de dette de sommeil pour voir l'effet apparaître.
+
+![Quatre étapes : moins de 7 heures de sommeil par nuit, leptine en baisse et ghréline en hausse, faim et envies accrues, hausse de 38 % de l'obésité chez l'adulte.](<../../assets/schemas/sommeil-06-appetit.svg> "Une jauge d'appétit déréglée, qui réagit en quelques nuits.")
 
 ### 6.2 L'immunité : le voyant de défense qui s'allume
 

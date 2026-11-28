@@ -22,6 +22,8 @@ Hochschild distingue deux stratégies pour produire cette émotion commandée, e
 
 Le jeu de surface est celui qui produit le plus de coût psychologique à long terme, parce qu'il crée un écart permanent entre l'intérieur et l'extérieur : c'est ce qu'Hochschild appelle la dissonance émotionnelle. Maintenir cet écart, heure après heure, jour après jour, use un mécanisme d'autorégulation qui n'est pas conçu pour fonctionner en continu — c'est un peu la version émotionnelle de la suppression expressive déjà décrite au chapitre 10 de ce guide, mais rendue obligatoire par un contrat de travail plutôt que choisie ponctuellement.
 
+![Deux branches : le jeu de surface et le jeu en profondeur selon Hochschild.](<../../assets/schemas/emotions-14-jeu-emotion.svg> "Le jeu de surface coûte le plus cher à long terme.")
+
 ### 14.3 Quels métiers, et pour qui
 
 Le travail émotionnel n'est pas réparti au hasard dans l'économie. Il concentre trois catégories de métiers en particulier : les métiers de service en contact direct avec le public — vente, hôtellerie, restauration, transport aérien — où il faut afficher une amabilité constante quel que soit le comportement du client ; les métiers du soin — infirmières, aides-soignantes, personnel de crèche — où il faut maintenir une présence rassurante face à la souffrance ou l'urgence ; et les métiers d'encadrement, où il faut afficher confiance et sérénité même en période d'incertitude réelle pour ne pas déstabiliser une équipe.
@@ -47,6 +49,8 @@ Le travail émotionnel décrit dans ce chapitre est l'un des mécanismes les mie
 Moins documenté mais tout aussi réel, le bore-out est en quelque sorte l'inverse du burn-out : non pas l'épuisement par la surcharge, mais l'épuisement par le vide. [Le concept a été formalisé en 2007 par deux consultants suisses, qui estimaient qu'une part significative des salariés de bureau se trouvait en situation d'ennui chronique et de démotivation, occupée à simuler une activité qu'elle n'a plus vraiment à accomplir](https://en.wikipedia.org/wiki/Boreout) (Rothlin & Werder, *Diagnose Boreout*, 2007 ; vérification du 14 août 2026).
 
 Le bore-out se construit autour de trois crises combinées : une crise de sens — le travail ne semble plus avoir de raison d'être —, une crise de progression — l'absence de défi ou d'évolution — et une crise de temps — des heures à occuper sans matière réelle pour les remplir. Ce n'est pas un caprice de salarié trop gâté : les symptômes rapportés, selon des observations cliniques, recoupent largement ceux du burn-out — troubles du sommeil, irritabilité, perte de sens — tout en restant beaucoup moins reconnus socialement, parce qu'un salarié qui s'ennuie inspire moins de compassion spontanée qu'un salarié débordé, alors que le coût psychologique peut être comparable.
+
+![Deux ensembles, burn-out et bore-out, aux symptômes en partie communs.](<../../assets/schemas/emotions-14-burnout-boreout.svg> "Le bore-out est moins reconnu, alors que le coût peut être comparable.")
 
 ### 14.7 La reconnaissance comme facteur de santé, pas comme bonus
 

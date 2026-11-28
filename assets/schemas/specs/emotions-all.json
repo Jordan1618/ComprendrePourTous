@@ -1,0 +1,1019 @@
+[
+ {
+  "name": "emotions-01-cinq-temps",
+  "type": "flow",
+  "title": "Une émotion en cinq temps",
+  "chapter": "1 - Guides/Les emotions/01 - Comment une emotion se fabrique.md",
+  "before": "1.6 ",
+  "alt": "Cinq étapes de gauche à droite : détection, évaluation, réponse corporelle, sentiment conscient, interprétation.",
+  "caption": "Le sentiment arrive après trois étapes déjà jouées, et l'explication encore après.",
+  "items": [
+   {
+    "label": "Détection",
+    "detail": "Un stimulus repéré, souvent hors conscience"
+   },
+   {
+    "label": "Évaluation",
+    "detail": "Jugement en quelques dizaines à centaines de millisecondes"
+   },
+   {
+    "label": "Réponse corporelle",
+    "detail": "Cœur, respiration, muscles, digestion, visage"
+   },
+   {
+    "label": "Sentiment conscient",
+    "detail": "Expérience subjective, après les trois premières étapes"
+   },
+   {
+    "label": "Interprétation",
+    "detail": "On met un mot, on cherche une cause"
+   }
+  ],
+  "note": "Les deux erreurs classiques se logent aux étapes 4 et 5."
+ },
+ {
+  "name": "emotions-01-vitesse",
+  "type": "timeline",
+  "title": "La vitesse d'une émotion",
+  "chapter": "1 - Guides/Les emotions/01 - Comment une emotion se fabrique.md",
+  "before": "1.8 ",
+  "alt": "Frise : 33 millisecondes pour l'activation de l'amygdale, une à deux secondes pour le corps, plusieurs secondes pour le sentiment, puis l'explication verbale.",
+  "caption": "Entre le stimulus et le récit qu'on s'en fait, le temps écoulé est largement sous-estimé.",
+  "items": [
+   {
+    "label": "33 ms",
+    "detail": "Visage masqué : l'amygdale s'active sans perception consciente"
+   },
+   {
+    "label": "1 à 2 secondes",
+    "detail": "Rythme cardiaque et tension musculaire se mettent en place"
+   },
+   {
+    "label": "Plusieurs secondes",
+    "detail": "Le sentiment conscient se forme pleinement"
+   },
+   {
+    "label": "Ensuite",
+    "detail": "L'explication verbale arrive encore après"
+   }
+  ],
+  "note": "Moyennes de laboratoire, pas des constantes universelles."
+ },
+ {
+  "name": "emotions-02-trois-sources",
+  "type": "circles",
+  "title": "Trois sources de l'accent émotionnel",
+  "chapter": "1 - Guides/Les emotions/02 - D ou viennent les emotions.md",
+  "before": "2.2 ",
+  "alt": "Trois cercles emboîtés, des institutions à la famille, qui façonnent l'accent émotionnel.",
+  "caption": "On remonte des sources les plus abstraites jusqu'à la plus intime.",
+  "items": [
+   {
+    "label": "Les institutions",
+    "detail": "École, travail, médecine : leurs propres règles"
+   },
+   {
+    "label": "La société",
+    "detail": "Règles d'affichage : genre, culture, génération"
+   },
+   {
+    "label": "La famille",
+    "detail": "Imitation, validation, parentification"
+   }
+  ]
+ },
+ {
+  "name": "emotions-02-invalidation",
+  "type": "fork",
+  "title": "Invalider ou accueillir une émotion",
+  "chapter": "1 - Guides/Les emotions/02 - D ou viennent les emotions.md",
+  "before": "2.3 ",
+  "alt": "Un enfant dit qu'il a peur : deux réponses possibles, l'invalidation et l'accueil, aux effets opposés.",
+  "caption": "Le contraire de l'invalidation n'est pas l'approbation, c'est l'accueil.",
+  "root": "Un enfant dit : « j'ai peur »",
+  "items": [
+   {
+    "label": "Invalidation",
+    "detail": "« Il n'y a pas de raison » : ce que je ressens n'est pas fiable"
+   },
+   {
+    "label": "Accueil",
+    "detail": "« Tu as peur » : n'engage pas à juger la peur justifiée"
+   }
+  ],
+  "note": "Répétée, l'invalidation rend difficile d'identifier ses propres états."
+ },
+ {
+  "name": "emotions-03-trois-etapes",
+  "type": "flow",
+  "title": "Nommer en trois étapes",
+  "chapter": "1 - Guides/Les emotions/03 - Reconnaitre et nommer.md",
+  "before": "3.6 ",
+  "alt": "Trois étapes pour nommer une émotion : le corps, la famille, la nuance.",
+  "caption": "Une méthode concrète qui ne demande aucun matériel.",
+  "items": [
+   {
+    "label": "Le corps d'abord",
+    "detail": "Où, physiquement ? Gorge, poitrine, ventre, mâchoire"
+   },
+   {
+    "label": "La famille",
+    "detail": "Colère, peur, tristesse, honte, joie ou dégoût ?"
+   },
+   {
+    "label": "La nuance",
+    "detail": "Le mot le plus juste à l'intérieur de la famille"
+   }
+  ],
+  "note": "Pour la colère : agacement, irritation, exaspération, indignation, rage."
+ },
+ {
+  "name": "emotions-03-plutchik",
+  "type": "hub",
+  "title": "Les huit émotions de base de Plutchik",
+  "chapter": "1 - Guides/Les emotions/03 - Reconnaitre et nommer.md",
+  "before": "3.8 ",
+  "alt": "Quatre paires d'émotions opposées autour de la roue de Plutchik.",
+  "caption": "La roue est un dictionnaire de mots possibles, pas une cartographie du cerveau.",
+  "center": "Roue de Plutchik",
+  "items": [
+   {
+    "label": "Joie et tristesse",
+    "detail": "Paire d'opposés"
+   },
+   {
+    "label": "Confiance et dégoût",
+    "detail": "Paire d'opposés"
+   },
+   {
+    "label": "Peur et colère",
+    "detail": "Paire d'opposés"
+   },
+   {
+    "label": "Surprise et anticipation",
+    "detail": "Paire d'opposés"
+   }
+  ],
+  "note": "Une théorie parmi d'autres, utile pour chercher le mot juste."
+ },
+ {
+  "name": "emotions-04-six-familles",
+  "type": "hub",
+  "title": "Ce que signale chaque émotion",
+  "chapter": "1 - Guides/Les emotions/04 - Decoder une emotion.md",
+  "before": "4.3 ",
+  "alt": "Six émotions autour d'un voyant : chacune signale quelque chose et appelle une action.",
+  "caption": "Décoder, c'est passer du voyant à l'information, puis à l'action.",
+  "center": "Le voyant émotionnel",
+  "items": [
+   {
+    "label": "Colère",
+    "detail": "Limite franchie : poser la limite"
+   },
+   {
+    "label": "Peur",
+    "detail": "Menace anticipée : évaluer le risque"
+   },
+   {
+    "label": "Tristesse",
+    "detail": "Une perte : laisser passer, être accompagné"
+   },
+   {
+    "label": "Honte",
+    "detail": "Regard des autres : se montrer à quelqu'un de sûr"
+   },
+   {
+    "label": "Culpabilité",
+    "detail": "Un tort causé : réparer concrètement"
+   },
+   {
+    "label": "Joie",
+    "detail": "Ce qui nourrit : prolonger, dire, refaire"
+   }
+  ]
+ },
+ {
+  "name": "emotions-04-honte-culpabilite",
+  "type": "fork",
+  "title": "Culpabilité et honte, deux régulateurs",
+  "chapter": "1 - Guides/Les emotions/04 - Decoder une emotion.md",
+  "before": "4.10 ",
+  "alt": "Deux branches : la culpabilité appelle la réparation, la honte pousse à se cacher.",
+  "caption": "Un groupe qui humilie obtient en général plus de dissimulation que de changement.",
+  "root": "Une erreur commise",
+  "items": [
+   {
+    "label": "Culpabilité",
+    "detail": "« J'ai fait quelque chose de mal » : réparer, maintenir le lien"
+   },
+   {
+    "label": "Honte",
+    "detail": "« Je suis mauvais » : se cacher, risque d'exclusion"
+   }
+  ],
+  "note": "La honte se dissout dans le fait d'être vue et accueillie."
+ },
+ {
+  "name": "emotions-05-cinq-points",
+  "type": "layers",
+  "title": "Cinq points d'intervention de Gross",
+  "chapter": "1 - Guides/Les emotions/05 - Reguler ce qui marche.md",
+  "before": "5.3 ",
+  "alt": "Cinq plaques du plus précoce au plus tardif : choisir, modifier la situation, déplacer l'attention, changer l'évaluation, moduler la réponse.",
+  "caption": "Plus l'intervention est précoce, moins elle demande d'effort.",
+  "items": [
+   {
+    "label": "Choisir la situation",
+    "detail": "La plus efficace et la plus négligée"
+   },
+   {
+    "label": "Modifier la situation",
+    "detail": "Changer un paramètre : lieu, cadre, durée"
+   },
+   {
+    "label": "Déplacer l'attention",
+    "detail": "Utile ponctuellement, pas en usage exclusif"
+   },
+   {
+    "label": "Changer l'évaluation",
+    "detail": "Réévaluation cognitive, la mieux documentée"
+   },
+   {
+    "label": "Moduler la réponse",
+    "detail": "Respiration, activité physique, suppression"
+   }
+  ],
+  "note": "L'ordre correspond assez bien à l'efficacité."
+ },
+ {
+  "name": "emotions-05-intensite",
+  "type": "fork",
+  "title": "Réévaluer ou se distraire selon l'intensité",
+  "chapter": "1 - Guides/Les emotions/05 - Reguler ce qui marche.md",
+  "before": "5.8 ",
+  "alt": "Selon l'intensité de l'émotion, on réévalue d'abord ou on se distrait d'abord.",
+  "caption": "Se distraire pour redescendre, puis réévaluer une fois le pic passé.",
+  "root": "Une émotion monte",
+  "items": [
+   {
+    "label": "Intensité faible à modérée",
+    "detail": "Réévaluer : réinterpréter la situation"
+   },
+   {
+    "label": "Intensité forte",
+    "detail": "Se distraire d'abord, réévaluer après le pic"
+   }
+  ],
+  "note": "Relativiser au sommet de l'intensité n'est pas un manque de volonté."
+ },
+ {
+  "name": "emotions-06-dette-sommeil",
+  "type": "flow",
+  "title": "Ce que fait une dette de sommeil",
+  "chapter": "1 - Guides/Les emotions/06 - Les bonnes pratiques au quotidien.md",
+  "before": "6.2 bis",
+  "alt": "Quatre étapes : dette de sommeil, amygdale plus réactive, préfrontal déconnecté, réaction plus forte.",
+  "caption": "Un déséquilibre entre l'accélérateur et le frein, dès une nuit courte.",
+  "items": [
+   {
+    "label": "Dette de sommeil",
+    "detail": "Dès une nuit de privation partielle"
+   },
+   {
+    "label": "Amygdale plus réactive",
+    "detail": "L'accélérateur réagit plus fort"
+   },
+   {
+    "label": "Préfrontal déconnecté",
+    "detail": "Le frein met moins la réaction en contexte"
+   },
+   {
+    "label": "Réaction plus forte",
+    "detail": "Moins contrôlable, pour le même événement"
+   }
+  ]
+ },
+ {
+  "name": "emotions-06-fondations",
+  "type": "hub",
+  "title": "Les fondations de la régulation",
+  "chapter": "1 - Guides/Les emotions/06 - Les bonnes pratiques au quotidien.md",
+  "before": "6.3 ",
+  "alt": "Six fondations autour de la régulation émotionnelle : sommeil, activité, alcool, lien social, alimentation, rythmes.",
+  "caption": "Rien de spectaculaire, mais le meilleur rapport effet sur effort.",
+  "center": "Les fondations",
+  "items": [
+   {
+    "label": "Sommeil",
+    "detail": "Le levier le plus puissant"
+   },
+   {
+    "label": "Activité physique",
+    "detail": "Effets marqués après douze semaines"
+   },
+   {
+    "label": "Alcool",
+    "detail": "Apaise d'abord, dégrade ensuite"
+   },
+   {
+    "label": "Lien social",
+    "detail": "L'isolement pèse sur la santé"
+   },
+   {
+    "label": "Alimentation, eau",
+    "detail": "Fibres, fermentés, hydratation"
+   },
+   {
+    "label": "Rythmes circadiens",
+    "detail": "Régularité des horaires avant la durée"
+   }
+  ]
+ },
+ {
+  "name": "emotions-07-thyroide",
+  "type": "venn",
+  "title": "Thyroïde : deux tableaux inversés",
+  "chapter": "1 - Guides/Les emotions/07 - Quand le corps est en cause.md",
+  "before": "7.3 ",
+  "alt": "Deux ensembles, hypothyroïdie et hyperthyroïdie, dont l'intersection est un tableau proche d'un trouble de l'humeur.",
+  "caption": "Un simple dosage de TSH dépiste les deux.",
+  "items": [
+   {
+    "label": "Hypothyroïdie",
+    "detail": "Ralentit tout : fatigue, humeur basse, frilosité"
+   },
+   {
+    "label": "Hyperthyroïdie",
+    "detail": "Accélère tout : nervosité, palpitations, insomnie"
+   }
+  ],
+  "overlap": "Confondues avec un trouble de l'humeur : dosage de TSH"
+ },
+ {
+  "name": "emotions-07-boucle-douleur",
+  "type": "cycle",
+  "title": "La boucle douleur et humeur",
+  "chapter": "1 - Guides/Les emotions/07 - Quand le corps est en cause.md",
+  "before": "7.7 ",
+  "alt": "Boucle de quatre nœuds : douleur chronique, activité et sommeil limités, humeur dégradée, seuil de douleur abaissé.",
+  "caption": "Les deux s'entretiennent mutuellement.",
+  "center": "Boucle",
+  "items": [
+   {
+    "label": "Douleur chronique"
+   },
+   {
+    "label": "Activité et sommeil limités"
+   },
+   {
+    "label": "Humeur dégradée"
+   },
+   {
+    "label": "Seuil de douleur abaissé"
+   }
+  ]
+ },
+ {
+  "name": "emotions-08-trois-criteres",
+  "type": "venn",
+  "title": "Trois critères pour situer la ligne",
+  "chapter": "1 - Guides/Les emotions/08 - Les troubles psychiques.md",
+  "before": "8.2 ",
+  "alt": "Trois ensembles, durée, retentissement et écart avec l'état habituel, dont l'intersection relève d'un accompagnement.",
+  "caption": "Ces critères valent mieux que n'importe quelle liste de symptômes.",
+  "items": [
+   {
+    "label": "Durée",
+    "detail": "Deux semaines d'humeur basse quasi permanente"
+   },
+   {
+    "label": "Retentissement",
+    "detail": "Travail, sommeil, relations, soin de soi"
+   },
+   {
+    "label": "Écart",
+    "detail": "Changement par rapport à votre fonctionnement ordinaire"
+   }
+  ],
+  "overlap": "Relève d'un accompagnement"
+ },
+ {
+  "name": "emotions-08-bipolaire",
+  "type": "fork",
+  "title": "Bipolaire de type I ou II",
+  "chapter": "1 - Guides/Les emotions/08 - Les troubles psychiques.md",
+  "before": "8.5 ",
+  "alt": "Deux branches : le type I avec manie complète, le type II avec hypomanie.",
+  "caption": "Le type II est souvent diagnostiqué à tort comme une dépression simple.",
+  "root": "Trouble bipolaire",
+  "items": [
+   {
+    "label": "Type I",
+    "detail": "Au moins un épisode maniaque complet : sept jours ou hospitalisation"
+   },
+   {
+    "label": "Type II",
+    "detail": "Dépression et hypomanie d'au moins quatre jours, souvent non repérée"
+   }
+  ],
+  "note": "Seuls, les antidépresseurs peuvent précipiter un virage maniaque."
+ },
+ {
+  "name": "emotions-09-qui-fait-quoi",
+  "type": "hub",
+  "title": "Qui fait quoi en santé mentale",
+  "chapter": "1 - Guides/Les emotions/09 - Envisager un parcours de soin.md",
+  "before": "9.3 ",
+  "alt": "Cinq professionnels autour de la question : qui fait quoi.",
+  "caption": "Le titre seul ne garantit rien : il faut regarder la formation.",
+  "center": "Qui fait quoi",
+  "items": [
+   {
+    "label": "Psychiatre",
+    "detail": "Médecin : diagnostique, prescrit, remboursé"
+   },
+   {
+    "label": "Psychologue",
+    "detail": "Titre protégé, ne prescrit pas"
+   },
+   {
+    "label": "Psychothérapeute",
+    "detail": "Titre réglementé depuis 2010"
+   },
+   {
+    "label": "Psychanalyste, coach",
+    "detail": "Titres non protégés : voir la formation"
+   },
+   {
+    "label": "Médecin généraliste",
+    "detail": "Bonne porte d'entrée, écarte l'organique"
+   }
+  ]
+ },
+ {
+  "name": "emotions-09-approches",
+  "type": "fork",
+  "title": "Quatre approches thérapeutiques",
+  "chapter": "1 - Guides/Les emotions/09 - Envisager un parcours de soin.md",
+  "before": "9.4 ",
+  "alt": "Quatre branches : TCC, thérapie centrée sur l'émotion, EMDR, thérapies psychodynamiques.",
+  "caption": "Le meilleur prédicteur du résultat reste l'alliance thérapeutique.",
+  "root": "Quelle approche ?",
+  "items": [
+   {
+    "label": "TCC",
+    "detail": "La plus documentée : dépression et anxiété"
+   },
+   {
+    "label": "Centrée sur l'émotion",
+    "detail": "Preuves plus restreintes mais réelles"
+   },
+   {
+    "label": "EMDR",
+    "detail": "Spécifique au psychotraumatisme"
+   },
+   {
+    "label": "Psychodynamique",
+    "detail": "Solide sur la dépression en format bref"
+   }
+  ]
+ },
+ {
+  "name": "emotions-10-envie-jalousie",
+  "type": "venn",
+  "title": "Envie et jalousie : deux logiques",
+  "chapter": "1 - Guides/Les emotions/10 - Les tabous a demonter.md",
+  "before": "10.7 ",
+  "alt": "Deux ensembles, envie et jalousie, qui partagent le silence et la honte.",
+  "caption": "Confondre les deux brouille leur traitement.",
+  "items": [
+   {
+    "label": "Envie",
+    "detail": "Deux personnes : l'autre a ce qu'on n'a pas"
+   },
+   {
+    "label": "Jalousie",
+    "detail": "Trois personnes : peur de perdre ce qu'on a"
+   }
+  ],
+  "overlap": "Ressenties en silence, avec une couche de honte"
+ },
+ {
+  "name": "emotions-10-deuil-non-reconnu",
+  "type": "hub",
+  "title": "Quatre deuils souvent minimisés",
+  "chapter": "1 - Guides/Les emotions/10 - Les tabous a demonter.md",
+  "before": "10.9 ",
+  "alt": "Quatre situations de deuil non reconnu autour du concept central.",
+  "caption": "Ce n'est pas l'intensité du chagrin qui varie, c'est le soutien disponible.",
+  "center": "Deuil non reconnu",
+  "items": [
+   {
+    "label": "Deuil périnatal",
+    "detail": "Fausse couche, enfant mort-né, interruption médicale"
+   },
+   {
+    "label": "Relation non officialisée",
+    "detail": "Un ex, une relation clandestine"
+   },
+   {
+    "label": "Animal de compagnie",
+    "detail": "« Ce n'est qu'un chien »"
+   },
+   {
+    "label": "Emploi, identité",
+    "detail": "Licenciement, retraite forcée, reconversion subie"
+   }
+  ]
+ },
+ {
+  "name": "emotions-11-fil-tendu",
+  "type": "timeline",
+  "title": "Vingt-cinq siècles de fil tendu",
+  "chapter": "1 - Guides/Les emotions/11 - Une histoire des emotions.md",
+  "before": "11.5 ",
+  "alt": "Frise de l'Antiquité aux années 1960 : Épictète, Descartes, Darwin, Ellis, Ekman.",
+  "caption": "Un fil qui court des stoïciens aux thérapies actuelles.",
+  "items": [
+   {
+    "label": "Ier siècle",
+    "detail": "Épictète : le jugement, pas la chose"
+   },
+   {
+    "label": "1649",
+    "detail": "Descartes : « Les passions de l'âme »"
+   },
+   {
+    "label": "1872",
+    "detail": "Darwin : l'expression des émotions"
+   },
+   {
+    "label": "Années 1950",
+    "detail": "Ellis : thérapie rationnelle-émotive"
+   },
+   {
+    "label": "Années 1960",
+    "detail": "Ekman reprend le programme de Darwin"
+   }
+  ]
+ },
+ {
+  "name": "emotions-11-donne-construite",
+  "type": "fork",
+  "title": "Une même question depuis les stoïciens",
+  "chapter": "1 - Guides/Les emotions/11 - Une histoire des emotions.md",
+  "before": "11.6 ",
+  "alt": "Deux lignées de pensée : l'émotion donnée, héritée de Darwin, et l'émotion construite, proche des stoïciens.",
+  "caption": "La question n'a jamais reçu de réponse définitive.",
+  "root": "L'émotion est-elle donnée ou construite ?",
+  "items": [
+   {
+    "label": "Ligne Darwin, Ekman",
+    "detail": "Programmes affectifs fixes, façonnés par la sélection naturelle"
+   },
+   {
+    "label": "Ligne stoïciens, Barrett",
+    "detail": "Construite par une interprétation de la situation"
+   }
+  ]
+ },
+ {
+  "name": "emotions-12-cinq-mots",
+  "type": "hub",
+  "title": "Cinq mots, cinq nuances",
+  "chapter": "1 - Guides/Les emotions/12 - Les emotions a travers les cultures.md",
+  "before": "12.6 ",
+  "alt": "Cinq mots d'émotion issus de cultures différentes autour d'un centre commun.",
+  "caption": "Un mot facilite la reconnaissance d'une émotion, il ne la crée pas.",
+  "center": "Mots d'émotions",
+  "items": [
+   {
+    "label": "Hygge (danois)",
+    "detail": "Bien-être tranquille, confort partagé"
+   },
+   {
+    "label": "Saudade (portugais)",
+    "detail": "Désir mélancolique de l'absent"
+   },
+   {
+    "label": "Mono no aware (japonais)",
+    "detail": "Tristesse douce devant l'éphémère"
+   },
+   {
+    "label": "Amae (japonais)",
+    "detail": "Désir d'être pris en charge"
+   },
+   {
+    "label": "Schadenfreude (allemand)",
+    "detail": "Joie du malheur d'autrui"
+   }
+  ]
+ },
+ {
+  "name": "emotions-12-benedict",
+  "type": "venn",
+  "title": "Le modèle de Benedict et sa limite",
+  "chapter": "1 - Guides/Les emotions/12 - Les emotions a travers les cultures.md",
+  "before": "12.7 ",
+  "alt": "Deux ensembles, culture de la honte et culture de la culpabilité, qui se recouvrent dans la plupart des sociétés.",
+  "caption": "Utile comme point de départ, dangereux comme grille définitive.",
+  "items": [
+   {
+    "label": "Culture de la honte",
+    "detail": "Sanction extérieure : restaurer sa face sociale"
+   },
+   {
+    "label": "Culture de la culpabilité",
+    "detail": "Faute intériorisée : réparer sa faute intérieure"
+   }
+  ],
+  "overlap": "La plupart des cultures combinent les deux"
+ },
+ {
+  "name": "emotions-13-quatre-laboratoires",
+  "type": "hub",
+  "title": "Quatre laboratoires de l'émotion",
+  "chapter": "1 - Guides/Les emotions/13 - L art la musique et le cinema.md",
+  "before": "13.2 ",
+  "alt": "Quatre domaines artistiques autour du thème de l'art comme laboratoire de l'émotion.",
+  "caption": "Ils ont fait leurs preuves avant la science, par tâtonnement.",
+  "center": "L'art, laboratoire de l'émotion",
+  "items": [
+   {
+    "label": "Peinture",
+    "detail": "Rendre visible ce qui se passe à l'intérieur"
+   },
+   {
+    "label": "Musique",
+    "detail": "Frisson, synchronie, musicothérapie"
+   },
+   {
+    "label": "Cinéma",
+    "detail": "Musique, montage et arc dramatique"
+   },
+   {
+    "label": "Conte",
+    "detail": "Apprivoiser la peur avec une fin rassurante"
+   }
+  ]
+ },
+ {
+  "name": "emotions-13-visage-peint",
+  "type": "timeline",
+  "title": "Peindre un visage qui ressent",
+  "chapter": "1 - Guides/Les emotions/13 - L art la musique et le cinema.md",
+  "before": "13.3 ",
+  "alt": "Frise du haut Moyen Âge au cinéma : de l'icône figée au visage mobile.",
+  "caption": "Trois siècles séparent l'icône du gros plan, la question reste la même.",
+  "items": [
+   {
+    "label": "Haut Moyen Âge",
+    "detail": "Icônes figées, sans émotion personnelle"
+   },
+   {
+    "label": "Renaissance",
+    "detail": "Étude du visage, Léonard de Vinci"
+   },
+   {
+    "label": "XIXe siècle",
+    "detail": "Le portrait capte l'instant fugace"
+   },
+   {
+    "label": "Photographie",
+    "detail": "Une fraction de seconde d'expression"
+   },
+   {
+    "label": "Cinéma",
+    "detail": "L'expression devient mobile et narrative"
+   }
+  ]
+ },
+ {
+  "name": "emotions-14-jeu-emotion",
+  "type": "fork",
+  "title": "Deux façons de jouer l'émotion",
+  "chapter": "1 - Guides/Les emotions/14 - Le travail emotionnel.md",
+  "before": "14.3 ",
+  "alt": "Deux branches : le jeu de surface et le jeu en profondeur selon Hochschild.",
+  "caption": "Le jeu de surface coûte le plus cher à long terme.",
+  "root": "Produire l'émotion attendue",
+  "items": [
+   {
+    "label": "Jeu de surface",
+    "detail": "Seule l'expression change : dissonance émotionnelle"
+   },
+   {
+    "label": "Jeu en profondeur",
+    "detail": "On tente de ressentir l'émotion attendue"
+   }
+  ]
+ },
+ {
+  "name": "emotions-14-burnout-boreout",
+  "type": "venn",
+  "title": "Burn-out et bore-out",
+  "chapter": "1 - Guides/Les emotions/14 - Le travail emotionnel.md",
+  "before": "14.7 ",
+  "alt": "Deux ensembles, burn-out et bore-out, aux symptômes en partie communs.",
+  "caption": "Le bore-out est moins reconnu, alors que le coût peut être comparable.",
+  "items": [
+   {
+    "label": "Burn-out",
+    "detail": "Épuisement, cynisme, baisse d'accomplissement"
+   },
+   {
+    "label": "Bore-out",
+    "detail": "Crises de sens, de progression, de temps"
+   }
+  ],
+  "overlap": "Sommeil troublé, irritabilité, perte de sens"
+ },
+ {
+  "name": "emotions-15-physique-foule",
+  "type": "flow",
+  "title": "La foule qui tue : la physique d'abord",
+  "chapter": "1 - Guides/Les emotions/15 - Emotions collectives.md",
+  "before": "15.2 ",
+  "alt": "Quatre étapes : densité critique, mouvements amplifiés, compression, étouffement puis panique.",
+  "caption": "La panique est la conséquence de l'étouffement, pas sa cause.",
+  "items": [
+   {
+    "label": "Densité critique",
+    "detail": "Au-delà d'un seuil de densité"
+   },
+   {
+    "label": "Mouvements amplifiés",
+    "detail": "De petits mouvements non coordonnés s'accumulent"
+   },
+   {
+    "label": "Compression",
+    "detail": "Des forces qu'un corps ne supporte pas"
+   },
+   {
+    "label": "Étouffement, puis panique",
+    "detail": "La panique suit, elle ne cause pas"
+   }
+  ]
+ },
+ {
+  "name": "emotions-15-indignation",
+  "type": "cycle",
+  "title": "L'indignation entraînée par les récompenses",
+  "chapter": "1 - Guides/Les emotions/15 - Emotions collectives.md",
+  "before": "15.4 ",
+  "alt": "Boucle : indignation exprimée, retour social positif, indignation plus probable, escalade invisible.",
+  "caption": "Chacun croit réagir à la gravité, en partie il répond à ce que le réseau récompense.",
+  "center": "Renforcement",
+  "items": [
+   {
+    "label": "Indignation exprimée"
+   },
+   {
+    "label": "Likes et partages"
+   },
+   {
+    "label": "Indignation plus probable"
+   },
+   {
+    "label": "Escalade invisible"
+   }
+  ]
+ },
+ {
+  "name": "emotions-16-honte-financiere",
+  "type": "cycle",
+  "title": "Le piège de la honte financière",
+  "chapter": "1 - Guides/Les emotions/16 - Emotions argent pouvoir et politique.md",
+  "before": "16.2 ",
+  "alt": "Boucle : honte, silence et évitement, démarches non faites, difficultés aggravées.",
+  "caption": "Le silence devient un mécanisme d'aggravation de la précarité.",
+  "center": "Piège auto-entretenu",
+  "items": [
+   {
+    "label": "Honte de la situation"
+   },
+   {
+    "label": "Silence et évitement"
+   },
+   {
+    "label": "Démarches non faites"
+   },
+   {
+    "label": "Difficultés aggravées"
+   }
+  ]
+ },
+ {
+  "name": "emotions-16-peur-colere",
+  "type": "fork",
+  "title": "Peur et colère : effets opposés",
+  "chapter": "1 - Guides/Les emotions/16 - Emotions argent pouvoir et politique.md",
+  "before": "16.4 ",
+  "alt": "Deux branches : la peur pousse au retrait, la colère mobilise.",
+  "caption": "Certaines campagnes cherchent à générer de la colère chez leurs partisans.",
+  "root": "Émotion en politique",
+  "items": [
+   {
+    "label": "Peur",
+    "detail": "Retrait et abstention"
+   },
+   {
+    "label": "Colère",
+    "detail": "Pousse à l'action, mobilise"
+   }
+  ]
+ },
+ {
+  "name": "emotions-17-jeunes-climat",
+  "type": "bars",
+  "title": "Des jeunes face au climat",
+  "chapter": "1 - Guides/Les emotions/17 - L eco-anxiete.md",
+  "before": "17.2 ",
+  "alt": "Deux barres : 75 % des jeunes jugent l'avenir effrayant, 59 % sont très ou extrêmement inquiets du climat.",
+  "caption": "Enquête auprès de 10 000 jeunes de 16 à 25 ans dans dix pays.",
+  "max": 100,
+  "items": [
+   {
+    "label": "Jugent l'avenir effrayant",
+    "value": 75,
+    "display": "75 %"
+   },
+   {
+    "label": "Très ou extrêmement inquiets du climat",
+    "value": 59,
+    "display": "59 %"
+   }
+  ],
+  "note": "Plus de la moitié disent ressentir tristesse, anxiété, colère, impuissance ou culpabilité."
+ },
+ {
+  "name": "emotions-17-ce-qui-protege",
+  "type": "fork",
+  "title": "Ce qui protège face au climat",
+  "chapter": "1 - Guides/Les emotions/17 - L eco-anxiete.md",
+  "before": "17.3 ",
+  "alt": "Trois branches : l'évitement, les gestes individuels et l'action collective, qui ne protègent pas de la même façon.",
+  "caption": "Se sentir moins seul dans son inquiétude en facilite la gestion.",
+  "root": "Répondre à l'éco-anxiété",
+  "items": [
+   {
+    "label": "Évitement",
+    "detail": "Ne plus y penser, se détourner de l'information"
+   },
+   {
+    "label": "Gestes individuels",
+    "detail": "Trier, économiser : protection moindre"
+   },
+   {
+    "label": "Action collective",
+    "detail": "Espoir, communauté, soutien : facteur protecteur"
+   }
+  ]
+ },
+ {
+  "name": "emotions-18-choking",
+  "type": "bars",
+  "title": "Le choking chez les athlètes",
+  "chapter": "1 - Guides/Les emotions/18 - Emotions corps et performance.md",
+  "before": "18.2 ",
+  "alt": "Deux barres : 77 % des athlètes ont vécu du choking en un an, 39,4 % estiment avoir été freinés dans leur carrière.",
+  "caption": "Une moyenne de 18,25 épisodes rapportés sur l'année.",
+  "max": 100,
+  "items": [
+   {
+    "label": "Ont vécu du choking dans l'année",
+    "value": 77,
+    "display": "77 %"
+   },
+   {
+    "label": "Estiment leur carrière freinée",
+    "value": 39.4,
+    "display": "39,4 %"
+   }
+  ],
+  "note": "Même étude : athlètes interrogés sur leur dernière année de pratique."
+ },
+ {
+  "name": "emotions-18-routine",
+  "type": "hub",
+  "title": "Ce que combinent les routines efficaces",
+  "chapter": "1 - Guides/Les emotions/18 - Emotions corps et performance.md",
+  "before": "18.4 ",
+  "alt": "Quatre éléments autour de la routine avant la performance : imagerie mentale, discours interne, respiration, étirements.",
+  "caption": "Routine standardisée pour le débutant, individualisée pour l'expérimenté.",
+  "center": "Routine avant la performance",
+  "items": [
+   {
+    "label": "Imagerie mentale"
+   },
+   {
+    "label": "Discours interne"
+   },
+   {
+    "label": "Contrôle respiratoire",
+    "detail": "Lent, environ six cycles par minute"
+   },
+   {
+    "label": "Étirements"
+   }
+  ]
+ },
+ {
+  "name": "emotions-19-hedonie-eudaimonie",
+  "type": "venn",
+  "title": "Deux bonheurs : hédonie et eudaimonie",
+  "chapter": "1 - Guides/Les emotions/19 - Les emotions positives.md",
+  "before": "19.3 ",
+  "alt": "Deux ensembles, bien-être hédonique et eudaimonique, dont l'intersection est une vie équilibrée.",
+  "caption": "Aucun des deux registres n'est supérieur à l'autre.",
+  "items": [
+   {
+    "label": "Hédonique",
+    "detail": "Affects positifs, absence d'affects négatifs"
+   },
+   {
+    "label": "Eudaimonique",
+    "detail": "Sens, but, relations, autonomie, développement"
+   }
+  ],
+  "overlap": "Une vie équilibrée cherche les deux"
+ },
+ {
+  "name": "emotions-19-loterie",
+  "type": "bars",
+  "title": "Bonheur sur une échelle de 0 à 5",
+  "chapter": "1 - Guides/Les emotions/19 - Les emotions positives.md",
+  "before": "19.4 ",
+  "alt": "Trois barres : gagnants de loterie 4,00, témoins 3,82, accidentés paralysés 2,96.",
+  "caption": "Un écart bien plus faible qu'attendu entre gagnants et accidentés.",
+  "max": 5,
+  "items": [
+   {
+    "label": "Gagnants de loterie",
+    "value": 4.0,
+    "display": "4,00"
+   },
+   {
+    "label": "Témoins, voisins",
+    "value": 3.82,
+    "display": "3,82"
+   },
+   {
+    "label": "Paraplégiques ou tétraplégiques",
+    "value": 2.96,
+    "display": "2,96"
+   }
+  ],
+  "note": "Les gagnants tiraient moins de plaisir des petits événements du quotidien."
+ },
+ {
+  "name": "emotions-20-facteurs-rapport",
+  "type": "hub",
+  "title": "Ce qui explique les classements",
+  "chapter": "1 - Guides/Les emotions/20 - Le bonheur a travers les societes.md",
+  "before": "20.2 ",
+  "alt": "Six facteurs explicatifs autour du rapport mondial sur le bonheur.",
+  "caption": "Le classement repose sur une auto-évaluation de la vie de 0 à 10.",
+  "center": "Rapport mondial sur le bonheur",
+  "items": [
+   {
+    "label": "PIB par habitant"
+   },
+   {
+    "label": "Soutien social"
+   },
+   {
+    "label": "Espérance de vie en bonne santé"
+   },
+   {
+    "label": "Liberté de faire des choix"
+   },
+   {
+    "label": "Générosité"
+   },
+   {
+    "label": "Perception de la corruption"
+   }
+  ]
+ },
+ {
+  "name": "emotions-20-au-dela-pib",
+  "type": "fork",
+  "title": "Deux tableaux de bord du bien-être",
+  "chapter": "1 - Guides/Les emotions/20 - Le bonheur a travers les societes.md",
+  "before": "20.4 ",
+  "alt": "Deux branches : le bonheur national brut du Bhoutan et l'indicateur du vivre mieux de l'OCDE.",
+  "caption": "Aucun ne remplace le PIB, qui mesure la production.",
+  "root": "Au-delà du PIB",
+  "items": [
+   {
+    "label": "Bhoutan",
+    "detail": "Bonheur national brut : neuf domaines"
+   },
+   {
+    "label": "OCDE",
+    "detail": "Indicateur du vivre mieux : onze dimensions"
+   }
+  ]
+ }
+]

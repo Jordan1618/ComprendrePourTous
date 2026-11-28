@@ -18,6 +18,8 @@ Les chapitres 8.4 et 8.5 ont déjà détaillé le RGPD et le Digital Services Ac
 
 ⚖️ **Nuance nécessaire.** [Le DSA s'applique aux services intermédiaires proposés à des utilisateurs situés dans l'UE, indépendamment du pays où le fournisseur est basé, ce qui lui permet en théorie de s'appliquer autant aux entreprises américaines que chinoises, même si la question reste ouverte de savoir si les plateformes chinoises comme WeChat recevront le même niveau de contrôle que les géants américains](https://algorithmwatch.org/en/dsa-explained/) (vérification du 16 septembre 2026).
 
+![Cercles emboîtés : les services intermédiaires dans l'UE, puis les plateformes comme Facebook, YouTube, TikTok et X, puis les très grandes plateformes de plus de 45 millions d'utilisateurs.](<../../assets/schemas/reseaux-14-dsa.svg> "Le DSA s'applique quel que soit le pays du fournisseur, avec des règles renforcées pour les plus grandes plateformes.")
+
 ### 14.2 Les États-Unis : une régulation fragmentée, plus réactive que préventive
 
 Contrairement à l'approche systémique européenne, les États-Unis n'ont pas d'équivalent fédéral unique au DSA : la régulation s'y construit davantage par des lois ciblées (comme celle qui a conduit à la décision sur TikTok détaillée au chapitre 13.1), par des procédures judiciaires et par une pression politique ponctuelle plutôt que par un cadre préventif unifié couvrant l'ensemble des plateformes et des risques.
@@ -33,6 +35,8 @@ Le modèle chinois diffère radicalement des deux précédents : plutôt qu'une 
 ### 14.3 bis Le texte qui formalise ce contrôle : la loi de cybersécurité chinoise
 
 Ce contrôle direct n'est pas seulement une pratique administrative informelle : il s'appuie sur un texte de loi précis. [La loi de cybersécurité chinoise, entrée en vigueur en 2017, formalise l'autorité de l'Administration du cyberespace de Chine (CAC), qui dispose d'un large pouvoir réglementaire pour enquêter, censurer et sanctionner les fournisseurs de services opérant sur le territoire](https://law.yale.edu/mfia/case-disclosed/chinas-cybersecurity-administration-cracks-down-free-speech) (Yale Law School, sur l'administration chinoise de la cybersécurité ; vérification du 25 septembre 2026). [Ce texte combine dans un même cadre légal la cybersécurité, l'économie numérique et le contenu médiatique, une intégration qu'aucun autre grand pays n'a tentée à ce degré](https://www.chathamhouse.org/2021/03/restrictions-online-freedom-expression-china/chinas-domestic-restrictions-online-freedom) (Chatham House, sur les restrictions à la liberté d'expression en ligne en Chine ; vérification du 25 septembre 2026). Les entreprises qui n'appliquent pas strictement ces règles de censure s'exposent à des sanctions graduées, suspension, amende, inscription sur liste noire, voire poursuite pénale des responsables concernés.
+
+![Schéma en arbre : l'Europe régule de façon systémique et préventive, les États-Unis de façon fragmentée et réactive, la Chine par un contrôle étatique direct.](<../../assets/schemas/reseaux-14-trois-modeles.svg> "Chaque modèle répond à une philosophie politique cohérente en interne.")
 
 ### 14.4 Ce que ces trois modèles impliquent concrètement pour un utilisateur
 

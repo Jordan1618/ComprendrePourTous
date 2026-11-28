@@ -28,12 +28,16 @@ Le chapitre 10 a proposé une boîte à outils individuelle pour reprendre la ma
 
 [Les élèves ayant suivi une intervention rapportent une conscience plus élevée de l'influence des médias, et une augmentation significative de leur confiance à faire face à cette influence, comparés aux groupes témoins](https://www.cogitatiopress.com/mediaandcommunication/article/view/8901) (vérification du 16 septembre 2026). Ce résultat mérite d'être souligné : l'objectif d'une bonne éducation aux médias n'est jamais de faire fuir les réseaux sociaux, mais de donner un sentiment de maîtrise face à des mécanismes autrement subis passivement, exactement l'esprit qui traverse la boîte à outils du chapitre 10.
 
+![Chaîne en trois étapes : un programme simple et ciblé, une conscience plus élevée de l'influence des médias, une confiance accrue pour y faire face.](<../../assets/schemas/reseaux-20-eleves.svg> "Le but est la maîtrise face à des mécanismes subis passivement, pas la fuite des réseaux.")
+
 ### 20.4 Ce que ça change concrètement, pour un parent ou un éducateur
 
 **Bons réflexes.**
 - Privilégier un programme ciblé sur une seule compétence à la fois (reconnaître une source fiable, par exemple) plutôt qu'un programme qui prétend tout couvrir en une seule session.
 - Mesurer le succès d'une action d'éducation aux médias à l'aune de la confiance et de la conscience qu'elle installe, pas seulement au temps d'écran qu'elle parvient, ou non, à réduire dans l'immédiat : ce sont deux objectifs différents, la recherche documentant surtout le premier.
 - Pour un parent, relier cette approche éducative au chapitre 10.9 : accompagner et expliquer plutôt qu'interdire sèchement reste le principe qui traverse aussi bien la boîte à outils individuelle que ce que la recherche valide sur l'éducation aux médias à plus grande échelle.
+
+![Constellation : au centre l'éducation aux médias, autour cinq conditions : ciblée, avant l'exposition, répétée, participative, relayée par les parents.](<../../assets/schemas/reseaux-20-leviers.svg> "Cinq conditions que la recherche et le chapitre associent à une éducation aux médias efficace.")
 
 ### 20.5 Éduquer avant l'exposition plutôt qu'après le problème
 

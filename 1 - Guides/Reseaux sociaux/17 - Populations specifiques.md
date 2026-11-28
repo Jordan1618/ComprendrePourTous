@@ -22,6 +22,8 @@ Cet effet positif n'est cependant pas uniforme géographiquement. [Les personnes
 - Pour un proche qui accompagne une personne âgée vers les réseaux sociaux, insister sur les usages de maintien du lien (appels vidéo, groupes familiaux) plutôt que sur l'ensemble des fonctionnalités, souvent inutilement complexes pour l'objectif réellement recherché.
 - Ne jamais présumer qu'une personne âgée "ne peut pas" ou "ne veut pas" utiliser les réseaux sociaux : la progression rapide documentée ci-dessus montre une adoption réelle, freinée davantage par l'accès et l'accompagnement que par un désintérêt de principe.
 
+![Deux barres : 3 % des Américains de 65 ans et plus utilisaient un réseau social en 2005, 45 % en 2021.](<../../assets/schemas/reseaux-17-ages.svg> "Un rattrapage rapide qui contredit l'image d'une population absente du numérique.")
+
 ### 17.2 Les minorités sexuelles et de genre : un espace à double tranchant
 
 [Les réseaux sociaux offrent aux personnes LGBTQ+ un espace pour révéler leur identité sexuelle et solliciter un soutien émotionnel, et permettent des discussions sûres, franches et semi-anonymes sur leurs difficultés et leurs expériences ; ils ont été particulièrement importants pour les jeunes en zone rurale qui n'ont pas accès à des communautés LGBTQ+ hors ligne](https://www.sciencedirect.com/science/article/pii/S0747563224000621) (étude sur les réseaux sociaux comme épée à double tranchant pour les jeunes LGBTQ+ ; vérification du 16 septembre 2026).
@@ -43,6 +45,8 @@ Personnes âgées et minorités sexuelles ou de genre n'ont, à première vue, p
 **Bons réflexes.**
 - Pour toute personne qui accompagne l'un ou l'autre de ces deux publics, se concentrer sur la qualité et la sécurité de l'environnement social autour de l'usage plutôt que sur le temps d'écran en valeur absolue, un indicateur moins pertinent pour ces deux populations que pour la population générale.
 - Reconnaître qu'aucune de ces deux populations n'est correctement représentée par les recommandations générales pensées, implicitement, pour un adulte jeune et majoritaire : une politique de modération ou d'accompagnement pertinente pour l'un n'est pas nécessairement pertinente pour l'autre.
+
+![Diagramme de Venn : les personnes âgées risquent surtout le sous-usage, les jeunes LGBTQ+ le sous-usage et le contenu hostile ; point commun, l'entourage et le contexte.](<../../assets/schemas/reseaux-17-terrain.svg> "Dans les deux cas, l'effet dépend de l'accompagnement plus que de l'outil.")
 
 ### 17.4 D'autres terrains, moins documentés mais tout aussi réels
 

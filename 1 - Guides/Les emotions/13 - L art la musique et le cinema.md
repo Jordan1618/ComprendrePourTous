@@ -16,6 +16,8 @@ Longtemps avant l'existence de l'imagerie cérébrale, les peintres, les musicie
 
 Ce chapitre suit quatre de ces laboratoires, dans l'ordre : la peinture, la musique, le cinéma et le conte. Aucun de ces quatre domaines n'a attendu la science pour fonctionner — ils ont fait leurs preuves bien avant elle, par tâtonnement et transmission — mais la science permet aujourd'hui de comprendre plus précisément pourquoi ils marchent, ce qui ouvre la porte à des usages plus délibérés, en thérapie comme dans l'éducation des enfants.
 
+![Quatre domaines artistiques autour du thème de l'art comme laboratoire de l'émotion.](<../../assets/schemas/emotions-13-quatre-laboratoires.svg> "Ils ont fait leurs preuves avant la science, par tâtonnement.")
+
 ### 13.2 La peinture : apprendre à peindre un visage qui ressent
 
 Représenter une émotion sur un visage peint n'a rien d'une évidence technique. Dans l'art religieux du haut Moyen Âge, les visages des icônes byzantines restent volontairement figés, hiératiques, presque sans expression individuelle — l'enjeu n'est pas de montrer un état intérieur mais une présence sacrée intemporelle, et l'émotion personnelle du sujet représenté n'est simplement pas le propos.
@@ -25,6 +27,8 @@ Le basculement se produit avec la Renaissance italienne, où les peintres se met
 Le cas du sourire est particulièrement révélateur de la dimension culturelle et non seulement technique de cette évolution. [Une analyse historique montre que le sourire ouvert, dents visibles, a longtemps été jugé vulgaire ou associé à l'ivresse et à la folie dans la peinture occidentale, réservé aux figures populaires ou comiques, avant de devenir progressivement acceptable puis valorisé dans le portrait, notamment sous l'influence de nouvelles normes de politesse et, plus tard, de la photographie](https://aeon.co/essays/a-history-of-the-smile-through-art-culture-and-etiquette) (Aeon, "A history of the smile through art, culture and etiquette" ; vérification du 14 août 2026). Ce n'est donc pas seulement la technique picturale qui a changé : c'est la légitimité même de montrer certaines émotions qui a bougé avec les siècles, un rappel utile que les règles d'affichage évoquées au chapitre 2 de ce guide ne sont pas propres à notre époque.
 
 Le portrait moderne, à partir du dix-neuvième siècle, va encore plus loin en cherchant à capter un instant fugace plutôt qu'une pose figée — un souci que la photographie va ensuite pousser à l'extrême, en capturant littéralement une fraction de seconde d'expression, avant que le cinéma ne rende cette expression mobile et narrative. Trois siècles séparent l'icône hiératique du gros plan cinématographique sur un visage qui pleure, mais la question posée par l'artiste reste identique d'un bout à l'autre : comment rendre visible, sur une surface immobile ou en mouvement, ce qui se passe à l'intérieur d'une personne.
+
+![Frise du haut Moyen Âge au cinéma : de l'icône figée au visage mobile.](<../../assets/schemas/emotions-13-visage-peint.svg> "Trois siècles séparent l'icône du gros plan, la question reste la même.")
 
 ### 13.3 La musique comme régulation, seul et en groupe
 

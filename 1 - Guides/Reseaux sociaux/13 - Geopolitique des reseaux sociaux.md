@@ -20,6 +20,8 @@ Une application de divertissement grand public est devenue, en quelques années,
 
 **Analogie utile.** Le dossier TikTok fonctionne comme un test grandeur nature d'un principe plus large : une application qui connaît les habitudes, les opinions et les vulnérabilités psychologiques de centaines de millions de personnes constitue un levier d'influence comparable, en théorie, à un média d'État traditionnel, mais à une échelle et une précision inédites.
 
+![Frise de trois jalons : avril 2024, loi du Congrès ; 21 janvier 2025, décision de la Cour suprême ; 22 janvier 2026, coentreprise américaine close.](<../../assets/schemas/reseaux-13-tiktok.svg> "De la loi à la cession négociée, trois jalons du dossier TikTok.")
+
 ### 13.2 Un précédent qui dépasse le seul cas chinois
 
 [Cette interdiction est devenue un modèle que les États-Unis appliquent désormais à d'autres entreprises technologiques d'origine chinoise, comme DeepSeek](https://www.ohio.edu/news/2025/01/banning-tiktok-turning-point-u-s-data-security-or-threat-free-speech) (vérification du 16 septembre 2026). [L'Union européenne et les États-Unis ont tous deux exprimé des inquiétudes sur les risques potentiels de TikTok, en mobilisant des discours régulatoires distincts autour de la notion de souveraineté numérique pour justifier d'encadrer cette plateforme d'origine chinoise](https://www.cogitatiopress.com/politicsandgovernance/article/view/10461) (analyse comparée de la souveraineté numérique dans l'encadrement de TikTok en UE et aux États-Unis ; vérification du 16 septembre 2026).
@@ -31,6 +33,8 @@ Une application de divertissement grand public est devenue, en quelques années,
 Le feuilleton juridique ouvert par la décision de la Cour suprême en janvier 2025 s'est conclu par une cession négociée plutôt que par une interdiction pure et simple. [TikTok a conclu un accord de cession de ses activités américaines à un consortium mené par Oracle, associé à Silver Lake et au fonds souverain émirati MGX, qui contrôlent ensemble 45 % de la nouvelle entité américaine, ByteDance conservant 19,9 % de sa participation](https://www.npr.org/2025/12/18/nx-s1-5648844/tiktok-deal-oracle-trump) (NPR, accord de cession des opérations américaines de TikTok à un consortium mené par Oracle ; vérification du 25 septembre 2026). [La coentreprise, officiellement close le 22 janvier 2026, est désormais gouvernée par un conseil d'administration à majorité américaine de sept membres, Oracle étant chargé d'auditer et de valider le respect des conditions de sécurité nationale convenues](https://www.npr.org/2025/12/18/nx-s1-5648844/tiktok-deal-oracle-trump).
 
 Cette issue négociée illustre un point déjà annoncé au 13.4 : le dossier ne s'est jamais réduit à un simple face-à-face sécuritaire entre deux États. Il s'est résolu par une restructuration capitalistique, avec des investisseurs privés et souverains tiers, ce qui confirme que les logiques économiques et sécuritaires restent, dans les faits, inextricables l'une de l'autre.
+
+![Deux barres : le consortium Oracle, Silver Lake et MGX détient 45 %, ByteDance conserve 19,9 %.](<../../assets/schemas/reseaux-13-capital.svg> "La cession s'est faite par une restructuration capitalistique avec des investisseurs privés et souverains.")
 
 ### 13.3 Ce que révèle ce dossier sur le pouvoir réel des plateformes
 

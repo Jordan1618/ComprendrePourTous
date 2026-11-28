@@ -18,6 +18,8 @@ Le bousculement du Halloween de Séoul en 2022, dans le quartier d'Itaewon, illu
 
 Ce que cela change concrètement : dans une foule dense qui se resserre, le réflexe utile n'est pas de résister frontalement au mouvement (ce qui augmente la compression) mais de suivre le flux tout en cherchant les bords, où la densité chute plus vite qu'au centre. Comprendre que le danger est mécanique, pas comportemental, aide aussi à ne pas juger les autres présents dans la panique comme des menaces supplémentaires.
 
+![Quatre étapes : densité critique, mouvements amplifiés, compression, étouffement puis panique.](<../../assets/schemas/emotions-15-physique-foule.svg> "La panique est la conséquence de l'étouffement, pas sa cause.")
+
 ### 15.2 La liesse collective : le concert, le stade, et ce que le corps synchronise vraiment
 
 À l'opposé du registre de la peur, la liesse de foule obéit à une mécanique tout aussi réelle. Le sociologue Émile Durkheim a proposé, au début du vingtième siècle, le concept d'effervescence collective pour décrire l'état d'exaltation qui saisit un groupe rassemblé autour d'un même objet d'attention et d'une même action rythmée. Ce mécanisme, décrit à l'origine pour des rituels religieux, s'applique directement à un stade qui explose au moment d'un but ou à un public qui chante à l'unisson lors d'un concert.
@@ -35,6 +37,8 @@ Ce chapitre ne réexplique pas ce que fait un algorithme de recommandation au ni
 [Une équipe de chercheurs de Yale a analysé plus de 12,7 millions de tweets et mené des expériences comportementales, établissant qu'un retour social positif, likes et partages, reçu après l'expression d'indignation morale augmente la probabilité d'exprimer à nouveau de l'indignation par la suite, conformément aux principes de l'apprentissage par renforcement, et que les utilisateurs ajustent également leur niveau d'indignation exprimée aux normes perçues de leur propre réseau social](https://www.science.org/doi/10.1126/sciadv.abe5641) (Brady, McLoughlin, Doan & Crockett, "How social learning amplifies moral outrage expression in online social networks", *Science Advances*, 2021 ; vérification du 14 août 2026). L'indignation n'est donc pas seulement suscitée par un événement choquant : elle est entraînée, dans le sens le plus littéral du terme, par un système de récompense sociale qui apprend à chacun à s'indigner plus fort et plus souvent.
 
 Le résultat collectif de ce mécanisme individuel est une escalade progressive et largement invisible pour ceux qui y participent : chacun croit réagir à la gravité réelle d'un événement, alors qu'une partie de l'intensité affichée répond aussi à ce que le réseau a appris à récompenser. ⚖️ **Nuance.** L'indignation n'est pas illégitime en soi, elle sert historiquement de moteur à des mobilisations réelles contre des injustices réelles. Ce que ce mécanisme documente, c'est sa dérive possible vers un geste devenu plus performatif que fonctionnel, indépendamment de la cause défendue.
+
+![Boucle : indignation exprimée, retour social positif, indignation plus probable, escalade invisible.](<../../assets/schemas/emotions-15-indignation.svg> "Chacun croit réagir à la gravité, en partie il répond à ce que le réseau récompense.")
 
 ### 15.4 L'humiliation publique à l'ère numérique : ce que le bad buzz fait vraiment à une personne
 

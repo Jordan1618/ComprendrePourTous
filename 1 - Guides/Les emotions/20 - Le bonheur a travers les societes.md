@@ -16,6 +16,8 @@ Classer des pays par niveau de bonheur suppose de faire répondre des millions d
 
 Ce chiffre ne mesure pas la joie ressentie au jour le jour, mais un jugement réfléchi porté sur l'ensemble de sa vie, ce qui explique des écarts parfois contre-intuitifs entre pays réputés festifs et pays mieux classés mais culturellement plus réservés dans l'expression émotionnelle quotidienne. La méthode a des limites documentées : la formulation d'une question influence la réponse, et une culture qui valorise la modestie répond différemment d'une culture qui valorise l'auto-affirmation, à niveau de bien-être comparable.
 
+![Six facteurs explicatifs autour du rapport mondial sur le bonheur.](<../../assets/schemas/emotions-20-facteurs-rapport.svg> "Le classement repose sur une auto-évaluation de la vie de 0 à 10.")
+
 ### 20.2 Le Bhoutan et le bonheur national brut : mesurer autre chose que la richesse
 
 Le petit royaume himalayen du Bhoutan a proposé, dès la fin des années 1970, une alternative frontale à l'usage du seul PIB pour juger de la réussite d'une société. [Le concept de bonheur national brut, formulé par le quatrième roi du Bhoutan qui affirmait que le bonheur national brut compte plus que le produit national brut, s'est structuré en un indice officiel couvrant neuf domaines : le bien-être psychologique, l'usage du temps, la vitalité communautaire, la culture, la santé, l'éducation, la diversité environnementale, la bonne gouvernance et le niveau de vie](https://www.mfa.gov.bt/rbedelhi/bhutan-at-glance/gross-national-happiness/) (Gross National Happiness, gouvernement du Bhoutan ; vérification du 15 septembre 2026).
@@ -27,6 +29,8 @@ Ce n'est pas un solde comptable unique mais un tableau de bord multidimensionnel
 Le Bhoutan n'est plus un cas isolé. [L'Organisation de coopération et de développement économiques publie un indicateur du vivre mieux qui compare les pays membres sur onze dimensions concrètes : le logement, le revenu, l'emploi, le lien social, l'éducation, l'environnement, l'engagement civique, la santé, la satisfaction de vie, la sécurité et l'équilibre entre vie professionnelle et vie privée](https://www.oecd.org/en/data/tools/oecd-better-life-index.html) (OECD Better Life Index ; vérification du 15 septembre 2026).
 
 Le point commun entre ces initiatives : aucune ne remplace le PIB, qui reste utile pour ce qu'il mesure (la production), mais toutes signalent qu'un pays peut être riche et mal classé sur le bien-être ressenti de sa population, ou l'inverse. Le fait même que des institutions économiques classiques (OCDE, Nations unies) publient désormais ce type d'indice, plutôt qu'un institut marginal isolé, marque un changement réel dans la manière dont le bonheur est pris au sérieux comme objet de politique publique, et pas seulement comme sujet de développement personnel individuel.
+
+![Deux branches : le bonheur national brut du Bhoutan et l'indicateur du vivre mieux de l'OCDE.](<../../assets/schemas/emotions-20-au-dela-pib.svg> "Aucun ne remplace le PIB, qui mesure la production.")
 
 ### 20.4 Joie affichée, joie vécue : ce que les réseaux sociaux changent
 

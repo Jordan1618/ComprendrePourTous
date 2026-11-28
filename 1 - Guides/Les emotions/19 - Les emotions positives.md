@@ -24,6 +24,8 @@ Le plaisir immédiat et le sentiment d'une vie qui a du sens ne sont pas la mêm
 
 Un exemple concret rend la distinction plus parlante : terminer un marathon procure très peu de plaisir hédonique dans l'instant, la douleur physique domine largement, mais mobilise fortement les six dimensions eudaimoniques. Une soirée de divertissement pur produit l'inverse : beaucoup de plaisir immédiat, peu de sentiment de sens ou de progression. Aucun des deux registres n'est supérieur à l'autre, une vie équilibrée cherche généralement les deux, mais un chapitre sur les émotions positives ne parle pas seulement de plaisir : la joie durable d'un projet mené à bien relève de l'eudaimonie autant que de l'hédonie.
 
+![Deux ensembles, bien-être hédonique et eudaimonique, dont l'intersection est une vie équilibrée.](<../../assets/schemas/emotions-19-hedonie-eudaimonie.svg> "Aucun des deux registres n'est supérieur à l'autre.")
+
 ### 19.3 L'adaptation hédonique : pourquoi la joie s'estompe presque toujours
 
 Une des découvertes les plus contre-intuitives de la recherche sur le bonheur porte sur la vitesse à laquelle un changement de circonstances, même très favorable, cesse de produire un effet mesurable. [Une étude de référence a comparé des gagnants majeurs de loterie, des accidentés devenus paraplégiques ou tétraplégiques, et un groupe témoin de voisins : sur une échelle de bonheur de 0 à 5, les gagnants de loterie obtenaient 4,00, les accidentés 2,96 et les témoins 3,82, un écart bien plus faible qu'attendu entre gagnants et accidentés, et les gagnants de loterie tiraient significativement moins de plaisir des petits événements ordinaires du quotidien que les deux autres groupes](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0022-3514.36.8.917) (Brickman, Coates & Janoff-Bulman, « Lottery Winners and Accident Victims: Is Happiness Relative? », *Journal of Personality and Social Psychology*, 1978 ; vérification du 15 septembre 2026).
@@ -31,6 +33,8 @@ Une des découvertes les plus contre-intuitives de la recherche sur le bonheur p
 Le mécanisme proposé combine deux effets. Le contraste : après un pic de plaisir intense, les plaisirs ordinaires paraissent fades par comparaison. L'habituation : un même stimulus produit un effet de moins en moins fort à mesure qu'il se répète. Les deux jouent contre la personne qui espère qu'une augmentation de salaire, une nouvelle maison ou une promotion produira un bonheur stable : l'effet existe, mais son intensité redescend vers un niveau proche du point de départ, souvent en quelques mois.
 
 ⚖️ **Nuance.** Ce résultat ne dit pas que rien ne change jamais durablement le bonheur ressenti, ni que les accidents graves ou les gains importants n'ont aucun effet réel sur la vie d'une personne. Il dit que l'intensité subjective du bonheur rapportée s'ajuste plus vite qu'on ne l'imagine spontanément, dans les deux sens, ce qui devrait tempérer aussi bien l'espoir qu'un événement heureux réglera tout que la crainte qu'un coup dur détruira tout pour toujours.
+
+![Trois barres : gagnants de loterie 4,00, témoins 3,82, accidentés paralysés 2,96.](<../../assets/schemas/emotions-19-loterie.svg> "Un écart bien plus faible qu'attendu entre gagnants et accidentés.")
 
 ### 19.4 Ralentir l'adaptation : ce qui augmente durablement le bonheur
 

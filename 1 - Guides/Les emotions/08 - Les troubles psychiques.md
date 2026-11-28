@@ -22,6 +22,8 @@ Il sert à autre chose, de plus modeste et de plus utile : **savoir où passe la
 
 **L'écart avec l'état habituel.** Ce n'est pas une norme extérieure qui compte, c'est le changement par rapport à votre fonctionnement ordinaire. [Ces trois critères — durée, retentissement, écart avec l'état habituel — recoupent les critères diagnostiques employés dans les classifications cliniques](https://pubmed.ncbi.nlm.nih.gov/12813115/) (Kessler et coll., « The epidemiology of major depressive disorder », *JAMA*, 2003 ; vérification du 7 août 2026).
 
+![Trois ensembles, durée, retentissement et écart avec l'état habituel, dont l'intersection relève d'un accompagnement.](<../../assets/schemas/emotions-08-trois-criteres.svg> "Ces critères valent mieux que n'importe quelle liste de symptômes.")
+
 ### 8.2 La dépression, et ses sous-types
 
 Ce n'est pas de la tristesse intense. Le marqueur le plus caractéristique est l'**anhédonie** : la perte de l'intérêt et du plaisir, y compris pour ce qu'on aimait. Beaucoup de personnes déprimées ne se décrivent pas comme tristes mais comme vides, éteintes, ou fatiguées.
@@ -57,6 +59,8 @@ Alternance d'épisodes dépressifs et de phases d'élévation de l'humeur, mais 
 **Le type II** se définit par l'alternance d'épisodes dépressifs et d'épisodes hypomaniaques — une version atténuée de la manie, d'une durée d'au moins quatre jours, sans hospitalisation ni altération majeure du fonctionnement, et où la personne garde généralement conscience que son état est inhabituel. Ce qui rend le type II plus difficile à repérer : l'hypomanie est souvent vécue comme une période de forme, de productivité ou de créativité, jamais comme un problème en soi, alors que les épisodes dépressifs, eux, sont fréquents, prolongés et souvent plus sévères que dans le type I. Le trouble bipolaire de type II est donc fréquemment diagnostiqué à tort comme une dépression récurrente simple, l'hypomanie n'étant jamais mentionnée en consultation parce qu'elle n'a jamais été vécue comme un motif de plainte.
 
 Dans les deux cas, le diagnostic est fréquemment retardé de plusieurs années, parce que ce sont les phases dépressives qui amènent à consulter. Enjeu concret : les antidépresseurs prescrits seuls, sans stabilisateur de l'humeur, peuvent aggraver la situation ou précipiter un virage maniaque ou hypomaniaque en l'absence de repérage du trouble bipolaire sous-jacent. [Le trouble bipolaire de type II se caractérise par une prédominance et une sévérité des épisodes dépressifs supérieures à celles du type I, ce qui retarde fréquemment son diagnostic](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10349025/) (Brancati et coll., « Differential characteristics of bipolar I and II disorders », *International Journal of Bipolar Disorders*, 2023 ; vérification du 14 août 2026). [Le retard diagnostique du trouble bipolaire, souvent repéré seulement lors des phases dépressives, est documenté dans la littérature clinique](https://pubmed.ncbi.nlm.nih.gov/12633125/) (Hirschfeld, « Perceptions and impact of bipolar disorder », *Journal of Clinical Psychiatry*, 2003 ; vérification du 7 août 2026).
+
+![Deux branches : le type I avec manie complète, le type II avec hypomanie.](<../../assets/schemas/emotions-08-bipolaire.svg> "Le type II est souvent diagnostiqué à tort comme une dépression simple.")
 
 ### 8.5 Le trouble de stress post-traumatique
 

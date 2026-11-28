@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "Réseaux sociaux"
 sujet: "commun"
 chapitres: 20
-mots: 30348
+mots: 31827
 verifie_le: 2026-09-17
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/Reseaux sociaux"
@@ -83,6 +83,8 @@ Snapchat, fondé par Evan Spiegel, Bobby Murphy et Reggie Brown, est lancé en 2
 
 TikTok, propriété du groupe chinois ByteDance, est lancé à l'international en 2017 après la fusion avec Musical.ly (l'application elle-même existait sous le nom Douyin en Chine dès 2016). Son apport structurel est le fil "Pour toi" entièrement piloté par un algorithme de recommandation, sans qu'il soit nécessaire de suivre qui que ce soit pour recevoir du contenu : la bascule complète du réseau social organisé autour du graphe social (qui je suis) vers le réseau organisé autour de l'intérêt prédit (ce qui va me retenir).
 
+![Frise de six jalons : SixDegrees en 1997, Facebook en 2004, Twitter en 2006, Instagram en 2010, Snapchat en 2011, TikTok en 2017.](<../assets/schemas/reseaux-01-dates.svg> "Six lancements qui jalonnent le passage du web de lecture au web de participation.")
+
 ### 1.5 Pourquoi cette bascule a tout changé structurellement
 
 Trois conséquences découlent directement du passage lecture → participation, et elles traversent tout le reste de ce guide.
@@ -94,6 +96,8 @@ Ensuite, chaque utilisateur devient à la fois public et scène : on consulte et
 Enfin, le contenu qu'on voit n'est plus choisi par un éditeur mais calculé par un algorithme de recommandation, optimisé sur un objectif précis (le temps passé, le taux de clic), rarement sur le bien-être de la personne qui regarde (développé au chapitre 4).
 
 ⚖️ **Nuance nécessaire.** Cette histoire n'est pas celle d'une dérive linéaire vers le pire : les mêmes plateformes qui posent les problèmes traités dans ce guide ont aussi permis, dans la même période, une baisse du coût d'accès à l'information, à l'organisation collective et au maintien de liens à distance qui aurait été impensable avec le web de lecture. Le reste du guide tient les deux bouts à la fois plutôt que de raconter une seule histoire.
+
+![Schéma en arbre : du passage de la lecture à la participation découlent trois conséquences, l'attention monétisée, chacun à la fois public et scène, un contenu calculé par algorithme.](<../assets/schemas/reseaux-01-consequences.svg> "Le passage de la lecture à la participation a trois conséquences qui traversent tout le guide.")
 
 ### 1.5 bis L'échelle atteinte, en quelques chiffres
 
@@ -121,6 +125,8 @@ L'arbre généalogique de ce chapitre a une limite qu'il faut nommer : contraire
 
 Un casino n'a ni horloge ni fenêtre, ses machines à sous sont réglées pour espacer les petites victoires juste assez pour donner envie de rejouer, et la sortie est toujours plus loin que l'entrée : rien de tout cela n'arrive par accident, chaque détail est le fruit d'un design délibéré, testé et affiné pour retenir le joueur le plus longtemps possible. Les grandes fonctionnalités des réseaux sociaux ont, elles aussi, chacune une date de naissance, un inventeur identifiable et, souvent, un regret exprimé après coup par celui qui l'a conçue.
 
+![Constellation : au centre le design de l'attention, autour le bouton j'aime, le scroll infini, les stories, les notifications push et les streaks.](<../assets/schemas/reseaux-02-mecanismes.svg> "Chaque fonctionnalité a une date, un inventeur et une logique de rétention.")
+
 ### 2.1 Le bouton "j'aime" : une brique sociale devenue métrique
 
 Le bouton "j'aime" de Facebook est déployé sur l'ensemble du site le 9 février 2009, après avoir été prototypé en interne dès 2007 par l'ingénieur Justin Rosenstein et la responsable produit Leah Pearlman, dans l'idée de faire circuler ce qu'ils décrivaient comme de "petites doses de positivité" entre utilisateurs. [Rosenstein a par la suite exprimé un regret explicite sur l'usage qu'en a fait l'écosystème publicitaire, évoquant une économie de l'attention qu'il juge nocive](https://www.timesofisrael.com/years-on-creators-of-facebook-like-button-give-idea-thumbs-down/) (Times of Israel, entretien avec Rosenstein et Pearlman ; vérification du 13 août 2026).
@@ -142,6 +148,8 @@ Le format "story", contenu visible 24 heures puis disparu, est introduit par Sna
 Contrairement au bouton et au scroll, la notification push ne demande aucune action de l'utilisateur pour se déclencher : elle interrompt, en dehors de l'application, sur l'écran verrouillé. Elle transforme une plateforme d'usage volontaire en flux qui vient chercher l'attention plutôt que l'inverse.
 
 La recherche sur l'effet de ces interruptions distingue deux régimes : les notifications constantes et celles regroupées à heures fixes. [Une expérience contrôlée a montré qu'un regroupement des notifications trois fois par jour réduisait le stress et augmentait le sentiment de contrôle sur son téléphone](https://www.sciencedirect.com/science/article/abs/pii/S0747563219302596), par rapport à un flux continu (Fitz, Kushlev et coll., "Batching smartphone notifications can improve well-being", *Computers in Human Behavior*, 2019 ; vérification du 13 août 2026). À l'inverse, [une coupure totale des notifications augmentait l'anxiété et la peur de rater quelque chose](https://www.sciencedirect.com/science/article/abs/pii/S0747563219302596). Ce résultat nuance d'emblée toute lecture binaire du sujet : ni la sollicitation permanente ni la coupure totale ne sont la réponse, un point repris en détail dans la boîte à outils du chapitre 10.
+
+![Schéma en arbre : trois régimes de notifications. Le flux continu sert de référence, le regroupement trois fois par jour réduit le stress, la coupure totale augmente l'anxiété.](<../assets/schemas/reseaux-02-notifications.svg> "Selon une expérience contrôlée, ni la sollicitation permanente ni la coupure totale ne sont la réponse.")
 
 ### 2.5 La captologie : quand la persuasion devient une discipline d'ingénierie
 
@@ -182,6 +190,8 @@ Une confusion répandue veut que la dopamine soit "l'hormone du plaisir". Ce que
 
 Un like, un commentaire, une notification obéissent exactement à ce schéma de la ligne tendue au bord de l'eau : on ne sait jamais, en ouvrant l'application, si quelque chose d'intéressant nous attend. [L'imagerie cérébrale montre que le défilement et les notifications activent le noyau accumbens et l'aire tegmentale ventrale, le même circuit de récompense sollicité par la nourriture ou les substances addictives, avec une intensité d'activation corrélée au plaisir subjectif ressenti](https://pmc.ncbi.nlm.nih.gov/articles/PMC12108933/) (revue narrative sur les mécanismes de renforcement émotionnel et l'usage addictif des réseaux sociaux ; vérification du 13 août 2026). Ce n'est donc pas le contenu qui accroche le plus fortement, c'est l'incertitude de ce qu'on va trouver. Le chapitre 16 détaille pourquoi ce même mécanisme s'exerce avec une force particulière chez l'adolescent, dont le cerveau n'a pas encore fini de se construire.
 
+![Cycle en quatre étapes : ouvrir l'application, récompense incertaine, anticipation par le circuit de récompense, comportement difficile à arrêter.](<../assets/schemas/reseaux-03-incertitude.svg> "Ce n'est pas le contenu qui accroche le plus, c'est l'incertitude de ce qu'on va trouver.")
+
 ### 3.2 L'économie de l'attention : une ressource rare depuis 1971, bien avant les smartphones (voir la notion [Économie de l'attention](<../2 - Notions/Économie de l'attention.md>))
 
 Le concept d'économie de l'attention n'est pas né avec les réseaux sociaux. Il est formulé dès 1971 par l'économiste et psychologue Herbert Simon, prix Nobel d'économie, dans une conférence sur la conception des organisations à l'ère de l'information : [ce que l'information consomme est évident, elle consomme l'attention de ceux qui la reçoivent ; une richesse d'information crée donc une pauvreté d'attention](https://www.brainyquote.com/quotes/herbert_a_simon_181919) (Simon, "Designing Organizations for an Information-Rich World", 1971 ; vérification du 13 août 2026).
@@ -197,6 +207,8 @@ Le point de nuance essentiel de cette étude est souvent ignoré : la FOMO n'est
 ### 3.4 Le sommeil : lumière bleue et procrastination du coucher, deux mécanismes distincts
 
 Deux effets se superposent et sont souvent confondus. Le premier est physiologique : l'exposition à la lumière bleue des écrans en soirée retarde la sécrétion de mélatonine et décale l'horloge biologique, rendant l'endormissement plus difficile. Le second est comportemental et probablement plus déterminant : la procrastination du coucher, c'est-à-dire le fait de repousser volontairement l'heure de dormir malgré la connaissance des conséquences. [Une étude a montré qu'une augmentation de dix minutes de l'usage des réseaux sociaux avant le coucher était associée à une réduction significative de sept minutes de la durée de sommeil, et que la fréquence de consultation et l'investissement émotionnel prédisaient mieux les troubles du sommeil que le temps d'écran total](https://journals.sagepub.com/doi/10.1177/14771535221074725) (Huiberts, Opperhuizen, Schlangen, "Pre-bedtime activities and light-emitting screen use in university students", *Journal of Ergonomics*, 2022 ; vérification du 13 août 2026). Une FOMO plus élevée est également associée à une consultation nocturne plus fréquente, ce qui relie directement ce chapitre au précédent.
+
+![Diagramme de Venn : la lumière bleue, mécanisme physiologique, et la procrastination du coucher, mécanisme comportemental, se recoupent dans la perte de sommeil.](<../assets/schemas/reseaux-03-sommeil.svg> "Lumière bleue et procrastination du coucher se superposent, et la seconde est probablement la plus déterminante.")
 
 ### 3.5 Dépendance comportementale : un terme à manier avec précaution
 
@@ -238,11 +250,15 @@ Un miroir de fête foraine ne ment jamais ouvertement : il renvoie bien une imag
 
 Un algorithme de recommandation n'essaie pas de montrer "le meilleur contenu" au sens absolu : il essaie de prédire ce qui maximisera un signal mesurable, le plus souvent le temps passé, le taux de clic ou le taux d'interaction. Ce choix d'objectif, purement technique en apparence, a une conséquence directe : un contenu qui suscite de l'indignation ou de l'inquiétude génère généralement plus d'interactions qu'un contenu neutre, donc l'algorithme apprend, sans intention explicite de nuire, à en montrer davantage. Ce n'est pas un biais idéologique du système, c'est la conséquence mécanique de l'objectif qu'on lui a fixé.
 
+![Chaîne en quatre étapes : un objectif mesurable, un contenu qui indigne ou inquiète, un algorithme qui apprend, davantage de ce contenu montré.](<../assets/schemas/reseaux-04-objectif.svg> "Montrer davantage de contenus indignants est la conséquence mécanique de l'objectif fixé, pas un biais idéologique.")
+
 ### 4.2 Bulle de filtre et chambre d'écho : deux mécanismes distincts (voir la notion [Enfermement algorithmique](<../2 - Notions/Enfermement algorithmique.md>))
 
 Le terme de "bulle de filtre" est popularisé en 2011 par l'essayiste Eli Pariser, pour décrire le fait que les moteurs de recherche et les réseaux sociaux, en personnalisant les résultats selon les préférences déjà détectées, exposent chacun à une réalité informationnelle différente et de plus en plus étroite. [Pariser montre que deux personnes cherchant le même mot peuvent recevoir des résultats radicalement différents selon leur historique, sans en avoir conscience](https://en.wikipedia.org/wiki/Eli_Pariser) (Pariser, *The Filter Bubble: What the Internet Is Hiding from You*, Penguin, 2011 ; vérification du 13 août 2026).
 
 La chambre d'écho est un phénomène voisin mais distinct : elle décrit l'environnement social, pas seulement algorithmique, dans lequel une personne n'est exposée qu'à des opinions qui confirment les siennes, renforcées par la validation répétée de son entourage. La bulle de filtre est produite par un algorithme ; la chambre d'écho est produite par les choix humains de qui l'on suit et avec qui l'on échange, l'algorithme amplifiant ensuite cette sélection déjà partiale.
+
+![Diagramme de Venn : la bulle de filtre est produite par l'algorithme, la chambre d'écho par les choix sociaux ; l'algorithme amplifie la sélection déjà partiale.](<../assets/schemas/reseaux-04-bulle-echo.svg> "Deux mécanismes voisins mais distincts : l'un vient de l'algorithme, l'autre de nos choix humains.")
 
 ### 4.3 Le biais de confirmation, mécanisme humain que l'algorithme exploite plutôt qu'il n'invente
 
@@ -292,6 +308,8 @@ Le miroir de ce chapitre a une limite qu'il faut nommer : contrairement à un vr
 
 Un acteur de théâtre ne joue jamais sa vie entière sur scène : il y a le rôle, éclairé, répété, maîtrisé, et il y a les coulisses, où il transpire, se trompe, attend son tour dans le noir. Ce guide reprend cette image de scène et de coulisses, empruntée à la sociologie, pour comprendre ce que le feed fait à l'image de soi : ce n'est pas qu'on joue un rôle, tout le monde l'a toujours fait, c'est que la scène est devenue permanente et documentée, quand les coulisses, elles, restent invisibles.
 
+![Frise de cinq jalons : Festinger 1954, Goffman 1959, Fredrickson et Roberts 1997, Sherman et coll. 2016, Snapchat dysmorphia en 2018.](<../assets/schemas/reseaux-05-reperes.svg> "De la comparaison sociale aux filtres, cinq travaux et notions qui éclairent le chapitre.")
+
 ### 5.1 La comparaison sociale ascendante, un mécanisme ancien à une échelle nouvelle (voir la notion [Comparaison sociale ascendante](<../2 - Notions/Comparaison sociale ascendante.md>))
 
 La théorie de la comparaison sociale, formulée en 1954 par le psychologue Leon Festinger, part d'une observation simple : en l'absence de repère objectif pour évaluer ses propres capacités ou opinions, on se compare aux autres. [Festinger distingue la comparaison vers le bas, qui rassure, de la comparaison vers le haut, qui peut motiver ou, selon le degré perçu d'atteignabilité de l'écart, déprimer](https://thedecisionlab.com/reference-guide/psychology/social-comparison-theory) (Festinger, "A Theory of Social Comparison Processes", *Human Relations*, 1954 ; vérification du 13 août 2026).
@@ -303,6 +321,8 @@ Ce que les réseaux sociaux changent n'est pas le mécanisme mais son échelle e
 Ce qu'on publie n'est jamais un échantillon aléatoire de sa vie, c'est une sélection : le meilleur moment, le meilleur angle, la meilleure lumière. Le problème n'est pas la sélection elle-même, universelle et ancienne dans les interactions sociales (l'analyse du sociologue Erving Goffman sur la mise en scène de soi dans la vie quotidienne le documente dès 1959, bien avant l'existence d'internet). [Goffman décrit les interactions sociales à travers une métaphore théâtrale, où chacun gère consciemment l'impression qu'il donne selon la scène sur laquelle il se trouve, réservant une partie non montrée de lui-même en coulisses](https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life) (Goffman, *The Presentation of Self in Everyday Life*, 1959 ; vérification du 13 août 2026).
 
 Ce que les réseaux sociaux changent structurellement, c'est le rapport entre la scène et les coulisses : le temps passé en coulisses (le brouillon, l'échec, l'ennui ordinaire) diminue proportionnellement au temps passé sur scène, parce que la scène devient permanente et documentée, alors que l'espace privé, lui, ne l'est pas. Le résultat est qu'on compare systématiquement ses propres coulisses à la scène des autres, une asymétrie de comparaison presque garantie de tourner en sa défaveur.
+
+![Schéma en arbre : l'image en ligne se partage entre la scène, permanente et documentée, et les coulisses, jamais montrées.](<../assets/schemas/reseaux-05-scene-coulisses.svg> "On compare ses propres coulisses à la scène des autres, une asymétrie presque toujours défavorable.")
 
 ### 5.3 Théorie de l'objectification et dysmorphie liée aux filtres
 
@@ -347,6 +367,8 @@ La scène et les coulisses de ce chapitre ont une limite qu'il faut nommer : con
 
 Un dîner à deux prévu depuis longtemps peut être totalement gâché par un invité surprise qui s'installe sans y être convié, capte l'attention, interrompt les silences, et repart sans jamais s'excuser. Le téléphone, posé sur la table entre deux personnes en couple, joue exactement ce rôle d'invité fantôme : personne ne l'a formellement invité à la conversation, et pourtant il finit par y prendre toute la place.
 
+![Constellation : autour du téléphone, invité fantôme, six effets : phubbing, consumérisation, empathie en recul, relations parasociales, anxiété d'évaluation, évitement de la friction.](<../assets/schemas/reseaux-06-effets.svg> "Six mécanismes par lesquels le téléphone s'invite dans le couple et les liens réels.")
+
 ### 6.1 Le phubbing : quand le téléphone devient un tiers dans la conversation
 
 Le mot phubbing, contraction de "phone" et "snubbing" (snober), désigne le fait de se laisser distraire par son téléphone pendant une interaction en face à face avec quelqu'un. Ce n'est pas qu'une gêne ponctuelle : [une étude menée auprès de 145 adultes en couple montre que le phubbing perçu par le partenaire réduit la satisfaction conjugale, en partie parce qu'il génère des conflits directement liés à l'usage du téléphone, et que cette baisse de satisfaction est elle-même associée à davantage de dépression et une moindre satisfaction de vie chez le partenaire qui la subit](https://kellercenter.hankamer.baylor.edu/news/story/2017/partner-phubbing-how-cell-phones-impact-romantic-partnerships) (Roberts, J. A. & David, M. E., "My Life Has Become a Major Distraction From My Cell Phone", *Computers in Human Behavior*, 2016 ; vérification du 13 août 2026).
@@ -354,6 +376,8 @@ Le mot phubbing, contraction de "phone" et "snubbing" (snober), désigne le fait
 Ce qui rend le phubbing particulièrement corrosif n'est pas seulement le temps qu'il prend, c'est le message implicite qu'il envoie : la personne en face comprend, sans qu'on ait besoin de le dire, qu'un contenu inconnu sur un écran l'emporte à cet instant sur la conversation en cours. C'est un message répété, souvent inconscient chez celui qui l'émet.
 
 💑 **Dans le couple.** L'invité fantôme ne s'installe presque jamais d'un coup : il grignote d'abord les silences (le moment où on attendait autrefois que l'autre parle), puis les repas, puis le lit. Un couple qui n'a jamais nommé explicitement sa place autour de la table finit par négocier son existence en silence, chacun l'acceptant un peu plus que l'autre ne le voudrait, sans jamais avoir posé la question à voix haute.
+
+![Chaîne en quatre étapes : phubbing perçu, conflits liés au téléphone, satisfaction conjugale en baisse, dépression en hausse et satisfaction de vie en baisse.](<../assets/schemas/reseaux-06-phubbing.svg> "Le phubbing perçu réduit la satisfaction conjugale, en partie par les conflits qu'il génère.")
 
 ### 6.2 La consumérisation des relations : choisir un partenaire comme un produit
 
@@ -426,6 +450,8 @@ Le ghosting doit sa prévalence à une facilité structurelle propre aux canaux 
 
 🗣️ **Témoignage réel.** [Umber Bhatti, 29 ans, fréquentait quelqu'un depuis environ huit mois pendant la pandémie et prévoyait de le présenter à ses amis lors de son anniversaire ; il n'est jamais venu, et n'a plus jamais répondu](https://www.npr.org/2025/02/14/nx-s1-5277169/listeners-share-their-experiences-with-ghosting) (Umber Bhatti, témoignage publié sur NPR ; vérification du 25 septembre 2026). Elle raconte s'être appuyée sur ses amis et sa communauté pour traverser cette période, et précise que si elle a avancé depuis, l'épisode est resté marquant.
 
+![Deux barres : 72 % des participants déclarent avoir déjà été ghostés, 64,5 % avoir déjà ghosté un partenaire.](<../assets/schemas/reseaux-07-ghosting.svg> "Dans une étude de 333 adultes américains, le ghosting est vécu des deux côtés.")
+
 ### 7.3 Le breadcrumbing : entretenir sans jamais engager
 
 Le breadcrumbing (littéralement "semer des miettes de pain") désigne l'envoi de signaux ambigus, flatteurs ou flirteurs, à intervalles espacés, sans intention réelle de faire avancer la relation, dans le seul but de maintenir l'intérêt de l'autre personne. [La recherche le définit comme un ensemble de messages suggestifs mais non engageants envoyés à un partenaire potentiel pour l'attirer, sans réel projet de développer la relation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7037474/) (Koessler et coll., 2019, même étude ; vérification du 13 août 2026).
@@ -445,6 +471,8 @@ Les deux comportements s'appuient sur la même infrastructure que le FOBO du 7.1
 Le love bombing désigne une stratégie relationnelle qui consiste à submerger une personne, très tôt dans la relation, d'attention, d'affection et de déclarations disproportionnées, dans le but d'accélérer artificiellement l'attachement et la confiance. [Ce comportement est fréquemment associé aux profils narcissiques dans la littérature clinique, où il fonctionne comme la première phase d'un cycle en trois temps, idéalisation puis dévaluation puis rejet, mais peut aussi survenir de façon moins délibérée chez une personne simplement en manque de repères relationnels](https://www.choosingtherapy.com/love-bombing/) (Choosing Therapy, synthèse clinique sur le love bombing ; vérification du 13 août 2026).
 
 Le signal d'alerte le plus fiable n'est pas l'intensité en elle-même, mais sa vitesse rapportée à la durée réelle de la relation : des déclarations d'amour, des projets d'avenir ou des cadeaux disproportionnés dans les premiers jours ou premières semaines, avant qu'aucune connaissance réelle et réciproque de l'autre n'ait eu le temps de se construire. Voir la notion [Renforcement intermittent](<../2 - Notions/Renforcement intermittent.md>) : l'intensité ressentie comme irrésistible n'est pas nécessairement un signe de compatibilité, elle peut être le produit mécanique d'un schéma d'attachement anxieux activé par une alternance d'excès et de retrait.
+
+![Cycle en trois étapes : idéalisation, dévaluation, rejet.](<../assets/schemas/reseaux-07-love-bombing.svg> "Le love bombing est décrit comme la première phase d'un cycle en trois temps.")
 
 ### 7.6 Un dénominateur commun : la friction retirée, des deux côtés
 
@@ -481,11 +509,15 @@ Le rayon sans fin de ce chapitre a une limite qu'il faut nommer : contrairement 
 
 Un filet de sécurité de cirque n'attrape jamais tout : il est tendu pour rattraper la chute la plus probable, pas pour couvrir chaque centimètre carré en dessous de l'artiste. La modération de contenu et le cadre légal qui l'encadre fonctionnent sur ce même principe de filet troué : chaque maille supplémentaire (modération automatisée, loi nationale, règlement européen) réduit la surface non couverte, sans jamais l'annuler complètement.
 
+![Cinq niveaux superposés : modération des plateformes, RGPD, Digital Services Act, droit pénal français, majorité numérique à 15 ans.](<../assets/schemas/reseaux-08-mailles.svg> "Chaque maille réduit la surface non couverte sans jamais l'annuler.")
+
 ### 8.1 Ampleur du cyberharcèlement, avec des chiffres qui bougent vite
 
 Le cyberharcèlement désigne un harcèlement répété exercé via des outils numériques, réseaux sociaux, messageries ou jeux en ligne. [Une enquête menée en 2024 par l'association e-Enfance et la Caisse d'Épargne rapporte que 23 % des enfants et adolescents de 6 à 18 ans déclaraient avoir été confrontés au cyberharcèlement au moins une fois, contre 18 % en 2023, avec une hausse observée à tous les niveaux scolaires, primaire, collège et lycée](https://e-enfance.org/en/press-release-study-by-caisse-depargne-association-e-enfance-on-cyberbullying-among-young-people/) (e-Enfance & Caisse d'Épargne, enquête annuelle sur le cyberharcèlement des jeunes, 2024 ; vérification du 13 août 2026). Ces chiffres évoluent d'une année sur l'autre et doivent être lus comme une tendance plutôt qu'une valeur fixe : la comparaison utile est la trajectoire, pas le chiffre isolé.
 
 Un élément documenté mérite d'être cité tel quel : parmi les jeunes victimes en 2023, 61 % rapportaient avoir été harcelés à cause de leur apparence, ce qui relie directement ce chapitre au chapitre 5 sur la comparaison sociale et les standards visuels.
+
+![Deux barres : 18 % des 6 à 18 ans confrontés au cyberharcèlement en 2023, 23 % en 2024.](<../assets/schemas/reseaux-08-tendance.svg> "La part de jeunes confrontés au cyberharcèlement a augmenté d'une année sur l'autre.")
 
 ### 8.2 Ce que le cyberharcèlement a de spécifique par rapport au harcèlement traditionnel
 
@@ -556,6 +588,8 @@ Un smartphone à portée de main supprime presque totalement les occasions d'enn
 
 Le mécanisme documenté au chapitre 3, un système de récompense entraîné à répondre à une stimulation variable et fréquente, a une conséquence directe sur le rapport à l'ennui : plus l'exposition à une stimulation immédiate est fréquente, plus le seuil de tolérance à l'absence de stimulation semble s'abaisser, rendant les moments creux progressivement plus inconfortables à supporter sans recours au téléphone. Ce mécanisme reste documenté de façon plus qualitative que quantitative dans la littérature actuelle : la prudence s'impose sur l'ampleur exacte de l'effet, même si le sens général (habituation à la stimulation, baisse de tolérance à son absence) est cohérent avec ce qui est établi sur le conditionnement.
 
+![Cycle en quatre étapes : stimulation fréquente, seuil de tolérance abaissé, moments creux inconfortables, recours au téléphone.](<../assets/schemas/reseaux-09-ennui.svg> "Plus la stimulation est fréquente, moins on supporte son absence.")
+
 ### 9.3 L'épuisement identitaire : gérer une image en continu plutôt qu'occasionnellement
 
 Le concept d'"effondrement de contexte" (context collapse), proposé par les chercheuses Alice Marwick et danah boyd, décrit une situation propre aux réseaux sociaux : une même publication est vue simultanément par des publics qui, dans la vie hors ligne, resteraient séparés (famille, collègues, amis, connaissances lointaines), obligeant à une forme de communication qui doit convenir à tous à la fois plutôt qu'être ajustée à chaque interlocuteur. [Les auteures montrent que les utilisateurs de Twitter développent des stratégies complexes pour gérer un public imaginé, hétérogène et invisible, ce qui alourdit considérablement le travail cognitif de présentation de soi par rapport à une conversation en face à face](https://journals.sagepub.com/doi/10.1177/1461444810365313) (Marwick, A. E. & boyd, d., "I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience", *New Media & Society*, 2011 ; vérification du 13 août 2026).
@@ -569,6 +603,8 @@ Partager, signer une pétition en ligne ou changer sa photo de profil pour soute
 Ce résultat évite deux pièges symétriques : décréter que tout activisme numérique est vain, ou au contraire qu'il équivaut systématiquement à un engagement réel. Le partage public d'un soutien peut être un premier pas vers un engagement plus profond, ou au contraire s'y substituer en donnant l'impression, à celui qui l'a fait, d'avoir déjà "fait sa part".
 
 Le cas des soulèvements du "printemps arabe" en 2011 illustre cette même tension à l'échelle d'une mobilisation réelle plutôt que d'un simple geste symbolique. [Les analyses de cette période convergent sur un rôle de catalyseur plutôt que de cause déterminante : les réseaux sociaux ont facilité la coordination d'un noyau de militants, accéléré la circulation de l'information et rendu plus coûteuses les tentatives de blocage par les pouvoirs en place, sans pour autant se substituer aux dynamiques politiques et sociales réelles qui restaient le moteur principal des mobilisations](https://en.wikipedia.org/wiki/Social_media%27s_role_in_the_Arab_Spring) (synthèse académique sur le rôle des réseaux sociaux dans le printemps arabe ; vérification du 13 août 2026). Ce cas montre qu'un outil numérique peut amplifier un engagement réel préexistant sans en être l'origine, l'exact inverse du slacktivisme, qui simule un engagement sans rien amplifier derrière lui.
+
+![Schéma en arbre : un premier acte de soutien visible réduit l'engagement ultérieur, un acte discret n'a pas cet effet.](<../assets/schemas/reseaux-09-slacktivisme.svg> "Ce qui compte n'est pas le geste, mais qu'il soit observable ou non.")
 
 ### 9.4 bis Ce que la même gestion d'image permet aussi : l'expérimentation identitaire
 
@@ -602,11 +638,15 @@ Le tiroir de ce chapitre a une limite qu'il faut nommer : contrairement à un vr
 
 Un bricoleur qui ouvre une vraie boîte à outils ne sort jamais la scie pour visser, ni le marteau pour couper : chaque outil répond à un problème précis, et prendre le mauvais aggrave souvent la situation plutôt que de la résoudre. Les dix leviers de ce chapitre fonctionnent sur ce même principe d'outil dédié : chacun répond au mécanisme précis décrit dans un chapitre antérieur de ce guide, pas à "les réseaux sociaux" en général.
 
+![Constellation : au centre reprendre la main, autour six outils : limites pour le scroll infini, désabonnement pour l'algorithme, délai pour le love bombing, plages d'ennui, regroupement des notifications, hygiène de sommeil.](<../assets/schemas/reseaux-10-outils.svg> "Chaque levier répond à un mécanisme précis décrit dans un chapitre antérieur.")
+
 ### 10.1 Pourquoi ce chapitre ne propose pas de tout supprimer
 
 Ce guide a documenté, chapitre après chapitre, des mécanismes réels et des effets mesurés. Il serait pourtant malhonnête d'en conclure qu'il faudrait supprimer tous ses comptes. [Une revue systématique portant sur 26 études et plus de 8 000 participants montre que les interventions de "détox numérique" réduisent significativement les symptômes dépressifs chez les personnes déjà en difficulté, mais n'ont pas d'effet significatif démontré sur le bien-être général, la satisfaction de vie ou le niveau de stress pour l'ensemble des utilisateurs](https://pubmed.ncbi.nlm.nih.gov/39280291/) (revue systématique et méta-analyse sur la détox numérique et la santé mentale, *Cyberpsychology, Behavior, and Social Networking*, 2024 ; vérification du 13 août 2026). Une suppression radicale n'est donc pas la réponse universelle que l'intuition suggère : elle aide surtout les profils déjà vulnérables, et son effet reste modeste pour la majorité.
 
 Le principe qui guide ce chapitre est le même que celui rappelé au chapitre 3 sur les notifications : ni l'usage compulsif ni le retrait total ne sont la cible, c'est un usage choisi, conscient de ses propres schémas, qui l'est. Cette boîte à outils reste centrée sur les réglages individuels ; le chapitre 20 complète cette approche avec ce que la recherche valide sur les programmes d'éducation aux médias formels, à l'échelle d'une classe ou d'une famille plutôt que d'une seule personne.
+
+![Schéma en arbre : la détox numérique réduit les symptômes dépressifs chez les personnes en difficulté, sans effet significatif démontré sur l'ensemble des utilisateurs.](<../assets/schemas/reseaux-10-detox.svg> "Une suppression radicale aide surtout les profils déjà vulnérables.")
 
 ### 10.2 Casser le scroll infini par des réglages, pas par la seule volonté
 
@@ -676,6 +716,8 @@ Ce mécanisme explique directement pourquoi les fonctionnalités les plus critiq
 
 **Analogie utile.** Une plateforme sociale gratuite fonctionne comme une chaîne de télévision qui ne ferait jamais payer l'antenne : ce n'est pas de la générosité, c'est que le vrai produit vendu n'est jamais le contenu regardé par l'utilisateur, mais l'utilisateur lui-même, regardé par l'annonceur.
 
+![Chaîne en trois étapes : capter l'attention, collecter les données comportementales, vendre l'accès à cette attention par la publicité ciblée.](<../assets/schemas/reseaux-11-trois-temps.svg> "Le modèle économique de l'attention suit un échange en trois temps.")
+
 ### 11.2 Quatre sources de revenus, pas une seule
 
 [Les plateformes sociales génèrent des revenus par quatre canaux principaux : la publicité, qui domine largement le modèle ; les abonnements premium ; le commerce, via des frais de transaction sur les achats effectués in-app ; et la licence de données, la vente d'informations agrégées à des tiers](https://superlore.ai/blog/the-economics-of-social-media) (analyse de l'économie des réseaux sociaux ; vérification du 16 septembre 2026). [Chaque défilement, chaque "j'aime", chaque partage génère une donnée comportementale qui améliore le ciblage publicitaire ; les plateformes offrent des services présentés comme "gratuits" tout en générant des profits en vendant l'attention de leurs utilisateurs à des annonceurs, qui paient une prime pour accéder aux audiences les plus susceptibles de s'engager](https://superlore.ai/blog/the-economics-of-social-media) (vérification du 16 septembre 2026).
@@ -683,6 +725,8 @@ Ce mécanisme explique directement pourquoi les fonctionnalités les plus critiq
 Le quatrième canal, la licence de données, reste le moins visible des quatre pour l'utilisateur ordinaire, précisément parce qu'il ne se manifeste jamais par une publicité qu'on voit défiler : il consiste à revendre, sous forme agrégée et théoriquement anonymisée, des informations comportementales à des tiers (instituts d'étude de marché, courtiers en données, parfois d'autres entreprises technologiques), sans qu'aucune interface visible du côté de l'utilisateur ne rende ce flux perceptible.
 
 **💑 Dans le couple.** Ce modèle économique explique un phénomène concret vécu par beaucoup de couples : l'impression qu'une conversation orale récente sur un produit ou un voyage se retrouve immédiatement en publicité ciblée sur les deux téléphones. Ce n'est pas nécessairement une écoute active du micro (un mythe largement démenti techniquement), mais le résultat d'un croisement de données comportementales (recherches, localisation, cercle social commun) suffisamment précis pour donner cette impression, ce qui alimente une méfiance parfois disproportionnée mais pas totalement infondée sur ce qui est réellement collecté.
+
+![Schéma en arbre : les plateformes tirent leurs revenus de la publicité, des abonnements premium, du commerce et de la licence de données.](<../assets/schemas/reseaux-11-revenus.svg> "La publicité domine largement ; la licence de données est la moins visible pour l'utilisateur.")
 
 ### 11.3 Ce que ce modèle change dans la conception même du produit
 
@@ -733,6 +777,8 @@ Derrière chaque vidéo, chaque publication qui semble spontanée, se trouve sou
 
 **Analogie utile.** Travailler comme créateur de contenu revient à être rémunéré par un employeur qui change silencieusement les règles d'évaluation chaque mois, sans jamais les communiquer explicitement, et qui peut, du jour au lendemain, cesser complètement de promouvoir le travail fourni sans qu'aucune explication ne soit donnée.
 
+![Trois niveaux superposés : les marchés, les industries, les fonctionnalités et algorithmes des plateformes.](<../assets/schemas/reseaux-12-niveaux.svg> "Le créateur de contenu cumule trois niveaux d'incertitude, là où un salarié en subit en général un seul.")
+
 ### 12.2 La dépendance à une seule plateforme, un risque structurel documenté
 
 [La fermeture de plateformes comme Vine illustre concrètement les risques de la dépendance à un seul canal de diffusion social](https://journals.sagepub.com/doi/full/10.1177/2057047320959855) (vérification du 16 septembre 2026) : des créateurs ayant bâti une audience, parfois un revenu principal, entièrement sur cette application ont perdu cette base du jour au lendemain à sa fermeture, sans recours ni compensation. Vine comptait, au moment de sa fermeture en 2017, plusieurs dizaines de millions d'utilisateurs actifs et avait fait émerger des créateurs suivis par des millions de personnes : une audience de cette taille ne se reconstruit jamais à l'identique ailleurs, chaque plateforme ayant son propre algorithme, son propre format et son propre public, qui ne se transposent pas automatiquement d'un service à l'autre.
@@ -740,6 +786,8 @@ Derrière chaque vidéo, chaque publication qui semble spontanée, se trouve sou
 Ce risque n'est pas propre à Vine ni au passé : toute plateforme, aussi dominante paraisse-t-elle aujourd'hui, peut changer radicalement ses règles de monétisation, réduire la portée organique d'un type de contenu, ou fermer purement et simplement, comme l'histoire du secteur l'a déjà montré à plusieurs reprises en moins de deux décennies d'existence des réseaux sociaux.
 
 👁️ **Vu de l'autre côté.** Le public qui suit un créateur perçoit rarement la fragilité économique réelle derrière un contenu qui semble spontané et léger. Ce que beaucoup de créateurs ne disent jamais à voix haute à leur audience : la moindre baisse de visibilité algorithmique, invisible pour le spectateur, peut représenter une perte de revenu directe et significative, ce qui explique en partie une pression ressentie à publier plus souvent, plus vite, quitte à sacrifier la qualité ou le repos, une pression que le public interprète parfois, à tort, comme un simple choix éditorial libre.
+
+![Chaîne en quatre étapes : baisse de visibilité algorithmique, perte de revenu, pression à publier plus, qualité et repos sacrifiés.](<../assets/schemas/reseaux-12-visibilite.svg> "Une baisse invisible pour le public peut peser directement sur le revenu du créateur.")
 
 ### 12.3 Le retrait de plateforme (deplatforming), un risque financier et émotionnel documenté
 
@@ -792,6 +840,8 @@ Une application de divertissement grand public est devenue, en quelques années,
 
 **Analogie utile.** Le dossier TikTok fonctionne comme un test grandeur nature d'un principe plus large : une application qui connaît les habitudes, les opinions et les vulnérabilités psychologiques de centaines de millions de personnes constitue un levier d'influence comparable, en théorie, à un média d'État traditionnel, mais à une échelle et une précision inédites.
 
+![Frise de trois jalons : avril 2024, loi du Congrès ; 21 janvier 2025, décision de la Cour suprême ; 22 janvier 2026, coentreprise américaine close.](<../assets/schemas/reseaux-13-tiktok.svg> "De la loi à la cession négociée, trois jalons du dossier TikTok.")
+
 ### 13.2 Un précédent qui dépasse le seul cas chinois
 
 [Cette interdiction est devenue un modèle que les États-Unis appliquent désormais à d'autres entreprises technologiques d'origine chinoise, comme DeepSeek](https://www.ohio.edu/news/2025/01/banning-tiktok-turning-point-u-s-data-security-or-threat-free-speech) (vérification du 16 septembre 2026). [L'Union européenne et les États-Unis ont tous deux exprimé des inquiétudes sur les risques potentiels de TikTok, en mobilisant des discours régulatoires distincts autour de la notion de souveraineté numérique pour justifier d'encadrer cette plateforme d'origine chinoise](https://www.cogitatiopress.com/politicsandgovernance/article/view/10461) (analyse comparée de la souveraineté numérique dans l'encadrement de TikTok en UE et aux États-Unis ; vérification du 16 septembre 2026).
@@ -803,6 +853,8 @@ Une application de divertissement grand public est devenue, en quelques années,
 Le feuilleton juridique ouvert par la décision de la Cour suprême en janvier 2025 s'est conclu par une cession négociée plutôt que par une interdiction pure et simple. [TikTok a conclu un accord de cession de ses activités américaines à un consortium mené par Oracle, associé à Silver Lake et au fonds souverain émirati MGX, qui contrôlent ensemble 45 % de la nouvelle entité américaine, ByteDance conservant 19,9 % de sa participation](https://www.npr.org/2025/12/18/nx-s1-5648844/tiktok-deal-oracle-trump) (NPR, accord de cession des opérations américaines de TikTok à un consortium mené par Oracle ; vérification du 25 septembre 2026). [La coentreprise, officiellement close le 22 janvier 2026, est désormais gouvernée par un conseil d'administration à majorité américaine de sept membres, Oracle étant chargé d'auditer et de valider le respect des conditions de sécurité nationale convenues](https://www.npr.org/2025/12/18/nx-s1-5648844/tiktok-deal-oracle-trump).
 
 Cette issue négociée illustre un point déjà annoncé au 13.4 : le dossier ne s'est jamais réduit à un simple face-à-face sécuritaire entre deux États. Il s'est résolu par une restructuration capitalistique, avec des investisseurs privés et souverains tiers, ce qui confirme que les logiques économiques et sécuritaires restent, dans les faits, inextricables l'une de l'autre.
+
+![Deux barres : le consortium Oracle, Silver Lake et MGX détient 45 %, ByteDance conserve 19,9 %.](<../assets/schemas/reseaux-13-capital.svg> "La cession s'est faite par une restructuration capitalistique avec des investisseurs privés et souverains.")
 
 ### 13.3 Ce que révèle ce dossier sur le pouvoir réel des plateformes
 
@@ -846,6 +898,8 @@ Les chapitres 8.4 et 8.5 ont déjà détaillé le RGPD et le Digital Services Ac
 
 ⚖️ **Nuance nécessaire.** [Le DSA s'applique aux services intermédiaires proposés à des utilisateurs situés dans l'UE, indépendamment du pays où le fournisseur est basé, ce qui lui permet en théorie de s'appliquer autant aux entreprises américaines que chinoises, même si la question reste ouverte de savoir si les plateformes chinoises comme WeChat recevront le même niveau de contrôle que les géants américains](https://algorithmwatch.org/en/dsa-explained/) (vérification du 16 septembre 2026).
 
+![Cercles emboîtés : les services intermédiaires dans l'UE, puis les plateformes comme Facebook, YouTube, TikTok et X, puis les très grandes plateformes de plus de 45 millions d'utilisateurs.](<../assets/schemas/reseaux-14-dsa.svg> "Le DSA s'applique quel que soit le pays du fournisseur, avec des règles renforcées pour les plus grandes plateformes.")
+
 ### 14.2 Les États-Unis : une régulation fragmentée, plus réactive que préventive
 
 Contrairement à l'approche systémique européenne, les États-Unis n'ont pas d'équivalent fédéral unique au DSA : la régulation s'y construit davantage par des lois ciblées (comme celle qui a conduit à la décision sur TikTok détaillée au chapitre 13.1), par des procédures judiciaires et par une pression politique ponctuelle plutôt que par un cadre préventif unifié couvrant l'ensemble des plateformes et des risques.
@@ -861,6 +915,8 @@ Le modèle chinois diffère radicalement des deux précédents : plutôt qu'une 
 ### 14.3 bis Le texte qui formalise ce contrôle : la loi de cybersécurité chinoise
 
 Ce contrôle direct n'est pas seulement une pratique administrative informelle : il s'appuie sur un texte de loi précis. [La loi de cybersécurité chinoise, entrée en vigueur en 2017, formalise l'autorité de l'Administration du cyberespace de Chine (CAC), qui dispose d'un large pouvoir réglementaire pour enquêter, censurer et sanctionner les fournisseurs de services opérant sur le territoire](https://law.yale.edu/mfia/case-disclosed/chinas-cybersecurity-administration-cracks-down-free-speech) (Yale Law School, sur l'administration chinoise de la cybersécurité ; vérification du 25 septembre 2026). [Ce texte combine dans un même cadre légal la cybersécurité, l'économie numérique et le contenu médiatique, une intégration qu'aucun autre grand pays n'a tentée à ce degré](https://www.chathamhouse.org/2021/03/restrictions-online-freedom-expression-china/chinas-domestic-restrictions-online-freedom) (Chatham House, sur les restrictions à la liberté d'expression en ligne en Chine ; vérification du 25 septembre 2026). Les entreprises qui n'appliquent pas strictement ces règles de censure s'exposent à des sanctions graduées, suspension, amende, inscription sur liste noire, voire poursuite pénale des responsables concernés.
+
+![Schéma en arbre : l'Europe régule de façon systémique et préventive, les États-Unis de façon fragmentée et réactive, la Chine par un contrôle étatique direct.](<../assets/schemas/reseaux-14-trois-modeles.svg> "Chaque modèle répond à une philosophie politique cohérente en interne.")
 
 ### 14.4 Ce que ces trois modèles impliquent concrètement pour un utilisateur
 
@@ -905,6 +961,8 @@ Le chapitre 9 a détaillé le prix individuel payé par chacun (ennui, identité
 
 ⚖️ **Nuance nécessaire.** Ces chiffres agrègent l'ensemble du fardeau de la santé mentale, pas seulement la part attribuable aux réseaux sociaux, dont la contribution précise reste difficile à isoler tant les causes de la santé mentale sont multifactorielles. C'est précisément ce qui permet aux plateformes de ne jamais avoir à intégrer cette part de coût dans leur propre bilan financier : l'absence de lien de causalité unique et isolable, contrairement à un déversement de pollution identifiable, rend la responsabilité diffuse et non opposable juridiquement de la même manière.
 
+![Trois barres : 3,3 milliards de dollars de coûts indirects, 708,5 millions de coûts directs de santé, 185,4 millions de coûts non liés aux soins.](<../assets/schemas/reseaux-15-indiana.svg> "Trois catégories de coûts, pour un total de 4,2 milliards de dollars par an dans un seul État américain.")
+
 ### 15.3 Pourquoi ce coût reste une externalité, au sens économique du terme
 
 Ce que ce chapitre décrit correspond précisément à ce que les économistes appellent une externalité négative : un coût réel, généré par une activité économique, mais supporté par la société dans son ensemble plutôt que par l'entreprise qui en est à l'origine. Le chapitre 11 a détaillé le modèle économique des plateformes, entièrement construit sur la maximisation du temps d'engagement ; ce chapitre 15 en documente l'envers comptable, jamais intégré au prix payé (ou plutôt, non payé) par l'utilisateur ni au bilan financier de l'entreprise.
@@ -912,6 +970,8 @@ Ce que ce chapitre décrit correspond précisément à ce que les économistes a
 **Bons réflexes.**
 - En tant qu'utilisateur, gardez en tête que le coût réel d'un usage intensif des réseaux sociaux ne se limite jamais au temps consciemment ressenti comme "perdu" : une part de ce coût se loge dans des effets cumulatifs sur la santé mentale, documentés à l'échelle populationnelle même s'ils restent peu visibles individuellement.
 - Si vous vous intéressez aux politiques publiques, retenez que l'absence d'obligation légale d'internaliser ce coût, contrairement à une pollution industrielle réglementée, reste un choix politique réversible, pas une fatalité économique.
+
+![Chaîne en quatre étapes : un modèle fondé sur l'engagement, des effets cumulatifs sur la santé mentale, un coût supporté par la société, une absence du bilan de l'entreprise.](<../assets/schemas/reseaux-15-externalite.svg> "Un coût réel, généré par l'activité, mais porté par la collectivité plutôt que par l'entreprise.")
 
 ### 15.4 Le doublement projeté, un signal à prendre au sérieux
 
@@ -957,6 +1017,8 @@ Le chapitre 3 a détaillé les mécanismes généraux du cerveau face à l'écra
 
 [Un usage intensif des réseaux sociaux peut sursolliciter les circuits de récompense encore en développement du cerveau adolescent, d'une façon comparable à des comportements addictifs comme le jeu d'argent ; les adolescents sont particulièrement vulnérables du fait de la plasticité de leurs systèmes de récompense et de leur sensibilité accrue à la validation sociale](https://theconversation.com/neuroscience-explains-why-teens-are-so-vulnerable-to-big-tech-social-media-platforms-278521) (vérification du 16 septembre 2026).
 
+![Frise de trois jalons : avant la puberté hyperréactivité au retour social, pendant la puberté baisse de réactivité, deux ans plus tard symptômes d'usage addictif plus élevés.](<../assets/schemas/reseaux-16-longitudinale.svg> "Une trajectoire cérébrale précoce est liée à un risque d'usage addictif mesuré deux ans plus tard.")
+
 ### 16.3 Un écart documenté entre filles et garçons, à ne pas généraliser à l'excès
 
 [Pendant la puberté, le cerveau devient plus sensible aux signaux sociaux et émotionnels ; chez les filles, ces changements surviennent souvent plus tôt et plus intensément, ce qui contribue à expliquer pourquoi les adolescentes sont touchées de façon disproportionnée par l'anxiété et la dépression liées aux réseaux sociaux](https://theconversation.com/neuroscience-explains-why-teens-are-so-vulnerable-to-big-tech-social-media-platforms-278521) (vérification du 16 septembre 2026).
@@ -967,6 +1029,8 @@ Le chapitre 3 a détaillé les mécanismes généraux du cerveau face à l'écra
 - Pour un parent, gardez en tête que la vulnérabilité décrite ici n'est pas un trait de caractère de l'adolescent concerné, c'est une caractéristique développementale normale et temporaire, qui ne dit rien de sa force de volonté personnelle.
 - Retardez, dans la mesure du possible, l'exposition à un design conçu pour capter l'attention pendant les phases les plus sensibles de la puberté documentées ci-dessus, plutôt que de considérer l'âge d'accès comme un détail secondaire.
 - Nommer explicitement ce mécanisme avec un adolescent plutôt que de simplement limiter le temps d'écran sans explication : comprendre pourquoi son propre cerveau répond si fortement à ces sollicitations reste, d'après la littérature sur l'éducation aux médias (chapitre 20), plus efficace qu'une interdiction non expliquée.
+
+![Constellation : autour du cerveau adolescent, le cortex préfrontal en construction, la sensibilité au retour social, la plasticité des circuits de récompense, des changements plus précoces chez les filles, le design d'interface.](<../assets/schemas/reseaux-16-fenetre.svg> "Plusieurs facteurs développementaux se combinent face à un design conçu pour l'engagement.")
 
 ### 16.4 Pourquoi le design compte autant que le contenu
 
@@ -1014,6 +1078,8 @@ Cet effet positif n'est cependant pas uniforme géographiquement. [Les personnes
 - Pour un proche qui accompagne une personne âgée vers les réseaux sociaux, insister sur les usages de maintien du lien (appels vidéo, groupes familiaux) plutôt que sur l'ensemble des fonctionnalités, souvent inutilement complexes pour l'objectif réellement recherché.
 - Ne jamais présumer qu'une personne âgée "ne peut pas" ou "ne veut pas" utiliser les réseaux sociaux : la progression rapide documentée ci-dessus montre une adoption réelle, freinée davantage par l'accès et l'accompagnement que par un désintérêt de principe.
 
+![Deux barres : 3 % des Américains de 65 ans et plus utilisaient un réseau social en 2005, 45 % en 2021.](<../assets/schemas/reseaux-17-ages.svg> "Un rattrapage rapide qui contredit l'image d'une population absente du numérique.")
+
 ### 17.2 Les minorités sexuelles et de genre : un espace à double tranchant
 
 [Les réseaux sociaux offrent aux personnes LGBTQ+ un espace pour révéler leur identité sexuelle et solliciter un soutien émotionnel, et permettent des discussions sûres, franches et semi-anonymes sur leurs difficultés et leurs expériences ; ils ont été particulièrement importants pour les jeunes en zone rurale qui n'ont pas accès à des communautés LGBTQ+ hors ligne](https://www.sciencedirect.com/science/article/pii/S0747563224000621) (étude sur les réseaux sociaux comme épée à double tranchant pour les jeunes LGBTQ+ ; vérification du 16 septembre 2026).
@@ -1035,6 +1101,8 @@ Personnes âgées et minorités sexuelles ou de genre n'ont, à première vue, p
 **Bons réflexes.**
 - Pour toute personne qui accompagne l'un ou l'autre de ces deux publics, se concentrer sur la qualité et la sécurité de l'environnement social autour de l'usage plutôt que sur le temps d'écran en valeur absolue, un indicateur moins pertinent pour ces deux populations que pour la population générale.
 - Reconnaître qu'aucune de ces deux populations n'est correctement représentée par les recommandations générales pensées, implicitement, pour un adulte jeune et majoritaire : une politique de modération ou d'accompagnement pertinente pour l'un n'est pas nécessairement pertinente pour l'autre.
+
+![Diagramme de Venn : les personnes âgées risquent surtout le sous-usage, les jeunes LGBTQ+ le sous-usage et le contenu hostile ; point commun, l'entourage et le contexte.](<../assets/schemas/reseaux-17-terrain.svg> "Dans les deux cas, l'effet dépend de l'accompagnement plus que de l'outil.")
 
 ### 17.4 D'autres terrains, moins documentés mais tout aussi réels
 
@@ -1064,6 +1132,8 @@ Le chapitre 5 a détaillé ce que les réseaux sociaux font à l'image de soi de
 
 **Analogie utile.** Publier la vie d'un enfant en continu revient à écrire, à sa place et sans son accord, une partie du livre de sa propre vie, un livre qu'il ne pourra jamais réécrire une fois publié, même s'il grandit et souhaite en changer certains chapitres.
 
+![Trois barres de seuils : plus de 75 % des parents ont déjà partagé, moins de 25 % demandent toujours la permission, environ un tiers ne la demandent jamais.](<../assets/schemas/reseaux-18-partage.svg> "Un phénomène massif, avec un consentement rarement demandé à l'enfant.")
+
 ### 18.2 Ce que ça risque concrètement, au-delà de l'intuition de "trop en dire"
 
 [Les conséquences potentielles du sharenting incluent la création d'une empreinte numérique permanente, une contribution à des tensions familiales, et des menaces réelles pour la sécurité de l'enfant comme la violation de sa vie privée, le harcèlement en ligne ou le détournement d'image ; l'avancée technologique rapide, notamment l'intelligence artificielle, a accru les risques dans des domaines comme le cyberharcèlement, le vol d'identité et l'exploitation des données](https://www.psychiatry.org/news-room/apa-blogs/sharenting-parents-social-media-impact-kids) (association américaine de psychiatrie, sur l'impact du sharenting sur les enfants et les familles ; vérification du 16 septembre 2026). [À mesure que les enfants grandissent, ces empreintes numériques peuvent avoir des conséquences durables, entraînant de la gêne, du harcèlement ou de l'intimidation à partir de contenus publiés des années plus tôt](https://www.psychiatry.org/news-room/apa-blogs/sharenting-parents-social-media-impact-kids) (vérification du 16 septembre 2026).
@@ -1087,6 +1157,8 @@ Le sharenting soulève aussi une question moins souvent nommée que le seul risq
 Face à l'ampleur du phénomène documenté ci-dessus, la France a introduit un cadre légal spécifique. [La loi n° 2024-120 du 19 février 2024, visant à garantir le respect du droit à l'image de l'enfant, inscrit la vie privée dans la définition même de l'autorité parentale, avec une obligation de vigilance et de protection](https://www.economie.gouv.fr/daj/lettre-de-la-daj-respect-du-droit-limage-des-enfants-les-apports-de-la-loi-du-19-fevrier-2024) (Ministère de l'Économie, Lettre de la DAJ sur la loi du 19 février 2024 ; vérification du 25 septembre 2026). [Les parents ne peuvent désormais plus diffuser l'image de leur enfant sans l'accord de l'autre parent](https://www.economie.gouv.fr/daj/lettre-de-la-daj-respect-du-droit-limage-des-enfants-les-apports-de-la-loi-du-19-fevrier-2024), et si un tiers ou un service de protection de l'enfance estime que cette diffusion porte gravement atteinte à la dignité de l'enfant, il peut saisir le juge aux affaires familiales pour se voir délégué l'exercice de ce droit à l'image.
 
 Ce texte reste récent et peu connu du grand public, mais il change un point important par rapport au reste de ce chapitre : le droit à l'image de l'enfant n'est plus seulement une question de bon sens parental, c'est désormais une obligation légale explicite, avec un recours judiciaire prévu en cas de manquement grave.
+
+![Chaîne en trois étapes : la vie privée entre dans l'autorité parentale, l'accord des deux parents devient nécessaire, le juge aux affaires familiales peut être saisi.](<../assets/schemas/reseaux-18-loi.svg> "Le droit à l'image de l'enfant devient une obligation légale avec un recours judiciaire.")
 
 ### 18.4 Le cas particulier des créateurs "famille", quand l'enfant devient contenu professionnel
 
@@ -1142,6 +1214,8 @@ Le mouvement #MeToo illustre un usage différent, moins tourné vers l'organisat
 - Gardez en tête qu'un mouvement social visible sur les réseaux sociaux ne s'y résume jamais entièrement : les facteurs hors ligne (contexte économique, politique, historique) restent déterminants aux côtés de la mobilisation numérique.
 - Distinguer, face à un mouvement en ligne, la fonction d'organisation logistique de la fonction de témoignage collectif : les deux ne demandent pas le même type d'engagement de la part de qui souhaite y participer.
 
+![Schéma en arbre : le Printemps arabe, outil de coordination et de diffusion au rôle débattu, et #MeToo, espace de parole collectif et source de données.](<../assets/schemas/reseaux-19-mouvements.svg> "Deux mécanismes différents plutôt qu'un rôle unique des réseaux dans les mouvements sociaux.")
+
 ### 19.4 Le fil commun entre ces trois usages détournés
 
 Deuil, santé mentale, mobilisation collective : ces trois usages n'ont pas été prévus par les concepteurs des plateformes, et pourtant les trois s'y sont installés durablement. Le fil commun qui les relie tient en une observation simple : les réseaux sociaux comblent, chacun à leur manière, un vide laissé par l'affaiblissement de structures traditionnelles (rituels collectifs de deuil, accès au soin psychique, organisations militantes classiques). Ce n'est pas tant que les réseaux sociaux auraient "inventé" ces usages que le fait qu'ils occupent un espace qui, auparavant, était rempli autrement, avec plus ou moins d'efficacité selon les époques et les contextes.
@@ -1151,6 +1225,8 @@ Deuil, santé mentale, mobilisation collective : ces trois usages n'ont pas ét�
 **Bons réflexes.**
 - Reconnaître la légitimité de ces usages détournés plutôt que de les traiter comme des dévoiements à corriger systématiquement : ils répondent souvent à un vrai besoin, imparfaitement comblé ailleurs.
 - Rester attentif, dans chacun de ces trois contextes, à la limite entre un usage qui complète une ressource traditionnelle (le soin, le deuil accompagné, l'engagement civique) et un usage qui viendrait s'y substituer entièrement, avec les risques documentés dans ce chapitre.
+
+![Diagramme de Venn à trois ensembles : le deuil, la santé mentale et les mouvements sociaux, qui comblent tous un vide laissé par des structures traditionnelles affaiblies.](<../assets/schemas/reseaux-19-vide.svg> "Les réseaux occupent un espace laissé vacant par des structures traditionnelles affaiblies.")
 
 ### 19.5 Ce que cette eau révèle sur les manques qu'elle comble
 
@@ -1188,12 +1264,16 @@ Le chapitre 10 a proposé une boîte à outils individuelle pour reprendre la ma
 
 [Les élèves ayant suivi une intervention rapportent une conscience plus élevée de l'influence des médias, et une augmentation significative de leur confiance à faire face à cette influence, comparés aux groupes témoins](https://www.cogitatiopress.com/mediaandcommunication/article/view/8901) (vérification du 16 septembre 2026). Ce résultat mérite d'être souligné : l'objectif d'une bonne éducation aux médias n'est jamais de faire fuir les réseaux sociaux, mais de donner un sentiment de maîtrise face à des mécanismes autrement subis passivement, exactement l'esprit qui traverse la boîte à outils du chapitre 10.
 
+![Chaîne en trois étapes : un programme simple et ciblé, une conscience plus élevée de l'influence des médias, une confiance accrue pour y faire face.](<../assets/schemas/reseaux-20-eleves.svg> "Le but est la maîtrise face à des mécanismes subis passivement, pas la fuite des réseaux.")
+
 ### 20.4 Ce que ça change concrètement, pour un parent ou un éducateur
 
 **Bons réflexes.**
 - Privilégier un programme ciblé sur une seule compétence à la fois (reconnaître une source fiable, par exemple) plutôt qu'un programme qui prétend tout couvrir en une seule session.
 - Mesurer le succès d'une action d'éducation aux médias à l'aune de la confiance et de la conscience qu'elle installe, pas seulement au temps d'écran qu'elle parvient, ou non, à réduire dans l'immédiat : ce sont deux objectifs différents, la recherche documentant surtout le premier.
 - Pour un parent, relier cette approche éducative au chapitre 10.9 : accompagner et expliquer plutôt qu'interdire sèchement reste le principe qui traverse aussi bien la boîte à outils individuelle que ce que la recherche valide sur l'éducation aux médias à plus grande échelle.
+
+![Constellation : au centre l'éducation aux médias, autour cinq conditions : ciblée, avant l'exposition, répétée, participative, relayée par les parents.](<../assets/schemas/reseaux-20-leviers.svg> "Cinq conditions que la recherche et le chapitre associent à une éducation aux médias efficace.")
 
 ### 20.5 Éduquer avant l'exposition plutôt qu'après le problème
 

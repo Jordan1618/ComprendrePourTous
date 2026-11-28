@@ -24,6 +24,8 @@ Le chapitre 3 a détaillé les mécanismes généraux du cerveau face à l'écra
 
 [Un usage intensif des réseaux sociaux peut sursolliciter les circuits de récompense encore en développement du cerveau adolescent, d'une façon comparable à des comportements addictifs comme le jeu d'argent ; les adolescents sont particulièrement vulnérables du fait de la plasticité de leurs systèmes de récompense et de leur sensibilité accrue à la validation sociale](https://theconversation.com/neuroscience-explains-why-teens-are-so-vulnerable-to-big-tech-social-media-platforms-278521) (vérification du 16 septembre 2026).
 
+![Frise de trois jalons : avant la puberté hyperréactivité au retour social, pendant la puberté baisse de réactivité, deux ans plus tard symptômes d'usage addictif plus élevés.](<../../assets/schemas/reseaux-16-longitudinale.svg> "Une trajectoire cérébrale précoce est liée à un risque d'usage addictif mesuré deux ans plus tard.")
+
 ### 16.3 Un écart documenté entre filles et garçons, à ne pas généraliser à l'excès
 
 [Pendant la puberté, le cerveau devient plus sensible aux signaux sociaux et émotionnels ; chez les filles, ces changements surviennent souvent plus tôt et plus intensément, ce qui contribue à expliquer pourquoi les adolescentes sont touchées de façon disproportionnée par l'anxiété et la dépression liées aux réseaux sociaux](https://theconversation.com/neuroscience-explains-why-teens-are-so-vulnerable-to-big-tech-social-media-platforms-278521) (vérification du 16 septembre 2026).
@@ -34,6 +36,8 @@ Le chapitre 3 a détaillé les mécanismes généraux du cerveau face à l'écra
 - Pour un parent, gardez en tête que la vulnérabilité décrite ici n'est pas un trait de caractère de l'adolescent concerné, c'est une caractéristique développementale normale et temporaire, qui ne dit rien de sa force de volonté personnelle.
 - Retardez, dans la mesure du possible, l'exposition à un design conçu pour capter l'attention pendant les phases les plus sensibles de la puberté documentées ci-dessus, plutôt que de considérer l'âge d'accès comme un détail secondaire.
 - Nommer explicitement ce mécanisme avec un adolescent plutôt que de simplement limiter le temps d'écran sans explication : comprendre pourquoi son propre cerveau répond si fortement à ces sollicitations reste, d'après la littérature sur l'éducation aux médias (chapitre 20), plus efficace qu'une interdiction non expliquée.
+
+![Constellation : autour du cerveau adolescent, le cortex préfrontal en construction, la sensibilité au retour social, la plasticité des circuits de récompense, des changements plus précoces chez les filles, le design d'interface.](<../../assets/schemas/reseaux-16-fenetre.svg> "Plusieurs facteurs développementaux se combinent face à un design conçu pour l'engagement.")
 
 ### 16.4 Pourquoi le design compte autant que le contenu
 

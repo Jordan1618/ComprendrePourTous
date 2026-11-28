@@ -20,6 +20,8 @@ Derrière chaque vidéo, chaque publication qui semble spontanée, se trouve sou
 
 **Analogie utile.** Travailler comme créateur de contenu revient à être rémunéré par un employeur qui change silencieusement les règles d'évaluation chaque mois, sans jamais les communiquer explicitement, et qui peut, du jour au lendemain, cesser complètement de promouvoir le travail fourni sans qu'aucune explication ne soit donnée.
 
+![Trois niveaux superposés : les marchés, les industries, les fonctionnalités et algorithmes des plateformes.](<../../assets/schemas/reseaux-12-niveaux.svg> "Le créateur de contenu cumule trois niveaux d'incertitude, là où un salarié en subit en général un seul.")
+
 ### 12.2 La dépendance à une seule plateforme, un risque structurel documenté
 
 [La fermeture de plateformes comme Vine illustre concrètement les risques de la dépendance à un seul canal de diffusion social](https://journals.sagepub.com/doi/full/10.1177/2057047320959855) (vérification du 16 septembre 2026) : des créateurs ayant bâti une audience, parfois un revenu principal, entièrement sur cette application ont perdu cette base du jour au lendemain à sa fermeture, sans recours ni compensation. Vine comptait, au moment de sa fermeture en 2017, plusieurs dizaines de millions d'utilisateurs actifs et avait fait émerger des créateurs suivis par des millions de personnes : une audience de cette taille ne se reconstruit jamais à l'identique ailleurs, chaque plateforme ayant son propre algorithme, son propre format et son propre public, qui ne se transposent pas automatiquement d'un service à l'autre.
@@ -27,6 +29,8 @@ Derrière chaque vidéo, chaque publication qui semble spontanée, se trouve sou
 Ce risque n'est pas propre à Vine ni au passé : toute plateforme, aussi dominante paraisse-t-elle aujourd'hui, peut changer radicalement ses règles de monétisation, réduire la portée organique d'un type de contenu, ou fermer purement et simplement, comme l'histoire du secteur l'a déjà montré à plusieurs reprises en moins de deux décennies d'existence des réseaux sociaux.
 
 👁️ **Vu de l'autre côté.** Le public qui suit un créateur perçoit rarement la fragilité économique réelle derrière un contenu qui semble spontané et léger. Ce que beaucoup de créateurs ne disent jamais à voix haute à leur audience : la moindre baisse de visibilité algorithmique, invisible pour le spectateur, peut représenter une perte de revenu directe et significative, ce qui explique en partie une pression ressentie à publier plus souvent, plus vite, quitte à sacrifier la qualité ou le repos, une pression que le public interprète parfois, à tort, comme un simple choix éditorial libre.
+
+![Chaîne en quatre étapes : baisse de visibilité algorithmique, perte de revenu, pression à publier plus, qualité et repos sacrifiés.](<../../assets/schemas/reseaux-12-visibilite.svg> "Une baisse invisible pour le public peut peser directement sur le revenu du créateur.")
 
 ### 12.3 Le retrait de plateforme (deplatforming), un risque financier et émotionnel documenté
 

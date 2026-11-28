@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un avion ne passe jamais directement de la vitesse de croisière au sol : il amorce une descente progressive, suit une checklist d'approche identique à chaque atterrissage, et évite les turbulences qui rendraient la manœuvre plus rude. S'endormir suit la même logique de descente progressive. Le chapitre 5 a détaillé les traitements de référence pour l'insomnie déjà installée. Ce dernier chapitre redescend au niveau du quotidien, celui de la piste d'atterrissage elle-même : ce que le sport, l'alimentation et un rituel du coucher changent réellement dans cette descente, avant même d'en arriver à un trouble diagnostiqué.
 
+![Frise de quatre repères avant le coucher : arrêter la caféine 6 à 8 heures avant, éviter alcool et repas copieux 2 à 3 heures avant, finir tout exercice vigoureux 1 heure avant, commencer le rituel 30 minutes à 2 heures avant.](<../../assets/schemas/sommeil-16-soiree.svg> "La descente vers le sommeil se prépare dès l'après-midi.")
+
 ### 16.1 Le sport : une aide réelle qui dépend de l'heure du vol
 
 **L'activité physique améliore le sommeil, mais le moment où elle est pratiquée dans la journée détermine si elle facilite ou complique la descente vers le sommeil.** [L'exercice matinal régulier est associé à des niveaux de cortisol plus bas et à une meilleure qualité de sommeil sur la durée](https://www.sleepfoundation.org/physical-activity/best-time-of-day-to-exercise-for-sleep) ; [l'exercice aérobique pratiqué le matin ou l'après-midi stimule une libération plus précoce de mélatonine et avance le rythme circadien](https://www.sleepfoundation.org/physical-activity/best-time-of-day-to-exercise-for-sleep) — un vol qui décolle tôt a toute la journée pour amorcer sa descente en douceur.
@@ -40,6 +42,8 @@ Le malentendu le plus répandu, souvent associé à la dinde de fêtes de fin d'
 - Arrêtez la caféine au moins six à huit heures avant le coucher, en tenant compte de sa demi-vie longue plutôt que de son seul effet ressenti immédiat.
 - Ne vous fiez pas à l'alcool comme aide au sommeil malgré l'endormissement rapide qu'il procure : le sommeil qui suit est mesurablement moins réparateur.
 - Évitez un repas copieux dans les deux à trois heures précédant le coucher, et privilégiez, si besoin d'une collation, un aliment riche en tryptophane plutôt qu'un aliment sucré ou gras.
+
+![Diagramme de Venn : la caféine retarde l'endormissement, l'alcool l'accélère mais fragmente la nuit ; tous deux réduisent la qualité du sommeil, surtout dans les deux à trois heures avant le coucher.](<../../assets/schemas/sommeil-16-cafe-alcool.svg> "Deux mécanismes opposés au départ, le même résultat sur la qualité de la nuit.")
 
 ### 16.3 Le rituel du coucher : la checklist qui compte plus que son contenu précis
 

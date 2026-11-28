@@ -12,11 +12,15 @@ licence: "CC BY 4.0"
 
 Un filet de sécurité de cirque n'attrape jamais tout : il est tendu pour rattraper la chute la plus probable, pas pour couvrir chaque centimètre carré en dessous de l'artiste. La modération de contenu et le cadre légal qui l'encadre fonctionnent sur ce même principe de filet troué : chaque maille supplémentaire (modération automatisée, loi nationale, règlement européen) réduit la surface non couverte, sans jamais l'annuler complètement.
 
+![Cinq niveaux superposés : modération des plateformes, RGPD, Digital Services Act, droit pénal français, majorité numérique à 15 ans.](<../../assets/schemas/reseaux-08-mailles.svg> "Chaque maille réduit la surface non couverte sans jamais l'annuler.")
+
 ### 8.1 Ampleur du cyberharcèlement, avec des chiffres qui bougent vite
 
 Le cyberharcèlement désigne un harcèlement répété exercé via des outils numériques, réseaux sociaux, messageries ou jeux en ligne. [Une enquête menée en 2024 par l'association e-Enfance et la Caisse d'Épargne rapporte que 23 % des enfants et adolescents de 6 à 18 ans déclaraient avoir été confrontés au cyberharcèlement au moins une fois, contre 18 % en 2023, avec une hausse observée à tous les niveaux scolaires, primaire, collège et lycée](https://e-enfance.org/en/press-release-study-by-caisse-depargne-association-e-enfance-on-cyberbullying-among-young-people/) (e-Enfance & Caisse d'Épargne, enquête annuelle sur le cyberharcèlement des jeunes, 2024 ; vérification du 13 août 2026). Ces chiffres évoluent d'une année sur l'autre et doivent être lus comme une tendance plutôt qu'une valeur fixe : la comparaison utile est la trajectoire, pas le chiffre isolé.
 
 Un élément documenté mérite d'être cité tel quel : parmi les jeunes victimes en 2023, 61 % rapportaient avoir été harcelés à cause de leur apparence, ce qui relie directement ce chapitre au chapitre 5 sur la comparaison sociale et les standards visuels.
+
+![Deux barres : 18 % des 6 à 18 ans confrontés au cyberharcèlement en 2023, 23 % en 2024.](<../../assets/schemas/reseaux-08-tendance.svg> "La part de jeunes confrontés au cyberharcèlement a augmenté d'une année sur l'autre.")
 
 ### 8.2 Ce que le cyberharcèlement a de spécifique par rapport au harcèlement traditionnel
 

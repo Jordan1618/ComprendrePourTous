@@ -101,3 +101,5 @@ Dix styles, deux échantillons chacun, sur fond sombre : 1 courbe annotée (cour
 ## Chantier schémas sur tous les guides (demande du 28/11/2026)
 
 Demande : au moins 1 ou 2 schémas par chapitre dans chaque guide existant (452 chapitres, aucun schéma au départ). Méthode : générateur à gabarits `tools/schema.py` (mode d'emploi dans `tools/SCHEMAS.md`), un fichier JSON par lot dans `assets/schemas/specs/`, des agents Sonnet qui lisent le chapitre et rédigent les specs (chiffres uniquement tirés du chapitre), insertion automatique par `--insert`. Pilote fait sur L'amitié : 50 schémas (2 par chapitre). Reste : 14 guides, soit 427 chapitres.
+
+État des schémas (28/11/2026) : faits L'amitié (50), Le sommeil (32), Les émotions (40), Réseaux sociaux (40). Reste : Massage professionnel, Pour Nous, IST, Alimentation, L'amour, La rencontre, Les nouvelles compositions familiales, Maladie grave et handicap, Psychologie de la personnalité, Pour Lui, Pour Elle, Questions et communication.

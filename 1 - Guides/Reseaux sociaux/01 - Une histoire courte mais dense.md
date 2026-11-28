@@ -38,6 +38,8 @@ Snapchat, fondé par Evan Spiegel, Bobby Murphy et Reggie Brown, est lancé en 2
 
 TikTok, propriété du groupe chinois ByteDance, est lancé à l'international en 2017 après la fusion avec Musical.ly (l'application elle-même existait sous le nom Douyin en Chine dès 2016). Son apport structurel est le fil "Pour toi" entièrement piloté par un algorithme de recommandation, sans qu'il soit nécessaire de suivre qui que ce soit pour recevoir du contenu : la bascule complète du réseau social organisé autour du graphe social (qui je suis) vers le réseau organisé autour de l'intérêt prédit (ce qui va me retenir).
 
+![Frise de six jalons : SixDegrees en 1997, Facebook en 2004, Twitter en 2006, Instagram en 2010, Snapchat en 2011, TikTok en 2017.](<../../assets/schemas/reseaux-01-dates.svg> "Six lancements qui jalonnent le passage du web de lecture au web de participation.")
+
 ### 1.5 Pourquoi cette bascule a tout changé structurellement
 
 Trois conséquences découlent directement du passage lecture → participation, et elles traversent tout le reste de ce guide.
@@ -49,6 +51,8 @@ Ensuite, chaque utilisateur devient à la fois public et scène : on consulte et
 Enfin, le contenu qu'on voit n'est plus choisi par un éditeur mais calculé par un algorithme de recommandation, optimisé sur un objectif précis (le temps passé, le taux de clic), rarement sur le bien-être de la personne qui regarde (développé au chapitre 4).
 
 ⚖️ **Nuance nécessaire.** Cette histoire n'est pas celle d'une dérive linéaire vers le pire : les mêmes plateformes qui posent les problèmes traités dans ce guide ont aussi permis, dans la même période, une baisse du coût d'accès à l'information, à l'organisation collective et au maintien de liens à distance qui aurait été impensable avec le web de lecture. Le reste du guide tient les deux bouts à la fois plutôt que de raconter une seule histoire.
+
+![Schéma en arbre : du passage de la lecture à la participation découlent trois conséquences, l'attention monétisée, chacun à la fois public et scène, un contenu calculé par algorithme.](<../../assets/schemas/reseaux-01-consequences.svg> "Le passage de la lecture à la participation a trois conséquences qui traversent tout le guide.")
 
 ### 1.5 bis L'échelle atteinte, en quelques chiffres
 

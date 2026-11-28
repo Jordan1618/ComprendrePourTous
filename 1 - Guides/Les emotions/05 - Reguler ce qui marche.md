@@ -30,6 +30,8 @@ Du plus précoce au plus tardif — et l'ordre correspond assez bien à l'effica
 
 **5. Moduler la réponse.** Agir une fois l'émotion là : respiration, activité physique, et — cas particulier — la **suppression expressive**, c'est-à-dire ne rien montrer. [Ces cinq points d'intervention constituent le modèle de régulation émotionnelle de James Gross, organisé selon le moment où chaque stratégie agit dans la séquence émotionnelle](https://emotion.wisc.edu/wp-content/uploads/sites/1353/2021/11/Gross-1998-The-Emerging-Field-of-Emotion-Regulation-An-Integrative-Review.pdf) (Gross, « The emerging field of emotion regulation: an integrative review », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
 
+![Cinq plaques du plus précoce au plus tardif : choisir, modifier la situation, déplacer l'attention, changer l'évaluation, moduler la réponse.](<../../assets/schemas/emotions-05-cinq-points.svg> "Plus l'intervention est précoce, moins elle demande d'effort.")
+
 ### 5.3 Le point le plus important : la suppression ne marche pas
 
 C'est le résultat le plus solide et le plus contre-intuitif du champ, et il contredit frontalement ce que la plupart des gens ont appris.
@@ -77,6 +79,8 @@ La réévaluation cognitive est la stratégie la mieux documentée, mais ce n'es
 [Gal Sheppes et son équipe ont montré que les participants préfèrent spontanément la réévaluation face à une intensité faible à modérée, mais basculent vers la distraction quand l'intensité devient forte](https://pubmed.ncbi.nlm.nih.gov/21960251/) (Sheppes, Scheibe, Suri & Gross, « Emotion-regulation choice », *Psychological Science*, 2011 ; vérification du 14 août 2026). [La réévaluation demande de rester en contact avec l'information émotionnelle pour la réinterpréter, ce qui devient trop coûteux cognitivement quand cette information est trop intense](https://pubmed.ncbi.nlm.nih.gov/21960251/), alors que la distraction bloque l'information d'entrée en la court-circuitant.
 
 La conséquence pratique corrige une idée reçue répandue dans la vulgarisation : chercher à « relativiser » une émotion au sommet de son intensité n'est pas un manque de volonté, c'est une tâche cognitive pour laquelle le cerveau n'est, à ce moment précis, pas disponible. Se distraire d'abord — changer de pièce, marcher, décaler la conversation — pour redescendre en intensité, puis réévaluer une fois le pic passé, respecte l'ordre dans lequel ces deux stratégies fonctionnent réellement.
+
+![Selon l'intensité de l'émotion, on réévalue d'abord ou on se distrait d'abord.](<../../assets/schemas/emotions-05-intensite.svg> "Se distraire pour redescendre, puis réévaluer une fois le pic passé.")
 
 ### 5.8 La pleine conscience : ce que les données montrent, et ce qu'elles ne montrent pas
 

@@ -12,6 +12,8 @@ licence: "CC BY 4.0"
 
 Un acteur de théâtre ne joue jamais sa vie entière sur scène : il y a le rôle, éclairé, répété, maîtrisé, et il y a les coulisses, où il transpire, se trompe, attend son tour dans le noir. Ce guide reprend cette image de scène et de coulisses, empruntée à la sociologie, pour comprendre ce que le feed fait à l'image de soi : ce n'est pas qu'on joue un rôle, tout le monde l'a toujours fait, c'est que la scène est devenue permanente et documentée, quand les coulisses, elles, restent invisibles.
 
+![Frise de cinq jalons : Festinger 1954, Goffman 1959, Fredrickson et Roberts 1997, Sherman et coll. 2016, Snapchat dysmorphia en 2018.](<../../assets/schemas/reseaux-05-reperes.svg> "De la comparaison sociale aux filtres, cinq travaux et notions qui éclairent le chapitre.")
+
 ### 5.1 La comparaison sociale ascendante, un mécanisme ancien à une échelle nouvelle (voir la notion [Comparaison sociale ascendante](<../../2 - Notions/Comparaison sociale ascendante.md>))
 
 La théorie de la comparaison sociale, formulée en 1954 par le psychologue Leon Festinger, part d'une observation simple : en l'absence de repère objectif pour évaluer ses propres capacités ou opinions, on se compare aux autres. [Festinger distingue la comparaison vers le bas, qui rassure, de la comparaison vers le haut, qui peut motiver ou, selon le degré perçu d'atteignabilité de l'écart, déprimer](https://thedecisionlab.com/reference-guide/psychology/social-comparison-theory) (Festinger, "A Theory of Social Comparison Processes", *Human Relations*, 1954 ; vérification du 13 août 2026).
@@ -23,6 +25,8 @@ Ce que les réseaux sociaux changent n'est pas le mécanisme mais son échelle e
 Ce qu'on publie n'est jamais un échantillon aléatoire de sa vie, c'est une sélection : le meilleur moment, le meilleur angle, la meilleure lumière. Le problème n'est pas la sélection elle-même, universelle et ancienne dans les interactions sociales (l'analyse du sociologue Erving Goffman sur la mise en scène de soi dans la vie quotidienne le documente dès 1959, bien avant l'existence d'internet). [Goffman décrit les interactions sociales à travers une métaphore théâtrale, où chacun gère consciemment l'impression qu'il donne selon la scène sur laquelle il se trouve, réservant une partie non montrée de lui-même en coulisses](https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life) (Goffman, *The Presentation of Self in Everyday Life*, 1959 ; vérification du 13 août 2026).
 
 Ce que les réseaux sociaux changent structurellement, c'est le rapport entre la scène et les coulisses : le temps passé en coulisses (le brouillon, l'échec, l'ennui ordinaire) diminue proportionnellement au temps passé sur scène, parce que la scène devient permanente et documentée, alors que l'espace privé, lui, ne l'est pas. Le résultat est qu'on compare systématiquement ses propres coulisses à la scène des autres, une asymétrie de comparaison presque garantie de tourner en sa défaveur.
+
+![Schéma en arbre : l'image en ligne se partage entre la scène, permanente et documentée, et les coulisses, jamais montrées.](<../../assets/schemas/reseaux-05-scene-coulisses.svg> "On compare ses propres coulisses à la scène des autres, une asymétrie presque toujours défavorable.")
 
 ### 5.3 Théorie de l'objectification et dysmorphie liée aux filtres
 

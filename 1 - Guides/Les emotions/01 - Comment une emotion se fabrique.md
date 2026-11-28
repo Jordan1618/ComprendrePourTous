@@ -60,6 +60,8 @@ Pour fixer les idées, voici la séquence, avec des ordres de grandeur.
 
 Deux erreurs classiques se logent dans ce déroulé. À l'étape 4, croire que le sentiment est la cause de ce qui s'est passé avant. À l'étape 5, croire que l'explication trouvée est la vraie : le cerveau produit des justifications plausibles avec une facilité déconcertante, et il les produit **après** coup. [Ce déroulé en plusieurs temps reprend la structure du modèle de régulation émotionnelle de James Gross, qui distingue les étapes de génération d'une émotion](https://emotion.wisc.edu/wp-content/uploads/sites/1353/2021/11/Gross-1998-The-Emerging-Field-of-Emotion-Regulation-An-Integrative-Review.pdf) (Gross, « The emerging field of emotion regulation: an integrative review », *Review of General Psychology*, 1998 ; vérification du 7 août 2026).
 
+![Cinq étapes de gauche à droite : détection, évaluation, réponse corporelle, sentiment conscient, interprétation.](<../../assets/schemas/emotions-01-cinq-temps.svg> "Le sentiment arrive après trois étapes déjà jouées, et l'explication encore après.")
+
 ### 1.6 L'interoception : le corps qui s'écoute lui-même
 
 Le cerveau ne se contente pas de recevoir des informations sur le monde extérieur — vue, ouïe, toucher. Il reçoit en continu des informations sur l'état interne du corps : rythme cardiaque, pression artérielle, remplissage des poumons, tension digestive, température. Ce sens, moins connu que les cinq autres, s'appelle l'**interoception**.
@@ -75,6 +77,8 @@ Donner des ordres de grandeur précis aide à sortir de l'abstraction, à condit
 [Des expériences de présentation masquée — un visage effrayé montré si brièvement qu'il n'est pas consciemment perçu, environ 33 millisecondes — ont montré que l'amygdale s'active malgré l'absence de perception consciente du stimulus](https://www.jneurosci.org/content/18/1/411) (Whalen et coll., « Masked presentations of emotional facial expressions modulate amygdala activity without explicit knowledge », *The Journal of Neuroscience*, 1998 ; vérification du 14 août 2026). Le corps peut donc réagir à une menace que la conscience n'a jamais vue.
 
 En aval, les changements physiologiques — accélération du rythme cardiaque, tension musculaire — se mettent en place en une seconde ou deux. Le sentiment conscient, lui, prend plusieurs secondes à se former pleinement, et l'explication verbale qui l'accompagne — pourquoi je me sens ainsi — arrive encore après. Entre le stimulus et le récit qu'on s'en fait, il peut s'écouler un temps que la plupart des gens sous-estiment largement, persuadés d'avoir immédiatement su ce qu'ils ressentaient et pourquoi.
+
+![Frise : 33 millisecondes pour l'activation de l'amygdale, une à deux secondes pour le corps, plusieurs secondes pour le sentiment, puis l'explication verbale.](<../../assets/schemas/emotions-01-vitesse.svg> "Entre le stimulus et le récit qu'on s'en fait, le temps écoulé est largement sous-estimé.")
 
 ### 1.8 Affect, émotion, sentiment : trois étages qu'on confond
 

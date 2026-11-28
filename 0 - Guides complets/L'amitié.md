@@ -3,7 +3,7 @@ type: "guide-complet"
 guide: "L'amitié"
 sujet: "commun"
 chapitres: 25
-mots: 66436
+mots: 68086
 verifie_le: 2026-11-28
 licence: "CC BY 4.0"
 genere: "automatiquement depuis 1 - Guides/L amitie"
@@ -60,6 +60,8 @@ Les différences entre hommes et femmes y sont traitées avec les données dispo
 
 Imaginez un feu de camp au milieu d'une clairière. Autour, des cercles de chaleur : tout près des flammes, quelques personnes dont le visage est éclairé en permanence ; un peu plus loin, un second cercle où l'on sent la chaleur sans voir les expressions ; plus loin encore, des silhouettes qu'on reconnaît à peine. Personne ne choisit sa place une fois pour toutes : le feu bouge, des gens se rapprochent, d'autres s'éloignent, et surtout **le feu s'éteint si personne n'apporte du bois**. Cette image va servir de fil à ce chapitre. Elle répond à une question en apparence banale, que tout le monde s'est posée devant un prénom dans un carnet d'adresses : « est-ce que c'est vraiment un ami ? »
 
+![Quatre cercles emboîtés de Dunbar : 5 personnes au centre, puis 15, 50 et 150 personnes, chaque couche valant environ trois fois la précédente.](<../assets/schemas/amitie-01-cercles.svg> "Le feu de camp a plusieurs anneaux : l'intimité exige des heures, et les heures ne se multiplient pas.")
+
 Le mot « ami » est l'un des plus élastiques du français. On l'emploie pour la personne qui nous a aidé à déménager, pour un collègue sympathique, pour quelqu'un qu'on a ajouté sur un réseau social, pour la personne à qui l'on raconterait n'importe quoi à trois heures du matin. Cette élasticité n'est pas un défaut de la langue : elle reflète une réalité graduée. Mais elle empêche de savoir ce dont on parle, ce qu'on peut attendre de l'autre, et ce qu'on lui doit. Ce premier chapitre pose les repères : ce que les philosophes et les chercheurs appellent une amitié, ce qui la distingue d'une connaissance, d'un camarade ou d'un confident, et pourquoi notre entourage se range en cercles dont la taille n'a rien d'infini.
 
 ### 1.1 Une définition qui tient la route
@@ -103,6 +105,8 @@ Peut-on mesurer le passage d'un échelon à l'autre ? Oui, et le résultat est p
 Pour donner une échelle à ces chiffres, un petit calcul : si vous voyez quelqu'un deux heures par semaine, ces 200 heures représentent à peu près deux ans ; les 50 premières heures, environ six mois. Le sel d'Aristote a un poids en heures. Et cela explique un phénomène que beaucoup vivent comme un échec personnel : on ne se fait pas d'ami en trois soirées, même quand le courant passe tout de suite.
 
 Quant au confident, un chiffre inquiète depuis vingt ans. Les sociologues Miller McPherson, Lynn Smith-Lovin et Matthew Brashears ont comparé deux vagues d'une grande enquête américaine, la General Social Survey, à vingt ans d'écart : on demandait aux gens avec qui ils avaient discuté de choses importantes ces six derniers mois. [Le nombre moyen de confidents est passé de 2,94 en 1985 à 2,08 en 2004, soit une baisse proche d'un tiers, et près d'un quart des personnes disaient n'avoir personne](https://today.duke.edu/2006/06/socialisolation.html). Pour le dire autrement : l'Américain moyen de 1985 avait trois personnes vers qui se tourner, celui de 2004 en avait deux. Les chercheurs eux-mêmes se sont dits prudents, voire sceptiques, sur l'ampleur du changement, et ont noté que les répondants avaient peut-être cessé de compter les échanges par courriel ou messagerie. Le résultat est donc à lire comme un signal, pas comme un état civil de la solitude. Il montre surtout combien le noyau des confidents est petit : deux ou trois personnes, pas vingt.
+
+![Diagramme en barres : environ 40 à 60 heures pour devenir ami occasionnel, 80 à 100 pour devenir ami, plus de 200 pour devenir ami proche.](<../assets/schemas/amitie-01-heures.svg> "On ne se fait pas d'ami en trois soirées : le sel d'Aristote se compte en heures.")
 
 ### 1.4 Les cercles de Dunbar : pourquoi le feu a plusieurs anneaux
 
@@ -154,6 +158,8 @@ Le feu de camp a servi de fil, il faut maintenant en montrer la limite. Un feu n
 
 Pourquoi avoir des amis, alors que la vie serait plus simple sans les agendas à synchroniser, les anniversaires à ne pas oublier et les silences à réparer ? La réponse courte tient dans une image : **l'amitié fonctionne comme un compte de dépôts**. Chaque heure passée ensemble, chaque service rendu, chaque confidence est un dépôt. Le compte rapporte des intérêts (du réconfort, de l'aide, de la sécurité) et il se vide si personne n'y met rien. Ce chapitre examine la mécanique de ce compte : pourquoi l'évolution l'a favorisé, comment le cerveau en fait quelque chose d'agréable plutôt qu'une corvée, et ce que la science peut dire (et ne peut pas dire) des hormones et des molécules qu'on associe à ce lien.
 
+![Boucle en quatre étapes : on donne, l'autre s'en souvient, il rend plus tard, le lien se renforce.](<../assets/schemas/amitie-02-reciprocite.svg> "Chez la chauve-souris vampire, l'aide reçue prédit mieux les dons que la parenté ou le harcèlement.")
+
 Une précaution d'entrée, parce que le sujet attire les raccourcis. Les études citées plus bas portent sur des babouins, des chauves-souris, des singes, et pour les expériences d'imagerie cérébrale sur de petits groupes de volontaires. Elles éclairent un mécanisme probable, elles ne prouvent pas que votre meilleure amie est « une dose d'endorphines ». Chaque étude sera décrite avec ce qu'elle a fait, ce qu'elle a trouvé, et ce qu'on ne peut pas en tirer.
 
 ### 2.1 Un lien, c'est d'abord un avantage de survie
@@ -185,6 +191,8 @@ Chez l'humain, le toilettage est remplacé en grande partie par des gestes plus 
 La seconde étude a cherché à voir directement les opioïdes. Manninen et ses collègues ont utilisé la tomographie par émission de positons, avec un traceur qui se fixe sur les récepteurs opioïdes, chez 12 hommes en bonne santé. Chaque volontaire a passé deux scans, l'un après avoir regardé pendant 30 minutes des extraits comiques avec deux amis proches dans une pièce privée, l'autre après une condition neutre. Les auteurs ont constaté que [le rire social déclenche une libération d'opioïdes endogènes dans le thalamus, le noyau caudé et l'insula antérieure](https://pubmed.ncbi.nlm.nih.gov/28536272/) (Manninen et coll., « Journal of Neuroscience », 2017). Une expérience complémentaire, sur le seuil de douleur, montrait un effet chez les hommes comme chez les femmes. C'est la preuve directe la plus nette chez l'humain, mais elle repose sur 12 personnes, toutes des hommes, et les auteurs formulent le lien avec l'attachement comme une interprétation possible.
 
 Voilà ce qu'on peut dire : le contact chaleureux entre proches, notamment le rire, active un système de récompense qui ressemble à celui des opioïdes, ce qui a probablement pour effet de renforcer l'envie de se revoir. Ce qu'on ne peut pas dire : que l'amitié « est » cette molécule, ni qu'on puisse la fabriquer en prenant quoi que ce soit.
+
+![Trois étapes : le toilettage entre singes, trop long pour de grands groupes, remplacé par le langage qui permet de bavarder à plusieurs.](<../assets/schemas/amitie-02-langage.svg> "Une hypothèse, discutée, qui rappelle que l'amitié a un coût en temps.")
 
 ### 2.4 Pourquoi parler remplace épouiller : l'hypothèse de Dunbar
 
@@ -234,6 +242,8 @@ Le compte de dépôts a été utile pour faire comprendre l'investissement, la r
 ## 3. Une histoire de l'amitié et ce qu'en ont dit les philosophes
 
 Imaginez une longue table de banquet. Aristote y dresse le couvert : il fixe les places et nomme les convives (utilité, plaisir, vertu). Épicure arrive avec la question du menu : de tout ce qui rend une vie heureuse, qu'est-ce qui compte le plus ? Cicéron ajoute les règles de conduite à table, ce qu'on se doit entre convives. Montaigne, lui, quitte la grande salle pour la petite pièce du fond, où il parle d'un seul invité, celui qui est parti. Enfin les auteurs du dix-huitième siècle rouvrent les portes, et la table devient celle d'une société entière. **Cette histoire est une conversation entre des penseurs qui se répondent à travers les siècles**, chacun reprenant ce que le précédent a dit pour le corriger. L'image de la table servira de fil jusqu'à la fin du chapitre, où l'on verra aussi ce qu'elle ne montre pas.
+
+![Frise chronologique : Aristote, Épicure vers 300 avant notre ère, Cicéron en 44 avant notre ère, Montaigne et la mort de La Boétie en 1563, l'Encyclopédie en 1751.](<../assets/schemas/amitie-03-frise.svg> "Une conversation entre penseurs qui se répondent à travers les siècles.")
 
 Une précaution d'abord : ces textes ont été écrits par un petit nombre de personnes lettrées, dans des milieux précis. Ils ne disent presque rien de ce qu'était l'amitié pour tout le monde. On les lit ici pour les questions qu'ils posent, pas comme un portrait de leur époque.
 
@@ -291,6 +301,8 @@ Ce texte garde un grand intérêt. D'abord parce qu'il ancre l'amitié dans le q
 
 Ce qui recouvre ces quatre points : l'histoire des idées sert à poser de bonnes questions, pas à fournir des réponses définitives sur ce qu'une amitié « doit » être.
 
+![Diagramme de Venn : Montaigne défend l'ami unique et fusionnel, l'Encyclopédie une habitude ordinaire ; ils se rejoignent sur un lien avec des personnes précises.](<../assets/schemas/amitie-03-montaigne-lumieres.svg> "De l'ami unique à une amitié plus ordinaire, moins fusionnelle.")
+
 ### 3.6 Quand la table se retourne
 
 La table de banquet a bien servi : elle montre que chaque penseur répond au précédent. Elle trompe sur un point. À table, on est invité par un hôte, il y a un menu, des places, un ordre. Une amitié, elle, n'a ni hôte ni plan de table : elle se construit à deux, sans cérémonial, et c'est ce qui la distingue d'un rite social. Les textes de ce chapitre sont des invitations à réfléchir, jamais des cartons d'invitation à suivre. La question « qui est mon ami, et que lui dois-je ? » reste ouverte, c'est pourquoi les chapitres suivants la reposent avec les outils de la recherche d'aujourd'hui, à commencer par celui sur la [santé](<../1 - Guides/L amitie/04 - Ce que l amitie fait a la sante.md>).
@@ -320,6 +332,8 @@ La table de banquet a bien servi : elle montre que chaque penseur répond au pr�
 
 Une cordée en montagne : des alpinistes reliés par une corde, qui avancent ensemble sur un terrain où une chute individuelle peut devenir un drame collectif ou, au contraire, être retenue par les autres. **Les liens sociaux jouent ce rôle de corde : ils ne rendent pas la montagne moins haute, mais ils changent ce qui se passe quand quelqu'un glisse.** C'est l'image de ce chapitre. Elle sert à poser la question que les épidémiologistes se posent depuis les années 1970 : les personnes bien entourées vivent-elles plus longtemps et en meilleure santé que les autres, et pourquoi ?
 
+![Diagramme en barres : rapport de cotes de 1,91 pour les mesures complexes d'intégration sociale, 1,50 pour des relations plus solides, 1,19 pour le simple fait de vivre seul.](<../assets/schemas/amitie-04-survie.svg> "Dans la cordée, ce sont le nombre et la solidité des attaches qui comptent.")
+
 Ce chapitre est un chapitre de prudence autant que de résultats. Les chiffres sont impressionnants, parfois cités sans nuance dans la presse (« la solitude tue autant que quinze cigarettes par jour »), et ils reposent presque tous sur des études d'observation, où l'on suit des gens pendant des années sans pouvoir répartir au hasard qui aura des amis. Chaque étude sera donc décrite avec ce qu'on a fait, ce qu'on a trouvé, et ce qu'elle ne permet pas de conclure.
 
 ### 4.1 La grande synthèse : 148 études, plus de 300 000 personnes
@@ -339,6 +353,8 @@ La première synthèse mélangeait des mesures très diverses. Cinq ans plus tar
 Dans cette seconde méta-analyse, Holt-Lunstad et ses collègues ont rassemblé les études publiées entre janvier 1980 et février 2014. Après contrôle de plusieurs facteurs de confusion, [l'isolement social augmentait le risque de décès de 29 %, la solitude de 26 % et le fait de vivre seul de 32 %](https://pubmed.ncbi.nlm.nih.gov/25910392/) (« Perspectives on Psychological Science », 2015). Les trois ordres de grandeur sont proches, et les auteurs n'ont pas trouvé de différence entre les mesures objectives et subjectives. Ils ont aussi trouvé que ces déficits sociaux prédisent davantage la mort dans les échantillons dont l'âge moyen est inférieur à 65 ans.
 
 Reste la question de savoir si c'est l'isolement ou la solitude qui compte quand on les regarde séparément. Andrew Steptoe et ses collègues l'ont testé sur une cohorte anglaise. Ils ont suivi [6 500 hommes et femmes de 52 ans et plus](https://pubmed.ncbi.nlm.nih.gov/23530191/), interrogés en 2004-2005 dans l'« English Longitudinal Study of Ageing », en mesurant l'isolement par les contacts avec la famille et les amis et la participation à des organisations, et la solitude par un questionnaire. Pendant le suivi de sept ans en moyenne, 918 personnes (14,1 %) sont décédées. Le résultat est subtil : l'isolement social restait associé à la mortalité même après prise en compte de la solitude, alors que la solitude, une fois l'isolement pris en compte, n'était plus associée indépendamment au décès. Steptoe lui-même a insisté, dans la presse, sur le fait qu'il ne faut pas en conclure que la solitude ne compte pas : il faut s'efforcer de la soulager. Ce que montre l'étude, c'est que dans la cordée, ce sont les attaches qui retiennent, pas le sentiment d'être attaché.
+
+![Diagramme de Venn : l'isolement social augmente le risque de décès de 29 pour cent, la solitude de 26 pour cent ; les deux augmentent le risque.](<../assets/schemas/amitie-04-isolement-solitude.svg> "On peut être isolé sans se sentir seul, et se sentir seul au milieu de monde.")
 
 ### 4.3 Et les amis, spécifiquement ?
 
@@ -408,6 +424,8 @@ La cordée a servi à penser ce chapitre : la corde retient, mais elle exige aus
 
 Un commerce a deux espaces : la vitrine, que tout le monde voit depuis la rue, et l'arrière-boutique, où l'on range ce qui ne se montre pas. Une vitrine soignée n'a rien de honteux : c'est elle qui donne envie d'entrer. Le problème commence quand le commerçant passe ses journées à refaire la vitrine pour plaire à des passants qui ne rentreront jamais, ou quand il n'ouvre l'arrière-boutique à personne, pas même à ses clients de dix ans. Ce chapitre suit cette image de bout en bout : pourquoi on soigne sa vitrine, jusqu'où on peut la soigner sans se perdre, et vers quoi elle devrait servir, c'est-à-dire des gens à qui on finit par ouvrir l'arrière-boutique.
 
+![Quatre étapes : soigner sa vitrine, être apprécié, ouvrir l'arrière-boutique, être aimé.](<../assets/schemas/amitie-05-vitrine.svg> "Plaire est une porte d'entrée, pas l'amitié elle-même.")
+
 ### 5.1 Pourquoi on veut plaire : un besoin, pas un défaut
 
 Presque tout le monde a déjà ressenti la petite gêne de se demander si l'on a fait bonne impression, et presque tout le monde s'en est un peu reproché. Cette gêne n'est pas une faiblesse de caractère, c'est un réflexe très ancien.
@@ -472,6 +490,8 @@ Pour la partie « se dépasser », que beaucoup demandent (devenir meilleur au c
 
 On peut aussi se tromper de destination par effet de halo : on prête à quelqu'un de séduisant ou de brillant toutes sortes de qualités qu'il n'a pas forcément (voir [Effet de halo](<../2 - Notions/Effet de halo.md>) et [Les biais qui font choisir de travers](<../1 - Guides/La rencontre/03 - Les biais qui font choisir de travers.md>)). Celui qui soigne sa vitrine profite de ce biais, et celui qui s'y fie risque d'être déçu. Les amitiés de long terme se jouent sur ce que la vitrine n'annonçait pas.
 
+![Deux branches : des amitiés proches solides à 15 ans prédisent une meilleure estime de soi ; être très recherché par le groupe prédit plus d'anxiété sociale.](<../assets/schemas/amitie-05-deux-reussites.svg> "Viser quelques liens solides prépare mieux la vie adulte que viser l'approbation générale.")
+
 ### 5.7 La vitrine retournée : ce qu'elle ne peut pas faire
 
 Retournons l'image. Une vitrine, même magnifique, ne vend rien toute seule : elle ne fait entrer que des gens qui peuvent ensuite être déçus ou séduits par ce qu'ils trouvent derrière. De la même façon, plaire n'est qu'une porte d'entrée. Les chapitres suivants du guide traitent de ce qui se passe au-delà : le temps qu'il faut pour devenir ami (chapitre 9), le conformisme qui pousse à s'aligner sur son groupe (chapitre 14), les limites qu'on pose (chapitre 13), ce qu'on fait quand la confiance est trahie (chapitre 18). Un ami, c'est quelqu'un à qui l'on a ouvert l'arrière-boutique, et qui reste.
@@ -502,6 +522,8 @@ Retournons l'image. Une vitrine, même magnifique, ne vend rien toute seule : el
 
 Personne n'apprend à danser en se faisant expliquer la danse. On apprend en se tenant dans la même salle que d'autres danseurs, puis en les regardant, puis en essayant de les suivre, puis en construisant un pas à deux, en marchant sur les pieds de son partenaire, en s'excusant et en reprenant la musique. L'amitié des enfants suit à peu près cet ordre. Ce chapitre garde cette image du début à la fin : la salle partagée (jouer côte à côte), le pas à deux (jouer ensemble), le premier partenaire attitré (le meilleur ami), les pieds écrasés (les conflits) et la reprise du pas (la réparation).
 
+![Trois étapes du jeu de l'enfant : parallèle, associatif, coopératif.](<../assets/schemas/amitie-06-jeu.svg> "Jouer à côté de l'autre est déjà une forme de lien.")
+
 ### 6.1 La salle partagée : du jeu en parallèle au jeu à plusieurs
 
 Quand on regarde des enfants de deux ans dans une salle de jeux, on a souvent l'impression qu'ils ne jouent pas ensemble du tout : chacun a son camion, sa poupée, son tas de cubes. On a raison, et ce n'est pas une anomalie. Dans les années 1930, la chercheuse Mildred Parten a observé des enfants d'âge préscolaire en jeu libre et a distingué plusieurs façons de jouer, du jeu solitaire jusqu'au jeu coopératif. C'est ce classement qu'on enseigne encore aujourd'hui.
@@ -521,6 +543,8 @@ Une petite étude irlandaise a suivi des enfants au moment de passer de la mater
 Une autre étude, sur 114 enfants de 5 à 7 ans, a comparé l'amitié et la popularité. L'équipe d'Elizabeth Fink a évalué, pour chaque enfant, si au moins un autre enfant le désignait comme ami en retour, et sa popularité auprès de l'ensemble de la classe, puis elle a testé sa capacité à comprendre ce que pense l'autre (la théorie de l'esprit, par exemple comprendre qu'une personne peut croire quelque chose de faux). Elle a trouvé que [les enfants de cinq ans qui avaient un ami réciproque réussissaient mieux ces tâches que ceux qui n'en avaient pas](https://ro.uow.edu.au/sspapers/1875) (Fink, Begeer, Peterson, Slaughter et de Rosnay, British Journal of Developmental Psychology, 2015 ; vérification du 28 novembre 2026). Les auteurs ont contrôlé le langage et la popularité. Le chiffre qui dérange l'intuition est que, parmi les enfants que le groupe rejetait, 53 % avaient pourtant un ami réciproque, tandis que 23 % des plus populaires n'en avaient pas. Dans ce travail, l'amitié et la popularité sont donc deux choses différentes. La prudence est de mise : on ne sait pas si c'est l'amitié qui développe la compréhension de l'autre, ou la compréhension de l'autre qui permet de se faire un ami, et très probablement les deux se nourrissent.
 
 L'explication qui rend tout cela plus clair est que s'imaginer dans la tête d'un autre est ce qui permet d'ajuster son pas au sien. Un enfant qui comprend que son ami a peur du noir peut décider de ne pas éteindre la lumière : c'est de la musique partagée.
+
+![Diagramme en barres : 53 pour cent des enfants rejetés par le groupe ont un ami réciproque, 23 pour cent des plus populaires n'en ont pas.](<../assets/schemas/amitie-06-amis-popularite.svg> "Juger la vie sociale d'un enfant à sa popularité peut faire passer à côté d'une solitude.")
 
 ### 6.3 La réciprocité : donner, recevoir, apprendre à compter sans compter
 
@@ -592,6 +616,8 @@ Il y a un point sur lequel on manque de données : aucune enquête française r�
 
 Un radar de navire a un réglage de sensibilité. Réglé bas, il ne signale que les gros bateaux ; réglé haut, il capte tout : les vagues, les mouettes, des échos qui n'existent pas. À l'adolescence, le radar social du cerveau passe en haut. Les autres deviennent la principale source d'information sur « qui je suis » et « où est ma place ». Ce chapitre suit cette image : pourquoi le radar monte en sensibilité (le cerveau social), ce qu'il capte de bien (l'appartenance, l'entraide), ce qu'il capte de dangereux (la pression du groupe, l'exclusion), et ce qu'il faut faire quand il détecte une menace réelle (le harcèlement).
 
+![Quatre étapes : le cerveau social se réorganise, la présence des pairs augmente la prise de risque, l'exclusion mobilise des circuits proches de la douleur, le harcèlement est répété.](<../assets/schemas/amitie-07-radar.svg> "Les amis sont le terrain d'apprentissage de l'adolescence, avec ses risques.")
+
 ### 7.1 Pourquoi le radar monte : un cerveau qui se réorganise autour des autres
 
 Beaucoup de parents ont déjà entendu un adolescent dire que l'avis de ses amis compte plus que le leur, et beaucoup y voient une provocation. C'est surtout une conséquence d'une période où le cerveau est en train de se transformer.
@@ -635,7 +661,7 @@ Il y a des mises à l'écart qui s'arrêtent d'elles-mêmes, et il y en a qui s'
 **Le harcèlement entre élèves est le fait de subir de manière répétée des violences verbales, morales ou physiques de la part d'un ou plusieurs élèves.** Cette définition, que reprend le site officiel Service-Public, repose sur trois mots : « répétée » (un conflit isolé n'est pas du harcèlement), « violences » (pas seulement des coups : des insultes, des humiliations, des rumeurs, des exclusions organisées) et « élèves » (les auteurs sont des pairs, pas des adultes). Le harcèlement est puni par la loi : [il est inscrit dans le Code pénal, avec des peines prévues dès l'âge de 13 ans](https://www.service-public.gouv.fr/particuliers/actualites/A17160) (Service-Public, page consultée le 28 novembre 2026). La page précise que le mineur de plus de 13 ans encourt jusqu'à un an et demi de prison et 7 500 euros d'amende dans le cas le plus léger, et davantage en cas de suicide ou de tentative, et que la victime a six ans après les faits pour déposer plainte.
 Quelle est l'ampleur du phénomène ? Les enquêtes de l'Organisation mondiale de la santé en Europe interrogent des adolescents de 11, 13 et 15 ans dans plus de 44 pays et régions, tous les quatre ans (enquête HBSC). Pour l'édition 2021-2022, publiée en mars 2024, l'OMS Europe rapporte que [11 % des adolescents disent avoir subi du harcèlement à l'école, sans différence significative entre garçons et filles](https://www.who.int/europe/fr/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study) (OMS Europe, HBSC 2021-2022 ; vérification du 28 novembre 2026). Le cyberharcèlement subi concerne 15 % d'entre eux (15 % des garçons, 16 % des filles), un chiffre en hausse par rapport à 2018 (12 % des garçons, 13 % des filles). Pour donner une échelle : dans une classe de trente élèves, cela fait en moyenne un peu plus de trois élèves concernés par le harcèlement à l'école, et quatre à cinq par le cyberharcèlement. Ce sont des moyennes sur toute la zone, la page ne donne pas les chiffres français, et les écarts entre pays sont importants.
 
-Pour la France, la direction des statistiques du ministère de l'Éducation nationale (la DEPP) publie des enquêtes. Les extraits consultés, la page elle-même n'ayant pu être ouverte directement, mentionnent pour l'enquête harcèlement de 2023 que le harcèlement touche environ 6 % des collégiens (en croisant un indice de victimation et un indice de qualité de vie scolaire), alors qu'environ 5 % se déclarent eux-mêmes harcelés. L'écart tient à la méthode de mesure : se déclarer harcelé et être repéré comme tel par un questionnaire ne sont pas la même chose. Voir [la page des premiers résultats de la DEPP](https://education.gouv.fr/premiers-resultats-statistiques-de-l-enquete-harcelement-2023-380517) (ministère de l'Éducation nationale ; vérification du 28 novembre 2026 : le serveur a refusé ma lecture directe, ces chiffres sont donc à contrôler sur la page).
+Pour la France, la direction des statistiques du ministère de l'Éducation nationale (la DEPP) publie des enquêtes. Les extraits consultés, la page elle-même n'ayant pu être ouverte directement, mentionnent pour l'enquête harcèlement de 2023 que le harcèlement touche environ 6 % des collégiens (en croisant un indice de victimation et un indice de qualité de vie scolaire), alors qu'environ 5 % se déclarent eux-mêmes harcelés. L'écart tient à la méthode de mesure : se déclarer harcelé et être repéré comme tel par un questionnaire ne sont pas la même chose. Voir [la page des premiers résultats de la DEPP](https://education.gouv.fr/premiers-resultats-statistiques-de-l-enquete-harcelement-2023-380517) (ministère de l'Éducation nationale ; vérification du 28 novembre 2026 : le serveur a refusé la lecture directe, ces chiffres sont donc à contrôler sur la page).
 
 Un point sur les réseaux : le cyberharcèlement prolonge l'école dans la chambre de l'élève. Le chapitre [Cyberintimidation, modération et cadre légal](<../1 - Guides/Reseaux sociaux/08 - Cyberintimidation moderation et cadre legal.md>) du guide sur les réseaux sociaux le détaille.
 
@@ -650,6 +676,8 @@ Quand une situation dure, il faut un adulte, et si possible un adulte extérieur
 - **En cas de danger immédiat** : le 17 (police), le 112 (numéro européen) ou le 15 (SAMU).
 
 Le chef d'un établissement qui constate un harcèlement grave et persistant doit, d'après Service-Public, le signaler au procureur de la République. 
+![Constellation de numéros : 3018, 3020, 119, 3114, et 17, 112 ou 15 en cas de danger immédiat.](<../assets/schemas/amitie-07-qui-appeler.svg> "Quand une situation dure, il faut un adulte, si possible extérieur à la bande.")
+
 ### 7.7 Ce que disent ceux qui l'ont vécu
 
 🗣️ **Témoignage réel.** Le 8 novembre 2018, à l'occasion de la journée nationale de lutte contre le harcèlement scolaire, [Sud Radio a publié les entretiens de trois personnes qui racontent le harcèlement qu'elles ont subi au collège](https://www.sudradio.fr/societe/je-voulais-terminer-ma-vie-des-victimes-de-harcelement-scolaire-temoignent) (Sud Radio, entretiens de Mathilde Choin ; vérification du 28 novembre 2026). Eva, en quatrième au moment des faits, raconte les rumeurs, les insultes et les gestes non désirés qui ont suivi une relation avec un garçon de son collège, jusqu'à une tentative de suicide et deux mois d'hôpital ; elle demande un meilleur suivi des élèves harcelés et des harceleurs. Mathilde, 20 ans à l'époque, décrit un harcèlement durant presque toute sa scolarité et dit surtout que le soutien lui a manqué. Laura, aujourd'hui professeure d'anglais, a elle aussi été harcelée, et explique que les victimes veulent souvent oublier et que les harceleurs ne mesurent pas toujours la gravité de leurs actes. Ce texte est dur ; si vous le lisez en traversant une période difficile, le 3114 existe.
@@ -694,6 +722,8 @@ Retournons l'image. Un radar réglé très haut capte des menaces réelles, mais
 
 Un jardin ne meurt pas d'une catastrophe, il se fane faute d'arrosage. Pendant les années d'école, l'arrosage est automatique : on se croise tous les jours, dans la cour, dans le couloir, au même arrêt de bus. Après les études, l'arrosage devient manuel, et il faut penser à sortir l'arrosoir. Certaines plantes tiennent des mois sans eau, d'autres jaunissent vite, et quelques-unes repartent dès la première pluie. Ce chapitre suit cette image : pourquoi l'arrosage automatique s'arrête (les transitions), ce qui fait que certaines plantes se fanent plus que d'autres (le déménagement, le couple, les enfants), comment arroser sans en faire une corvée, et ce qu'il est normal de laisser en jachère.
 
+![Boucle en quatre étapes : le cadre disparaît, plus d'occasions de rencontre, le silence s'installe, on n'ose plus écrire.](<../assets/schemas/amitie-08-silence.svg> "Ce n'est presque jamais une dispute : le tuyau d'arrosage a été coupé.")
+
 ### 8.1 Ce qui se passe vraiment : un réseau qui rétrécit à partir de l'âge adulte
 
 Vous avez peut-être déjà ouvert un vieux groupe de messagerie ou une photo de classe et réalisé que vous n'aviez pas parlé à la moitié des visages depuis des années, sans vous être disputé avec personne. C'est le sentiment de beaucoup d'adultes, et il correspond à un mouvement général mesuré par les chercheurs.
@@ -725,6 +755,8 @@ Les transitions de ce moment de vie ne coupent pas l'arrosage de la même façon
 **Les enfants** ajoutent une autre contrainte : le temps. Un résumé des travaux de Kalmijn indique que la parentalité tend à orienter les relations vers le voisinage, avec des effets négatifs sur les amitiés au sens large, compensés par des liens locaux plus nombreux. Aucun chiffre n'est cité ici : l'article d'origine de ce résumé n'a pas été retrouvé.
 
 Dans la plupart des cas, aucune de ces transitions ne se fait contre l'ami : elles se font à côté de lui. Ce n'est pas du tout la même chose, et cela change la manière de réagir à ce que l'on ressent. Pour aller plus loin sur la place du couple, voir [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>).
+
+![Constellation : déménagement et premier emploi, mise en couple, enfants, trois transitions qui réduisent le temps donné aux amis.](<../assets/schemas/amitie-08-transitions.svg> "Dans la plupart des cas, ces transitions se font à côté de l'ami, pas contre lui.")
 
 ### 8.4 Le coût d'entretien : arroser, mais comment ?
 
@@ -791,6 +823,8 @@ Retournons l'image. Arroser ne garantit rien : certaines plantes sont à bout, d
 
 À l'école, l'amitié poussait toute seule : même cour, mêmes horaires, mêmes devoirs, des centaines d'heures partagées sans rien décider. À trente ans, plus rien ne pousse sans qu'on s'en occupe. Ce chapitre prend l'image d'un **potager** : une amitié adulte se plante (une première invitation), s'arrose (des heures passées ensemble, régulièrement), reçoit de la lumière (du temps de qualité, pas seulement du temps), et se récolte lentement. Le jardinier n'a aucun pouvoir sur la météo, mais il en a beaucoup sur le geste de semer. La recherche permet de dire précisément combien de temps ça prend, pourquoi on hésite à semer, et pourquoi on se trompe presque toujours sur la réponse que l'autre va donner.
 
+![Frise : connaissance, puis 40 à 60 heures pour devenir ami occasionnel, 80 à 100 heures pour devenir ami, plus de 200 heures pour devenir très bon ami.](<../assets/schemas/amitie-09-heures.svg> "Après trois cafés, on a fait à peine plus de 10 % du chemin vers l'ami occasionnel.")
+
 ### 9.1 Combien d'heures pour qu'un inconnu devienne un ami
 
 **Un ami, au sens de la recherche, est une personne avec qui l'on partage un lien volontaire, réciproque et durable, qui ne dépend pas d'un cadre obligé comme la famille ou le contrat de travail.** Le chapitre 1 de ce guide détaille ce que la recherche appelle connaissance, camarade, ami et confident. Ici, une seule question : combien de temps faut-il pour passer d'un échelon à l'autre ?
@@ -839,6 +873,8 @@ Une seconde étude montre pourquoi la profondeur n'est pas un risque. Michael Ka
 
 🗣️ **Témoignage réel.** Vanessa Duchel, journaliste à Noovo Moi (Québec), raconte dans un texte publié à 34 ans que [après une pandémie et trois déménagements, elle avait moins d'amis que quinze ans auparavant](https://www.noovomoi.ca/vivre/temoignages/faire-des-amis-a-30-ans.html). Elle n'a jamais été du genre à inviter ses voisins ni à s'inscrire seule à une activité ; elle s'est mise à proposer des sorties et à suivre des cours qu'elle repoussait. Elle dit que la première démarche gênait, que toutes les rencontres ne se transforment pas en deuxième rendez-vous, et que les activités qu'on aime font rencontrer plus facilement des gens qui nous ressemblent. Ce texte ne prouve rien statistiquement, mais il montre la même chose que les études : le début est inconfortable, il est plus accessible qu'on ne le croit, et il demande du temps libéré dans l'agenda.
 
+![Constellation de quatre erreurs de prévision : le fossé de la sympathie, inviter, relancer, creuser la conversation.](<../assets/schemas/amitie-09-pessimisme.svg> "L'estimation spontanée de celui qui hésite est biaisée vers le pessimisme.")
+
 ### 9.7 Ce que ce chapitre change, et sa limite
 
 Reprenons le potager. Semer, c'est inviter : la recherche dit que le sol est plus accueillant qu'on ne l'imagine, puisque les oui sont plus fréquents que prévu. Arroser, c'est revenir : une cinquantaine d'heures de temps sans enjeu pour passer de connaissance à ami occasionnel, plusieurs fois cela pour un ami proche. La lumière, c'est la qualité : on rit, on parle de soi, on prend le risque d'un sujet qui compte. Mais l'image a sa limite : une plante pousse à coup sûr si on remplit les conditions. Une personne, non. Elle a ses propres saisons, ses contraintes, ses envies, et le jardinier avisé sème plusieurs rangs. Les chercheurs ne promettent pas qu'une amitié naît à chaque fois ; ils promettent que celui qui ne sème pas n'aura rien à récolter, et que celui qui sème sous-estime ses chances. Les chapitres suivants s'intéressent à qui devient ami ([Qui devient ami](<../1 - Guides/L amitie/11 - Qui devient ami.md>)) et à ce que l'histoire de chacun fait à ses amitiés ([Amitié et attachement](<../1 - Guides/L amitie/12 - Amitie et attachement.md>)). Pour le contexte social de la rencontre, voir aussi [Homogamie et réseau social](<../1 - Guides/La rencontre/10 - Homogamie et reseau social.md>) dans le guide sur la rencontre.
@@ -869,6 +905,8 @@ Reprenons le potager. Semer, c'est inviter : la recherche dit que le sol est plu
 ## 10. Vieillir : perdre des amis
 
 Imaginez une longue **tablée** où s'asseyent, au fil de la vie, les gens qui comptent pour vous. À vingt ans, la table est bruyante et pleine d'inconnus à moitié installés. À soixante-dix ans, elle est plus petite, mais les gens qui restent sont ceux dont on a choisi la compagnie. Pourtant, des chaises se vident : un ami déménage près de ses enfants, un autre tombe malade, un troisième meurt. Ce chapitre suit cette table. Il se demande ce que la recherche dit de sa taille et de ce que ses convives apportent, ce que fait la perte d'un ami, et ce que l'on sait en France de ceux qui se retrouvent presque seuls au bout de la table.
+
+![Deux branches : quand l'avenir paraît ouvert on explore ; quand les fins paraissent proches on privilégie les liens émotionnellement importants.](<../assets/schemas/amitie-10-tri.svg> "Ce n'est pas l'âge en lui-même qui resserre le cercle, mais le temps perçu.")
 
 ### 10.1 Une table plus petite, mais pas plus vide
 
@@ -903,6 +941,8 @@ Que se passe-t-il lorsque la table se vide sans qu'aucune nouvelle chaise ne vie
 Le chiffre le plus directement lié à l'amitié : [1,1 million de personnes âgées n'auraient quasiment aucun lien avec des amis](https://www.banquedesterritoires.fr/750000-personnes-agees-en-situation-de-mort-sociale). Les facteurs de risque identifiés par l'association sont l'absence de famille proche, l'absence d'usage d'internet, de faibles revenus et la perte d'autonomie. Deux précautions s'imposent. D'abord, ce sont des chiffres d'une association engagée sur le sujet, avec une définition qui lui est propre : ils indiquent un ordre de grandeur et une tendance, pas un recensement officiel. Aucun chiffre récent de l'Insee consacré spécifiquement aux amis après 75 ans n'a été trouvé : les enquêtes de l'Insee sur les relations sociales existent, mais la tranche d'âge et l'année voulues n'étaient pas lisibles dans les documents consultés. Ensuite, l'isolement mesuré (le nombre de contacts) n'est pas la solitude ressentie : ce point est détaillé dans le chapitre sur la solitude, le retrait et l'isolement de ce guide.
 
 🗣️ **Témoignage réel.** Daniel L., 77 ans, ancien technicien chimiste dans l'agroalimentaire, a cité son parcours dans un article publié le 30 septembre 2025 autour du baromètre. [Il a basculé dans la solitude à la mort de sa femme en 2021, n'a pas d'enfant, et dit de ses amis : ils ont des problèmes de santé, il les a perdus de vue](https://www.linfodurable.fr/social/750000-personnes-agees-sont-en-situation-de-mort-sociale-53052). Son récit illustre une chaîne que le baromètre décrit en chiffres : une perte conjugale, pas de relais familial, et des amis qui s'éloignent par l'âge et la maladie plutôt que par choix. Dans ce cas, c'est le veuvage qui a fait vaciller la table, pas une dispute.
+
+![Diagramme en barres : 300 000 personnes âgées en situation de mort sociale en 2017, 750 000 en 2025.](<../assets/schemas/amitie-10-mort-sociale.svg> "Chiffres d'une association engagée, à lire comme un ordre de grandeur.")
 
 ### 10.5 Garder la table vivante, et repérer les chaises qui vacillent
 
@@ -940,6 +980,8 @@ Reprenons l'image. Une tablée qui s'amenuise ressemble à un tri dans le bon se
 
 On raconte volontiers ses amitiés comme des coups de foudre de caractère : « on s'est reconnus tout de suite ». La recherche raconte souvent autre chose. Avant que deux personnes aient pu se trouver des affinités, une **donne** a déjà été faite : quelqu'un s'est retrouvé assis près de vous, dans la même classe, le même immeuble, la même équipe. C'est l'image qui guide ce chapitre. Une amitié naît comme une partie de cartes : d'abord le tirage (qui vous est distribué par les lieux où vous passez votre temps), puis les mains répétées (la fréquence de rencontre), puis les affinités qui décident de qui reste à la table. Les trois étapes sont réelles, mais elles n'ont pas le poids qu'on leur prête d'instinct : la première est largement sous-estimée, la dernière largement surestimée.
 
+![Trois étapes : le tirage par la proximité, les mains répétées par la simple exposition, le tri par la ressemblance.](<../assets/schemas/amitie-11-donne.svg> "La première étape est sous-estimée, la dernière surestimée.")
+
 ### 11.1 Le tirage : la proximité fabrique des amis
 
 **La proximité, en psychologie sociale, est le simple fait de se trouver souvent dans le même espace que quelqu'un : elle augmente la probabilité de lui parler, donc de le connaître, donc de s'y attacher.** Elle précède le choix et le conditionne. La preuve la plus propre vient d'une expérience qui ressemble à un tirage au sort. Back, Schmukle et Egloff, de l'université de Leipzig, ont réuni 54 étudiants de première année qui ne se connaissaient pas, lors d'une séance d'accueil unique. Chacun a reçu une place numérotée, [attribuée au hasard parmi des chaises disposées en rangées](https://www.sciencedaily.com/releases/2008/06/080602163842.htm). Environ un an plus tard, les chercheurs ont demandé aux mêmes étudiants de décrire la force de leurs amitiés. Résultat : [les étudiants qui avaient été assis côte à côte, ou dans la même rangée, déclaraient une amitié plus intense](https://www.sciencedaily.com/releases/2008/06/080602163842.htm).
@@ -976,6 +1018,8 @@ Le second travail a pris le chemin inverse, plus spectaculaire. Parkinson, Klein
 
 Sur le vécu : aucun témoignage publié n'a été recherché ni retenu pour ce chapitre, qui porte sur des mécanismes plutôt que sur une expérience personnelle. Les témoignages sur la difficulté de se faire des amis figurent dans le [chapitre 9](<../1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md>).
 
+![Trois plaques : la similarité des réponses cérébrales est la plus forte entre amis, puis entre amis d'amis, puis entre personnes séparées par trois liens.](<../assets/schemas/amitie-11-cerveaux.svg> "On peut se rapprocher de gens qui voient le monde comme nous, ou le devenir ensemble.")
+
 ### 11.5 Changer la donne
 
 Reprenons la partie de cartes. La proximité distribue, l'exposition répète, l'affinité trie. Ce qu'on peut en retirer de plus utile est contre-intuitif : on a peu de prise sur ses « affinités » au sens abstrait, mais beaucoup sur la donne. Le décor, les horaires, les lieux fréquentés fabriquent le réservoir dans lequel les amitiés pourront germer, comme le rappelle aussi la partie sur le réseau social du guide de [La rencontre](<../1 - Guides/La rencontre/10 - Homogamie et reseau social.md>). Si l'on veut des amis différents de soi, il faut aller où ils sont, pas attendre de les reconnaître.
@@ -1006,6 +1050,8 @@ La limite de l'image est qu'une partie de cartes est neutre, alors qu'une amiti�
 ## 12. Amitié et attachement
 
 Un ami ne répond pas à votre message pendant deux jours. Trois personnes, trois lectures. La première pense : « Il est débordé, il répondra. » La deuxième pense : « J'ai dû dire quelque chose de travers, il s'éloigne. » La troisième pense : « Tant mieux, j'avais besoin d'air. » Rien n'a changé dans le message, ni dans le silence : ce qui change, c'est la paire de **lunettes** à travers laquelle chacune lit la situation. Ce chapitre filera cette image : le style d'attachement est une paire de lunettes teintées, ajustée dans l'enfance, qu'on garde sur le nez sans s'en apercevoir. Il se demande ce que ces lunettes font à nos amitiés, d'où elles viennent, et si l'on peut en changer les verres.
+
+![Deux branches : l'anxiété, peur de l'abandon, pousse à donner davantage mais à demander moins ; l'évitement réduit l'investissement et touche aussi l'ami.](<../assets/schemas/amitie-12-axes.svg> "Les lunettes se révèlent aux frictions : un message sans réponse, un désaccord.")
 
 ### 12.1 Ce qu'est un style d'attachement chez l'adulte
 
@@ -1047,6 +1093,8 @@ Le sujet est cependant débattu. Une analyse de 504 entretiens d'attachement par
 
 Dans le langage courant, « attachement » signifie « affection » ; en psychologie, il désigne une façon de gérer la proximité et le stress dans une relation. Confondre les deux conduit à croire qu'« être attaché à ses amis » est un signe de style sûr, alors que le style d'attachement ne mesure pas l'intensité d'une affection mais la manière de réagir à la proximité et à la séparation. Un style d'attachement n'est pas non plus un type de personnalité fixe : il se déplace avec la relation, le moment de vie et le travail fait sur soi. Il n'est pas un diagnostic, et surtout pas une excuse : il explique un comportement, il ne l'autorise pas, et traiter un ami d'« évitant » ou d'« anxieux » pour clore une discussion revient à utiliser un outil de lecture comme une étiquette. Il n'est enfin pas une compatibilité : deux amis à lunettes sûres peuvent ne pas s'entendre. Les études citées ici portent sur des échantillons jeunes, souvent féminins, avec des questionnaires qui distinguent mieux les insécures que les sûrs, et ne tranchent pas la causalité ; elles disent ce qui arrive en moyenne, pas ce qui arrivera dans votre amitié.
 
+![Diagramme en barres : environ 40 pour cent des parents à sécurité acquise dépassent le seuil clinique de symptômes dépressifs, 30 pour cent des insécures, environ 10 pour cent des parents à sécurité continue.](<../assets/schemas/amitie-12-securite-acquise.svg> "Les verres ont changé, mais la monture garde quelques rayures.")
+
 ### 12.5 Ce qu'on fait avec ses lunettes
 
 L'utilité est avant tout pratique. Si vous vous reconnaissez dans une teinte anxieuse, l'enseignement de l'étude de Oldeman est précis : ce n'est pas l'investissement qui manque, c'est la demande. Les chercheurs ont observé que la qualité de l'amitié baissait quand la recherche de soutien baissait. Demander est le geste qui change l'équilibre, plus que donner davantage.
@@ -1077,6 +1125,8 @@ Reste la limite de l'image. Des lunettes se retirent ; un style d'attachement ne
 ## 13. Groupes, codes, réciprocité et limites
 
 Un ami vous dépanne un samedi matin : il vous prête sa perceuse, puis passe deux heures à monter votre étagère. Que faire ? Lui offrir le restaurant ? Un simple merci suffit-il ? Et s'il vous demande la même chose le mois prochain, avez-vous le droit de dire non ? Personne ne vous a jamais expliqué ces règles, et pourtant tout le monde les applique, et tout le monde sent quand elles sont enfreintes. Le chapitre précédent ([Amitié et attachement](<../1 - Guides/L amitie/12 - Amitie et attachement.md>)) a décrit ce que chacun apporte à la table : ses lunettes, son histoire. Celui-ci s'intéresse à la **notice** d'un jeu que personne n'a jamais lue : les codes non dits qui règlent ce qu'on se doit, ce qu'on se permet, ce qu'on peut refuser. L'image sera filée jusqu'au bout. Une amitié se joue comme une partie dont les règles ne sont écrites nulle part, apprises par les erreurs ; et la bonne nouvelle, que la fin du chapitre retournera, est qu'à la différence d'un jeu de société, on peut en changer les règles à deux.
+
+![Deux branches : dans une relation d'échange on rend à peu près à égalité ; dans une relation communautaire on donne sans tenir de comptes.](<../assets/schemas/amitie-13-codes.svg> "Entre amis proches, ne pas compter est le signe qu'on se fait confiance.")
 
 ### 13.1 La règle numéro un : rendre
 
@@ -1122,6 +1172,8 @@ Reste l'autre sens : vos propres limites, celles que vous posez. Elles sont lég
 
 « Réciprocité » n'est pas « comptabilité » : entre amis proches, rendre immédiatement et à l'identique peut refroidir au lieu de remercier, et ne rien rendre sur la durée épuise l'autre. Le bon équilibre est celui que les deux sentent, pas celui qu'on pourrait chiffrer. « Loyauté » n'est pas « obéissance » : être loyal à un ami, c'est être fiable envers lui, pas couvrir tout ce qu'il fait ni se taire quand le groupe fait du mal. Les expériences d'initiation montrent qu'une loyauté très payée devient plus difficile à remettre en question. « Être soi-même » n'est pas « tout dire » : se dévoiler à son rythme est un moyen de se faire connaître, pas un devoir de transparence immédiate. Enfin « poser une limite » n'est pas « rejeter » : la recherche montre que le refus est en général mieux reçu qu'on ne le craint. Ces études portent surtout sur des étudiants, des inconnus ou des couples nord-américains, pour des situations de la vie ordinaire ; elles ne disent rien des amitiés où l'un des deux est en danger ou en grande détresse, où les règles ne sont plus les mêmes.
 
+![Boucle en quatre étapes : se confier intimement, être davantage apprécié, se confier à ceux qu'on aime, apprécier ceux à qui l'on s'est confié.](<../assets/schemas/amitie-13-confidence.svg> "Une confidence appelle une confidence : tout dire tout de suite rompt la danse.")
+
 ### 13.6 Réécrire la notice
 
 Revenons à la partie de jeu dont personne n'a lu la notice. Ce qui ressort de ce chapitre, c'est que les règles existent bel et bien : rendre sans compter entre proches, demander sans trop attendre, dire non sans se justifier à l'infini, se dévoiler par paliers, ne pas confondre loyauté et prix payé. La limite de l'image est la bonne nouvelle : une amitié n'est pas un jeu à règles fixes. Deux amis peuvent s'accorder sur des règles à eux : « chez nous, on ne compte pas », « chez nous, on dit non sans s'excuser », « chez nous, on se prévient quand on a besoin d'air ». Ces accords se disent rarement, et c'est ce qui les rend fragiles : le plus simple est de les dire tout haut une fois. Mais il reste une règle que personne ne choisit, parce qu'elle s'impose avant même qu'on ouvre la bouche : celle du groupe, qui pousse à rire des mêmes blagues et à penser les mêmes choses. Le chapitre suivant ([Conformisme, statut et hiérarchies](<../1 - Guides/L amitie/14 - Conformisme statut et hierarchies.md>)) regarde cette pression-là en face.
@@ -1163,6 +1215,8 @@ Ce qui est malin dans ce montage, c'est qu'il n'y a ni récompense ni punition :
 
 Il faut toutefois remettre l'expérience à sa place. Une synthèse de Rod Bond et Peter Smith a réuni [133 études utilisant la tâche des lignes dans 17 pays](https://search.proquest.com/docview/614318101). D'après le résumé publié, elle conclut que le conformisme est plus élevé dans les pays dits collectivistes que dans les pays individualistes, et que, aux États-Unis, il paraît avoir diminué après les années 1950. Le courant n'est donc pas une constante de la nature : il dépend de l'époque et de la culture. Les participants de l'expérience d'origine étaient par ailleurs des étudiants américains dans un contexte précis, ce qui invite à ne pas généraliser les pourcentages.
 
+![Barres : 76 % des participants se sont alignés au moins une fois sur la mauvaise réponse, 11 % dix fois ou plus, un quart n'a jamais cédé.](<../assets/schemas/amitie-14-asch-chiffres.svg> "Dans l'expérience d'Asch, la majorité a cédé au moins une fois, mais peu ont cédé souvent.")
+
 ### 14.2 Le courant entre amis : la pression des pairs
 
 Quand les gens qui nous entourent sont des amis, le courant change de nature. On n'obéit plus à des inconnus pour ne pas avoir l'air ridicule : on veut ne pas perdre leur estime. Les chercheurs l'ont testé à l'adolescence, âge où la présence des amis pèse le plus. Margo Gardner et Laurence Steinberg ont réparti des participants de trois groupes d'âge (adolescents, jeunes et adultes) devant une tâche de conduite simulée, soit seuls, soit en présence de deux amis. Résultat, d'après le résumé publié de l'étude : [les participants en groupe prenaient plus de risques et faisaient des choix plus risqués que ceux qui étaient seuls](https://pubmed.ncbi.nlm.nih.gov/16060809/), et l'effet des pairs était plus fort chez les adolescents et les jeunes que chez les adultes.
@@ -1176,6 +1230,8 @@ Dans un groupe, tout le monde n'est pas au même endroit du courant. Certains on
 Pour voir comment ces deux voies fonctionnent, Joey Cheng, Jessica Tracy, Tom Foulsham, Alan Kingstone et Joseph Henrich, de l'université de Colombie-Britannique, ont réuni 200 personnes pour résoudre un problème en petits groupes, filmées. Après la tâche, chacun évaluait les autres et soi-même sur la dominance, le prestige et l'influence. Dans une seconde phase, 60 observateurs ont regardé les vidéos avec un dispositif de suivi du regard. D'après le compte rendu publié, [les personnes jugées dominantes ou prestigieuses avaient plus d'influence sur la tâche](https://sciencedaily.com/releases/2012/12/121219084219.htm) et captaient davantage les regards des observateurs, dans les deux premières minutes déjà. Les chercheurs notent que les groupes préféraient des leaders prestigieux, mais choisissaient aussi assez souvent des dominants, et qu'ils étaient plus indulgents envers les comportements dominants que ne l'étaient des observateurs extérieurs. Autre résultat intéressant : la sympathie ne prédisait pas systématiquement un statut plus élevé.
 
 Le malin ici, c'est le fait de séparer deux choses qu'on confond tout le temps : être respecté et être craint. Dans une amitié, la différence se sent vite. Un ami de prestige, on le suit parce qu'on a envie de lui ressembler, et on est plus libre de lui dire non. Un ami dominant, on le suit parce qu'on redoute la conséquence de lui résister, et le lien se tient sur une tension. Les deux produisent de l'influence, mais pas la même qualité de relation.
+
+![Schéma en fourche : le statut s'obtient par la dominance ou par le prestige.](<../assets/schemas/amitie-14-dominance-prestige.svg> "Dominance et prestige donnent de l'influence, mais pas la même qualité de relation.")
 
 ### 14.4 La popularité : être aimé ou être vu ?
 
@@ -1223,6 +1279,8 @@ La psychologue Janet Hyde a posé la question à grande échelle. Dans un articl
 
 Une méta-analyse centrée sur l'amitié confirme cette prudence. Jeffrey Hall a regroupé 37 manuscrits (36 échantillons, 8 825 personnes) sur ce que les hommes et les femmes attendent d'une amitié. Il a trouvé, d'après le résumé publié, [un petit écart en faveur des femmes dans l'ensemble des attentes (d = 0,17)](https://doi.org/10.1177/0265407510386192), et un écart plus net sur la dimension de communion, c'est-à-dire la confidence et l'intimité (d = 0,39). Traduit avec la règle précédente : pour l'ensemble des attentes, les deux distributions se recouvrent à plus de 90 % ; pour la confidence, à environ 85 %. Dans ce second cas, si l'on tire au hasard une femme et un homme, la femme a les attentes de confidence les plus élevées dans environ six cas sur dix, et l'homme dans environ quatre sur dix. C'est un écart réel, sans être une frontière : de nombreux hommes attendent plus d'intimité de leurs amis que de nombreuses femmes.
 
+![Barres : les écarts mesurés en amitié (d = 0,17 et 0,39) comparés aux repères de d de Cohen : 0,2 petit, 0,5 moyen, 0,8 grand.](<../assets/schemas/amitie-15-ecarts-cohen.svg> "Les écarts entre hommes et femmes sur les attentes d'amitié restent modérés.")
+
 ### 15.2 L'amitié mixte et le trouble de l'attirance
 
 Peut-on être « juste amis » quand on est un homme et une femme ? La question est devenue un lieu commun du cinéma, et la recherche s'y est intéressée de près. Une équipe dirigée par April Bleske-Rechek a étudié, dans une première étude, 88 paires d'étudiants amis (un homme, une femme) depuis environ deux ans en moyenne ; dans une seconde, plus de 100 jeunes adultes et 142 adultes plus âgés, majoritairement mariés, qui décrivaient les coûts et les avantages de leurs amitiés mixtes. Le résultat principal, d'après le compte rendu de la British Psychological Society, est que [32 % des participants citaient l'attirance comme un coût ou une complication, environ cinq fois plus souvent que comme un avantage](https://www.bps.org.uk/research-digest/just-good-friends-attraction-opposite-sex-friends-common-and-burdensome).
@@ -1240,6 +1298,8 @@ L'idée la plus citée en la matière est celle du psychologue Paul Wright (1982
 Une synthèse sur les différences et similarités dans les amitiés rappelle que [les femmes décrivent régulièrement leurs amitiés avec d'autres femmes comme plus intimes, plus expressives et plus soutenantes que ne le font les hommes](https://sk.sagepub.com/ency/edvol/embed/humanrelationships/chpt/friendships-sex-differences-similarities). Ses auteurs mettent aussi en garde contre l'excès inverse : trop se concentrer sur les écarts masque des ressemblances importantes entre les amitiés des deux sexes. Cela rejoint les chiffres de Hall : l'écart sur la confidence existe, mais il est modéré. L'image de la taille aide ici : moyenne différente, recouvrement massif.
 
 Le « côte à côte » n'est pas un défaut, c'est un mode d'intimité. Il a même une qualité souvent oubliée : il permet de parler sans se regarder en face, ce qui facilite les sujets difficiles (voir la notion [Côte à côte](<../2 - Notions/Côte à côte.md>)). Ce qui devient un problème, d'après les chapitres du projet consacrés aux hommes, c'est quand cette forme d'amitié est la seule, et que la vie affective repose entièrement sur la partenaire : c'est ce qu'on appelle le [désert relationnel](<../2 - Notions/Désert relationnel.md>), développé dans [Le désert relationnel](<../1 - Guides/Pour Lui/14 - Le désert relationnel.md>) du guide Pour Lui, et dans [Les conflits entre hommes](<../1 - Guides/Pour Lui/15 - Les conflits entre hommes.md>) pour la rivalité qui s'y mêle parfois. Du côté des femmes, le chapitre [Le désert relationnel féminin](<../1 - Guides/Pour Elle/19 - Le desert relationnel feminin.md>) explore la même question sous un autre angle, et les notions [Kinkeeping](<../2 - Notions/Kinkeeping.md>) et [Mankeeping](<../2 - Notions/Mankeeping.md>) décrivent un travail invisible, majoritairement féminin, d'entretien des liens, parfois au profit de ceux des hommes de l'entourage.
+
+![Diagramme de Venn : amitiés face à face, amitiés côte à côte, et leur recouvrement.](<../assets/schemas/amitie-15-face-cote.svg> "Deux modes d'intimité, dont l'écart reste modéré.")
 
 ### 15.4 Agression relationnelle : exclure plutôt que frapper
 
@@ -1297,6 +1357,8 @@ Le facteur qui pèse le plus lourd est l'âge. Toujours selon les chiffres 2022 
 
 Le deuxième facteur, plus surprenant, est la vie de couple. Dans les mêmes données, 36 % des personnes en couple voient leurs amis chaque semaine, contre 55 % de celles qui ne sont pas en couple. L'écart est de dix-neuf points, plus que n'importe quelle autre différence dans le tableau, à l'exception de l'âge. Il ne dit pas pourquoi : une partie vient de l'âge (les célibataires sont plus jeunes en moyenne), une autre de la place que prend un foyer. L'enquête n'établit pas non plus de lien de cause à effet. Nous y reviendrons dans le chapitre suivant, [Amitié et amour : continuité et frontières](<../1 - Guides/L amitie/17 - Amitie et amour.md>).
 
+![Courbe : 76 % des 16-24 ans voient leurs amis chaque semaine, 46 % des 25-39 ans, 38 % des 40-49 ans, 34 % des 50-64 ans, 38 % des 65 ans et plus.](<../assets/schemas/amitie-16-age-frequence.svg> "La fréquence des rencontres chute avec l'âge puis se stabilise (Insee, 2022).")
+
 ### 16.2 Le genre : un écart, mais petit
 
 Qu'en est-il des hommes et des femmes ? Selon les mêmes chiffres, [42 % des femmes et 46 % des hommes rencontrent leurs amis chaque semaine](https://www.insee.fr/fr/statistiques/7666875), et 61 % des femmes contre 58 % des hommes communiquent avec eux à distance. Pour les contacts de toute nature, 64 % contre 63 %. L'écart de rencontre est de quatre points en faveur des hommes, l'écart de communication à distance de trois points en faveur des femmes : de quoi se compenser presque entièrement. Cela rejoint ce que montrait le chapitre précédent : sur la fréquence des contacts, hommes et femmes se ressemblent beaucoup plus qu'on ne le croit. Les différences de style, côte à côte ou face à face, se jouent ailleurs que dans le nombre de rencontres.
@@ -1308,6 +1370,8 @@ Le tableau change sur un point précis, celui de l'isolement. Dans une étude de
 Le même travail fait ressortir une distinction que beaucoup de gens confondent. **L'isolement est le fait d'avoir peu de contacts ; la solitude est le sentiment subjectif de manquer de relations.** Les deux ne se recouvrent pas. Dans l'étude de l'Insee, 8 % des personnes se sentent seules « tout le temps » ou « la plupart du temps », et [62 % de celles-ci ne sont isolées ni de leur famille ni de leurs amis](https://www.insee.fr/fr/statistiques/4205228). Autrement dit, on peut être entouré et se sentir seul, ou voir peu de monde et s'en accommoder. Les auteurs rattachent ce sentiment, plus diffus, à une perte de lien après un événement (divorce, licenciement) ou à un sentiment de fragilité devant des difficultés. L'isolement a, lui, des conséquences pratiques mesurées : en cas de difficulté, les personnes isolées ont 30 % de chances en moins d'obtenir de l'aide que les autres.
 
 La Fondation de France, en partenariat avec le Crédoc, mesure chaque année ces deux notions. Son édition 2025, d'après le communiqué de presse du 22 janvier 2026 (enquête statistique de juillet 2025 auprès de plus de 3 000 personnes), rapporte que [près d'un tiers des Français (32 %) sont en situation d'isolement relationnel et près d'un quart (24 %) se sentent seuls](https://www.fondationdefrance.org/images/pdf/2026/CP_Solitudes_2025.pdf). Ce chiffre de 32 % est bien plus élevé que les 3 % de l'Insee : les deux enquêtes ne mesurent pas la même chose. L'Insee compte les personnes isolées à la fois de la famille et de l'entourage, au sens strict, la Fondation de France retient un réseau relationnel faible sur cinq sphères (famille, amis, travail, voisinage, associations). Les chiffres ne sont donc pas comparables, et chacun mesure un seuil différent. Dans cette édition, [les amis (58 %) et les voisins (54 %) sont les réseaux les plus fréquemment mobilisés, devant la famille (52 %)](https://www.fondationdefrance.org/images/pdf/2026/CP_Solitudes_2025.pdf). Seul le communiqué de presse a pu être lu : l'étude complète n'a pas été consultée.
+
+![Diagramme de Venn : l'isolement est un fait, la solitude un sentiment, et 62 % des personnes qui se sentent seules ne sont pas isolées.](<../assets/schemas/amitie-16-isole-seul.svg> "On peut être entouré et se sentir seul, ou voir peu de monde et s'en accommoder.")
 
 ### 16.4 La classe sociale : des amis, mais pas les mêmes ressources
 
@@ -1369,11 +1433,15 @@ Pourquoi est-ce malin, comme observation ? Parce qu'elle ramène à notre image 
 
 Dans l'autre sens, de l'amitié vers le couple durable, les données publiées retrouvées pour ce chapitre sont moins solides. Beaucoup de couples racontent avoir commencé comme amis, et les recherches sur la rencontre et le réseau social, présentées dans [Homogamie et réseau social](<../1 - Guides/La rencontre/10 - Homogamie et reseau social.md>), expliquent pourquoi : on épouse plus souvent quelqu'un qu'on a croisé dans son cercle qu'un parfait inconnu. Mais aucune étude vérifiable retrouvée à cette date ne permet de dire quelle part des couples naît d'une amitié, ni que ces couples durent plus (ou moins) longtemps que les autres. Le dire plutôt que le supposer évite de transformer une impression en règle.
 
+![Flux en quatre étapes : l'attirance, le passage sans négocier, le flou, le malentendu.](<../assets/schemas/amitie-17-flou-malentendu.svg> "Le flou rend la situation attirante au départ, puis difficile.")
+
 ### 17.3 Quand un partenaire arrive, le réseau d'amis se recompose
 
 Une fois de l'autre côté de la frontière, ou après avoir rencontré quelqu'un, une autre question prend le relais : que deviennent les amis ? Le sociologue Matthijs Kalmijn, à partir d'une enquête néerlandaise menée auprès de **couples dont chacun des deux partenaires a été interrogé**, a comparé les réseaux d'amis avant et après la mise en couple. Résultat : [les réseaux d'amis rétrécissent au fil de la vie, surtout au moment où l'on commence à fréquenter quelqu'un puis où l'on se marie](https://research.tilburguniversity.edu/en/publications/friendship-networks-over-the-life-course-a-test-of-the-dyadic-wit/) (d'après le résumé publié de l'étude). Les changements ultérieurs relèvent surtout de l'âge. Les amis des deux partenaires se recoupent aussi davantage une fois qu'ils vivent ensemble, mais pas pour les amis que chacun nomme comme « meilleur ami » : ceux-là restent plus individuels.
 
 L'intérêt de ces résultats est de nuancer une idée reçue : le couple n'avale pas forcément tous les amis, il en redistribue. L'amitié proche (celle du confident) résiste mieux que l'amitié large (celle des sorties). Le [chapitre sur les années après les études](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>) a décrit le même mécanisme à l'échelle des transitions de vie : on ne s'éloigne pas contre l'ami, on s'éloigne à côté de lui. Ce n'est qu'une enquête sur un pays à une époque, et les résultats ne disent rien du fait que le couple soit « bon » ou « mauvais » pour les amis. Ils montrent un rétrécissement moyen, avec de grandes variations.
+
+![Cercles emboîtés : le réseau large d'amis rétrécit, l'amitié proche résiste mieux.](<../assets/schemas/amitie-17-couple-reseau.svg> "Le couple redistribue les amis plus qu'il ne les avale.")
 
 ### 17.4 Le partenaire regarde la frontière : jalousie, rivalité, confiance
 
@@ -1432,6 +1500,8 @@ Aucune étude vérifiable retrouvée à cette date ne donne la fréquence de la 
 
 Que faire ? Avant de conclure à la trahison, les deux options à distinguer sont l'étourderie (le secret est sorti dans un moment de maladresse) et l'usage (le secret a servi à se faire valoir). La première se répare par une explication ; la seconde, par une rupture ou par un travail de réparation long, sur lequel le [chapitre 19](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>) revient.
 
+![Fourche : un secret répété peut être une étourderie ou un usage pour se faire valoir.](<../assets/schemas/amitie-18-secret-repete.svg> "Distinguer l'étourderie de l'usage avant de conclure à la trahison.")
+
 ### 18.3 L'ami qui prend le ou la partenaire
 
 La scène est plus rare que la confidence répétée, mais elle est celle qui marque : une amie ou un ami se rapproche du partenaire de l'autre, ou d'un ex. Le sujet est traité en psychologie sous le nom de **détournement de partenaire** (« mate poaching ») : l'acte d'essayer d'attirer une personne déjà engagée. Un travail l'a étudié sous l'angle de l'amitié : Mogilski et Wade ont fait lire à **382 participants** un petit scénario où quelqu'un tente de séduire le partenaire d'une personne, en variant le sexe du séducteur et sa relation avec la cible (ami ou simple connaissance). Le constat : [l'amitié entre le séducteur et la cible rendait la tentative plus susceptible de réussir et ses risques moins probables](https://digitalcommons.bucknell.edu/fac_journ/643/), d'après le résumé publié de l'étude. En revanche, les séducteurs qui étaient amis étaient jugés **moins chaleureux et moins aimables** que ceux qui n'étaient que des connaissances.
@@ -1445,6 +1515,8 @@ L'intérêt est double. D'abord, l'ami est dans une position d'accès : il conna
 **La jalousie amicale est la crainte de perdre l'attention, le temps ou l'affection d'un ami au profit d'un tiers.** Elle ne vise pas la richesse de l'autre, mais sa place dans la vie de l'autre. Elle apparaît dès l'enfance : Parker et ses collègues ont construit un questionnaire de jalousie amicale et l'ont utilisé auprès de **jeunes adolescents**, avec des auto-évaluations et des évaluations par les pairs. D'après le résumé de l'APA, [les adolescents jaloux montraient plus de comportements agressifs, physiques ou passifs, comme ignorer un pair avec qui l'on est fâché](https://www.apa.org/monitor/feb05/jealousy), et la jalousie contribuait à la solitude. Dans cet échantillon, les filles et les jeunes ayant une faible estime d'eux-mêmes déclaraient la jalousie la plus forte.
 
 Ce que cela apprend est utile à tout âge : la jalousie est un symptôme de **peur de manquer**, qui peut devenir elle-même la cause de la perte qu'on redoute, car les comportements qu'elle déclenche (reproches, silence, agressivité passive) éloignent. Mais les limites sont nettes : l'étude porte sur des collégiens, pas sur des adultes, et le résumé APA qui la rapporte ne permet pas de dire si l'écart entre filles et garçons tient à la jalousie elle-même ou à la manière dont elle s'exprime. Les guides [Pour Elle](<../1 - Guides/Pour Elle/35 - Les conflits entre femmes.md>) et [Pour Lui](<../1 - Guides/Pour Lui/15 - Les conflits entre hommes.md>) décrivent chacun les formes que prennent les conflits dans les amitiés de chaque sexe, et la lecture des deux ensemble rappelle que les formes diffèrent plus que le fond.
+
+![Cycle : peur de manquer, reproches et silence, éloignement de l'ami, perte redoutée.](<../assets/schemas/amitie-18-boucle-jalousie.svg> "La jalousie peut provoquer la perte qu'elle redoute.")
 
 ### 18.5 La comparaison : quand le succès de l'autre pique
 
@@ -1504,6 +1576,8 @@ Pourquoi cette étude éclaire-t-elle ? Parce qu'elle montre que la rupture lent
 
 Plus en amont, Argyle et Henderson, déjà cités au chapitre précédent, rattachent la dissolution des amitiés au non-respect de certaines règles. Ce n'est pas toujours un événement : c'est souvent l'accumulation d'écarts, jamais discutés, jusqu'à ce que le coût soit supérieur au bénéfice.
 
+![Flux : voir l'autre moins souvent, répondre plus froidement, espacer les contacts, le lien s'éteint.](<../assets/schemas/amitie-19-fin-graduelle.svg> "La stratégie la plus fréquente est la fin graduelle (Apostolou).")
+
 ### 19.3 Le ghosting : disparaître sans dire pourquoi
 
 **Le ghosting consiste à couper un lien sans l'annoncer ni l'expliquer, en cessant de répondre.** Dans le vocabulaire de l'étude d'Apostolou, c'est un cas de fin immédiate : la porte n'est pas fermée, elle est tout simplement devenue un mur. Les recherches rigoureuses sur ce sujet portent surtout sur les relations amoureuses. Pour l'amitié, ce qui a été retrouvé se limite à l'étude d'Apostolou et à quelques travaux plus petits.
@@ -1521,6 +1595,8 @@ Qu'est-ce qui aide à pardonner ? Des chercheurs ont rassemblé des études d'in
 Pour une amitié, la distinction entre pardon et réparation est précieuse : on peut pardonner à quelqu'un qu'on ne fréquentera plus. À l'inverse, vouloir réparer sans pardonner donne des relations de façade. Une porte qu'on rouvre l'est rarement à l'identique : il y a généralement un nouveau mode d'emploi, plus prudent.
 
 > ⚖️ **Nuance.** « Toxique » n'est pas « difficile » : le mot est devenu une étiquette commode qui sert aussi à nommer un ami qui nous a simplement déçu ou dont la vie a pris un autre chemin. Le confondre avec un défaut passager conduit à jeter des amitiés qui auraient tenu, ou à excuser des comportements qui font du mal. Une amitié nocive n'est pas toujours la faute d'un seul : certaines amitiés se dégradent parce que deux personnes ne vont plus ensemble, sans méchant. Une rupture n'est pas un échec : certaines amitiés ont rempli leur rôle pour une période de vie. Le ghosting n'est pas toujours de la cruauté : il vient parfois de la peur du conflit ou du danger (une relation où dire non est impossible), et ne se juge pas de la même manière. Enfin, une amitié où l'on se sent en danger, humilié ou contrôlé relève d'une autre catégorie que la simple amitié ambivalente : c'est une situation où l'on peut demander l'aide d'un professionnel. Les études citées portent sur des échantillons limités, majoritairement occidentaux et jeunes ; elles décrivent des tendances, jamais ce qui arrivera dans une amitié donnée.
+
+![Diagramme de Venn : le pardon est un renoncement au ressentiment, la réparation suppose que l'autre change ; leur croisement est une relation rouverte avec un nouveau mode d'emploi.](<../assets/schemas/amitie-19-pardon-reparation.svg> "On peut pardonner à quelqu'un qu'on ne fréquentera plus.")
 
 ### 19.5 Retourner l'image : une porte fermée dit quelque chose du couloir
 
@@ -1573,6 +1649,8 @@ En termes quotidiens : quelqu'un qui se sent seul guette davantage la moindre fr
 
 Le second mécanisme est la **rumination**, qui consiste à ressasser en boucle les mêmes pensées négatives sans avancer : voir [Rumination](<../2 - Notions/Rumination.md>). Nolen-Hoeksema, Wisco et Lyubomirsky ont dressé en 2008 le bilan de plusieurs décennies de recherche et concluent que [la rumination aggrave la dépression, accentue la pensée négative, gêne la résolution de problèmes et érode le soutien social](https://pubmed.ncbi.nlm.nih.gov/26158958/). Le dernier point intéresse directement ce chapitre : à force de ressasser, on parle de soi de manière qui fatigue, et l'entourage s'éloigne. C'est une revue, d'après le résumé publié : elle ne mesure pas la solitude en elle-même, mais explique comment la rumination peut entretenir le retrait.
 
+![Cycle : se sentir seul, guetter le rejet, se montrer moins ouvert, recevoir moins de chaleur.](<../assets/schemas/amitie-20-cercle-solitude.svg> "Plus on guette le rejet, plus le signal se confirme.")
+
 ### 20.3 Retrait choisi, retrait subi
 
 Le retrait n'est pas toujours un problème. Se retirer par choix, pour se reposer, travailler ou profiter de sa tranquillité, n'a rien de pathologique, et plusieurs personnalités (voir [le chapitre sur l'introversion](<../1 - Guides/Psychologie de la personnalite/05 - Introversion et extraversion.md>)) y trouvent leur équilibre. Le critère n'est pas le nombre d'amis, mais ce que la personne en dit : est-ce que je choisis ce calme, ou est-ce que je le subis ?
@@ -1590,6 +1668,8 @@ Que faire quand on est seul ? La réponse intuitive est de multiplier les occasi
 Dans l'image de la faim, c'est comme si l'on découvrait que mettre plus de plats sur la table ne suffit pas si l'on trouve tous les plats suspects : il faut aussi apprendre à goûter. Concrètement, cela veut dire repérer les pensées du type « personne ne veut de moi » et les mettre à l'épreuve (voir [Rumination](<../2 - Notions/Rumination.md>)), souvent avec l'aide d'un psychologue. L'intervention porte sur la manière de lire les situations sociales, pas sur le nombre de rendez-vous. Limites : la méta-analyse est ancienne (études jusqu'à 2009), et elle réclame elle-même des essais mieux contrôlés.
 
 > ⚖️ **Nuance.** La solitude n'est pas un échec personnel : elle touche des personnes sociables, entourées, ou en pleine transition de vie, et la prendre pour un défaut de personnalité retarde la demande d'aide. L'isolement n'est pas la solitude : on peut être entouré et se sentir seul, ou vivre peu entouré sans en souffrir. Un introverti n'est pas un solitaire en détresse : l'introversion est un tempérament, pas un symptôme. Le retrait n'est pas toujours un mal, mais il n'est pas toujours un choix : un changement durable de comportement mérite qu'on s'y arrête. Enfin, la rumination n'est pas de la réflexion : réfléchir fait avancer, ruminer fait tourner. Les chiffres cités sont des moyennes sur des populations, jamais le verdict d'une vie ; une personne seule ne court pas un risque connu pour elle seule.
+
+![Constellation : quatre stratégies d'intervention, dont la correction des pensées sociales inadaptées, la plus efficace.](<../assets/schemas/amitie-20-quatre-strategies.svg> "Les interventions sur la lecture des situations sociales étaient les plus efficaces (Masi).")
 
 ### 20.5 Retourner l'image : un repas ne suffit pas, il faut la bonne compagnie
 
@@ -1644,6 +1724,8 @@ Ce n'est pas une critique du bavard. Il remplit une fonction que les Grecs recon
 
 Le piège est de demander au bavard ce qu'il ne promet pas. Quelqu'un dont le talent est d'animer une soirée n'a pas forcément le talent de s'asseoir deux heures à côté d'une personne qui pleure. Il peut l'acquérir ; il peut aussi avoir peur de ce silence. Ce n'est pas un défaut, c'est une spécialité. Et l'inverse vaut : l'ami fidèle de la nuit est parfois piètre compagnon de soirée. L'important est de ne pas mélanger les deux demandes.
 
+![Fourche : le bavard anime et se réjouit avec vous, l'ami fidèle est là à l'orage.](<../assets/schemas/amitie-21-bavard-fidele.svg> "Ne pas demander à l'un ce que l'autre sait faire.")
+
 ### 21.3 L'orage : ce que le mauvais temps révèle
 
 **Le modèle dit du tampon, proposé par Sheldon Cohen et Thomas Wills, affirme que le soutien social protège surtout quand la vie devient difficile.** Leur revue de 1985, qui compare deux explications possibles de l'effet du soutien, distingue [un effet direct, présent en temps normal, et un effet de tampon, qui n'apparaît que sous stress](https://pubmed.ncbi.nlm.nih.gov/3901065/). Les auteurs ajoutent que le tampon se retrouve quand la mesure porte sur la disponibilité perçue d'une aide qui correspond au besoin : un ami qui vous aide à déménager ne vous aide pas pour un deuil. Une revue ultérieure a noté que le résultat n'est pas constant d'une étude à l'autre. Retenons surtout l'idée : tant qu'il fait beau, on ne distingue pas la valeur des abris.
@@ -1665,6 +1747,8 @@ D'abord, **il y a des amis de plusieurs saisons**. Les cercles de Dunbar, prése
 Ce qu'on peut faire, c'est **dresser une carte honnête de ses abris**. Prenez trois listes courtes. Qui pourrais-je appeler la nuit ? Qui m'appellerait, moi ? Avec qui je passe de vrais bons moments ? Les noms qui reviennent sur plusieurs listes sont vos piliers ; ceux qui n'apparaissent que sur la troisième sont des compagnons de plaisir, ce qui est très bien ; ceux qui ne figurent que sur la première sont des alliés de crise, qu'on gagnerait à voir plus souvent. Un nom absent des trois n'est pas un ennemi : c'est peut-être simplement un lien qui s'éteint, et le chapitre sur [la rupture amicale](<../1 - Guides/L amitie/19 - L ami toxique et la rupture amicale.md>) en parle.
 
 Il reste à répartir le temps. Le [chapitre 9](<../1 - Guides/L amitie/09 - Se faire des amis a l age adulte.md>) rappelle que passer de connaissance à ami demande des dizaines d'heures de temps partagé : le temps est donc la vraie monnaie, et il est limité. Une règle simple pour ne pas devenir cynique : **donner sa régularité aux piliers, sa curiosité aux nouveaux, sa gratitude aux compagnons de plaisir**, et ne jamais conditionner son aide à ce qu'on a reçu. Les [normes de réciprocité](<../1 - Guides/L amitie/13 - Groupes codes reciprocite et limites.md>) existent, mais elles ne servent pas à tenir un compte courant.
+
+![Diagramme de Venn à trois listes : qui appeler la nuit, qui m'appellerait, avec qui je passe de bons moments. Les noms communs sont les piliers.](<../assets/schemas/amitie-21-cartes-abris.svg> "Les noms présents sur plusieurs listes sont vos piliers.")
 
 ### 21.5 Retourner l'image : on ne vit pas sous un toit
 
@@ -1716,6 +1800,8 @@ Les chercheurs Patricia Sias et Daniel Cahill ont étudié comment ce passage se
 
 Combien de personnes sont concernées en France ? Aucune enquête de l'Insee, du Crédoc ou de l'Apec n'a été retrouvée sur ce point précis. Les chiffres disponibles viennent de sondages commerciaux, dont la méthode n'est pas celle d'une enquête académique : dans un sondage OpinionWay de 2014 réalisé auprès de 1 005 personnes, [93 % des Français déclaraient que l'on se fait des amis parmi les collègues](https://www.editions-tissot.fr/espace-presse/sondage-les-francais-et-lamitie-au-travail) ; dans une enquête de Michael Page de 2021 (2 049 répondants), [67 % des moins de 30 ans disaient avoir noué des amitiés au travail](https://www.michaelpage.fr/recrutement/etudes/relations-au-travail). Ces chiffres sont des déclarations, pas des mesures, et la question posée peut faire dire « oui » à quelqu'un qui pense simplement à un collègue sympathique. Ils indiquent un phénomène très répandu, rien de plus précis.
 
+![Flux : de collègue ou connaissance à ami, puis ami proche, puis quasi meilleur ami.](<../assets/schemas/amitie-22-trois-transitions.svg> "Trois transitions repérées par Sias et Cahill, auprès de 38 personnes.")
+
 ### 22.2 Ce que ça apporte, ce que ça coûte
 
 La question qui se pose ensuite est celle du bénéfice : avoir un ami au travail rend-il le travail meilleur ? Les chiffres les plus cités viennent de Gallup, qui demande à des salariés s'ils ont un meilleur ami au travail. Dans un article de 2019 consacré au personnel de l'enseignement supérieur, l'institut note que [seulement 20 % déclarent en avoir un](https://www.gallup.com/education/260162/best-friend-work-changes-engagement-higher.aspx), un score très proche de la moyenne nationale, et que ceux qui l'affirment fortement sont plus nombreux à dire que quelqu'un les encourage à progresser (37 % de plus) ou que leur avis compte (27 % de plus). L'article ne détaille pas la méthode, et Gallup est un institut qui vend du conseil en entreprise : le résultat est une corrélation, pas une preuve que l'amitié améliore l'emploi.
@@ -1737,6 +1823,8 @@ Quelques exemples de contradictions quotidiennes :
 Le travail émotionnel s'en mêle : sourire à un collègue qu'on aime peu, ne pas montrer sa fatigue, gérer son humeur devant un ami qui vient de vous blesser. Les chapitres sur [la communication au travail](<../1 - Guides/Questions et communication/33 - La communication au travail, du management au feedback.md>), sur [la personnalité et le monde du travail](<../1 - Guides/Psychologie de la personnalite/15 - Personnalite et monde du travail.md>) et sur [le travail émotionnel](<../1 - Guides/Les emotions/14 - Le travail emotionnel.md>) donnent le cadre général ; l'amitié y ajoute une difficulté : on ne peut pas jouer un rôle devant quelqu'un qui vous connaît vraiment.
 
 Les amitiés de travail peuvent aussi se défaire. Patricia Sias et ses collègues ont recueilli des récits d'employés ayant perdu un ami au travail. Les récits dégagent cinq causes : [la personnalité, les événements de vie perturbants, les attentes contradictoires, la promotion et la trahison](https://findscholars.unh.edu/display/publication432163). La fin se fait souvent à bas bruit : on évite les sujets personnels, on cesse de se voir hors du travail, sans explication. Les conséquences rapportées sont le stress, une moindre capacité à travailler et parfois un départ. Étude exploratoire, fondée sur des récits : elle décrit des mécanismes, pas leur fréquence.
+
+![Constellation : cinq causes de rupture : personnalité, événements de vie, attentes contradictoires, promotion, trahison.](<../assets/schemas/amitie-22-cinq-causes.svg> "Cinq causes relevées dans des récits d'employés (Sias).")
 
 ### 22.4 Quand l'ami devient le patron
 
@@ -1797,6 +1885,8 @@ La même idée apparaît chez Rebecca Nowland, Elizabeth Necka et John Cacioppo,
 
 L'usage compte autant que la durée. Un message de deux lignes qui dit « Je pense à toi » arrose. Cent « j'aime » distribués au passage n'arrosent personne.
 
+![Barres : 91 % entretiennent le contact avec les amis de toujours, 90 % avec la famille proche, 57 % des adolescents américains ont un ami en ligne, 28 % des amis Facebook sont de vrais amis.](<../assets/schemas/amitie-23-chiffres-ecrans.svg> "Les réseaux servent d'abord à entretenir l'existant.")
+
 ### 23.2 Amis ou audience ? Le plafond des cercles
 
 Combien d'amis peut-on garder en ligne ? Robin Dunbar a posé la question en 2016, en interrogeant deux grands échantillons tirés au sort de la population britannique, et en comptant les amis Facebook de chaque personne. Résultat : les répondants avaient en moyenne [155 et 183 amis Facebook selon l'enquête, dans la fourchette prévue par l'hypothèse du cerveau social](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736918/), et dans le premier groupe, des utilisateurs réguliers, seuls 28 % de ces amis étaient considérés comme de vrais amis. Dunbar en conclut qu'il existe une contrainte cognitive que même les avantages de la communication en ligne ne dépassent pas ; ce n'est pas le nombre d'amis proches qui augmente, mais le nombre de relations plus lâches (d'après le résumé publié par l'université d'Oxford et la notice de l'article ; le texte complet n'a pas été relu). Ce plafond renvoie aux cercles du [chapitre 1](<../1 - Guides/L amitie/01 - Ce qu est un ami.md>) : l'écran élargit l'extérieur de la cible, il ne change pas le centre.
@@ -1818,6 +1908,8 @@ Ces amitiés valent-elles les autres ? Darius Chan et Grand Cheng, à Hong Kong,
 L'écran est surtout précieux quand l'un des deux déménage. Une thèse de l'université du Tennessee, consacrée aux amitiés féminines à distance, a constaté que ces amies [s'appuient sur des comportements d'entretien semblables à ceux des amies proches géographiquement](https://trace.tennessee.edu/utk_graddiss/751), en citant six : l'ouverture, les assurances, la positivité, les activités communes, le réseau commun et la communication à distance. La thèse conclut que ces amitiés peuvent être durablement satisfaisantes ; elle porte sur des femmes, et n'a pas la force d'une étude à comité de lecture.
 
 Cela se recoupe avec ce que le [chapitre 8](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>) a dit sur le fait de se perdre de vue : les amitiés se défont par manque de contact plus que par conflit. À distance, le contact ne se fait plus tout seul. Il faut un rendez-vous (un appel le dimanche à 18 heures), un rituel (une série qu'on regarde « ensemble »), un projet (la visite de l'été). Un lien qui n'a pas de date sur l'agenda finit par s'effacer.
+
+![Fourche : un rendez-vous, un rituel ou un projet.](<../assets/schemas/amitie-23-rituels-distance.svg> "À distance, le contact ne se fait plus tout seul.")
 
 ### 23.5 Quand l'écran remplace
 
@@ -1862,6 +1954,8 @@ L'écran maintient ce qui existe. Mais il arrive que la vie elle-même coupe les
 
 L'écran maintient ce qui existe : un message, un appel, un groupe de discussion. Mais il y a des moments où ce n'est pas la distance qui menace les amitiés, c'est la vie elle-même. On apprend qu'on est autiste à trente-cinq ans et l'on relit tout son passé social. On change de pays et l'on repart de zéro. Un conjoint meurt et avec lui disparaît la moitié des amis. Un diagnostic tombe et certaines personnes cessent de répondre. Ce chapitre regarde ces secousses, et ce qu'elles font aux liens.
 
+![Constellation : neurodivergence, migration, deuil, maladie.](<../assets/schemas/amitie-24-quatre-secousses.svg> "Dans les quatre cas, le lien dépendait d'une routine ou d'un code partagé.")
+
 Il suit une image : **le réseau routier avec des travaux**. Les amitiés sont des routes. La plupart du temps, on circule sans y penser. Puis un pont est coupé, une déviation s'impose, un tronçon reste fermé plus longtemps que prévu. Certaines routes se reconstruisent, d'autres sont définitivement abandonnées, et c'est parfois en suivant une déviation qu'on découvre un nouveau quartier.
 
 ### 24.1 Les travaux : quand le réseau se désorganise
@@ -1899,6 +1993,8 @@ Un deuil peut faire disparaître un réseau. Benjamin Cornwell et Tianyao Qu, de
 La leçon est précise : avoir des amis à soi, en plus de ceux du couple, est une assurance contre le jour où l'un des deux disparaît. Le [chapitre sur le grand âge](<../1 - Guides/L amitie/10 - Vieillir perdre des amis.md>) l'illustre, et le guide sur [la rencontre après un deuil](<../1 - Guides/La rencontre/13 - Rencontrer apres une rupture un deuil ou apres 50 ans.md>) aborde la suite.
 
 Un autre mécanisme est plus discret : le soutien des amis est massif les premières semaines, puis il s'éteint. Une analyse de l'université Monash relève que [le sentiment de solitude des veufs persiste deux ans après la perte, alors que les contacts s'améliorent](https://lens.monash.edu/2025/01/28/1387285/loneliness-after-loss-the-hidden-public-health-crisis-of-widowhood) (d'après le texte de présentation, non relu dans l'étude d'origine). Et quand c'est un ami qui meurt, son deuil est souvent moins reconnu que celui de la famille : [une thèse de l'université du Maryland décrit la perte d'un ami comme un deuil non reconnu socialement](https://drum.lib.umd.edu/bitstream/1903/24978/2/Sauber_umd_0117E_20008.pdf) (résumé consulté seulement).
+
+![Barres : 28 % de risque de décès à dix ans pour les personnes veuves dont le conjoint ne parlait pas régulièrement aux mêmes amis, contre 5 % pour les autres.](<../assets/schemas/amitie-24-veuvage-reseau.svg> "Le partenaire servait de pont vers un cercle élargi (Cornwell et Qu).")
 
 ### 24.5 La maladie : ceux qui restent, ceux qui s'éloignent
 
@@ -1962,6 +2058,8 @@ Les formules qui marchent sont **précises** (une activité, un jour, une heure)
 
 Ce qui ne marche pas, c'est la formule vague : « Il faudrait qu'on se voie un jour. » Elle ne coûte rien à écrire, et elle ne mène nulle part. Quant au volume de temps, rappelons le repère de Jeffrey Hall : [environ 40 à 60 heures pour passer de connaissance à ami occasionnel, 80 à 100 pour un ami, plus de 200 pour un très bon ami](https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend). Ces durées sont déclaratives et américaines ; elles servent de repère de grandeur, pas de règle. Ce qui compte pour la suite : l'invitation ne se fait pas une fois, elle se répète.
 
+![Frise : 40 à 60 heures pour un ami occasionnel, 80 à 100 pour un ami, plus de 200 pour un très bon ami.](<../assets/schemas/amitie-25-heures-amitie.svg> "Repères déclaratifs et américains (Hall), pas une règle.")
+
 ### 25.2 Relancer : le message qui paraît dérangeant et ne l'est pas
 
 Relancer est la peur la plus répandue : « Cela fait trop longtemps, il va croire que je n'ai que ça à faire. » L'expérience de Liu, Rim, Min et Min montre l'inverse : dans plus de dix expériences (plus de 5 900 participants), [ceux qui prenaient l'initiative de se manifester sous-estimaient systématiquement l'appréciation de leurs destinataires](https://www.eurekalert.org/news-releases/958120). L'explication avancée est que l'expéditeur pense « je dérange » et le destinataire « quelle bonne surprise ». Les auteurs précisent qu'ils n'ont pas étudié les retrouvailles après une brouille.
@@ -1973,6 +2071,8 @@ Une relance qui fonctionne tient en trois temps : un souvenir, une nouvelle, une
 - « Je ne t'ai pas donné de nouvelles depuis des mois, désolé. Un café en visio la semaine prochaine ? »
 
 Pas besoin d'explication longue ni d'excuses interminables. Les amitiés s'éteignent par défaut de contact plus que par conflit : le [chapitre 8](<../1 - Guides/L amitie/08 - Apres les etudes se perdre de vue.md>) l'a montré. Le meilleur geste est donc souvent le plus simple.
+
+![Flux : un souvenir, une nouvelle, une proposition.](<../assets/schemas/amitie-25-relance-trois-temps.svg> "Pas besoin d'explication longue ni d'excuses interminables.")
 
 ### 25.3 Dire non : un refus court, une proposition de remplacement
 

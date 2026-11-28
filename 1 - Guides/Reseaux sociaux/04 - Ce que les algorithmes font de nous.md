@@ -16,11 +16,15 @@ Un miroir de fête foraine ne ment jamais ouvertement : il renvoie bien une imag
 
 Un algorithme de recommandation n'essaie pas de montrer "le meilleur contenu" au sens absolu : il essaie de prédire ce qui maximisera un signal mesurable, le plus souvent le temps passé, le taux de clic ou le taux d'interaction. Ce choix d'objectif, purement technique en apparence, a une conséquence directe : un contenu qui suscite de l'indignation ou de l'inquiétude génère généralement plus d'interactions qu'un contenu neutre, donc l'algorithme apprend, sans intention explicite de nuire, à en montrer davantage. Ce n'est pas un biais idéologique du système, c'est la conséquence mécanique de l'objectif qu'on lui a fixé.
 
+![Chaîne en quatre étapes : un objectif mesurable, un contenu qui indigne ou inquiète, un algorithme qui apprend, davantage de ce contenu montré.](<../../assets/schemas/reseaux-04-objectif.svg> "Montrer davantage de contenus indignants est la conséquence mécanique de l'objectif fixé, pas un biais idéologique.")
+
 ### 4.2 Bulle de filtre et chambre d'écho : deux mécanismes distincts (voir la notion [Enfermement algorithmique](<../../2 - Notions/Enfermement algorithmique.md>))
 
 Le terme de "bulle de filtre" est popularisé en 2011 par l'essayiste Eli Pariser, pour décrire le fait que les moteurs de recherche et les réseaux sociaux, en personnalisant les résultats selon les préférences déjà détectées, exposent chacun à une réalité informationnelle différente et de plus en plus étroite. [Pariser montre que deux personnes cherchant le même mot peuvent recevoir des résultats radicalement différents selon leur historique, sans en avoir conscience](https://en.wikipedia.org/wiki/Eli_Pariser) (Pariser, *The Filter Bubble: What the Internet Is Hiding from You*, Penguin, 2011 ; vérification du 13 août 2026).
 
 La chambre d'écho est un phénomène voisin mais distinct : elle décrit l'environnement social, pas seulement algorithmique, dans lequel une personne n'est exposée qu'à des opinions qui confirment les siennes, renforcées par la validation répétée de son entourage. La bulle de filtre est produite par un algorithme ; la chambre d'écho est produite par les choix humains de qui l'on suit et avec qui l'on échange, l'algorithme amplifiant ensuite cette sélection déjà partiale.
+
+![Diagramme de Venn : la bulle de filtre est produite par l'algorithme, la chambre d'écho par les choix sociaux ; l'algorithme amplifie la sélection déjà partiale.](<../../assets/schemas/reseaux-04-bulle-echo.svg> "Deux mécanismes voisins mais distincts : l'un vient de l'algorithme, l'autre de nos choix humains.")
 
 ### 4.3 Le biais de confirmation, mécanisme humain que l'algorithme exploite plutôt qu'il n'invente
 

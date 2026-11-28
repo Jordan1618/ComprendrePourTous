@@ -22,6 +22,8 @@ Ce mécanisme explique directement pourquoi les fonctionnalités les plus critiq
 
 **Analogie utile.** Une plateforme sociale gratuite fonctionne comme une chaîne de télévision qui ne ferait jamais payer l'antenne : ce n'est pas de la générosité, c'est que le vrai produit vendu n'est jamais le contenu regardé par l'utilisateur, mais l'utilisateur lui-même, regardé par l'annonceur.
 
+![Chaîne en trois étapes : capter l'attention, collecter les données comportementales, vendre l'accès à cette attention par la publicité ciblée.](<../../assets/schemas/reseaux-11-trois-temps.svg> "Le modèle économique de l'attention suit un échange en trois temps.")
+
 ### 11.2 Quatre sources de revenus, pas une seule
 
 [Les plateformes sociales génèrent des revenus par quatre canaux principaux : la publicité, qui domine largement le modèle ; les abonnements premium ; le commerce, via des frais de transaction sur les achats effectués in-app ; et la licence de données, la vente d'informations agrégées à des tiers](https://superlore.ai/blog/the-economics-of-social-media) (analyse de l'économie des réseaux sociaux ; vérification du 16 septembre 2026). [Chaque défilement, chaque "j'aime", chaque partage génère une donnée comportementale qui améliore le ciblage publicitaire ; les plateformes offrent des services présentés comme "gratuits" tout en générant des profits en vendant l'attention de leurs utilisateurs à des annonceurs, qui paient une prime pour accéder aux audiences les plus susceptibles de s'engager](https://superlore.ai/blog/the-economics-of-social-media) (vérification du 16 septembre 2026).
@@ -29,6 +31,8 @@ Ce mécanisme explique directement pourquoi les fonctionnalités les plus critiq
 Le quatrième canal, la licence de données, reste le moins visible des quatre pour l'utilisateur ordinaire, précisément parce qu'il ne se manifeste jamais par une publicité qu'on voit défiler : il consiste à revendre, sous forme agrégée et théoriquement anonymisée, des informations comportementales à des tiers (instituts d'étude de marché, courtiers en données, parfois d'autres entreprises technologiques), sans qu'aucune interface visible du côté de l'utilisateur ne rende ce flux perceptible.
 
 **💑 Dans le couple.** Ce modèle économique explique un phénomène concret vécu par beaucoup de couples : l'impression qu'une conversation orale récente sur un produit ou un voyage se retrouve immédiatement en publicité ciblée sur les deux téléphones. Ce n'est pas nécessairement une écoute active du micro (un mythe largement démenti techniquement), mais le résultat d'un croisement de données comportementales (recherches, localisation, cercle social commun) suffisamment précis pour donner cette impression, ce qui alimente une méfiance parfois disproportionnée mais pas totalement infondée sur ce qui est réellement collecté.
+
+![Schéma en arbre : les plateformes tirent leurs revenus de la publicité, des abonnements premium, du commerce et de la licence de données.](<../../assets/schemas/reseaux-11-revenus.svg> "La publicité domine largement ; la licence de données est la moins visible pour l'utilisateur.")
 
 ### 11.3 Ce que ce modèle change dans la conception même du produit
 

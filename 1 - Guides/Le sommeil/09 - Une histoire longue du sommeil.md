@@ -16,6 +16,8 @@ Un contrat de travail signé un jour donné peut être renégocié des années p
 
 Le terme « sommeil biphasique » prête souvent à confusion avec la sieste méridienne encore pratiquée dans certaines cultures aujourd'hui. Ce dont il est question dans ce chapitre est différent : non pas une nuit complète suivie d'une sieste diurne, mais une seule nuit divisée en deux blocs de sommeil séparés par une période de veille nocturne, un ancien contrat de sommeil disparu presque entièrement de la mémoire collective avant que l'histoire n'en retrouve la trace.
 
+![Frise de six jalons : Virgile au premier siècle avant notre ère, le sommeil segmenté au Moyen Âge et à la Renaissance, le premier réveil en 1787, sa production en masse en 1876, la disparition du sommeil segmenté dans les années 1920, l'expérience de Wehr dans les années 1990.](<../../assets/schemas/sommeil-09-frise.svg> "Le sommeil en un seul bloc est une renégociation récente, pas une donnée biologique immuable.")
+
 ### 9.1 Le sommeil segmenté : la clause d'origine du contrat
 
 L'historien Roger Ekirch a documenté, sur des centaines de sources, une organisation du sommeil radicalement différente de celle d'aujourd'hui. [Des données montrent que les schémas de sommeil segmenté constituaient une pratique courante à la fin du Moyen Âge et à la Renaissance ; le sommeil consistait alors couramment en deux intervalles majeurs, un « premier sommeil » et un « second sommeil », séparés après minuit par une heure ou plus de veille](https://sites.google.com/vt.edu/roger-ekirch/sleep-research/segmented-sleep). Cette période de veille nocturne n'était pas un moment perdu ou anxieux : [les gens se levaient pour accomplir des tâches, s'occuper d'enfants malades, ou parfois maraudre le verger d'un voisin ; d'autres, restés couchés, récitaient des prières ou méditaient sur leurs rêves](https://sites.google.com/vt.edu/roger-ekirch/sleep-research/segmented-sleep).
@@ -47,6 +49,8 @@ Le contrat renégocié par l'électricité et l'usine a toutefois une limite que
 **Bons réflexes.**
 - Ne paniquez pas face à un réveil nocturne d'une heure suivi d'un rendormissement : l'histoire longue du sommeil suggère que ce schéma a été la norme pendant des siècles, et non une anomalie moderne.
 - Gardez à l'esprit que la norme actuelle du sommeil « en un seul bloc » est une construction sociale récente, liée à l'éclairage artificiel et à la productivité industrielle, pas une donnée biologique immuable, sans pour autant nier la réalité clinique de l'insomnie chronique traitée au chapitre 3.
+
+![Quatre étapes : 14 heures d'obscurité par jour pendant un mois, 11 heures de sommeil la première nuit, un sommeil en deux phases dès la quatrième semaine, soit 4 heures de sommeil, 1 à 3 heures de veille, puis 4 heures de sommeil.](<../../assets/schemas/sommeil-09-wehr.svg> "Rendu à l'obscurité, le corps retrouve spontanément deux blocs de sommeil.")
 
 ## Sources vérifiables
 
